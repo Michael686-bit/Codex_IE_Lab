@@ -1,0 +1,67 @@
+{
+  "checked_at_beijing": "2026-10-22T11:25:41.705035+08:00",
+  "status": "validated_waiting_resources",
+  "production_changes_applied": false,
+  "formal_evaluation_left_running": true,
+  "base_code_identity": "8754649fdecb057e921f0bc48c5a3ac63800d80d13544be671495558fe3a0cb2",
+  "combined_candidate_helper_sha256": "4d7bf13d5a65417a2f416b8e1064a70b1a17ddd62abb18a6fc520a39ed6b7ca1",
+  "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-pending-repairs-20261022/apply_repair.py",
+  "tests": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-pending-repairs-20261022/test-results.json",
+  "resource_projection": {
+    "policy_gpu_uuid": {
+      "free_mib": 10556,
+      "formal_owned_mib": 13504,
+      "projected_free_after_formal_pause_mib": 24060
+    },
+    "sim_gpu_uuid": {
+      "free_mib": 4562,
+      "formal_owned_mib": 5453,
+      "projected_free_after_formal_pause_mib": 10015
+    }
+  },
+  "required_resume_free_mib_per_gpu": 21000,
+  "protected_external_gpu0_service": "lingbot_vla_2_0-pretrain-service",
+  "scenes": [
+    {
+      "incident": "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+      "evidence_directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-bread-skillet-seed200004-repair-20261022",
+      "cache": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-bread-skillet-seed200004-repair-20261022/expert-replay-randomized-place-bread-skillet-200004.json",
+      "selected_original_bread_contact": 0,
+      "native_paths": {
+        "left": 4,
+        "right": 5
+      },
+      "independent_replays_and_native_policy_setups": [
+        "200004-replay-fullsetup-a",
+        "200004-replay-fullsetup-b"
+      ],
+      "diagnostic_trials_used": 9,
+      "repair_candidates_used": 2
+    },
+    {
+      "incident": "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+      "evidence_directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-can-basket-seed200008-repair-20261022",
+      "cache": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-can-basket-seed200008-repair-20261022/expert-replay-randomized-place-can-basket-200008.json",
+      "original_native_fallback_preserved": {
+        "side": "right",
+        "path_index": 2,
+        "value": {
+          "status": "Fail"
+        }
+      },
+      "native_paths": {
+        "left": 3,
+        "right": 6
+      },
+      "independent_replays_and_native_policy_setups": [
+        "200008-replay-fullsetup-a",
+        "200008-replay-fullsetup-b"
+      ],
+      "diagnostic_trials_used": 3,
+      "repair_candidates_used": 1
+    }
+  ],
+  "all_initial_final_poses_consumption_native_success_and_original_policy_stability_verified": true,
+  "all_diagnostic_policy_action_counts": 0,
+  "next_action": "Wait for protected GPU0 service to release enough memory; recheck runtime/identity/stop flags and guarded apply once. Never rerun diagnostic trials, stop unrelated service, reset failure counts, or call these formally recovered before original scenes advance."
+}

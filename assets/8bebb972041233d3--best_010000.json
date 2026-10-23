@@ -1,0 +1,17 @@
+{
+  "start_step": 1,
+  "end_step": 10000,
+  "best": {
+    "step": 10000,
+    "checkpoint": "checkpoints/step_010000",
+    "score": 0.01693217429552331,
+    "losses": {
+      "replay_clean": 0.030162837672461237,
+      "target_clean": 0.01044348387978971,
+      "target_randomized": 0.01356118781492114
+    },
+    "replay_guard_passed": true,
+    "replay_loss_limit": 0.045240581523937486,
+    "metric": "fixed held-out weighted action FM loss; not rollout success"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "name": "pro5000-verify-targeted10k-seed1-500-v1",
+  "output_dir": "/competition/outputs/pro5000_verify_targeted10k_seed1_500_v1",
+  "evaluation": {
+    "tasks": 50,
+    "settings": [
+      "clean",
+      "randomized"
+    ],
+    "episodes": 5,
+    "seed_group": 1,
+    "torch_seed_per_reset": 42,
+    "precision": "BF16 autocast, FP32 updated weights",
+    "resolution": [
+      256,
+      256
+    ],
+    "action_chunk": 50,
+    "instruction_type": "unseen",
+    "denoiser": "none",
+    "raytracing_samples_per_pixel": 32,
+    "case_timeout_seconds": 21600,
+    "minimum_gpu_free_mib": 6144,
+    "execution_horizon": 50,
+    "max_failed_attempts_per_episode": 2,
+    "inactivity_timeout_seconds": 300
+  },
+  "model_image": "lingbo-competition-model-train:be969b8",
+  "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+  "sim_image": "lingbo-competition-sim-pro5000:13c3c47-cu128",
+  "sim_image_id": "sha256:55d81bf3194bc574ca1e928c585a4a876b42e3b63ab24c62e0f16a6a9f921733",
+  "purpose": "User-requested 500 episode evaluation of targeted whole-network LoRA step10000; paired with parent LoRA30K 500 episodes; reference numerical equivalence remains unresolved",
+  "purpose_mode": "verification",
+  "kind": "targeted_lora",
+  "checkpoint": "/competition/outputs/pro5000_verify_targeted10k_seed1_500_v1/checkpoint",
+  "checkpoint_step": 10000,
+  "expected_weight_sha256": "47d0b9625df0081cfd8089a3afb99eabbfb4625380d236cf34650ef6fda35c92",
+  "stop_at": "2026-10-26T23:59:00+08:00",
+  "episode_specs_source": "/competition/outputs/pro5000_verify_lora30_seed1_v1/episode-specs",
+  "reference_equivalence": "unresolved: max absolute normalized-action difference 0.109375 in Pro5000 preflight",
+  "baseline": {
+    "episodes": 500,
+    "successes": 72,
+    "clean_successes": 37,
+    "randomized_successes": 35
+  },
+  "parent_checkpoint": "/competition/outputs/pro5000_frozen_lora30_20261020/checkpoint"
+}

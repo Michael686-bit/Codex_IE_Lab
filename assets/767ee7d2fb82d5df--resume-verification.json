@@ -1,0 +1,56 @@
+{
+  "verified_at_beijing": "2026-10-21T18:17:45.707091+08:00",
+  "formal_expert_gate": {
+    "seed": 200003,
+    "plan_success": true,
+    "task_success": true,
+    "left_paths": 0,
+    "right_paths": 6
+  },
+  "progress_observations": [
+    {
+      "time": "2026-10-21T18:17:06+08:00",
+      "case": "clean/place_empty_cup",
+      "episode": 3,
+      "seed": 200003,
+      "execution_horizon": 50,
+      "predicted_actions": 50,
+      "steps_before": 100,
+      "steps_after": 150,
+      "inference_seconds": 0.6878925040364265,
+      "success": false
+    },
+    {
+      "time": "2026-10-21T18:17:42+08:00",
+      "case": "clean/place_empty_cup",
+      "episode": 3,
+      "seed": 200003,
+      "execution_horizon": 50,
+      "predicted_actions": 50,
+      "steps_before": 450,
+      "steps_after": 500,
+      "inference_seconds": 0.6821378670283593,
+      "success": false
+    }
+  ],
+  "preserved_prior_episodes": 170,
+  "old_failure_counts_preserved": true,
+  "policy_uses_fresh_initial_scene_and_original_actions": true,
+  "status": "resolved",
+  "formal_committed_episode": {
+    "episode": 3,
+    "seed": 200003,
+    "instruction": "Pick the handheld round blue cup and position it on the disc-shaped light gray coaster",
+    "success": false,
+    "action_steps": 500,
+    "step_limit": 500,
+    "video": "place_empty_cup/episode3_failure.mp4",
+    "video_sha256": "2c6142757eee8e77caffebb56f0884e7131395da4759b77cc601983fc7c5e32f"
+  },
+  "next_scene": {
+    "phase": "policy_rollout",
+    "episode": 4,
+    "seed": 200004,
+    "time": 1792577859.7339027
+  }
+}

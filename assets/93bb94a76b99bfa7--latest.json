@@ -1,0 +1,926 @@
+{
+  "checked_at_beijing": "2026-10-22T13:59:35+08:00",
+  "time": 1792648775.7650251,
+  "status": "complete",
+  "current_case": null,
+  "current_stage": null,
+  "blocked_cases": {},
+  "missing_episodes": 0,
+  "eta_note": null,
+  "completed_episodes": 500,
+  "expected_episodes": 500,
+  "successes": 68,
+  "success_rate": 0.136,
+  "settings": {
+    "clean": {
+      "episodes": 250,
+      "successes": 35,
+      "success_rate": 0.14
+    },
+    "randomized": {
+      "episodes": 250,
+      "successes": 33,
+      "success_rate": 0.132
+    }
+  },
+  "complete_cases": 100,
+  "case_progress": {
+    "clean/adjust_bottle": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 226.30346162599744
+    },
+    "clean/beat_block_hammer": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 230.560136828979
+    },
+    "clean/blocks_ranking_rgb": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 547.6021036259772
+    },
+    "clean/blocks_ranking_size": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 541.4313493779919
+    },
+    "clean/click_alarmclock": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 85.45610946498346
+    },
+    "clean/click_bell": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 52.393906744982814
+    },
+    "clean/dump_bin_bigbin": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "4:initialization": 2
+      },
+      "seconds": 75.21667970399722
+    },
+    "clean/grab_roller": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 1,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 197.5125351260067
+    },
+    "clean/handover_block": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "3:initialization": 1
+      },
+      "seconds": 189.21815312901163
+    },
+    "clean/handover_mic": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "0:initialization": 2
+      },
+      "seconds": 398.3105652249942
+    },
+    "clean/hanging_mug": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 491.8388912830269
+    },
+    "clean/lift_pot": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 272.1180540319765
+    },
+    "clean/move_can_pot": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 249.13737770699663
+    },
+    "clean/move_pillbottle_pad": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 224.38475927201216
+    },
+    "clean/move_playingcard_away": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 2,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 145.4998560420063
+    },
+    "clean/move_stapler_pad": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 205.5557161369943
+    },
+    "clean/open_laptop": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 448.65354875900084
+    },
+    "clean/open_microwave": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 4,
+      "pending": null,
+      "failure_counts": {
+        "4:initialization": 2
+      },
+      "seconds": 29.673593480983982
+    },
+    "clean/pick_diverse_bottles": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "2:initialization": 1,
+        "3:initialization": 1,
+        "4:initialization": 1
+      },
+      "seconds": 69.03055185099947
+    },
+    "clean/pick_dual_bottles": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 253.35467446001712
+    },
+    "clean/place_a2b_left": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 211.96303580602398
+    },
+    "clean/place_a2b_right": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 207.6993409949937
+    },
+    "clean/place_bread_basket": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 342.55734417101485
+    },
+    "clean/place_bread_skillet": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "0:initialization": 1
+      },
+      "seconds": 280.3207044459996
+    },
+    "clean/place_burger_fries": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 309.4567817240022
+    },
+    "clean/place_can_basket": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "0:initialization": 1,
+        "1:initialization": 2
+      },
+      "seconds": 458.98739754298003
+    },
+    "clean/place_cans_plasticbox": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 214.03946369001642
+    },
+    "clean/place_container_plate": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 203.6897461960325
+    },
+    "clean/place_dual_shoes": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 311.216982397018
+    },
+    "clean/place_empty_cup": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "3:initialization": 2
+      },
+      "seconds": 126.96635826304555
+    },
+    "clean/place_fan": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 212.54766502603889
+    },
+    "clean/place_mouse_pad": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 197.21330235002097
+    },
+    "clean/place_object_basket": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 499.88154742703773
+    },
+    "clean/place_object_scale": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 215.96175045298878
+    },
+    "clean/place_object_stand": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 133.24331709905528
+    },
+    "clean/place_phone_stand": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 230.60688253998524
+    },
+    "clean/place_shoe": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 251.56890276598278
+    },
+    "clean/press_stapler": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 54.429579810996074
+    },
+    "clean/put_bottles_dustbin": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "1:initialization": 1
+      },
+      "seconds": 668.1840653800173
+    },
+    "clean/put_object_cabinet": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "0:initialization": 2,
+        "repair1:1:initialization": 2,
+        "repair2:4:initialization": 1
+      },
+      "seconds": 118.77058051200584
+    },
+    "clean/rotate_qrcode": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 199.32525372802047
+    },
+    "clean/scan_object": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 274.1190012950101
+    },
+    "clean/shake_bottle": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 68.95010455802549
+    },
+    "clean/shake_bottle_horizontally": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 66.6979078699951
+    },
+    "clean/stack_blocks_three": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 338.1273772849818
+    },
+    "clean/stack_blocks_two": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 166.4264398009982
+    },
+    "clean/stack_bowls_three": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 566.515918309975
+    },
+    "clean/stack_bowls_two": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 419.0960098609794
+    },
+    "clean/stamp_seal": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 201.41989794000983
+    },
+    "clean/turn_switch": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 3,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 127.04322413000045
+    },
+    "randomized/adjust_bottle": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 249.10847772401758
+    },
+    "randomized/beat_block_hammer": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 238.81678422598634
+    },
+    "randomized/blocks_ranking_rgb": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 595.5418434480089
+    },
+    "randomized/blocks_ranking_size": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 578.7384072509594
+    },
+    "randomized/click_alarmclock": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 2,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 201.4966131040128
+    },
+    "randomized/click_bell": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 93.81906276999507
+    },
+    "randomized/dump_bin_bigbin": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "3:initialization": 2,
+        "repair1:3:initialization": 2
+      },
+      "seconds": 151.9184231479885
+    },
+    "randomized/grab_roller": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 1,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 197.39100423199125
+    },
+    "randomized/handover_block": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 280.2727155480534
+    },
+    "randomized/handover_mic": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 512.1958326110034
+    },
+    "randomized/hanging_mug": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 505.8300968959811
+    },
+    "randomized/lift_pot": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 296.8531076250365
+    },
+    "randomized/move_can_pot": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 271.9983940310194
+    },
+    "randomized/move_pillbottle_pad": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 232.4714508820325
+    },
+    "randomized/move_playingcard_away": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 209.8549573100172
+    },
+    "randomized/move_stapler_pad": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 213.90663440496428
+    },
+    "randomized/open_laptop": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 1,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 398.2470070020063
+    },
+    "randomized/open_microwave": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 122.7671906130272
+    },
+    "randomized/pick_diverse_bottles": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "4:initialization": 1
+      },
+      "seconds": 70.92456371302251
+    },
+    "randomized/pick_dual_bottles": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 263.5218348840135
+    },
+    "randomized/place_a2b_left": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 1,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 205.54627027799143
+    },
+    "randomized/place_a2b_right": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 221.9552395659848
+    },
+    "randomized/place_bread_basket": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 372.9106391569949
+    },
+    "randomized/place_bread_skillet": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "0:initialization": 2
+      },
+      "seconds": 296.7042881200323
+    },
+    "randomized/place_burger_fries": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 315.09123931004433
+    },
+    "randomized/place_can_basket": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "1:initialization": 1,
+        "3:initialization": 2
+      },
+      "seconds": 275.76137392100645
+    },
+    "randomized/place_cans_plasticbox": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 512.0970127229812
+    },
+    "randomized/place_container_plate": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 217.94463461998384
+    },
+    "randomized/place_dual_shoes": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 317.3953440489713
+    },
+    "randomized/place_empty_cup": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 309.04801770398626
+    },
+    "randomized/place_fan": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 213.82254727504915
+    },
+    "randomized/place_mouse_pad": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 205.86061035300372
+    },
+    "randomized/place_object_basket": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 662.6871249629767
+    },
+    "randomized/place_object_scale": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 224.22565445298096
+    },
+    "randomized/place_object_stand": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 1,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 195.2954591140151
+    },
+    "randomized/place_phone_stand": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 234.5541736430023
+    },
+    "randomized/place_shoe": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 1,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 230.43414103402756
+    },
+    "randomized/press_stapler": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 56.481878976977896
+    },
+    "randomized/put_bottles_dustbin": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "1:initialization": 2
+      },
+      "seconds": 650.0651539699757
+    },
+    "randomized/put_object_cabinet": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "1:initialization": 2,
+        "repair1:4:initialization": 1
+      },
+      "seconds": 116.20545099204173
+    },
+    "randomized/rotate_qrcode": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 209.51091422198806
+    },
+    "randomized/scan_object": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "3:initialization": 1
+      },
+      "seconds": 134.9672895669937
+    },
+    "randomized/shake_bottle": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 4,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 131.0301237370004
+    },
+    "randomized/shake_bottle_horizontally": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 5,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 78.96692198899109
+    },
+    "randomized/stack_blocks_three": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 571.4061615480459
+    },
+    "randomized/stack_blocks_two": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 376.7936130010057
+    },
+    "randomized/stack_bowls_three": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "1:initialization": 2,
+        "repair1:2:initialization": 1
+      },
+      "seconds": 372.7475872160285
+    },
+    "randomized/stack_bowls_two": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "4:initialization": 1
+      },
+      "seconds": 108.28118682303466
+    },
+    "randomized/stamp_seal": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 0,
+      "pending": null,
+      "failure_counts": {
+        "1:initialization": 2
+      },
+      "seconds": 174.24053827294847
+    },
+    "randomized/turn_switch": {
+      "status": "complete",
+      "episodes": 5,
+      "successes": 2,
+      "pending": null,
+      "failure_counts": {},
+      "seconds": 155.5424269780051
+    }
+  },
+  "policy_decisions": 5535,
+  "last_decision": {
+    "case": "randomized/stamp_seal",
+    "episode": 4,
+    "seed": 200010,
+    "execution_horizon": 50,
+    "predicted_actions": 50,
+    "steps_before": 350,
+    "steps_after": 400,
+    "inference_seconds": 0.6531284310040064,
+    "success": false
+  },
+  "mean_inference_seconds": 0.674014814942786,
+  "last_action_or_episode_age_seconds": 431.5977065563202,
+  "elapsed_hours": 28.169059704211023,
+  "eta": {
+    "center_beijing": "2026-10-22T13:59:35+08:00",
+    "range_beijing": [
+      "2026-10-22T13:59:35+08:00",
+      "2026-10-22T13:59:35+08:00"
+    ],
+    "remaining_hours": 0.0,
+    "scale_vs_historical_matched_cases": 1.1393725982810077,
+    "complete_cases_for_scale": 100,
+    "method": "Sum historical same-scene task-case durations weighted by remaining episodes, scaled by completed same cases; prior local4090/Pro5000 elapsed ratio until first case completes. Early task mix and changed policy make ETA uncertain."
+  },
+  "runner_processes": [],
+  "containers": {
+    "inspect_error": {
+      "returncode": 1,
+      "stdout": "[]",
+      "stderr": "error: no such object: balanced50-eval500-30k-policy\nerror: no such object: balanced50-eval500-30k-sim"
+    },
+    "ps": {
+      "returncode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  },
+  "gpu": {
+    "returncode": 0,
+    "stdout": "index, uuid, memory.used [MiB], memory.free [MiB], utilization.gpu [%]\n0, GPU-25d3bc21-79e1-c01d-3906-22a120990f4a, 1110 MiB, 22964 MiB, 22 %\n1, GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438, 16 MiB, 24068 MiB, 0 %",
+    "stderr": ""
+  },
+  "disk_free_gib": 225.7769432067871,
+  "errors": [],
+  "error_from_runner": null,
+  "baseline_note": "Historical parent72/500 uses paired seeds/instructions but different hardware and simulator image; do not treat partial task order as unbiased aggregate."
+}

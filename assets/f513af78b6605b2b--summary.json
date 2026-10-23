@@ -1,0 +1,499 @@
+{
+  "generated_at": "2026-10-20T19:04:51.704331+08:00",
+  "host": "catl@10.34.216.18",
+  "gpu_uuid": "GPU-bf88a688-d563-4e0b-c1d6-283b0592ea4a",
+  "gpu": "RTX PRO 5000 Blackwell 48 GB",
+  "scope": "capacity/gradient/update smoke tests, not convergence or robot task success evaluation",
+  "geometry": {
+    "views": 3,
+    "image_resolution": [
+      256,
+      256
+    ],
+    "action_chunk": 50,
+    "text_token_slots": 72
+  },
+  "allocator_fraction": 0.86,
+  "gpu_reserve_mib": 6144,
+  "physical_watchdog_floor_mib": 4096,
+  "oom_cases": [],
+  "cases": [
+    {
+      "case": "r128_b1_a1",
+      "status": "pass",
+      "steps_requested": 12,
+      "trainable_parameters": 971146551,
+      "trainable_by_group": {
+        "language": 264241152,
+        "vision": 57933824,
+        "action_attention": 61341696,
+        "action_projections": 128311,
+        "moe_routed": 566231040,
+        "moe_shared": 20348928,
+        "router": 921600
+      },
+      "peak_allocated_mib": 27002.955078125,
+      "peak_reserved_mib": 27378.0,
+      "min_free_mib": 19817.1875,
+      "median_step_seconds": 0.4400230894680135,
+      "successful_optimizer_steps": 12,
+      "scope": "production balanced50 full joint LoRA, frozen original 30k parent",
+      "report": "r128_b1_a1/result.json",
+      "tasks_sampled": 12,
+      "sample_presentations": 12,
+      "training_windows": 50,
+      "micro_batch": 1,
+      "gradient_accumulation": 1,
+      "frozen_parameters_unchanged": true
+    },
+    {
+      "case": "r16_b1_a1",
+      "status": "pass",
+      "steps_requested": 12,
+      "trainable_parameters": 122311991,
+      "trainable_by_group": {
+        "language": 33030144,
+        "vision": 7241728,
+        "action_attention": 7667712,
+        "action_projections": 128311,
+        "moe_routed": 70778880,
+        "moe_shared": 2543616,
+        "router": 921600
+      },
+      "peak_allocated_mib": 14658.9638671875,
+      "peak_reserved_mib": 14986.0,
+      "min_free_mib": 32209.1875,
+      "median_step_seconds": 0.4250144565012306,
+      "successful_optimizer_steps": 12,
+      "scope": "production balanced50 full joint LoRA, frozen original 30k parent",
+      "report": "r16_b1_a1/result.json",
+      "tasks_sampled": 12,
+      "sample_presentations": 12,
+      "training_windows": null,
+      "micro_batch": 1,
+      "gradient_accumulation": 1,
+      "frozen_parameters_unchanged": true
+    },
+    {
+      "case": "r16_b1_a16_stress_fullbf16_adam8",
+      "status": "pass",
+      "steps_requested": 32,
+      "trainable_parameters": 6375906359,
+      "trainable_by_group": {
+        "language": 4022468096,
+        "vision": 415347712,
+        "action_attention": 368438016,
+        "action_projections": 128311,
+        "moe_routed": 1358954496,
+        "moe_shared": 58392576,
+        "router": 884736,
+        "other": 151292416
+      },
+      "parameters_with_gradient_last_step": 6170023991,
+      "peak_allocated_mib": 37774.7412109375,
+      "peak_reserved_mib": 37934.0,
+      "min_free_mib": 9250.75,
+      "median_step_seconds": 5.219194393546786,
+      "successful_optimizer_steps": 32,
+      "checkpoint_verified": true,
+      "checkpoint_bytes": 25292336115,
+      "sampled_weight_change_fraction": {
+        "language": 0.11243492288117989,
+        "vision": 0.01783680885614702,
+        "action_attention": 0.09026225400130655,
+        "action_projections": 0.007922596929117296,
+        "moe_routed": 0.024115668402777776,
+        "moe_shared": 0.07963731553819445,
+        "router": 0.9998711480034722,
+        "other": 0.025054400386847194
+      },
+      "optimizer": "bitsandbytes.AdamW8bit",
+      "scope": "All original model weights trainable, BF16 weights/gradients, FP32 routers, AdamW8bit states; fixed parent LoRA residual",
+      "report": "r16_b1_a16_stress_fullbf16_adam8/result.json",
+      "tasks_sampled": 50,
+      "sample_presentations": 512,
+      "training_windows": 150,
+      "micro_batch": 1,
+      "gradient_accumulation": 16,
+      "frozen_parameters_unchanged": true,
+      "parameters_without_gradient_by_group": {
+        "language": 85201920,
+        "other": 120680448
+      }
+    },
+    {
+      "case": "r16_b1_a1_fullbf16_adam8",
+      "status": "failed",
+      "steps_requested": 12,
+      "error": "AssertionError({'vision', 'moe_routed', 'action_projections', 'other', 'router', 'moe_shared', 'action_attention', 'language'})",
+      "scope": "All original model weights trainable, BF16 weights/gradients, FP32 routers, AdamW8bit states; fixed parent LoRA residual",
+      "report": "r16_b1_a1_fullbf16_adam8/result.json",
+      "tasks_sampled": 0,
+      "sample_presentations": 0,
+      "training_windows": null,
+      "micro_batch": 1,
+      "gradient_accumulation": 1,
+      "frozen_parameters_unchanged": false
+    },
+    {
+      "case": "r16_b1_a1_scopefix_fullbf16_adam8",
+      "status": "pass",
+      "steps_requested": 12,
+      "trainable_parameters": 6375906359,
+      "trainable_by_group": {
+        "language": 4022468096,
+        "vision": 415347712,
+        "action_attention": 368438016,
+        "action_projections": 128311,
+        "moe_routed": 1358954496,
+        "moe_shared": 58392576,
+        "router": 884736,
+        "other": 151292416
+      },
+      "parameters_with_gradient_last_step": 6170023991,
+      "peak_allocated_mib": 37774.7412109375,
+      "peak_reserved_mib": 37928.0,
+      "min_free_mib": 9256.75,
+      "median_step_seconds": 0.5248265900299884,
+      "successful_optimizer_steps": 12,
+      "sampled_weight_change_fraction": {
+        "language": 0.11547212557125051,
+        "vision": 0.017725413894169834,
+        "action_attention": 0.09017102523272906,
+        "action_projections": 0.00834326579261025,
+        "moe_routed": 0.022650824652777776,
+        "moe_shared": 0.08019567418981481,
+        "router": 0.9843071831597222,
+        "other": 0.026149963733075435
+      },
+      "optimizer": "bitsandbytes.AdamW8bit",
+      "scope": "All original model weights trainable, BF16 weights/gradients, FP32 routers, AdamW8bit states; fixed parent LoRA residual",
+      "report": "r16_b1_a1_scopefix_fullbf16_adam8/result.json",
+      "tasks_sampled": 12,
+      "sample_presentations": 12,
+      "training_windows": 50,
+      "micro_batch": 1,
+      "gradient_accumulation": 1,
+      "frozen_parameters_unchanged": true,
+      "parameters_without_gradient_by_group": {
+        "language": 85201920,
+        "other": 120680448
+      }
+    },
+    {
+      "case": "r192_b1_a1",
+      "status": "pass",
+      "steps_requested": 12,
+      "trainable_parameters": 1456194871,
+      "trainable_by_group": {
+        "language": 396361728,
+        "vision": 86900736,
+        "action_attention": 92012544,
+        "action_projections": 128311,
+        "moe_routed": 849346560,
+        "moe_shared": 30523392,
+        "router": 921600
+      },
+      "peak_allocated_mib": 34370.580078125,
+      "peak_reserved_mib": 34618.0,
+      "min_free_mib": 12577.1875,
+      "median_step_seconds": 0.4606515064951964,
+      "successful_optimizer_steps": 12,
+      "scope": "production balanced50 full joint LoRA, frozen original 30k parent",
+      "report": "r192_b1_a1/result.json",
+      "tasks_sampled": 12,
+      "sample_presentations": 12,
+      "training_windows": 50,
+      "micro_batch": 1,
+      "gradient_accumulation": 1,
+      "frozen_parameters_unchanged": true
+    },
+    {
+      "case": "r224_b1_a16_stress",
+      "status": "pass",
+      "steps_requested": 32,
+      "trainable_parameters": 1698719031,
+      "trainable_by_group": {
+        "language": 462422016,
+        "vision": 101384192,
+        "action_attention": 107347968,
+        "action_projections": 128311,
+        "moe_routed": 990904320,
+        "moe_shared": 35610624,
+        "router": 921600
+      },
+      "peak_allocated_mib": 40262.65673828125,
+      "peak_reserved_mib": 40522.0,
+      "min_free_mib": 6673.1875,
+      "median_step_seconds": 6.926064895000309,
+      "successful_optimizer_steps": 32,
+      "checkpoint_verified": true,
+      "checkpoint_bytes": 20308223501,
+      "scope": "production balanced50 full joint LoRA, frozen original 30k parent",
+      "report": "r224_b1_a16_stress/result.json",
+      "tasks_sampled": 50,
+      "sample_presentations": 512,
+      "training_windows": 150,
+      "micro_batch": 1,
+      "gradient_accumulation": 16,
+      "frozen_parameters_unchanged": true
+    },
+    {
+      "case": "r224_b1_a4",
+      "status": "pass",
+      "steps_requested": 16,
+      "trainable_parameters": 1698719031,
+      "trainable_by_group": {
+        "language": 462422016,
+        "vision": 101384192,
+        "action_attention": 107347968,
+        "action_projections": 128311,
+        "moe_routed": 990904320,
+        "moe_shared": 35610624,
+        "router": 921600
+      },
+      "peak_allocated_mib": 40262.65673828125,
+      "peak_reserved_mib": 40522.0,
+      "min_free_mib": 6673.1875,
+      "median_step_seconds": 1.8720420180470683,
+      "successful_optimizer_steps": 16,
+      "scope": "production balanced50 full joint LoRA, frozen original 30k parent",
+      "report": "r224_b1_a4/result.json",
+      "tasks_sampled": 50,
+      "sample_presentations": 64,
+      "training_windows": 50,
+      "micro_batch": 1,
+      "gradient_accumulation": 4,
+      "frozen_parameters_unchanged": true
+    },
+    {
+      "case": "r224_b1_a4_adam8",
+      "status": "pass",
+      "steps_requested": 16,
+      "trainable_parameters": 1698719031,
+      "trainable_by_group": {
+        "language": 462422016,
+        "vision": 101384192,
+        "action_attention": 107347968,
+        "action_projections": 128311,
+        "moe_routed": 990904320,
+        "moe_shared": 35610624,
+        "router": 921600
+      },
+      "parameters_with_gradient_last_step": 1688970551,
+      "peak_allocated_mib": 30649.23681640625,
+      "peak_reserved_mib": 30918.0,
+      "min_free_mib": 16277.1875,
+      "median_step_seconds": 1.890781527501531,
+      "successful_optimizer_steps": 16,
+      "optimizer": "bitsandbytes.AdamW8bit",
+      "scope": "production balanced50 full joint LoRA, frozen original 30k parent",
+      "report": "r224_b1_a4_adam8/result.json",
+      "tasks_sampled": 50,
+      "sample_presentations": 64,
+      "training_windows": 50,
+      "micro_batch": 1,
+      "gradient_accumulation": 4,
+      "frozen_parameters_unchanged": true,
+      "parameters_without_gradient_by_group": {
+        "language": 9748480
+      }
+    },
+    {
+      "case": "r64_b1_a1",
+      "status": "pass",
+      "steps_requested": 12,
+      "trainable_parameters": 486098231,
+      "trainable_by_group": {
+        "language": 132120576,
+        "vision": 28966912,
+        "action_attention": 30670848,
+        "action_projections": 128311,
+        "moe_routed": 283115520,
+        "moe_shared": 10174464,
+        "router": 921600
+      },
+      "peak_allocated_mib": 19689.33349609375,
+      "peak_reserved_mib": 19992.0,
+      "min_free_mib": 27203.1875,
+      "median_step_seconds": 0.42605951346922666,
+      "successful_optimizer_steps": 12,
+      "scope": "production balanced50 full joint LoRA, frozen original 30k parent",
+      "report": "r64_b1_a1/result.json",
+      "tasks_sampled": 12,
+      "sample_presentations": 12,
+      "training_windows": null,
+      "micro_batch": 1,
+      "gradient_accumulation": 1,
+      "frozen_parameters_unchanged": true
+    }
+  ],
+  "physical_telemetry": {
+    "pro5000-joint-capacity-128-3470822-telemetry.json": {
+      "args": [
+        "--rank",
+        "128"
+      ],
+      "minimum_gpu_free_mib": 19818,
+      "maximum_gpu_used_mib": 28578,
+      "samples": 118,
+      "wall_seconds": 61.002498626708984,
+      "stop_reason": null,
+      "exit_code": 0
+    },
+    "pro5000-joint-capacity-192-3471390-telemetry.json": {
+      "args": [
+        "--rank",
+        "192"
+      ],
+      "minimum_gpu_free_mib": 12578,
+      "maximum_gpu_used_mib": 35818,
+      "samples": 123,
+      "wall_seconds": 63.408626556396484,
+      "stop_reason": null,
+      "exit_code": 0
+    },
+    "pro5000-joint-capacity-224-3471959-telemetry.json": {
+      "args": [
+        "--rank",
+        "224",
+        "--accum",
+        "4",
+        "--steps",
+        "16"
+      ],
+      "minimum_gpu_free_mib": 6674,
+      "maximum_gpu_used_mib": 41722,
+      "samples": 167,
+      "wall_seconds": 86.2862458229065,
+      "stop_reason": null,
+      "exit_code": 0
+    },
+    "pro5000-joint-capacity-224-3472775-telemetry.json": {
+      "args": [
+        "--rank",
+        "224",
+        "--accum",
+        "16",
+        "--steps",
+        "32",
+        "--windows-per-task",
+        "3",
+        "--checkpoint",
+        "--tag",
+        "_stress"
+      ],
+      "minimum_gpu_free_mib": 6674,
+      "maximum_gpu_used_mib": 41722,
+      "samples": 591,
+      "wall_seconds": 304.87498569488525,
+      "stop_reason": null,
+      "exit_code": 0
+    },
+    "pro5000-joint-capacity-64-3470047-telemetry.json": {
+      "args": [
+        "--rank",
+        "64"
+      ],
+      "minimum_gpu_free_mib": 27204,
+      "maximum_gpu_used_mib": 21192,
+      "samples": 122,
+      "wall_seconds": 62.94777798652649,
+      "stop_reason": null,
+      "exit_code": 0
+    },
+    "pro5000-quant-capacity-16-3475482-telemetry.json": {
+      "args": [
+        "--rank",
+        "16",
+        "--full-bf16",
+        "--steps",
+        "12"
+      ],
+      "minimum_gpu_free_mib": 35037,
+      "maximum_gpu_used_mib": 13359,
+      "samples": 70,
+      "wall_seconds": 36.126163482666016,
+      "stop_reason": null,
+      "exit_code": 1
+    },
+    "pro5000-quant-capacity-16-3475970-telemetry.json": {
+      "args": [
+        "--rank",
+        "16",
+        "--full-bf16",
+        "--steps",
+        "12",
+        "--tag",
+        "_scopefix"
+      ],
+      "minimum_gpu_free_mib": 9257,
+      "maximum_gpu_used_mib": 39139,
+      "samples": 105,
+      "wall_seconds": 54.16338324546814,
+      "stop_reason": null,
+      "exit_code": 0
+    },
+    "pro5000-quant-capacity-16-3476519-telemetry.json": {
+      "args": [
+        "--rank",
+        "16",
+        "--full-bf16",
+        "--accum",
+        "16",
+        "--steps",
+        "32",
+        "--windows-per-task",
+        "3",
+        "--checkpoint",
+        "--tag",
+        "_stress"
+      ],
+      "minimum_gpu_free_mib": 9251,
+      "maximum_gpu_used_mib": 39145,
+      "samples": 481,
+      "wall_seconds": 248.0989899635315,
+      "stop_reason": null,
+      "exit_code": 0
+    },
+    "pro5000-quant-capacity-224-3474745-telemetry.json": {
+      "args": [
+        "--rank",
+        "224",
+        "--accum",
+        "4",
+        "--steps",
+        "16"
+      ],
+      "minimum_gpu_free_mib": 16278,
+      "maximum_gpu_used_mib": 32118,
+      "samples": 179,
+      "wall_seconds": 92.42573857307434,
+      "stop_reason": null,
+      "exit_code": 0
+    }
+  },
+  "not_run": [
+    {
+      "case": "ordinary full-model FP32 trainable weights + gradients + FP32 AdamW",
+      "reason": "6375906359 * 16 bytes = approximately 95.01 GiB before activations, exceeds physical memory"
+    },
+    {
+      "case": "ordinary joint LoRA ranks 240 and above with accumulation",
+      "reason": "rank 224 accumulated run leaves 6.52 GiB; larger ranks predicted to violate 6 GiB safety reserve"
+    },
+    {
+      "case": "4-bit base-weight QLoRA",
+      "reason": "Not executed; tested quantization is optimizer-state quantization. Fused 3D MoE weights need specific integration."
+    }
+  ],
+  "limitations": [
+    "Short tests cannot guarantee no OOM under different shapes, concurrent workloads, or a long run.",
+    "No task success/validation accuracy comparison was performed.",
+    "Gradient parameter counts count elements in tensors with a non-None gradient, not elements with a nonzero gradient. Sampled actual weight changes are reported separately.",
+    "BF16 full tuning has no FP32 master weights; small updates can round away.",
+    "All original weights are unfrozen in the full-tuning test; auxiliary heads and final language outputs without a path to the action-only loss receive no gradients.",
+    "Checkpoint test writes optimizer state and reads back weights for exact comparison; optimizer reload/resume equivalence was not tested."
+  ],
+  "preflight_incident": "First full-model preflight stopped before training because the original seven-group audit omitted action-time/auxiliary modules. Added the other group, and reran in a separate case."
+}

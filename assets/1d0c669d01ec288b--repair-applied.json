@@ -1,0 +1,70 @@
+{
+  "applied_at_beijing": "2026-10-21T15:31:46.752691+08:00",
+  "repair": "expert-replay-handover-mic-seed200000-v1",
+  "backup": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-handover-mic-repair-20261021/before-repair",
+  "proof": "Original allowed receiver contact2; two independent native trajectory replays passed original task predicate with identical initial and final state",
+  "original_failure": "Expert planner completed but receiver failed to secure microphone; after giver release contact_count=0 and functional height0.8574m below0.92m. Original allowed receiver contact2 yields validated trajectory.",
+  "scope": {
+    "task": "handover_mic",
+    "setting": "clean",
+    "seed": 200000,
+    "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-handover-mic-200000.json",
+    "sha256": "23643d874adcdd2fcc730261654004b9c39a3065a15dc79381682303eb4b64b6",
+    "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions."
+  },
+  "preserved_episodes": 45,
+  "preserved_video_hashes": true,
+  "model_weights_unchanged": true,
+  "old_code_identity": "8c66449c20c678bfa6cb2d7cbb227522bfce4c702c6a4cb0349954c77ebeb997",
+  "new_code_identity": "a32c1c3cfe0f7b1fc157186903d4aef0b59dba45847a0e9aa44bb59d0c7e6a8c",
+  "journal_identity_migration": {
+    "clean/adjust_bottle": {
+      "old": "cf82f5f0aaf86a90c86e508d6820f2e7c7f2e7f68ee74d0065c6657e36740c3d",
+      "new": "3265a16975b3577c46418792b867945af1f49213da0dec8c097476f5f4628ddd"
+    },
+    "clean/beat_block_hammer": {
+      "old": "266973f16dc33da501ab38f56ff556351ac386a37f30647f34dba6f811eda60b",
+      "new": "90af9bdbd9003e2c114432b42b76ad25f5f9ef2e26c7e0f92aeb92a36af06c65"
+    },
+    "clean/blocks_ranking_rgb": {
+      "old": "82f8b3fca2aa147f87dad15727a196e122983b8bef5c6c9e4f26b877bd0fcd93",
+      "new": "67b137b6bc3417c7aa377f48ac29e0f2c49370c67fdcc07b901d4592fa82eb64"
+    },
+    "clean/blocks_ranking_size": {
+      "old": "d43e05237e1e6a9db6b3ca002aa708c8e999a25c3a9af7caa2c3e93b505d2c5b",
+      "new": "5ed5e14affd57998f90751ff1c855d063d76001def647878f48bb7982b6f05f8"
+    },
+    "clean/click_alarmclock": {
+      "old": "9a13cc0862ca150dcdc16823e2350aa3f325758456449f39a5dd2ad9370d41ee",
+      "new": "becb7a677baf3c6e29d20d6bde88eb23c35169f069d3faba20435b4412fda2bb"
+    },
+    "clean/click_bell": {
+      "old": "f76be62fb800fce6b4d62f05ae351f32ce17e9ac618c92afed2868d6becc8e9b",
+      "new": "868417c0562a89c0633be4e3e9f1fe8c4d4e8684307eaffdfa185ae0c447b119"
+    },
+    "clean/dump_bin_bigbin": {
+      "old": "1763cf3960227313e4d8d8db64f618b80e14465c19052a574323e3b7090f3d40",
+      "new": "b87a7f2dc2e128ee832746cecdcd981a9421d0f975bef6f9fd8b0aa27006eee7"
+    },
+    "clean/grab_roller": {
+      "old": "8383d81b08970bf479d68a7000854ff7e0510665a1f5345846af5504603e8e5a",
+      "new": "33b138f7c70ed476bf4288414e1f930dfe08d7852cefe7e435ee807dbd7b5007"
+    },
+    "clean/handover_block": {
+      "old": "da270871fc6ddca29c34e27e13d48fdf9cc2f9ab2ee41fd04656e8945d1055fd",
+      "new": "529b41d04cc74e75a0e299d548c4829bb6b8e80eb68d811ba3424b57da8e4708"
+    },
+    "clean/handover_mic": {
+      "old": "67a0fc0d13ae96ecc93393ec6a050d0d66048ed1e7f89a44e0f9ce65ca0971dc",
+      "new": "14d435ef75f45b2a786e83627c3c7d858618cac42093347a5e96cf67ba766da0"
+    }
+  },
+  "prior_failures_preserved": {
+    "0:initialization": 2
+  },
+  "active_repaired_budget": {
+    "repair_epoch": 1,
+    "max_failures": 2
+  },
+  "user_authorization": "User requested diagnosis and instructed to continue evaluation after verified repair."
+}

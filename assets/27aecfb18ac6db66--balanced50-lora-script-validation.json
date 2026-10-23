@@ -1,0 +1,61 @@
+{
+  "status": "pass",
+  "checked_at_shanghai": "2026-10-20T10:49:48.775352+08:00",
+  "experiment": "C_full_joint_lora_balanced50_clean",
+  "config": "configs/balanced50-full-lora-30k.json",
+  "identity": "b83c93478e9e8fe09f76e66214d87a95d3ce27225b2eb79cdb5e0cad42522519",
+  "cpu_tests": {
+    "passed": 7,
+    "failed": 0,
+    "log": "reports/balanced50-lora-setup/selftest-1792463930211631604.log"
+  },
+  "preflight": {
+    "run": "outputs/balanced50_full_lora/balanced50-clean30k-preflight",
+    "optimizer_steps": 100,
+    "sampled_tasks": 50,
+    "sampled_windows": 1600,
+    "validation_windows": {
+      "clean": 250
+    },
+    "validation_task_count": 50,
+    "validation_fm_loss": 0.03995251974463463,
+    "minimum_free_mib_at_step_end": 3952.5,
+    "peak_allocated_mib": 17787.65869140625,
+    "median_step_seconds_excluding_first_five": 3.651486120012123,
+    "changed_groups": {
+      "language": true,
+      "vision": true,
+      "action_attention": true,
+      "action_projections": true,
+      "moe_routed": true,
+      "moe_shared": true,
+      "router": true
+    },
+    "initialization": {
+      "parent_zero_adapter_max_error": 0.0,
+      "trainable_parameters": 121851191,
+      "frozen_digest": "11e2cb520621c79fcea48a12dc761a30fa017a92119405e2704b8e94e4c06c46",
+      "groups": {
+        "language": 33030144,
+        "vision": 7241728,
+        "action_attention": 7667712,
+        "action_projections": 128311,
+        "moe_routed": 70778880,
+        "moe_shared": 2543616,
+        "router": 460800
+      }
+    }
+  },
+  "reload_verification": {
+    "status": "pass",
+    "checkpoint": "/competition/outputs/balanced50_full_lora/balanced50-clean30k-preflight/checkpoints/step_000100",
+    "step": 100,
+    "optimizer_restored": true,
+    "rng_and_sampler_restored": true,
+    "reference_actions_match": true,
+    "identity": "b83c93478e9e8fe09f76e66214d87a95d3ce27225b2eb79cdb5e0cad42522519",
+    "launch_id": "1792464486148306429"
+  },
+  "formal_30k_training_started": false,
+  "gpu_snapshot": "0, NVIDIA GeForce RTX 4090, 1100 MiB, 22975 MiB, 9 %\n1, NVIDIA GeForce RTX 4090, 18976 MiB, 5108 MiB, 100 %\n"
+}

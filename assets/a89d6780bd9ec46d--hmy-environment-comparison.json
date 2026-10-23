@@ -1,0 +1,59 @@
+{
+  "status": "core_source_and_dependency_versions_aligned",
+  "simulation_source_files_equal": 1561,
+  "script_files_equal": [
+    "scripts/hmy_context_restoring_client.py",
+    "scripts/fdp5k_run_evaluation.py",
+    "scripts/check_click_bell_scene.py",
+    "scripts/expert_fm_common.py",
+    "scripts/fdp5k_train_acceptance.py",
+    "scripts/pro5000_final_common.py",
+    "scripts/hmy_diagnostic_client.py",
+    "scripts/fdp5k_env_check.py",
+    "scripts/expert_fm_continue_common.py",
+    "scripts/pro5000_episode_journal.py",
+    "scripts/hmy_handover_context_probe.py",
+    "scripts/fdp5k_policy.py",
+    "scripts/pro5000_final_client.py",
+    "scripts/pro5000_opt_common.py",
+    "scripts/hmy_original_discovery_recovery_client.py",
+    "scripts/pro5000_10k_common.py",
+    "scripts/fullbf16_pro5000/sampler.py",
+    "scripts/fullbf16_pro5000/__init__.py",
+    "scripts/fullbf16_pro5000/data.py",
+    "scripts/fullbf16_pro5000/selection.py",
+    "scripts/fullbf16_pro5000/tests.py",
+    "scripts/fullbf16_pro5000/train.py",
+    "scripts/fullbf16_pro5000/parquet_reader.py",
+    "scripts/fullbf16_pro5000/model.py",
+    "scripts/fullbf16_pro5000/common.py",
+    "scripts/fullbf16_pro5000/launch.py"
+  ],
+  "intentional_differences": {
+    "scripts/fdp5k_runner.py": [
+      "local container ownership label",
+      "local Docker network name",
+      "include local launcher and deployment identity in protocol hash"
+    ]
+  },
+  "sim_packages": {
+    "torch": "2.4.1",
+    "sapien": "3.0.0b1",
+    "mplib": "0.2.1",
+    "numpy": "1.26.4",
+    "warp-lang": "1.12.0"
+  },
+  "model_packages": {
+    "torch": "2.8.0",
+    "transformers": "4.57.3",
+    "peft": "0.15.2",
+    "safetensors": "0.5.3"
+  },
+  "source_manifest_sha256": {
+    "reports/robotwin50-data-manifest.json": "1a317724e083571ff7e3b9fe9a6f75ec9256e70ab9df7aae9bc0956e7f6005ad",
+    "configs/pro5000-fullbf16-adam8-30k.json": "c5c9a762db8794fa8433268b69e3a1acd79b3e929c3713bb74d9596cb8d29454"
+  },
+  "reference_root": "/home/c/LSY_doc/lingbo-fdp5k",
+  "remote_model_image_id": "sha256:ae136370efe40069a98a7feeb7efc56f73bbd8259408c840cb1c642ad6a29f53",
+  "remote_sim_image_id": "sha256:9b186497306bad6059d05a51079b8c089bf11baf485680751b87d0bb1dbf96bb"
+}

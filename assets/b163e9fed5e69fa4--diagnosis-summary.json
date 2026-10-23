@@ -1,0 +1,177 @@
+{
+  "diagnosed_at_beijing": "2026-10-21T12:13:18.762533+08:00",
+  "original_failure": "seed200014 failed expert feasibility before current-model execution",
+  "reproduced_detail": {
+    "plan_success": true,
+    "bin_z": 1.1151549816131592,
+    "failed_ball_z": 1.071375846862793,
+    "required_ball_z": [
+      0.13,
+      0.25
+    ]
+  },
+  "findings": [
+    "Initial deskbin and5 ball positions identical across independent runs, but freshly planned expert executions had different final states.",
+    "Python random seed was not consumed in seeded control runs; adding it did not make final states identical.",
+    "One successful native expert joint trajectory replayed twice in independent containers produced identical initial and final states and passed unchanged success predicate."
+  ],
+  "repair": "expert-replay-seed200014-v1; verified native expert trajectory, scoped to this exact scene; fresh model episode and original success predicate retained",
+  "formal_before_repair": {
+    "completed": 34,
+    "successes": 10,
+    "retained": true
+  },
+  "diagnostic_runs": [
+    {
+      "run": "200010",
+      "seed": 200010,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.1413508653640747,
+      "garbage_z": [
+        0.20841410756111145,
+        0.2111659049987793,
+        0.20687474310398102,
+        0.21153683960437775,
+        0.21111847460269928
+      ]
+    },
+    {
+      "run": "200014",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.164350986480713,
+      "garbage_z": [
+        0.20661289989948273,
+        0.2085350751876831,
+        0.21085311472415924,
+        0.20858865976333618,
+        0.2101658284664154
+      ]
+    },
+    {
+      "run": "200014-capture",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.12368905544281,
+      "garbage_z": [
+        0.20793204009532928,
+        0.20912586152553558,
+        0.2106623351573944,
+        0.2081085592508316,
+        0.20709027349948883
+      ]
+    },
+    {
+      "run": "200014-exact",
+      "seed": 200014,
+      "expert_feasible": false,
+      "plan_success": true,
+      "task_success": false,
+      "bin_z": 1.1151549816131592,
+      "garbage_z": [
+        0.2107122242450714,
+        1.071375846862793,
+        0.20765046775341034,
+        0.2064078450202942,
+        0.2066025286912918
+      ]
+    },
+    {
+      "run": "200014-minimal-a",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.1570008993148804,
+      "garbage_z": [
+        0.20985671877861023,
+        0.2106603980064392,
+        0.21189990639686584,
+        0.20747824013233185,
+        0.2104058563709259
+      ]
+    },
+    {
+      "run": "200014-minimal-b",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.1624833345413208,
+      "garbage_z": [
+        0.21024355292320251,
+        0.21107804775238037,
+        0.2094770073890686,
+        0.20660260319709778,
+        0.20762066543102264
+      ]
+    },
+    {
+      "run": "200014-replay-a",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.12368905544281,
+      "garbage_z": [
+        0.20793204009532928,
+        0.20912586152553558,
+        0.2106623351573944,
+        0.2081085592508316,
+        0.20709027349948883
+      ]
+    },
+    {
+      "run": "200014-replay-b",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.12368905544281,
+      "garbage_z": [
+        0.20793204009532928,
+        0.20912586152553558,
+        0.2106623351573944,
+        0.2081085592508316,
+        0.20709027349948883
+      ]
+    },
+    {
+      "run": "200014-seeded-a",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.1657273769378662,
+      "garbage_z": [
+        0.2118108719587326,
+        0.2115989625453949,
+        0.20829540491104126,
+        0.20660245418548584,
+        0.2094666063785553
+      ]
+    },
+    {
+      "run": "200014-seeded-b",
+      "seed": 200014,
+      "expert_feasible": true,
+      "plan_success": true,
+      "task_success": true,
+      "bin_z": 1.1652193069458008,
+      "garbage_z": [
+        0.20813342928886414,
+        0.21285200119018555,
+        0.21319521963596344,
+        0.20693813264369965,
+        0.21121075749397278
+      ]
+    }
+  ],
+  "repair_manifest": "reports/balanced50-scene-diagnostic-20261021/repair-applied.json"
+}

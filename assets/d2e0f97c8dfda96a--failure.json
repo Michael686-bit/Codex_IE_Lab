@@ -1,0 +1,9 @@
+{
+  "phase": "policy_setup",
+  "episode": 3,
+  "seed": 200009,
+  "time": 1792585763.167277,
+  "error": "UnStableError('Objects is unstable in seed(200009), unstable objects: garbage, garbage')",
+  "traceback": "Traceback (most recent call last):\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 508, in <module>\n    main(usr_args)\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 185, in main\n    st_seed, suc_num = eval_policy(task_name,\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 312, in eval_policy\n    TASK_ENV.setup_demo(now_ep_num=now_id, seed=now_seed, is_test=True, **args)\n  File \"/competition/sources/RoboTwin/./envs/dump_bin_bigbin.py\", line 10, in setup_demo\n    super()._init_task_env_(table_xy_bias=[0.3, 0], **kwags)\n  File \"/competition/sources/RoboTwin/./envs/_base_task.py\", line 138, in _init_task_env_\n    raise UnStableError(\nenvs.utils.create_actor.UnStableError: Objects is unstable in seed(200009), unstable objects: garbage, garbage\n",
+  "kind": "runtime"
+}

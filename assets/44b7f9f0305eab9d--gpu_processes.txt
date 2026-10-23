@@ -1,0 +1,35 @@
+# gpu         pid   type     sm    mem    enc    dec    jpg    ofa     fb   ccpm    command
+# Idx           #    C/G      %      %      %      %      %      %     MB     MB    name
+    0       3377     G      8      5      -      -      -      -    629      0    Xorg
+    0       3508     G     16     11      -      -      -      -    126      0    gnome-shell
+    0       4169     G      -      -      -      -      -      -    145      0    chrome --type=g
+    0      19961     G      -      -      -      -      -      -     63      0    Code --gpu-pref
+    0      34169     G      -      -      -      -      -      -      6      0    gnome-control-c
+    0    1501317     G      5      3      -      -      -      -    142      0    Codex --change-
+    0    1900295     G      -      -      -      -      -      -      7      0    radium --crashp
+    0    1977281     C      -      -      -      -      -      -  12936      0    python
+    1       3377     G      -      -      -      -      -      -     29      0    Xorg
+    1    2006121     G     28      0      -      -      -      -     22      0    rviz2
+    1    2006136     G     70      0      -      -      -      -     22      0    rviz2
+    0       3377     G     22     16      -      -      -      -    629      0    Xorg
+    0       3508     G      9      6      -      -      -      -    126      0    gnome-shell
+    0       4169     G      -      -      -      -      -      -    141      0    chrome --type=g
+    0      19961     G      -      -      -      -      -      -     63      0    Code --gpu-pref
+    0      34169     G      -      -      -      -      -      -      6      0    gnome-control-c
+    0    1501317     G      4      3      -      -      -      -    142      0    Codex --change-
+    0    1900295     G      -      -      -      -      -      -      7      0    radium --crashp
+    0    1977281     C      -      -      -      -      -      -  12936      0    python
+    1       3377     G      -      -      -      -      -      -     29      0    Xorg
+    1    2006121     G     49      0      -      -      -      -     22      0    rviz2
+    1    2006136     G     49      0      -      -      -      -     22      0    rviz2
+    0       3377     G     21     15      -      -      -      -    629      0    Xorg
+    0       3508     G      5      3      -      -      -      -    126      0    gnome-shell
+    0       4169     G     10      7      -      -      -      -    141      0    chrome --type=g
+    0      19961     G      -      -      -      -      -      -     63      0    Code --gpu-pref
+    0      34169     G      -      -      -      -      -      -      6      0    gnome-control-c
+    0    1501317     G      -      -      -      -      -      -    122      0    Codex --change-
+    0    1900295     G      -      -      -      -      -      -      7      0    radium --crashp
+    0    1977281     C      -      -      -      -      -      -  12936      0    python
+    1       3377     G      -      -      -      -      -      -     29      0    Xorg
+    1    2006121     G     37      0      -      -      -      -     22      0    rviz2
+    1    2006136     G     61      0      -      -      -      -     22      0    rviz2

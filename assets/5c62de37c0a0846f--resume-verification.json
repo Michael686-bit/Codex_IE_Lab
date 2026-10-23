@@ -1,0 +1,67 @@
+{
+  "verified_at_beijing": "2026-10-21T19:15:17.844520+08:00",
+  "formal_expert_gate": {
+    "seed": 200008,
+    "plan_success": true,
+    "task_success": true,
+    "left_paths": 5,
+    "right_paths": 6
+  },
+  "progress_observations": [
+    {
+      "time_beijing": "2026-10-21T19:14:26.619359+08:00",
+      "stage": {
+        "phase": "policy_rollout",
+        "episode": 1,
+        "seed": 200008,
+        "time": 1792581242.5911963
+      },
+      "last_decision": {
+        "episode": 1,
+        "seed": 200008,
+        "execution_horizon": 50,
+        "predicted_actions": 50,
+        "steps_before": 100,
+        "steps_after": 150,
+        "inference_seconds": 0.6778942929813638,
+        "success": false
+      }
+    },
+    {
+      "time_beijing": "2026-10-21T19:15:17.844520+08:00",
+      "last_decision": {
+        "episode": 1,
+        "seed": 200008,
+        "execution_horizon": 50,
+        "predicted_actions": 50,
+        "steps_before": 550,
+        "steps_after": 600,
+        "inference_seconds": 0.6881608849507757,
+        "success": false
+      }
+    }
+  ],
+  "preserved_prior_episodes": 224,
+  "production_python_unchanged": true,
+  "protocol_and_journal_identity_migrated": true,
+  "old_failure_counts_preserved": true,
+  "repair_epoch": 2,
+  "policy_uses_fresh_initial_scene_and_original_actions": true,
+  "status": "resolved",
+  "formal_committed_episode": {
+    "episode": 1,
+    "seed": 200008,
+    "instruction": "Pull out the drawer of the cabinet with smooth finish and set the gold text on playing cards box into it.",
+    "success": false,
+    "action_steps": 700,
+    "step_limit": 700,
+    "video": "put_object_cabinet/episode1_failure.mp4",
+    "video_sha256": "ac5ccc0d9805c225c651a20ef21181821813f39253ae3c3595d72bedd9306fd4"
+  },
+  "next_stage": {
+    "phase": "policy_rollout",
+    "episode": 2,
+    "seed": 200010,
+    "time": 1792581328.619433
+  }
+}

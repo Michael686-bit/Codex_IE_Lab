@@ -1,0 +1,33 @@
+{
+  "checked_at_beijing": "2026-10-22T14:18:50.287014+08:00",
+  "identity": "21699a8830493cc0d50ad3ba824cb28d6cbaafd84b00f36b94dfa75061374f69",
+  "formal_training_confirmed": true,
+  "formal_step": 23,
+  "target_steps": 20000,
+  "first_update_at_beijing": "2026-10-22T14:18:10.773099+08:00",
+  "preflight_steps": 100,
+  "preflight_reload_verified": true,
+  "formal_start_from_pretraining_zero_adapter_error": 0,
+  "gradient_groups": {
+    "language": 66.81762352026999,
+    "vision": 112.38584157079458,
+    "action_attention": 160.89258403657004,
+    "action_projections": 74.8416223526001,
+    "moe_routed": 267.3287234157324,
+    "moe_shared": 77.27026699483395,
+    "router": 9.281758569180965
+  },
+  "preflight_median_step_seconds": 1.69389209151268,
+  "preflight_mean_step_seconds": 1.7470989009009725,
+  "peak_allocated_mib": [
+    18237.8642578125,
+    18237.8642578125
+  ],
+  "minimum_free_mib": [
+    3018.875,
+    4167.6875
+  ],
+  "container_id": "bfedf5d28187096d4500db29e531176e03705f62f827393905d1556e77be51e9",
+  "pipeline_pid": 1812330,
+  "notification": "formal training start"
+}

@@ -1,0 +1,264 @@
+{
+  "status": "pass",
+  "scope": "language",
+  "resolution": 256,
+  "steps_requested": 8,
+  "formal_training": false,
+  "loss": "action flow matching",
+  "non_vlm_frozen": true,
+  "rank": 16,
+  "alpha": 32,
+  "micro_batch": 1,
+  "started_at": 1792397310.0341024,
+  "metrics": [
+    {
+      "step": 1,
+      "loss": 0.10212688148021698,
+      "seconds": 1.9228736099903472,
+      "grad_norm": 0.039552830159664154,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 45.29986588424072
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13318.04296875,
+      "peak_reserved_mib": 13734.0,
+      "gpu_free_mib": 9847.8125
+    },
+    {
+      "step": 2,
+      "loss": 0.14350366592407227,
+      "seconds": 0.3478446660010377,
+      "grad_norm": 0.04075322672724724,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 52.5389647287102
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13569.396484375,
+      "peak_reserved_mib": 13738.0,
+      "gpu_free_mib": 9843.8125
+    },
+    {
+      "step": 3,
+      "loss": 0.1466079205274582,
+      "seconds": 0.5167159250122495,
+      "grad_norm": 0.043475739657878876,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 52.54526024147344
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13569.396484375,
+      "peak_reserved_mib": 13738.0,
+      "gpu_free_mib": 9843.8125
+    },
+    {
+      "step": 4,
+      "loss": 0.14206956326961517,
+      "seconds": 0.3625128020066768,
+      "grad_norm": 0.06159673258662224,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 86.51555765625744
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13569.396484375,
+      "peak_reserved_mib": 13738.0,
+      "gpu_free_mib": 9843.8125
+    },
+    {
+      "step": 5,
+      "loss": 0.1798713505268097,
+      "seconds": 0.3453130370035069,
+      "grad_norm": 0.08932558447122574,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 100.63088457923732
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13569.396484375,
+      "peak_reserved_mib": 13738.0,
+      "gpu_free_mib": 9843.8125
+    },
+    {
+      "step": 6,
+      "loss": 0.5582147836685181,
+      "seconds": 0.5041494800098008,
+      "grad_norm": 0.044642459601163864,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 68.61443381928257
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13569.396484375,
+      "peak_reserved_mib": 13738.0,
+      "gpu_free_mib": 9843.8125
+    },
+    {
+      "step": 7,
+      "loss": 0.10744940489530563,
+      "seconds": 0.3448928489960963,
+      "grad_norm": 0.04289481043815613,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 51.36021056149548
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13569.396484375,
+      "peak_reserved_mib": 13738.0,
+      "gpu_free_mib": 9843.8125
+    },
+    {
+      "step": 8,
+      "loss": 0.5142666101455688,
+      "seconds": 0.34755168000992853,
+      "grad_norm": 0.13474565744400024,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 209.87026457613683
+        },
+        "vision": {
+          "tensors_with_grad": 0,
+          "abs_sum": 0
+        }
+      },
+      "allocated_mib": 12768.3115234375,
+      "peak_allocated_mib": 13569.396484375,
+      "peak_reserved_mib": 13738.0,
+      "gpu_free_mib": 9843.8125
+    }
+  ],
+  "base_parameter_counts": {
+    "language": 4022468096,
+    "vision": 415347712,
+    "non_vlm": 1938090551
+  },
+  "trainable_parameters": 33030144,
+  "target_modules": 252,
+  "trainable_by_group": {
+    "language": 33030144,
+    "vision": 0
+  },
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.3",
+    "peft": "0.15.2"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "device_memory_mib": 24082.875,
+  "batch_shapes": {
+    "images": [
+      1,
+      3,
+      256,
+      1536
+    ],
+    "img_masks": [
+      1,
+      3
+    ],
+    "state": [
+      1,
+      55
+    ],
+    "lang_tokens": [
+      1,
+      72
+    ],
+    "lang_masks": [
+      1,
+      72
+    ],
+    "actions": [
+      1,
+      50,
+      55
+    ],
+    "action_is_pad": [
+      1,
+      50
+    ],
+    "joint_mask": [
+      1,
+      50,
+      55
+    ],
+    "image_grid_thw": [
+      1,
+      3,
+      3
+    ]
+  },
+  "image_grid_thw": [
+    [
+      [
+        1,
+        16,
+        16
+      ],
+      [
+        1,
+        16,
+        16
+      ],
+      [
+        1,
+        16,
+        16
+      ]
+    ]
+  ],
+  "validation_loss_before": 0.11029429733753204,
+  "validation_loss_after": 0.11475525796413422,
+  "frozen_parameters_sha256_before": "22047ff64a680f0ac0ab77e533b1bab1f903a1b1f93a0d4e7e1c03852b535fc1",
+  "frozen_parameters_sha256_after": "22047ff64a680f0ac0ab77e533b1bab1f903a1b1f93a0d4e7e1c03852b535fc1",
+  "adapter_changed": true,
+  "median_step_seconds_excluding_first_two": 0.35503224100830266,
+  "peak_allocated_mib": 13569.396484375,
+  "peak_reserved_mib": 13738.0,
+  "finished_at": 1792397366.9161859
+}

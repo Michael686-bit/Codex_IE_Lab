@@ -1,0 +1,16 @@
+{
+  "reason": "OCI nested bind mount target absent under read-only snapshot",
+  "change": "Create empty prepared/runs mountpoint directories in snapshot before docker run",
+  "optimizer_updates": 0,
+  "checkpoints_exist": false,
+  "status": "resolved",
+  "old_identity": "3b94540ba2041315962d92523aefcca2e1119768950295a6537adf79329632b6",
+  "new_identity": "21699a8830493cc0d50ad3ba824cb28d6cbaafd84b00f36b94dfa75061374f69",
+  "cpu_windows": 147,
+  "checkpoint_migration_needed": false,
+  "source_weights_unchanged": true,
+  "actual_preflight_step": 14,
+  "pipeline_pid": 1812330,
+  "resolved_at": 1792649320.0890741,
+  "evidence": "New read-only snapshot mounted, two ranks loaded pretrained weights, zero adapter prediction exact, all seven groups received gradients, optimizer updates advancing"
+}

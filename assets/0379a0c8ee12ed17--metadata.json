@@ -1,0 +1,62 @@
+{
+  "step": 30000,
+  "data_identity": "c853652dea5a2c4ee2a5a350b707ddbcec1309c2cdd363116ab13f4768a37785",
+  "validation_loss": 0.039448618330061434,
+  "config": {
+    "source_checkpoint": "/competition/outputs/robotwin50_lora_continue_5000_to10000/checkpoints/step_010000",
+    "source_step": 10000,
+    "max_steps": 30000,
+    "output_dir": "/competition/outputs/robotwin50_lora_continue_10000_to30000",
+    "gradient_accumulation": 4,
+    "learning_rate": 1e-05,
+    "minimum_learning_rate": 1e-06,
+    "warmup_steps": 0,
+    "checkpoint_interval": 500,
+    "validation_interval": 500,
+    "diagnostic_interval": 2000,
+    "validation_seed": 20261012,
+    "diagnostic_seed": 20261015,
+    "seed": 42,
+    "input_resolution": [
+      256,
+      256
+    ],
+    "action_chunk_size": 50,
+    "lora_rank": 8,
+    "lora_alpha": 16,
+    "trainable_projections": [
+      "state_proj",
+      "action_in_proj",
+      "action_out_proj"
+    ],
+    "optimizer": "AdamW",
+    "optimizer_foreach": false,
+    "weight_decay": 0.01,
+    "gradient_clip": 1,
+    "precision": "BF16, FP32 trainable weights",
+    "loss": "flow matching, action only",
+    "attention": "compiled flex_cached",
+    "sampling": "uniform task, uniform train episode, uniform frame",
+    "validation": "all 250 held-out clean episodes, deterministic middle-frame window and fixed RNG; flow matching loss",
+    "auxiliary_teacher_losses": false,
+    "pytorch_allocator_fraction": 0.76,
+    "gpu_free_guard_mib": 19000,
+    "minimum_remaining_gpu_gib": 2,
+    "data_manifest": "/competition/reports/robotwin50-data-manifest.json",
+    "norm_stats_file": "/competition/configs/robotwin50_norm_train45.json",
+    "base_checkpoint": "/competition/outputs/pretrained_click_bell_smoke/checkpoints/global_step_0/hf_ckpt",
+    "model_image": "lingbo-competition-model-train:be969b8",
+    "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+    "schedule": "cosine from source terminal lr 1e-5 to 1e-6 over 20000 additional optimizer updates; no restart warmup",
+    "purpose": "continue the completed 10k LoRA to total 30k, retaining parent/best/latest/final and offline diagnostics"
+  },
+  "lineage": {
+    "source_checkpoint": "/competition/outputs/robotwin50_lora_continue_5000_to10000/checkpoints/step_010000",
+    "step": 10000,
+    "source_identity": "ee134c16ac4f627527f721421e24893f0e192945766b19612ce84685edad2a21",
+    "weight_sha256": "c6bdcae505a147a52cbfb786a8a7d56a1f11eaa85b334b7f3a81dc83863680df",
+    "optimizer_sha256": "374532aa08f33db93f256db28f8b0b504569063be26ee61dfa775ae5b35ffda3"
+  },
+  "best_validation_loss": 0.03935738575272262,
+  "best_checkpoint_name": "checkpoints/step_029000"
+}

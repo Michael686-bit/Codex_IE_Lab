@@ -1,0 +1,38 @@
+{
+  "checked_at_beijing": "2026-10-21T17:35:48.681188+08:00",
+  "status": "verified_and_evaluating",
+  "completed_episodes": 131,
+  "successes": 17,
+  "current_case": "clean/place_can_basket",
+  "repaired_scene_committed_result": {
+    "episode": 1,
+    "seed": 200003,
+    "instruction": "Grab the small red soda can and put it in the medium basket with smooth texture, then lift the medium basket with smooth texture.",
+    "success": false,
+    "action_steps": 700,
+    "step_limit": 700,
+    "video": "place_can_basket/episode1_failure.mp4",
+    "video_sha256": "e46fe76e947047620ee5c7c2dd2a32542e268302cae47b086fd63657e38d164e"
+  },
+  "old_126_and_129_episode_prefixes_identical": true,
+  "all_committed_videos_sha256_verified": true,
+  "all_seeds_instructions_match_frozen_specs": true,
+  "model_weights_and_reference_verified": true,
+  "executor_identity_verified": true,
+  "containers_and_gpu_bindings_verified": true,
+  "no_blocked_cases": true,
+  "historical_failure_counts_unchanged": {
+    "0:initialization": 1,
+    "1:initialization": 2
+  },
+  "runtime": {
+    "updated_at_beijing": "2026-10-21T17:30:53.816808+08:00",
+    "pid": 1283412,
+    "log": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/place-replay-resume.log",
+    "config": "configs/balanced50-eval500-30k.json",
+    "output": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000",
+    "code_identity": "e4bb1c1caf18003616246500f8f2c8e8c7858ef4a55e3832874120910c2f514f",
+    "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/place-replay-applied.json",
+    "launch_record": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/place-replay-resume-launch.json"
+  }
+}

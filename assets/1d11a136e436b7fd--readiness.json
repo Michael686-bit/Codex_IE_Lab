@@ -1,0 +1,72 @@
+{
+  "status": "pass",
+  "identity": "21699a8830493cc0d50ad3ba824cb28d6cbaafd84b00f36b94dfa75061374f69",
+  "time": 1792649074.2477565,
+  "cpu_data": {
+    "status": "pass",
+    "identity": "21699a8830493cc0d50ad3ba824cb28d6cbaafd84b00f36b94dfa75061374f69",
+    "real_windows_checked": 147,
+    "episode_counts": {
+      "train": 40,
+      "validation": 9,
+      "test": 9,
+      "excluded": 1
+    },
+    "window_counts": {
+      "train": 4431,
+      "validation": 948,
+      "test": 1008
+    },
+    "batch_shapes": {
+      "images": [
+        4,
+        3,
+        256,
+        1536
+      ],
+      "img_masks": [
+        4,
+        3
+      ],
+      "state": [
+        4,
+        55
+      ],
+      "lang_tokens": [
+        4,
+        72
+      ],
+      "lang_masks": [
+        4,
+        72
+      ],
+      "actions": [
+        4,
+        50,
+        55
+      ],
+      "joint_mask": [
+        4,
+        50,
+        55
+      ],
+      "image_grid_thw": [
+        4,
+        3,
+        3
+      ],
+      "action_is_pad": [
+        4,
+        50
+      ]
+    },
+    "test_images_opened": false,
+    "optimizer_updates": 0,
+    "gpu_used": false
+  },
+  "regression_tests": "test_data_split_and_window_boundaries (lingbot_joint_g1.tests.Tests) ... ok\ntest_ddp_partition_and_resume (lingbot_joint_g1.tests.Tests) ... ok\ntest_gate_rejects_unfinished_or_blocked (lingbot_joint_g1.tests.Tests) ... ok\ntest_gate_requires_all_committed_videos (lingbot_joint_g1.tests.Tests) ... ok\ntest_retention_preserves_stage_bests_milestones_latest (lingbot_joint_g1.tests.Tests) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.067s\n\nOK\n",
+  "actual_readonly_nested_mount_check": "pass",
+  "gpu_preflight_passed": false,
+  "training_started": false,
+  "repair_evidence": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/control/repairs/mountpoints-1792649016492537524"
+}

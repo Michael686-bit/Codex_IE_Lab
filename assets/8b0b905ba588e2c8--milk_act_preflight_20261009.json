@@ -1,0 +1,45 @@
+{
+  "status": "passed_for_quality_filtered_offline_training",
+  "checked_at": "2026-10-09 Asia/Shanghai",
+  "dataset_batches": 5,
+  "exported_episodes": 59,
+  "exported_frames": 10569,
+  "admitted_episode_counts": {
+    "train": 40,
+    "validation": 9,
+    "test": 9,
+    "excluded": 1
+  },
+  "window_counts_horizon10": {
+    "train": 5726,
+    "validation": 1255,
+    "test": 1321
+  },
+  "excluded": [
+    {
+      "bundle": "milk_left_20261009_103445",
+      "episode": "episode_000001",
+      "reason": "export cropped an action-invalid prefix/suffix; raw and dataset retained"
+    }
+  ],
+  "data_audit": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-check-20261009_151440-0SipHt/data_audit.json",
+  "gpu_check": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-check-20261009_151440-0SipHt/status.json",
+  "full_validation_evaluation": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-evaluate-20261009_151541-IBQlMk/evaluation.json",
+  "check_optimizer_updates": 0,
+  "evaluation_optimizer_updates": 0,
+  "formal_training_started": false,
+  "test_images_read": false,
+  "data_split_and_normalization_match_pi05": true,
+  "limitations": [
+    "Physical exposure synchronization and online causality remain uncertified.",
+    "Existing J2 clipped accepted labels are retained.",
+    "No real robot evaluation performed.",
+    "Formal training speed and optimizer peak memory not measured."
+  ],
+  "source_sha256": {
+    "lerobot_deploy/scripts/train_milk_act.sh": "b54b466d7f0a3420e73de06312623799c18cf108cef99b5b1e7c7e73a0f9499e",
+    "lerobot_deploy/scripts/milk_act/data.py": "f1b1eecb40dc35754724b54a1f64052dca6a1930b5de45cab4581a792bb0fcd9",
+    "lerobot_deploy/scripts/milk_act/train.py": "5ee204407df0726e4adfeb7250e82424d8876b63b4191cc000589ecd7066da00",
+    "lerobot_deploy/scripts/milk_act/runtime.py": "142e5cf064343925e21b9b29c3022d281b3cfb4689289df145b0aef0dd41bb43"
+  }
+}

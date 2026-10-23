@@ -1,0 +1,633 @@
+{
+  "captured_at": 1792410252.3435316,
+  "summary": {
+    "lora": {
+      "clean": 29,
+      "randomized": 20,
+      "total": 49,
+      "episodes": 100,
+      "elapsed_seconds": 3480.34432220459,
+      "successful_attempt_seconds": 3439.5187129200785,
+      "retried_cases": []
+    },
+    "expert": {
+      "clean": 22,
+      "randomized": 21,
+      "total": 43,
+      "episodes": 100,
+      "elapsed_seconds": 3534.8711009025574,
+      "successful_attempt_seconds": 3133.807693137205,
+      "retried_cases": [
+        "clean/place_a2b_right"
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "case": "clean/open_laptop",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100001,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100002,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100003,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100004,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100001,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100002,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100003,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100005,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100001,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100002,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100003,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100004,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100002,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100003,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100004,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100005,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100001,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100002,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100004,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100005,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100001,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100003,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100004,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100005,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100002,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100003,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100002,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100003,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100001,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100002,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100003,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100004,
+      "lora": false,
+      "expert": true
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100002,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100003,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100000,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100001,
+      "lora": false,
+      "expert": true
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100002,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100004,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100006,
+      "lora": false,
+      "expert": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100001,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100002,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100003,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100005,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100001,
+      "lora": false,
+      "expert": true
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100002,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100003,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100004,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100000,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100001,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100002,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100003,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100004,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100000,
+      "lora": false,
+      "expert": true
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100002,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100003,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100005,
+      "lora": true,
+      "expert": false
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100002,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100007,
+      "lora": true,
+      "expert": true
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100008,
+      "lora": false,
+      "expert": true
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100005,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100006,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100008,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100002,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100006,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100002,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100006,
+      "lora": false,
+      "expert": true
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100000,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100001,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100002,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100003,
+      "lora": false,
+      "expert": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100004,
+      "lora": false,
+      "expert": false
+    }
+  ],
+  "scope": "v4 paired10-task development subset with identical seeds/instructions and execution_horizon50; not final50-task results",
+  "expert_gains": 7,
+  "expert_losses": 13,
+  "expert_total_delta": -6,
+  "exploratory_paired_binomial_p": 0.26317596435546875,
+  "interpretation": "Existing full-expert training recipe did not exceed existingLoRA recipe on this development subset; no causal claim about architecture or full-networkLoRA"
+}

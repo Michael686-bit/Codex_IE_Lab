@@ -1,0 +1,133 @@
+{
+  "checked_at_beijing": "2026-10-22T13:23:31.109259+08:00",
+  "status": "original_scene_verified_and_following_seed_advancing",
+  "runtime": {
+    "updated_at_beijing": "2026-10-22T13:18:54.977983+08:00",
+    "pid": 1781774,
+    "log": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/resume.log",
+    "config": "configs/balanced50-eval500-30k.json",
+    "output": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000",
+    "code_identity": "ffda3b59bc25b84fca896d7373743edc8181dc73120408cb01d00d08692f4dda",
+    "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/repair-applied.json",
+    "launch_record": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/resume-launch.json"
+  },
+  "verified_original_scene": {
+    "record": {
+      "episode": 1,
+      "seed": 200003,
+      "instruction": "Stack the small smooth brown-rimmed bowl together one by one.",
+      "success": false,
+      "action_steps": 1200,
+      "step_limit": 1200,
+      "video": "stack_bowls_three/episode1_failure.mp4",
+      "video_sha256": "6b7a75d349bbc5fefc7e0363dddad04c5b759b45f57a73e5e78e8c58a7dab7cd"
+    },
+    "positive_growth_observations": 12,
+    "actual_video_sha_verified": true,
+    "original_fixed_scene_committed": true
+  },
+  "growth_observations": [
+    {
+      "time": 1792646418.7406154,
+      "steps": 100,
+      "decisions": 2
+    },
+    {
+      "time": 1792646428.7496934,
+      "steps": 150,
+      "decisions": 3
+    },
+    {
+      "time": 1792646438.7574687,
+      "steps": 250,
+      "decisions": 5
+    },
+    {
+      "time": 1792646448.7701516,
+      "steps": 400,
+      "decisions": 8
+    },
+    {
+      "time": 1792646458.7794905,
+      "steps": 500,
+      "decisions": 10
+    },
+    {
+      "time": 1792646468.791854,
+      "steps": 600,
+      "decisions": 12
+    },
+    {
+      "time": 1792646478.8043854,
+      "steps": 700,
+      "decisions": 14
+    },
+    {
+      "time": 1792646488.8069904,
+      "steps": 800,
+      "decisions": 16
+    },
+    {
+      "time": 1792646498.8196592,
+      "steps": 950,
+      "decisions": 19
+    },
+    {
+      "time": 1792646508.8319018,
+      "steps": 1050,
+      "decisions": 21
+    },
+    {
+      "time": 1792646518.843996,
+      "steps": 1150,
+      "decisions": 23
+    },
+    {
+      "time": 1792646528.8560574,
+      "steps": 1200,
+      "decisions": 24
+    }
+  ],
+  "formal_expert_replay": {
+    "seed": 200003,
+    "plan_success": true,
+    "task_success": true,
+    "left_paths": 7,
+    "right_paths": 12
+  },
+  "preservation": {
+    "checked_at_beijing": "2026-10-22T13:19:40.291143+08:00",
+    "preserved_episodes": 484,
+    "all_old_episode_records_and_actual_video_sha_unchanged": true,
+    "all_historical_failure_counts_preserved": true,
+    "interrupted_pending_scene_preserved": true,
+    "weight_sha256": "b9f8282e6919c1089d65ff49276b5a91b43ede5a62dad3ffbd59814513989a7b",
+    "code_identity": "ffda3b59bc25b84fca896d7373743edc8181dc73120408cb01d00d08692f4dda",
+    "protocol_identity_verified": true,
+    "replay_entries": 13
+  },
+  "model_reference_max_abs_error": 0,
+  "formal_container_gpu_bindings": {
+    "balanced50-eval500-30k-policy": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+    "balanced50-eval500-30k-sim": "GPU-25d3bc21-79e1-c01d-3906-22a120990f4a"
+  },
+  "completed_episodes": 485,
+  "successes": 66,
+  "following_scene": {
+    "case": "randomized/stack_bowls_three",
+    "episode": 2,
+    "seed": 200004,
+    "execution_horizon": 50,
+    "predicted_actions": 50,
+    "steps_before": 200,
+    "steps_after": 250,
+    "inference_seconds": 0.663028321985621,
+    "success": false
+  },
+  "diagnostic_trials": 3,
+  "repair_candidates": 1,
+  "old_1_initialization_2_preserved": true,
+  "repair_epoch": 1,
+  "all_diagnostic_policy_actions_zero": true,
+  "historical_stage_limitation_preserved": true
+}

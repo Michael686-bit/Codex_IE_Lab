@@ -1,0 +1,32 @@
+{
+  "status": "evaluating",
+  "overall": {
+    "cases": 1,
+    "episodes": 5,
+    "successes": 0,
+    "success_rate": 0.0
+  },
+  "committed_progress": {
+    "cases": 1,
+    "episodes": 5,
+    "successes": 0,
+    "success_rate": 0.0
+  },
+  "settings": {
+    "clean": {
+      "cases": 1,
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0
+    },
+    "randomized": {
+      "cases": 0,
+      "episodes": 0,
+      "successes": 0,
+      "success_rate": null
+    }
+  },
+  "expected_episodes": 500,
+  "error": null,
+  "updated_at": 1792736618.6177404
+}

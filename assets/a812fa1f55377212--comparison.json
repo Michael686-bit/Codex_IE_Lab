@@ -1,0 +1,865 @@
+{
+  "current_run": "lerobot_runs/model_20261019_203604_790993",
+  "current_report": {
+    "control_completed": true,
+    "control_elapsed_s": 60.00016083900118,
+    "error": null,
+    "planner_joined": true,
+    "seconds": 60.0,
+    "ticks": 1200,
+    "late_predictions_discarded": 0,
+    "max_tick_lateness_ms": 0.26376251480542123,
+    "mode": "pretrained-smooth-execute",
+    "passed": true,
+    "execute_requested": true,
+    "g1_task_weights": false,
+    "reference_horizon_s": 1.0,
+    "publication_period_s": 0.05,
+    "sdk_window_s": 0.1,
+    "sdk_interpolation": "linear",
+    "sdk_sample_period_s": 0.01,
+    "max_origin_displacement_deg": 5.0,
+    "target_origin_limit_deg": 4.9,
+    "max_speed_rad_s": 0.5,
+    "max_acceleration_rad_s2": 0.3,
+    "accepted_predictions": 149,
+    "boundary_clipped_predictions": 128,
+    "acknowledged_commands": 1200,
+    "gripper_command_attempts": 0,
+    "stop_acknowledged": true,
+    "stationary_verified": true,
+    "motion_observed": true,
+    "motion_validation_passed": true,
+    "max_measured_displacement_deg": [
+      4.91229937182985,
+      2.0009005022606505,
+      4.913699560609703,
+      3.732595928574418,
+      4.901299779058368,
+      3.3453002969726002,
+      4.908099232377116
+    ],
+    "final_gripper_change_mm": 0.0,
+    "cleanup_confirmed": 2,
+    "cleanup_unconfirmed": 0,
+    "scope": "Bounded 1s C2 reference toward each fresh first-action target; targets saturate at origin +/-4.9deg with a measured +/-5deg hard limit. 100ms overlapping SDK windows at 20Hz with10ms position samples and linear SDK interpolation; model/feedback watchdogs remain independent. Session pass includes holding; motion_validation_passed additionally requires measured movement. Does not certify physical smoothness, collision avoidance or milk grasp."
+  },
+  "boundary_clipped_predictions": 128,
+  "accepted_predictions": 149,
+  "clipped_fraction": 0.8590604026845637,
+  "first_clip_s": 8.463909539,
+  "clipped_joint_counts": {
+    "3": 128,
+    "1": 121,
+    "5": 62,
+    "7": 55
+  },
+  "reference_endpoints_dynamics_limited": 0,
+  "retained_braking_plans": 0,
+  "max_sampled_reference_speed_rad_s": 0.020879526150281436,
+  "max_sampled_reference_acceleration_rad_s2": 0.06414812729637875,
+  "first_action_gripper_prediction_mm_range": [
+    43.800003826618195,
+    48.281438648700714
+  ],
+  "capture_configs": [
+    {
+      "path": "lerobot_runs/dual_arm_capture_20260930_142120_823456/control.metadata.json",
+      "args": {
+        "execute": true,
+        "seconds": 3600.0,
+        "port": "/dev/ttyACM0",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "output": "lerobot_runs/dual_arm_capture_20260930_142120_823456/control.jsonl",
+        "g1_clock_offset_ms": 70.037819,
+        "speed_rad_s": 1.0,
+        "sensor_profile": "left7",
+        "active_arm": "left",
+        "target_episodes": 40,
+        "task": "Pick up the milk bottle from the table and place it into the blue bin.",
+        "capture_socket": "/tmp/g1-capture.sock",
+        "capture_root": "lerobot_runs/dual_arm_capture_20260930_142120_823456",
+        "capture_contract": "acquisition/lerobot_capture/capture_contract.left7.json",
+        "gripper_speed_m_s": 0.06,
+        "one_press": true,
+        "align_speed_rad_s": 1.0
+      },
+      "resolved_speeds": {
+        "left_arm": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "right_arm": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "lerobot_runs/dual_arm_capture_20260930_145800_830945/control.metadata.json",
+      "args": {
+        "execute": true,
+        "seconds": 3600.0,
+        "port": "/dev/ttyACM0",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "output": "lerobot_runs/dual_arm_capture_20260930_145800_830945/control.jsonl",
+        "g1_clock_offset_ms": 84.136489,
+        "speed_rad_s": 1.0,
+        "sensor_profile": "left7",
+        "active_arm": "left",
+        "target_episodes": 40,
+        "task": "Pick up the milk bottle from the table and place it into the blue bin.",
+        "capture_socket": "/tmp/g1-capture.sock",
+        "capture_root": "lerobot_runs/dual_arm_capture_20260930_145800_830945",
+        "capture_contract": "acquisition/lerobot_capture/capture_contract.left7.json",
+        "gripper_speed_m_s": 0.06,
+        "one_press": true,
+        "align_speed_rad_s": 1.0
+      },
+      "resolved_speeds": {
+        "left_arm": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "right_arm": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "path": "lerobot_runs/dual_arm_capture_20260930_154454_1035267/control.metadata.json",
+      "args": {
+        "execute": true,
+        "seconds": 3600.0,
+        "port": "/dev/ttyACM0",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "output": "lerobot_runs/dual_arm_capture_20260930_154454_1035267/control.jsonl",
+        "g1_clock_offset_ms": 94.220216,
+        "speed_rad_s": 1.0,
+        "sensor_profile": "left7",
+        "active_arm": "left",
+        "target_episodes": 40,
+        "task": "Pick up the milk bottle from the table and place it into the blue bin.",
+        "capture_socket": "/tmp/g1-capture.sock",
+        "capture_root": "lerobot_runs/dual_arm_capture_20260930_154454_1035267",
+        "capture_contract": "acquisition/lerobot_capture/capture_contract.left7.json",
+        "gripper_speed_m_s": 0.06,
+        "one_press": true,
+        "align_speed_rad_s": 1.0
+      },
+      "resolved_speeds": {
+        "left_arm": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "right_arm": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      }
+    }
+  ],
+  "capture_episodes": [
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000002",
+      "samples": 892,
+      "duration_s": 16.071822589,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        67.22949223628027,
+        19.842700161600447,
+        69.52279825955104,
+        26.17770403188186,
+        16.40799951858155,
+        9.330200623230205,
+        14.857599724398137
+      ],
+      "peak_measured_speed_rad_s": 0.8712683320045471
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000003",
+      "samples": 900,
+      "duration_s": 16.382258644,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        50.21579324964928,
+        15.692598674725247,
+        58.42799948122783,
+        30.41000343032358,
+        11.662001592663172,
+        7.270198494081435,
+        16.247398932749515
+      ],
+      "peak_measured_speed_rad_s": 0.7707374095916748
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000004",
+      "samples": 905,
+      "duration_s": 16.194386296,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        41.642300746828326,
+        25.089999821651915,
+        41.20839974631175,
+        26.666397236807104,
+        11.516400742578718,
+        9.570500338609595,
+        8.231499594993128
+      ],
+      "peak_measured_speed_rad_s": 0.8293803930282593
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000005",
+      "samples": 928,
+      "duration_s": 16.445781413,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        57.46130231742841,
+        26.292994209977092,
+        63.097195345024,
+        34.48329602488741,
+        9.9467976581004,
+        9.4262979697577,
+        10.069000201079094
+      ],
+      "peak_measured_speed_rad_s": 0.6785840392112732
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000006",
+      "samples": 1166,
+      "duration_s": 21.195780179,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        54.952198174878376,
+        25.1971006029323,
+        50.8460967666364,
+        36.62430078249794,
+        9.935702015793714,
+        14.773898957770804,
+        24.325098035559588
+      ],
+      "peak_measured_speed_rad_s": 0.7770205736160278
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000007",
+      "samples": 978,
+      "duration_s": 17.363656411,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        29.22499976027222,
+        21.508504752991104,
+        43.60479851048058,
+        21.140405368051606,
+        8.97579918267117,
+        2.6216024808220215,
+        20.122898880583715
+      ],
+      "peak_measured_speed_rad_s": 0.6890560388565063
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000008",
+      "samples": 1183,
+      "duration_s": 21.093734452,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        52.061494778494314,
+        16.57979926677488,
+        57.05199810877352,
+        31.43310429628896,
+        14.591198227662133,
+        5.572800862684886,
+        18.693200348463343
+      ],
+      "peak_measured_speed_rad_s": 1.0639526844024658
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000009",
+      "samples": 982,
+      "duration_s": 17.305810482,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        42.014402622621446,
+        25.003502306002872,
+        56.65230056118625,
+        33.43689738366311,
+        11.788397658348842,
+        8.326200381278767,
+        23.38169779324544
+      ],
+      "peak_measured_speed_rad_s": 1.0388200283050537
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000010",
+      "samples": 1034,
+      "duration_s": 18.076685452,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        43.39600133510058,
+        27.354497814550868,
+        49.113001151542775,
+        31.450999391914394,
+        10.480998705918145,
+        6.996898719727129,
+        26.773699935554827
+      ],
+      "peak_measured_speed_rad_s": 0.8796459436416626
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000011",
+      "samples": 914,
+      "duration_s": 15.994549621,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        27.750102371278004,
+        17.032999393678153,
+        50.72799681947135,
+        14.331499067492615,
+        18.701399456953414,
+        6.247099335663347,
+        14.261699550095257
+      ],
+      "peak_measured_speed_rad_s": 0.8105309009552002
+    },
+    {
+      "session": "dual_arm_capture_20260930_142120_823456",
+      "episode": "episode_000012",
+      "samples": 983,
+      "duration_s": 17.65179661,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        34.582198871616484,
+        20.460596639960237,
+        57.325299590675115,
+        16.822899359713976,
+        11.888599948567514,
+        4.383600041388551,
+        16.093599507783516
+      ],
+      "peak_measured_speed_rad_s": 0.965516209602356
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000001",
+      "samples": 1168,
+      "duration_s": 20.380067067,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        36.21230035666819,
+        24.300296764909625,
+        48.02539768660309,
+        28.144303324130707,
+        8.801402255045941,
+        9.066398226916803,
+        9.015700294028738
+      ],
+      "peak_measured_speed_rad_s": 0.6890560388565063
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000002",
+      "samples": 1076,
+      "duration_s": 18.406683451,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        30.76590068231085,
+        13.086102864799999,
+        56.07969677476011,
+        16.050903568394943,
+        6.910401204078088,
+        8.140900764190905,
+        7.290800052165486
+      ],
+      "peak_measured_speed_rad_s": 0.5277875661849976
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000003",
+      "samples": 1212,
+      "duration_s": 20.994933489,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        20.61310110374828,
+        16.859802871799555,
+        52.37449844249391,
+        26.386298009134048,
+        14.875499729222035,
+        10.442500344661367,
+        19.422500307115506
+      ],
+      "peak_measured_speed_rad_s": 0.7623597979545593
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000004",
+      "samples": 1172,
+      "duration_s": 20.533827046,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        43.310897178042225,
+        25.201304584366444,
+        63.23449751526689,
+        33.854303904220934,
+        10.501600264002194,
+        19.294695301470107,
+        16.138900310566804
+      ],
+      "peak_measured_speed_rad_s": 0.7812093496322632
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000005",
+      "samples": 1125,
+      "duration_s": 19.292522973,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        45.563097415340565,
+        24.180891397839464,
+        60.55119793567214,
+        41.0614034032025,
+        15.290198079773944,
+        11.86659820170361,
+        22.222598042508174
+      ],
+      "peak_measured_speed_rad_s": 0.823097288608551
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000006",
+      "samples": 1358,
+      "duration_s": 23.506319273,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        65.58159981598797,
+        26.460501184277067,
+        71.63090199592963,
+        45.3432011825593,
+        12.168697468693274,
+        16.563297529740133,
+        15.798398304968744
+      ],
+      "peak_measured_speed_rad_s": 0.9068730473518372
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000007",
+      "samples": 1261,
+      "duration_s": 21.871564506,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        62.10569776434827,
+        26.137795236561477,
+        66.0910004469294,
+        43.96029961149599,
+        22.82279878138893,
+        19.102398155577568,
+        31.102301586199143
+      ],
+      "peak_measured_speed_rad_s": 0.9026842713356018
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000008",
+      "samples": 1265,
+      "duration_s": 21.96303066,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        44.54549655920434,
+        21.306597530936358,
+        58.17669803864284,
+        24.76449008128203,
+        19.177996396858564,
+        20.901500718810194,
+        29.126201073927984
+      ],
+      "peak_measured_speed_rad_s": 0.955044150352478
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000009",
+      "samples": 1175,
+      "duration_s": 20.161480309,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        48.58840078837713,
+        23.08780158344896,
+        56.30760140434322,
+        36.13800155887679,
+        20.768300077163897,
+        10.96300174055136,
+        36.76439991520595
+      ],
+      "peak_measured_speed_rad_s": 0.6346017122268677
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000010",
+      "samples": 1107,
+      "duration_s": 18.984074937,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        44.261200180286316,
+        25.61599610472918,
+        62.12899553960718,
+        32.01539841360006,
+        12.565599761362716,
+        14.835601179185407,
+        16.02769970823712
+      ],
+      "peak_measured_speed_rad_s": 0.7079055309295654
+    },
+    {
+      "session": "dual_arm_capture_20260930_145800_830945",
+      "episode": "episode_000011",
+      "samples": 1149,
+      "duration_s": 19.602675024,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        45.85690141758325,
+        39.10999445166776,
+        69.82359637550383,
+        45.50540451496876,
+        17.867897812158418,
+        11.152500216431486,
+        28.71279960554473
+      ],
+      "peak_measured_speed_rad_s": 0.942477822303772
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000001",
+      "samples": 70,
+      "duration_s": 1.505333799,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        1.7579028621591068,
+        1.2359978623946775,
+        0.6798001903549066,
+        1.0972972109192285,
+        1.9046998491219596,
+        1.592998189932904,
+        0.6907993562395659
+      ],
+      "peak_measured_speed_rad_s": 0.20734509825706482
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000003",
+      "samples": 1042,
+      "duration_s": 18.381684537,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        27.51249887307348,
+        23.78399593535919,
+        35.937598685986735,
+        29.09170178843025,
+        9.869898265782519,
+        8.4085997834258,
+        24.923799227752408
+      ],
+      "peak_measured_speed_rad_s": 0.823097288608551
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000004",
+      "samples": 926,
+      "duration_s": 16.660864473,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        34.85549864597079,
+        28.797894371092983,
+        39.4161986623486,
+        29.632799619762416,
+        11.146998499055039,
+        7.829199958775496,
+        19.661399193384806
+      ],
+      "peak_measured_speed_rad_s": 0.5780531167984009
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000005",
+      "samples": 921,
+      "duration_s": 16.277172426,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        39.85149857098456,
+        19.622996881663234,
+        41.58189796890332,
+        37.89039587347028,
+        12.94869824171956,
+        10.853098874163976,
+        20.312299999587744
+      ],
+      "peak_measured_speed_rad_s": 0.5466371178627014
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000006",
+      "samples": 900,
+      "duration_s": 16.214964289,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        39.33659963776127,
+        24.962295774740188,
+        46.89379926567206,
+        37.816196113421846,
+        16.87910071752578,
+        7.7906964748768415,
+        24.96779909294222
+      ],
+      "peak_measured_speed_rad_s": 0.6743952631950378
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000007",
+      "samples": 1132,
+      "duration_s": 20.171757525,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        44.77069984897071,
+        29.904801658174417,
+        57.299198022761914,
+        31.955101503607185,
+        26.66930177475165,
+        22.332399736718475,
+        34.4668976478247
+      ],
+      "peak_measured_speed_rad_s": 0.7602654099464417
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000008",
+      "samples": 999,
+      "duration_s": 17.797515249,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        45.178501416008196,
+        18.94049705903888,
+        58.272897838007886,
+        48.130997533813364,
+        21.971300441904596,
+        10.350498550314942,
+        36.97169957161042
+      ],
+      "peak_measured_speed_rad_s": 0.7812093496322632
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000009",
+      "samples": 1292,
+      "duration_s": 23.420989054,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        45.44500002949646,
+        35.079301746957306,
+        61.79119828892045,
+        33.86940203738124,
+        7.62450004312386,
+        11.048199812710806,
+        12.700198884241573
+      ],
+      "peak_measured_speed_rad_s": 0.919439435005188
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000010",
+      "samples": 906,
+      "duration_s": 16.236340835,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        42.859003324817714,
+        19.341401842561947,
+        54.92339697469573,
+        36.268499153159055,
+        12.233299105410548,
+        6.895297948275897,
+        19.67929983853894
+      ],
+      "peak_measured_speed_rad_s": 0.6513568758964539
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000011",
+      "samples": 977,
+      "duration_s": 17.614787816,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        54.05829716725296,
+        23.295196862501815,
+        64.59139655615996,
+        46.16030012806251,
+        18.61910250764393,
+        10.147202238537743,
+        29.422798143293527
+      ],
+      "peak_measured_speed_rad_s": 0.7099999189376831
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000012",
+      "samples": 869,
+      "duration_s": 15.552029623,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        33.96699861043156,
+        19.86610038969691,
+        49.34779914954572,
+        28.137295550042275,
+        20.449699926913127,
+        7.152102815784622,
+        16.185698632325614
+      ],
+      "peak_measured_speed_rad_s": 0.6702063679695129
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000013",
+      "samples": 888,
+      "duration_s": 16.078065739,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        63.22770318459002,
+        25.3303917445851,
+        69.22209918134124,
+        44.321493675184605,
+        12.396699428472056,
+        7.494098925263623,
+        22.167599234882275
+      ],
+      "peak_measured_speed_rad_s": 0.8880234956741333
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000014",
+      "samples": 889,
+      "duration_s": 15.939788896,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        32.4056037057883,
+        17.122198249143935,
+        52.189098080115784,
+        22.764900975342023,
+        13.6985983710736,
+        7.9498962315987916,
+        21.660899079978783
+      ],
+      "peak_measured_speed_rad_s": 0.764454185962677
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000015",
+      "samples": 1050,
+      "duration_s": 18.995540458,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        28.075499413526583,
+        23.332301865167906,
+        43.92739859026403,
+        31.272400190402315,
+        11.579600482968845,
+        7.078002093479154,
+        27.392999697623935
+      ],
+      "peak_measured_speed_rad_s": 0.6010913848876953
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000016",
+      "samples": 901,
+      "duration_s": 15.781096425,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        44.82700280584642,
+        34.28009106689036,
+        43.77639847564069,
+        39.13190228343058,
+        10.498801593989782,
+        9.078800142902255,
+        23.796300521148968
+      ],
+      "peak_measured_speed_rad_s": 0.6450737118721008
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000017",
+      "samples": 201,
+      "duration_s": 3.547311107,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        1.9994968983862127,
+        0.847394249566802,
+        1.340298266115357,
+        3.315203068394939,
+        1.1177997312603143,
+        1.4144980261637907,
+        0.9557998104220709
+      ],
+      "peak_measured_speed_rad_s": 0.14451327919960022
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000018",
+      "samples": 1004,
+      "duration_s": 17.832370678,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        43.427602912842936,
+        21.898501724409662,
+        56.639997682943765,
+        37.27929884842924,
+        12.225000425568982,
+        19.43350182087769,
+        29.893799077195172
+      ],
+      "peak_measured_speed_rad_s": 0.6534512639045715
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000019",
+      "samples": 956,
+      "duration_s": 16.917388197,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        24.631400430209748,
+        24.46929613554325,
+        37.349298042138116,
+        27.609899078185155,
+        15.63489894416427,
+        9.894600071802692,
+        27.642998174903035
+      ],
+      "peak_measured_speed_rad_s": 0.5885249972343445
+    },
+    {
+      "session": "dual_arm_capture_20260930_154454_1035267",
+      "episode": "episode_000020",
+      "samples": 969,
+      "duration_s": 17.484314558,
+      "max_absolute_displacement_from_first_fresh_feedback_deg": [
+        34.98459775902049,
+        21.5661993609102,
+        55.901196610991,
+        35.49389422957708,
+        15.29849675961551,
+        8.432099903038875,
+        23.00809839847679
+      ],
+      "peak_measured_speed_rad_s": 0.6995279788970947
+    }
+  ],
+  "capture_median_start_displacement_deg": [
+    43.310897178042225,
+    23.332301865167906,
+    56.07969677476011,
+    31.955101503607185,
+    12.233299105410548,
+    9.078800142902255,
+    20.312299999587744
+  ],
+  "capture_episodes_exceeding_current4_9deg": 39,
+  "capture_episode_count": 41,
+  "capture_median_episode_peak_speed_rad_s": 0.7623597979545593,
+  "scope": "Capture episodes are operator-marked success in three2026-09-30 milk sessions; this is not an independent success audit or a claim that all41 were used for training. Only fresh full21-joint motion_feedback within recorded episode intervals is used; duplicate7-joint sample events excluded. Current model targets are conditioned on the restricted closed loop and cannot predict the unrestricted trajectory.",
+  "current_weight_context": "Original pretrained weights plus local normalization adaptation; g1_task_weights=false. Human demonstrations are not evidence this checkpoint learned the task."
+}

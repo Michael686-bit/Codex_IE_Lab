@@ -1,0 +1,256 @@
+{
+  "repair": "put-object-cabinet-seed200008-native-expert-replay-v1",
+  "backup": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-seed200008-repair-20261021/before-repair",
+  "preserved_episodes": 224,
+  "model_weights_unchanged": true,
+  "preserved_episode_records_and_video_hashes": true,
+  "old_code_identity": "a16168011d77115f64707ed38e081c9dcf867653d51a2466b384c7a66da8435c",
+  "new_code_identity": "a16168011d77115f64707ed38e081c9dcf867653d51a2466b384c7a66da8435c",
+  "production_python_unchanged": true,
+  "old_protocol_identity": "45b2b7f789fd368284261b61e4782e7ab8946e7c7d0a8d697bd0ba3d00117f12",
+  "new_protocol_identity": "d053cbf39680e7c99ceb02c32c3c0a6ace73e4e6c056e80d8f72abf3868dec07",
+  "journal_identity_migration": {
+    "clean/adjust_bottle": {
+      "old": "fe87bef4408c9bbd16d1fb1ae728a024f938855a9b82baf985c3073d8cd1ac1a",
+      "new": "9bc8b957cecd1ca5a6f662174dc72173f4a6ea9651e04aba5f16d1da9b01182f"
+    },
+    "clean/beat_block_hammer": {
+      "old": "d6cd047ad51243c48215776a6d63442355a10525ef1942b6f089a4c7f9ef665f",
+      "new": "708366e815b603f811fdc3b31a77f46b8cabf96bb50780ee2a86ac70f747075a"
+    },
+    "clean/blocks_ranking_rgb": {
+      "old": "f72fdec4b59f6b503ac697d2f470f0cd259ce7d32289700db53d77baba88a9ae",
+      "new": "4a33f621f2d49bc76eceedaf363a095743e99c103e9fd4f03307e57acdd8cbd6"
+    },
+    "clean/blocks_ranking_size": {
+      "old": "2dd25431bacd944d90e8bd953a98573befa837b8c19ee854cb5093b77fc7beec",
+      "new": "fbb92ac9439cb7dec30fb76cf2ae816d238b9932d1c021709ed5904b1aa8d44f"
+    },
+    "clean/click_alarmclock": {
+      "old": "7914d170c353b16c96e7b10f5b916847a7805f77986d237a9f5305d2b29c04d9",
+      "new": "94a940c80632cd2abe3f27e3169aff8d33a3600f816ea8e301865eb0138b2efe"
+    },
+    "clean/click_bell": {
+      "old": "d18ed14f2b8f07ebb056c96f8ef0895e827ce819d546c81447145313f388bd44",
+      "new": "695c1ad1d98cf887450414cae93e7cf534fc6642b1125bdb45b67e2411df6dc3"
+    },
+    "clean/dump_bin_bigbin": {
+      "old": "ada20e1b2c4e7585e9862d4e7e69b79fc2673ef7cb796af8b3538a8d5a60769b",
+      "new": "2f9bdfaccc960b42fc3f4a189d8c6566e7ccba9cf3762f0ac432b237cdeee516"
+    },
+    "clean/grab_roller": {
+      "old": "d27b9ce4c500738af1267c056693c3c81e8a8c3b6f75ddccd0caec55b29aebe3",
+      "new": "a2871c4944e427adba7ddb6817d381b4d4a98a9953a7493d4908f04633b71c6b"
+    },
+    "clean/handover_block": {
+      "old": "f32f292b2f413d3cdfe3914b8a553e9b73e724fd0f3327130b9c4150b743d68b",
+      "new": "9d754623a4477ca3596f7fb62ef581869d945165b27fecd8046bc7c62a73b8d2"
+    },
+    "clean/handover_mic": {
+      "old": "d74d564f5d42095bd97222d7b46262c4ad0b77ba0eae01b49f9e8de1c524430a",
+      "new": "05139665842146ae3aeaca23d8eeae1477d63c7e9a24bdebc80363f435ce0707"
+    },
+    "clean/hanging_mug": {
+      "old": "bb13c1b774298761e4557f6715ffa5ad49d5513dd19b37a553ac8c37f80b8a0a",
+      "new": "7f1e3e82ea3854af0e322d8843eead9d567988f46db9f4ee8aa628aafb10599c"
+    },
+    "clean/lift_pot": {
+      "old": "cb3e66c6dc329604c8a45f8b621196cd7fc9d7dcf97f23fea3321f42d343ec9c",
+      "new": "ebbeb4e9c228b95955c438b4964f0c6be0a6003fd03f72cbb3ee01df27256be7"
+    },
+    "clean/move_can_pot": {
+      "old": "1ea96894ee96f0e862666c2e18748aa4ae2256fbd7b4d0c48fa03e7e358bae94",
+      "new": "3933fcc723ce87a221c4387faf9e2741c465392f00d375fdf7ad444aeef62d33"
+    },
+    "clean/move_pillbottle_pad": {
+      "old": "4ffd23c0c629fce80a63a6ed4a38b8663498ae7a15b86f6dfecdcde7baa841f7",
+      "new": "52cdaf4f1785e20062c54b80a6f63a675db91354a56a251610f5852c80301dbb"
+    },
+    "clean/move_playingcard_away": {
+      "old": "3d865b2e5740681ae4eb865af8bdcba14729dcca1f47c6bbe8eba76284d214e4",
+      "new": "43150f78c98dc95fe1f18ba6c9726f84fba85b5f2cdcafa7fb1b6b60113e2e5a"
+    },
+    "clean/move_stapler_pad": {
+      "old": "c34ae0a89c09277e3a6b30712aa3b1041d2e5759dda52c1cb707b8818b08cd42",
+      "new": "680738ce5e4790f8fa707d9b3b820a3ee11907e970031d93d4bdaeccdb10cd8c"
+    },
+    "clean/open_laptop": {
+      "old": "ea55ef57360abaac0644f70557fb8d16fb007439fef0fba46e92c190f83e9cf2",
+      "new": "ca26a5a13b4ae05281fab312fdab6b87af9f8dc5356c2ef7a66997e3ccbd6d09"
+    },
+    "clean/open_microwave": {
+      "old": "628e53b9ea7aaa3ca7acafb69b3bd8dedeeda57537e15d87f2f2c284dfde161b",
+      "new": "58cc0506747896c6af375621602d9327d1a7a4a625fd2714541dc33829d27bb1"
+    },
+    "clean/pick_diverse_bottles": {
+      "old": "dddc0113fd5f629944c0b796883397314195145d0de3f2171a1d3791e726e821",
+      "new": "aa3717fd82e023918403eb443f7f68593b2f99bc5a034a44d9a23fec75a70aa3"
+    },
+    "clean/pick_dual_bottles": {
+      "old": "c250af3681b1a5027ace33695dd74104b1464109b71936415a4a8a2acfb42910",
+      "new": "5e0ff598a24bf3014ac57d786035e545b60a1c3605d0bfc485babea0a1a027b4"
+    },
+    "clean/place_a2b_left": {
+      "old": "b7332bbf7e59a0b8383ab175d13413bbdd30b12a6878586fcde9fe59d1ddd026",
+      "new": "7104b0eccd90330f39cf6ef120a025725e3a9dbf3dccaec6feebe839e066a3ff"
+    },
+    "clean/place_a2b_right": {
+      "old": "74a92296a98bde653fd49c793e7b95ae523018834f12af65d541c817d5f24a65",
+      "new": "4aec03be2786d0dcfb25167a0d7be9c02e723fdad0cca33bd733d41e757a1141"
+    },
+    "clean/place_bread_basket": {
+      "old": "2d2fbbbb2a432aac1cef56866cb6b06401b619dbe926913e170623d7c417b2cb",
+      "new": "b72b981194e45192bf0ce444ba425de4f220d65d17f55804da0e046eb8e4c2de"
+    },
+    "clean/place_bread_skillet": {
+      "old": "89dd2023cef0ff1add5ecab36046ef6b61c1a3fcbaa54691a9fab6dcfe469f95",
+      "new": "e88c78dc14c517088984780211280f358ce007de7df778d1d437bb7a75b0369f"
+    },
+    "clean/place_burger_fries": {
+      "old": "cd0163d4a924827b4f4b4e3162a4cb677db28c49affccac2b53ee5b00713dc90",
+      "new": "154ba23e629d528351d6ec429e2e39e7bdc023cc4ee5156f66ec53c8796d55d4"
+    },
+    "clean/place_can_basket": {
+      "old": "2423a4002abd30fb2c29a573f382f7b9aba49357bb09cf230534dcfd2a93dfde",
+      "new": "e1853ff9df8a78a71ecaf2a483b3c59d5fc27b74c70bc0dd84cdd57e9d327467"
+    },
+    "clean/place_cans_plasticbox": {
+      "old": "3aee07f9227210f81cd7a13801c1bd76023496cb87988bfa94a4ec590185f0d7",
+      "new": "8f81ffca0e673ea490b9563444d6b78785ab2ce730d29d8ae0960a6400507cfb"
+    },
+    "clean/place_container_plate": {
+      "old": "4b34cb73eaebe42a38c071c960a0418e920daee512b4a3b2c6c8cfceba1d2cae",
+      "new": "72f6b4f1c538f30b77bbf279ce1b6d396a0fdab9b8c6b6fa54a5858d26e91866"
+    },
+    "clean/place_dual_shoes": {
+      "old": "8dc7438e794765678cdfb11f52993dc456a2aff44616ee3349c3f0186e8fed1b",
+      "new": "6f143e944853576b2a6430f19ce52465fa520ff14ff195ff8a0d522534e855b3"
+    },
+    "clean/place_empty_cup": {
+      "old": "aa01306e87fd4c9fbe7fb597dff2d2c8bb889e35b08487a4d6f361c69c9814cd",
+      "new": "e7f4dd0685f49dca7a6312500e19dbb372bba07d1992174f68679c96664bfed5"
+    },
+    "clean/place_fan": {
+      "old": "e393ebf75a17d4c1f48beb1d84ad41139781eac5b7182df4a71b86ffa8d8856b",
+      "new": "44bf80fd1a61fae99b94661bf59b2e0011411e7f74ca7791e82e1419aca0058f"
+    },
+    "clean/place_mouse_pad": {
+      "old": "e5f2186b3582786e6fe01d587c50e774e344e704f2f9661cacc74a9f731cfafa",
+      "new": "238a7557af5626ef98956524f38b42ce0f157a84a63c451783bc8e9800a8772b"
+    },
+    "clean/place_object_basket": {
+      "old": "38a16d2d34400231d613657b9437b1bfb97458267908e53748d6932c15077aea",
+      "new": "c1a05c6bd2baba129a57c9348c8f74970db409305affd3c465307b859524a6da"
+    },
+    "clean/place_object_scale": {
+      "old": "8da31ede2fdcbde71789eb3f323a279b8c494ae43c588402e274b2fd7c540124",
+      "new": "418705f28402bd18da34789547a8c553e2b7e6178f3babeede8e64fd0d2262cf"
+    },
+    "clean/place_object_stand": {
+      "old": "7b61034017976223f5a50d1a0b5b232c47e60b843cb33e449b06d6b2c31473a6",
+      "new": "af65cce2fd638b5da8b171393fd6ee6cf5d541de7ae9155d57e486e58e44b79d"
+    },
+    "clean/place_phone_stand": {
+      "old": "5273bbf5c95deb92bb8ee8192df63090ffb365e124f24e14618d40e6894bb4ae",
+      "new": "d728806b037ea11e4a3834f0b0adf585f77c5c501cbb43b5430ea0882287f381"
+    },
+    "clean/place_shoe": {
+      "old": "c3cf9045e5d1cefa128d8162701c7cd85ac867f67aafa8fe35fbfbd425d2dae5",
+      "new": "787edf0b6ed2740645afd9dd12a5baace88e51bfa8af092e9e31f31f4be73715"
+    },
+    "clean/press_stapler": {
+      "old": "e8918bb76f0babdd45bd6b033daabf0ec833231abac66c1c9fceec527c01aeb9",
+      "new": "3116a8926ba76808968a2f8cf996528c77112e2e137b95141659bc42ab77a9df"
+    },
+    "clean/put_bottles_dustbin": {
+      "old": "88b0cc076656b8383d7e133fc09643e440745b7a18f16bd38398ceabaed6aa5a",
+      "new": "d92a135b147ef037f9d2e28a7bfde5453878dc84e15fc3ce10c7002e097136fb"
+    },
+    "clean/put_object_cabinet": {
+      "old": "1e10d212bacfcb0aa5c4c86de14ca08c1a7b717ef395fb2984ee69746b044862",
+      "new": "44cd6a7146a2ee4cf04b176ea174583a7768db3d5ded202cfa5496cbc98db549"
+    },
+    "clean/rotate_qrcode": {
+      "old": "6e27d073f7286e1759872c44d8844267d7eb10bd58a2eb38265a8d1765c3593e",
+      "new": "74905bdb59eac3481c87ab352c5db75d0ee4c64b77c11f496052c0215bede3e7"
+    },
+    "clean/scan_object": {
+      "old": "9e95b4fdb400ec1a8f77a70c7acd3884087600e7198904bc73234a275901b547",
+      "new": "dcc1b5b3bbeb914b6c9780d220f195a6d9f95fe6f1e07c75a55bf856ffc30a17"
+    },
+    "clean/shake_bottle": {
+      "old": "72a42320867c39c2a74bf8b8f7ad0b107ea1a8334be26f10f0741b8c2a306404",
+      "new": "72de9c57a833b7ca3cf9f50d143dc2a23b7b531c6ec16da4d1d88c7e27285bdb"
+    },
+    "clean/shake_bottle_horizontally": {
+      "old": "f11e279f6bba0b0233af96ffe838183cc7d3cf1ddcb325b009ce16974bd407e4",
+      "new": "d899b7d0a2edb53a265e659249810086b1c5e892c4b9052d699cf14f0be0037f"
+    },
+    "clean/stack_blocks_three": {
+      "old": "4dba2cf829656034903752bfd0dbb211b1c80a26bf02821f3e6b17ad178b0963",
+      "new": "2b70178857b658c124fd5a046fc7aa348e9b0d36f11b235698529d3986b9b5b6"
+    },
+    "clean/stack_blocks_two": {
+      "old": "59d3f6d06b7fb717918a35a58db1cb77ed91d1e128a5d50ea2dfcc284275af56",
+      "new": "ce1f74cc05d1dc65b77e487360e2ed3b2d5a0c4398b020fbd6789f8dc993526f"
+    }
+  },
+  "scene": {
+    "task": "put_object_cabinet",
+    "setting": "clean",
+    "seed": 200008,
+    "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-put-object-cabinet-200008.json",
+    "sha256": "960d95e8c03223cd2386b2ec659c061b0643005087c993b8f10d7f7e2a713b44",
+    "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions"
+  },
+  "proofs": [
+    "200008-capture-drawer-rotpick1",
+    "200008-replay-a",
+    "200008-replay-b"
+  ],
+  "tests": {
+    "all_passed": true,
+    "results": [
+      {
+        "test": "test_cabinet.py",
+        "exit_code": 0,
+        "tail": "test_exact_scene_and_no_model_argument_mutation (__main__.Tests) ... ok\ntest_incomplete_replay_rejected (__main__.Tests) ... ok\ntest_model_and_initial_state_drift_rejected (__main__.Tests) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.024s\n\nOK\n"
+      },
+      {
+        "test": "test_empty_cup.py",
+        "exit_code": 0,
+        "tail": "test_exact_scene_only_and_parent_args_not_mutated (__main__.ReplayTests) ... ok\ntest_incomplete_consumption_rejected (__main__.ReplayTests) ... ok\ntest_initial_pose_and_orientation_drift_rejected (__main__.ReplayTests) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.011s\n\nOK\n"
+      },
+      {
+        "test": "test_place_replay.py",
+        "exit_code": 0,
+        "tail": "test_different_scene_cannot_use_this_cache (__main__.ReplayTests) ... ok\ntest_failure_in_any_other_path_is_rejected (__main__.ReplayTests) ... ok\ntest_initial_object_drift_is_rejected (__main__.ReplayTests) ... ok\ntest_native_fallback_failure_is_preserved_exactly (__main__.ReplayTests) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.067s\n\nOK\n"
+      },
+      {
+        "test": "test_reliability.py",
+        "exit_code": 0,
+        "tail": "test_legacy_failure_is_detected_without_resetting_counts (__main__.ReliabilityTests) ... ok\ntest_resource_errors_are_not_quarantined_as_scenes (__main__.ReliabilityTests) ... ok\ntest_retry_keeps_prefix_and_stable_folder (__main__.ReliabilityTests) ... CASE lora clean/fake failed None\nCASE lora clean/fake complete 0\nok\ntest_same_pending_scene_stops_after_two_failures (__main__.ReliabilityTests) ... CASE lora clean/fake failed None\nCASE lora clean/fake failed None\nok\ntest_scene_failure_does_not_abort_remaining_cases_or_reset_budget (__main__.ReliabilityTests) ... CASE lora clean/fake failed None\nCASE lora clean/fake blocked None\nBLOCKED clean/fake preserved for repair; evaluating remaining cases\nCASE lora randomized/fake complete 0\nok\ntest_scene_stage_is_persisted_with_exact_seed (__main__.ReliabilityTests) ... ok\ntest_stop_request_does_not_launch_gpu_work (__main__.ReliabilityTests) ... ok\ntest_trace_uses_only_last_resumed_segment (__main__.ReliabilityTests) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.036s\n\nOK\n"
+      },
+      {
+        "test": "test_client.py",
+        "exit_code": 0,
+        "tail": "PASS real-loop crash recovery: completed2 episodes preserved; exact pending scene resumed; only remaining episode ran; step limit respected\n"
+      },
+      {
+        "test": "actual_epoch2_budget_preserves_prior_failure_counts",
+        "exit_code": 0,
+        "tail": "Old counts preserved; new verified repair epoch allows exactly2 failures; exhausted afterward"
+      }
+    ]
+  },
+  "original_rotation_index": 1,
+  "native_rotation_candidates": 10,
+  "object_grasp_unchanged": true,
+  "root_cause": "Original expert drawer-hand final grasp approach plan fails before drawer opening. Validated original permitted drawer-arm rotation preserves original object grasp and complete native actions; no plan_success/check_success override.",
+  "old_failure_counts_preserved": {
+    "0:initialization": 2,
+    "repair1:1:initialization": 2
+  },
+  "repair_epoch": 2,
+  "applied_at_beijing": "2026-10-21T19:12:52.500657+08:00"
+}

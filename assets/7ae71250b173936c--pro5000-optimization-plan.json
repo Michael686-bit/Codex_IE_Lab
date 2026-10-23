@@ -1,0 +1,325 @@
+{
+  "authorized_scope": "Pro 5000 model optimization, training and simulation; only clean training data",
+  "official_deadline": "2026-10-27T00:00:00+08:00",
+  "deadline_source": "https://tianchi.aliyun.com/competition/entrance/532514/introduction",
+  "model_freeze": "2026-10-20T18:00:00+08:00",
+  "package_ready": "2026-10-25T18:00:00+08:00",
+  "screen": {
+    "models": [
+      "LoRA30k",
+      "full_action_expert30k"
+    ],
+    "execution_horizons": [
+      50,
+      25,
+      10
+    ],
+    "episodes_per_suite": 100,
+    "total_episodes": 600,
+    "deadline": "2026-10-20T10:00:00+08:00",
+    "scene_specs": "existing expert30k valid scene seeds and instructions",
+    "select_horizon_gate": {
+      "additional_successes": 5,
+      "minimum_tasks_improved": 3,
+      "maximum_clean_success_drop": 1,
+      "maximum_walltime_ratio": 2
+    },
+    "replay_protocol": "Internal development only: reuse completed expert30k feasibility certificates and fixed seeds/instructions, retain two scene setup cycles; compare actual initial actors and articulated state across models. Do not treat as official final evaluation."
+  },
+  "short_training": {
+    "branch": "full expert30k + 2000 updates; LR warmup 1e-6 to 3e-6 over100 then cosine to1e-6; router0.1x",
+    "data": "2250 clean training episodes; 250 clean validation episodes retained",
+    "max_wall_hours": 4,
+    "validation_regression_stop": ">10% vs source30k",
+    "earliest": "after 600-episode screen; launch automatically if healthy",
+    "cutoff": "2026-10-21T18:00:00+08:00"
+  },
+  "candidate_evaluation": "100 development episodes with same horizon/scenes as expert30k; independent seed-group1 full50-task verification before adoption; preserve LoRA10k/LoRA30k fallback",
+  "final_evaluation": {
+    "official_target_episodes": 10000,
+    "formula": "50 tasks x 2 settings x 100 episodes",
+    "time_budget_warning": "Measured historical 500 episodes ~8-10 h; 10000 may exceed single-GPU time remaining. Freeze early if throughput requires. Never present partial counts as full. Verify linked official rule interpretation before choosing reduced target.",
+    "measured_seconds_per_episode": 51.60333252656041,
+    "estimated_hours_10000": 143.34259035155668,
+    "latest_planned_start": "2026-10-20T18:00:00+08:00",
+    "protocol_requirement": "Use standard official expert feasibility screening for final new scenes. v3 cached-feasibility development results are not official final results.",
+    "status": "paused_by_user",
+    "config": "configs/pro5000-final-lora30-seed2-v1.json",
+    "service": "lingbo-final-lora30-seed2-v1-20261020",
+    "actual_start": "2026-10-20T09:07:35.177127+08:00",
+    "available_hours_at_start": 158.87356190913255,
+    "seed_group": 2,
+    "expected_episodes": 10000,
+    "report": "reports/pro5000-final-launch-20261020.json",
+    "verification_wall_seconds_per_episode": 60.052501617908476,
+    "timing_note": "Prior143.3h estimate is a reference, not a guarantee. New500 verification took8.34h with100 five-episode case startups; formal100-episode cases amortize startup. Update deadline risk using actual formal progress and task mix. Never claim10000 until verified.",
+    "paused_at": "2026-10-20T09:17:03.893447+08:00",
+    "verified_completed_episodes": 11,
+    "verified_successes": 0,
+    "pause_report": "reports/pro5000-user-pause-20261020-091703.json",
+    "resume_requires_explicit_user_request": true
+  },
+  "notifications": "Only phase completion, material gain/regression, failure, deadline risk or required user input",
+  "local_controls": {
+    "evaluation_service": "lingbo-final-lora30-seed2-v1-20261020",
+    "followon_service": "lingbo-opt-followon-v4-20261019",
+    "watchdog_service": "lingbo-opt-watchdog-v4-20261019"
+  },
+  "active_evaluation_revision": "final-v1",
+  "active_output_dir": "/competition/outputs/pro5000_final_lora30_seed2_v1",
+  "revisions": [
+    {
+      "version": "v1",
+      "status": "preserved_failed",
+      "completed_episodes": 15,
+      "cause": "Pinned expert feasibility for open_microwave seed100001 fails after prior episode, succeeds fresh process. Reset reused CuRobo single and batch generators in v2; validate before claiming resolution.",
+      "at": "2026-10-19T13:42:00+08:00"
+    },
+    {
+      "version": "v2",
+      "status": "rejected_before_model_evaluation",
+      "cause": "Resetting both CuRobo generators did not reliably restore feasibility: seed100001 false,100002/100005 errors. Probe records preserved."
+    },
+    {
+      "version": "v3",
+      "status": "preserved_failed",
+      "change": "Verify original source code identity, status and videos before reusing expert feasibility; actual policy rollout still required with original step limits, task physics and success checks; record initial scene state.",
+      "cause": "Certified replay omitted open_laptop.arm_tag, which original play_once initializes and check_success consumes. Completed15 episodes retained; not merged into v4."
+    },
+    {
+      "version": "v4",
+      "status": "screen_complete_results_preserved",
+      "change": "Initialize open_laptop success-check metadata using identical original pre-motion formula before second setup; audited all10 tasks. No task success criteria or robot actions changed.",
+      "validation": "All20 task-setting combinations passed real eval_mode=True setup, observation and success-check preflight; 10/25/50-step loop tests and original-prefix equivalence tests passed.",
+      "preflight_report": "reports/pro5000-replay-metadata-preflight-evalmode.json",
+      "diagnostic_note": "Earlier metadata preflight omitted eval_mode=True; those results are not used as acceptance evidence."
+    }
+  ],
+  "runtime_monitor": {
+    "scope": "owned final-v1 simulator containers only; embedded in active final runner",
+    "inactivity_threshold_seconds": 300,
+    "action": "Preserve per-attempt logs and incident; retain committed episode prefix; retry original pending scene at most2 failures, then stop for diagnosis",
+    "protocol_changed": false,
+    "external_development_watchdog": "retired; does not control final evaluation",
+    "deadline": "2026-10-27T00:00:00+08:00"
+  },
+  "training_direction_review": {
+    "status": "hypotheses_reviewed_not_yet_benchmarked",
+    "user_question": "Whether wider-network LoRA and targeted clean-data processing are better directions",
+    "verified_current_scope": "Current LoRA targets144 attention Q/K/V/O modules in action expert plus projections; full-expert experiment also freezes VLM",
+    "data_audit": "reports/training-direction-data-audit-20261019.json",
+    "train_frames": 495133,
+    "effective_batch_windows": 4,
+    "starting_window_draws_at30000_updates": 120000,
+    "task_episode_balanced_near_identical_adjacent_action_fraction": 0.20292774135093275,
+    "interpretation": "Repeated commands may be necessary contact/holding/settling. Never delete them blindly or splice the consecutive50-action targets. Starting-window draws are not equivalent to total supervised action-label exposure.",
+    "recommended_diagnostics": [
+      "Check representative closed-loop failure videos and converted expert action replay",
+      "Measure errors at approach/grasp/transport/place phases rather than only middle frames"
+    ],
+    "candidate_experiments": [
+      "Controlled phase-aware sampling versus original sampling with same checkpoint and updates",
+      "Broaden LoRA into selected VLM middle/late layers after nonzero-gradient, optimizer-update and48GB memory checks"
+    ],
+    "constraints": "Only permitted clean training data; preserve heldout episodes; no assumption that full-network LoRA improves results; existing LR-only2000-step branch is a comparison, not evidence that training direction is solved; keep final evaluation deadline budget",
+    "execution_note": "Current healthy evaluation queue and queued LR comparison have not been changed by this analytical review"
+  },
+  "formal_reliability_preparation": {
+    "status": "GPU_smoke_verified_and_frozen_final_started",
+    "components": {
+      "journal": "scripts/pro5000_episode_journal.py",
+      "client": "scripts/pro5000_final_client.py",
+      "common": "scripts/pro5000_final_common.py",
+      "controller": "scripts/pro5000_final_runner.py"
+    },
+    "sha256": {
+      "scripts/pro5000_episode_journal.py": "2fc3d745305c24e362091a305b170dc662bbd15db5488f920708e5e4e7125c28",
+      "scripts/pro5000_final_client.py": "f9dca775a82cde5c533f472e46348fc2222663d7a470cea84978aefa91a4bb22",
+      "scripts/pro5000_final_common.py": "e326123f7f0d8f93bc3766a3dfd9ed006be5accb69b2408aaeb6bf64ae0f6923",
+      "scripts/pro5000_final_runner.py": "ea07c33198f8cefe35900a4e3dd0ce86f4af890ddfd3f4eaa84c87385b507ccd"
+    },
+    "validation": {
+      "journal_tests": "3 passed: exact pending scene preservation, completed prefix integrity, identity/video tampering and invalid evidence rejection",
+      "real_client_loop_test": "Passed with injected failure before third episode; first2 completed videos and outcomes preserved, exact pending third scene resumed, only remaining episode executed, step limit respected",
+      "controller_tests": "4 passed: stable case folder, preserved committed prefix across retry, same pending scene stops after2 failures, no GPU launch after stop, accepted trace selects resumed segment and preserves truncated-tail evidence",
+      "config_tests": "Passed: final-mode target requires50 tasks x2 settings x100; duplicate tasks/settings and development scene reuse rejected",
+      "remote_CPU_tests": "All component/client/controller/config tests passed in a no-GPU, network-isolated container with read-only workspace mount"
+    },
+    "important": "One realGPU standard-expert-feasibility smoke passed and episode/video/action/weight identities verified; this is executor evidence, not formal competition score",
+    "pending_work": [
+      "Monitor committed final episodes and actual throughput, check videos/hashes and code/weight identity",
+      "Diagnose repeated pending-scene failure without extra blind retries, skipped scenes or model-failure misclassification",
+      "Prepare code, frozen weights and reproduction documentation by2026-10-25 18:00; keep final scores separate and update actual verified counts",
+      "Stop new experiments and end checks at official deadline; no platform submission or messages to others"
+    ],
+    "deadline_constraint": "Final controller preparation must not delay model freezing or the10000-episode evaluation budget",
+    "configs": {
+      "smoke": "configs/pro5000-smoke-lora30-final-client-v1.json",
+      "baseline_new_seed_verification": "configs/pro5000-verify-lora30-seed1-v1.json"
+    },
+    "operation": "Set LINGBO_FINAL_CONFIG to the chosen explicit config and run python3 -u scripts/pro5000_final_runner.py from the remote project; existing v4 queue is separate",
+    "real_GPU_smoke_report": "reports/pro5000-final-gpu-smoke-v1.json"
+  },
+  "screen_result": {
+    "status": "complete",
+    "verified_episodes": 600,
+    "report": "reports/pro5000-v4-screen-complete.json",
+    "completed_at": 1792419071.5034063,
+    "existing_recipe_leader": "LoRA30k horizon50",
+    "leader_successes": 49,
+    "leader_episodes": 100,
+    "selected_expert_horizon": 50,
+    "short_horizons_passed": [],
+    "scope": "10-task internal development subset; not formal score"
+  },
+  "latest_training_observation": {
+    "status": "complete",
+    "restored_step": 30000,
+    "step": 32000,
+    "target_step": 32000,
+    "validation_loss": 0.028497578383889048,
+    "source_validation_loss": 0.03092249104194343,
+    "elapsed_seconds": 3332.106828927994,
+    "optimizer_restored": true,
+    "rng_restored": true,
+    "checkpoint": "/competition/outputs/pro5000_opt_expert_lr3e6/run/checkpoints/step_032000",
+    "weight_sha256": "ea996c19e44dc7564d39487d3d187ded982d69ecc4d7af91ca9a4e81da231fad",
+    "report": "reports/pro5000-lr3e6-training-complete.json",
+    "next": "Training and development experiments complete. Candidate independent verification is incomplete; no further training or model changes after freeze.",
+    "note": "No wider-VLM LoRA or processed-data training has been performed; this is the independent LR-only action-expert branch."
+  },
+  "active_phase": "paused_by_user",
+  "development_output_dir": "/competition/outputs/pro5000_optimization_v4",
+  "development_controls": {
+    "evaluation_service": "lingbo-opt-v4-20261019",
+    "followon_service": "lingbo-opt-followon-v4-20261019",
+    "watchdog_service": "lingbo-opt-watchdog-v4-20261019"
+  },
+  "verification_outputs": [
+    "/competition/outputs/pro5000_verify_lora30_seed1_v1",
+    "/competition/outputs/pro5000_verify_expert32_seed1_v1"
+  ],
+  "smoke_outputs": [
+    "/competition/outputs/pro5000_smoke_lora30_final_client_v1"
+  ],
+  "candidate_development_result": {
+    "status": "complete",
+    "successes": 46,
+    "episodes": 100,
+    "clean": 24,
+    "randomized": 22,
+    "source_expert_successes": 43,
+    "lora_baseline_successes": 49,
+    "decision": "No adoption based on development subset alone; verify full50 tasks with newseeds",
+    "report": "reports/pro5000-v4-candidate32-development-complete.json"
+  },
+  "verification_plan": {
+    "baseline_config": "configs/pro5000-verify-lora30-seed1-v1.json",
+    "baseline_service": "lingbo-verify-lora30-seed1-v1-20261020",
+    "candidate_config": "configs/pro5000-verify-expert32-seed1-v1.json",
+    "candidate_service": "lingbo-verify-expert32-seed1-v1-20261020",
+    "episodes_per_model": 500,
+    "sequence": "Complete baseline verification then use its exact accepted seeds/instructions for candidate; retain standard expert feasibility in both",
+    "candidate_latest_start": "2026-10-20T10:00:00+08:00",
+    "stop_at": "2026-10-20T18:00:00+08:00",
+    "promotion_gate": "Candidate must add at least15 successes on500 paired episodes (+3percentage points), no randomized drop, clean loss no worse than2points; report paired uncertainty and failures. Incomplete verification cannot establish this500-episode gate.",
+    "deadline_priority": "Recompute remaining time from actual verification throughput; no further training branches before freeze. Full formal10000-episode budget takes priority.",
+    "count_gate": {
+      "total_successes_at_least": 87,
+      "clean_successes_at_least": 32,
+      "randomized_successes_at_least": 35
+    },
+    "early_rejection": "Stop candidate only when committed outcomes plus all remaining episodes cannot meet a fixed final gate, e.g. clean250 completed with fewer than32 successes; preserve partial count and failure evidence, do not claim500 completed. This follows the existing gate and does not lower it.",
+    "projected_candidate_finish": "2026-10-20T16:51:54.774647+08:00",
+    "timing_note": "Baseline500 wall30026.25s (8.34h), including2 recovered stalls and100 five-episode case startups. Do not directly equate this to10000/episode throughput: formal100-episode cases amortize startup; remaining runtime risk must be reported and measured.",
+    "status": "closed_candidate_incomplete_not_adopted",
+    "decision": "Candidate34/500 preserved after fixed seed200014 failed standard expert recheck twice; isolated probes demonstrate execution-history-dependent feasibility, exact trigger unresolved. No promotion and no performance inferiority claim; choose fully verified baseline and freeze early.",
+    "final_report": "reports/pro5000-verify-expert32-incomplete-selection.json"
+  },
+  "verification_monitor": {
+    "scope": "journal-based verification executor only; isolated lingbo.pro5000_final_v1 label",
+    "liveness": "Embedded300second action/journal timeout",
+    "retries": "At most2 failures for the same pending episode, committed outcomes/videos preserved; never skip the pending scene to recover",
+    "counts": "committed_progress includes prefix of active case; overall only fully verified cases",
+    "first_real_recovery": {
+      "case": "randomized/hanging_mug",
+      "incident_time": 1792443463.758085,
+      "pending_seed": 200010,
+      "preserved_completed_prefix_episodes": 4,
+      "attempts": 2,
+      "status": "recovered_and_verified",
+      "report": "reports/pro5000-verify-v1-hanging-mug-recovery.json",
+      "finding": "Completed4-episode prefix videos predate incident and remain hash-valid, no prefix episode restarted. Exact pending seed200010 completed on the sole allowed retry. Inactivity is infrastructure evidence, not an additional model failure; no universal root cause established."
+    },
+    "additional_recoveries": [
+      {
+        "case": "randomized/place_dual_shoes",
+        "incident_time": 1792449048.023511,
+        "pending_seed": 200010,
+        "preserved_completed_prefix_episodes": 3,
+        "attempts": 2,
+        "status": "pending_episode_recovered_and_verified",
+        "report": "reports/pro5000-verify-v1-dual-shoes-recovery.json",
+        "finding": "Original pending seed200010 passed the prior350-step stall and completed at original600-step limit on attempt2. First3 completed videos remain hash-valid and predate incident; prefix not rerun. No third attempt or scene substitution."
+      }
+    ]
+  },
+  "baseline_verification_result": {
+    "episodes": 500,
+    "successes": 72,
+    "clean": 37,
+    "randomized": 35,
+    "elapsed_seconds": 30026.25080895424,
+    "policy_calls": 5435,
+    "action_steps": 270280,
+    "finished_at": 1792455818.7831728,
+    "status": "complete_and_revalidated",
+    "report": "reports/pro5000-verify-lora30-seed1-complete.json",
+    "scope": "Independent500-episode seed-group1 verification, not formal10000 score"
+  },
+  "model_freeze_actual": "2026-10-20T09:06:07.088357+08:00",
+  "development_runtime_monitor": {
+    "scope": "owned v4 development simulator containers only",
+    "inactivity_threshold_seconds": 300,
+    "poll_seconds": 20,
+    "action": "Preserve incident log, stop stalled simulator, let existing runner retry; maximum case attempts remains2",
+    "deadline": "2026-10-20T18:00:00+08:00",
+    "protocol_changed": false,
+    "first_incident": "LoRA30 h10 clean/open_microwave attempt01 stopped progressing after episode4 seed100005 action920; policy health200. Retried with original frozen protocol; root cause not yet proven.",
+    "diagnostic_finding": {
+      "component": "SAPIEN camera image readback waits for NVIDIA render completion",
+      "evidence": "reports/pro5000-v4-render-wait-diagnosis-20261019.json",
+      "case": "expert30k h50 clean/place_a2b_right attempt01",
+      "native_stack": "poll -> libnvidia-eglcore.so.595.99.02 -> SapienRenderCameraInternal::waitForRender -> getImage",
+      "scope": "This captured stall is in rendering, not evidence of model-quality regression; no universal trigger or permanent fix established",
+      "debugger_detached": true,
+      "protocol_changed": false,
+      "next_reliability_priority": "Preserve per-episode completed results in the final evaluation executor to reduce lost work on render stalls; keep original scene/step/success criteria and bounded retries"
+    },
+    "status": "retired_after_development"
+  },
+  "final_outputs": [
+    "/competition/outputs/pro5000_final_lora30_seed2_v1"
+  ],
+  "model_selection": {
+    "status": "frozen",
+    "model": "LoRA30k",
+    "execution_horizon": 50,
+    "checkpoint": "/competition/outputs/pro5000_frozen_lora30_20261020/checkpoint",
+    "weight_sha256": "f3a23bef0939242f7a3e11333c5b0451bf2fa5efb094987c6e0e98ce1499cd4d",
+    "norm_sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+    "baseline_verified_successes": 72,
+    "baseline_verified_episodes": 500,
+    "reason": "Completed independent50-task verification72/500. Candidate32k development46/100 did not exceedLoRA49/100; candidate independent verification stopped after34episodes on unstable expert feasibility and cannot support adoption. Preserve candidate as unvalidated, not proven inferior. Freeze baseline early to protect official10000-episode budget.",
+    "freeze_report": "reports/pro5000-model-freeze-20261020.json"
+  },
+  "user_control": {
+    "paused": true,
+    "paused_at": "2026-10-20T09:17:03.893447+08:00",
+    "reason": "User requested temporarily stoppingPro5000 work",
+    "resume_requires_explicit_user_request": true,
+    "do_not_launch_training_or_evaluation": true,
+    "do_not_resume_automation": true,
+    "pause_report": "reports/pro5000-user-pause-20261020-091703.json"
+  }
+}

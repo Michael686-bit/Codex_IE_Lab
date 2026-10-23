@@ -1,0 +1,29 @@
+{
+  "detected_at_beijing": "2026-10-21T12:32:17.387482+08:00",
+  "failed_at_beijing": "2026-10-21T12:25:32.871952+08:00",
+  "status": "needs_scene_feasibility_resolution",
+  "fingerprint": "clean/handover_mic:episode0:seed200000:expert_feasibility:2",
+  "root_error": "Pinned scene 200000 failed expert feasibility check",
+  "task": "handover_mic",
+  "setting": "clean",
+  "seed": 200000,
+  "episode_index": 0,
+  "expert_check_before_policy": true,
+  "failures": 2,
+  "active_retry_token": "0:initialization",
+  "retry_budget_exhausted": true,
+  "completed_episodes": 45,
+  "successes": 11,
+  "historical_parent_same_completed_scenes_successes": 10,
+  "model_actual_sha256": "b9f8282e6919c1089d65ff49276b5a91b43ede5a62dad3ffbd59814513989a7b",
+  "dump_bin_repair_still_verified": true,
+  "code_identity": "8c66449c20c678bfa6cb2d7cbb227522bfce4c702c6a4cb0349954c77ebeb997",
+  "logs": [
+    "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/handover_mic/attempt-logs/attempt001/simulator.log",
+    "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/handover_mic/attempt-logs/attempt002/simulator.log"
+  ],
+  "auto_resume_allowed": false,
+  "eta": null,
+  "cause_assessment": "New fixed scene failed expert feasibility twice; logs do not distinguish planner failure from final expert task predicate. Existing replay fix is strictly scoped to dump_bin_bigbin seed200014 and must not be applied to this task without separate validated repair.",
+  "notification": "new fault reported; suppress identical repeats"
+}

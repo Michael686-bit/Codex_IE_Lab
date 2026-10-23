@@ -1,0 +1,21 @@
+{
+  "status": "validated_waiting_resources",
+  "resources": {
+    "policy_gpu_uuid": {
+      "free_mib": 10556,
+      "formal_owned_mib": 13504,
+      "projected_free_after_formal_pause_mib": 24060
+    },
+    "sim_gpu_uuid": {
+      "free_mib": 4599,
+      "formal_owned_mib": 5431,
+      "projected_free_after_formal_pause_mib": 10030
+    }
+  },
+  "incidents": [
+    "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+    "randomized/place_can_basket:episode3:seed200008:expert_feasibility"
+  ],
+  "formal_evaluation_unchanged": true,
+  "required_free_mib_per_gpu": 21000
+}

@@ -1,0 +1,20 @@
+{
+  "status": "single_gpu_training_confirmed",
+  "checked_at_beijing": "2026-10-22T14:48:28.394406+08:00",
+  "physical_gpu": 1,
+  "visible_gpu_uuids": [
+    "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438"
+  ],
+  "step": 574,
+  "max_steps": 20000,
+  "continued_from_step": 509,
+  "identity": "8fac3bc2dc6571b51dadbf125eb92b784dbf31039fa9a04873c4000e5d2700de",
+  "global_batch_size": 16,
+  "gradient_accumulation": 4,
+  "reload_verified": true,
+  "optimizer_and_rng_preserved": true,
+  "median_update_seconds": 3.1472732955007814,
+  "dual_not_before": "2026-10-22T21:00:00+08:00",
+  "gpu_snapshot": "index, uuid, memory.used [MiB], memory.free [MiB]\n0, GPU-25d3bc21-79e1-c01d-3906-22a120990f4a, 1092 MiB, 22983 MiB\n1, GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438, 18960 MiB, 5124 MiB\n",
+  "pipeline_pid": 1833122
+}

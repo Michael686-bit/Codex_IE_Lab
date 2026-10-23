@@ -1,0 +1,9 @@
+{
+  "step": 8000,
+  "checkpoint": "checkpoints/step_008000",
+  "score": 0.024453814569395035,
+  "losses": {
+    "clean": 0.024453814569395035
+  },
+  "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+}

@@ -1,0 +1,297 @@
+{
+  "scope": {
+    "runs": [
+      "model_20261019_171724_761924",
+      "model_20261019_172400_763196",
+      "model_20261019_184551_764663"
+    ],
+    "attempted_inferences": 18,
+    "admitted_predictions": 15,
+    "admitted_preview_predictions": 13,
+    "admitted_execution_predictions": 2
+  },
+  "limits_ms": {
+    "rgb_before_inference": 150,
+    "inference_reserved": 450,
+    "rgb_at_admission": 600,
+    "observation_begin_to_admission": 500,
+    "feedback": 300,
+    "new_result_watchdog": 600,
+    "publication_watchdog": 150
+  },
+  "stages": {
+    "preflight_observation_timing": {
+      "cameras": {
+        "head_left_camera": {
+          "n": 18,
+          "mean_ms": 82.58862838873722,
+          "median_ms": 73.7616195013502,
+          "p95_ms": 126.98713249736785,
+          "min_ms": 65.69380200356939,
+          "max_ms": 130.79340700034868,
+          "limit_ms": 150,
+          "within_limit": 18,
+          "above_limit": 0
+        },
+        "left_arm_camera": {
+          "n": 18,
+          "mean_ms": 48.28805677863447,
+          "median_ms": 32.254855500742025,
+          "p95_ms": 84.63112249530438,
+          "min_ms": 22.654121000066382,
+          "max_ms": 86.09614000038798,
+          "limit_ms": 150,
+          "within_limit": 18,
+          "above_limit": 0
+        },
+        "right_front_surround_camera": {
+          "n": 18,
+          "mean_ms": 131.74923288804928,
+          "median_ms": 132.18229399709963,
+          "p95_ms": 141.11475544914737,
+          "min_ms": 120.0129380028041,
+          "max_ms": 143.19912799982208,
+          "limit_ms": 150,
+          "within_limit": 18,
+          "above_limit": 0
+        }
+      },
+      "oldest_rgb": {
+        "n": 18,
+        "mean_ms": 132.0542912212755,
+        "median_ms": 132.18229399709963,
+        "p95_ms": 141.11475544914737,
+        "min_ms": 120.0129380028041,
+        "max_ms": 143.19912799982208,
+        "limit_ms": 150,
+        "within_limit": 18,
+        "above_limit": 0
+      },
+      "elapsed_since_observation_begin": {
+        "n": 18,
+        "mean_ms": 2.12974744580505,
+        "median_ms": 1.5081980018294416,
+        "p95_ms": 4.572903549706098,
+        "min_ms": 0.7992580067366362,
+        "max_ms": 4.636650992324576
+      }
+    },
+    "preflight_inference_timing": {
+      "cameras": {
+        "head_left_camera": {
+          "n": 18,
+          "mean_ms": 477.9283247229401,
+          "median_ms": 468.05887101129645,
+          "p95_ms": 515.3656291506189,
+          "min_ms": 456.9792970044016,
+          "max_ms": 523.2234040114874,
+          "limit_ms": 600,
+          "within_limit": 18,
+          "above_limit": 0
+        },
+        "left_arm_camera": {
+          "n": 18,
+          "mean_ms": 443.6277531128373,
+          "median_ms": 431.28361300728494,
+          "p95_ms": 487.5723354088969,
+          "min_ms": 409.93948300294124,
+          "max_ms": 508.9708610084649,
+          "limit_ms": 600,
+          "within_limit": 18,
+          "above_limit": 0
+        },
+        "right_front_surround_camera": {
+          "n": 18,
+          "mean_ms": 527.0889292222522,
+          "median_ms": 523.9695034990395,
+          "p95_ms": 560.9568538010185,
+          "min_ms": 502.36541900276796,
+          "max_ms": 564.2286330043324,
+          "limit_ms": 600,
+          "within_limit": 18,
+          "above_limit": 0
+        }
+      },
+      "oldest_rgb": {
+        "n": 18,
+        "mean_ms": 527.3939875554784,
+        "median_ms": 523.9695034990395,
+        "p95_ms": 560.9568538010185,
+        "min_ms": 502.36541900276796,
+        "max_ms": 564.2286330043324,
+        "limit_ms": 600,
+        "within_limit": 18,
+        "above_limit": 0
+      },
+      "elapsed_since_observation_begin": {
+        "n": 18,
+        "mean_ms": 397.46944378000785,
+        "median_ms": 392.6815020022332,
+        "p95_ms": 436.83515340526355,
+        "min_ms": 382.8597319952678,
+        "max_ms": 437.6736240083119
+      },
+      "model_compute": {
+        "n": 18,
+        "mean_ms": 389.50240927725747,
+        "median_ms": 386.98834699607687,
+        "p95_ms": 422.1154451421171,
+        "min_ms": 377.06459799665026,
+        "max_ms": 423.5404200007906
+      }
+    },
+    "smooth_inference": {
+      "cameras": {
+        "head_left_camera": {
+          "n": 15,
+          "mean_ms": 497.5286047346694,
+          "median_ms": 493.3360509997832,
+          "p95_ms": 532.2060665998068,
+          "min_ms": 479.3371980026301,
+          "max_ms": 551.323942994097,
+          "limit_ms": 600,
+          "within_limit": 15,
+          "above_limit": 0
+        },
+        "left_arm_camera": {
+          "n": 15,
+          "mean_ms": 461.5963026021974,
+          "median_ms": 453.1148720024586,
+          "p95_ms": 505.05478440875845,
+          "min_ms": 436.1424750100664,
+          "max_ms": 509.61319001177753,
+          "limit_ms": 600,
+          "within_limit": 15,
+          "above_limit": 0
+        },
+        "right_front_surround_camera": {
+          "n": 15,
+          "mean_ms": 547.753068800807,
+          "median_ms": 546.1989959905515,
+          "p95_ms": 564.7212684047406,
+          "min_ms": 513.6294720004275,
+          "max_ms": 564.8709620076451,
+          "limit_ms": 600,
+          "within_limit": 15,
+          "above_limit": 0
+        }
+      },
+      "oldest_rgb": {
+        "n": 15,
+        "mean_ms": 548.1191388006785,
+        "median_ms": 546.2336190101107,
+        "p95_ms": 564.7212684047406,
+        "min_ms": 513.6294720004275,
+        "max_ms": 564.8709620076451,
+        "limit_ms": 600,
+        "within_limit": 15,
+        "above_limit": 0
+      },
+      "elapsed_since_observation_begin": {
+        "n": 15,
+        "mean_ms": 417.0392345365447,
+        "median_ms": 414.6352609968744,
+        "p95_ms": 437.7283184003318,
+        "min_ms": 387.3706660087919,
+        "max_ms": 438.3159530116245,
+        "limit_ms": 500,
+        "within_limit": 15,
+        "above_limit": 0
+      },
+      "model_compute": {
+        "n": 15,
+        "mean_ms": 390.5235787999118,
+        "median_ms": 386.14357699407265,
+        "p95_ms": 422.3669112936477,
+        "min_ms": 378.780243001529,
+        "max_ms": 423.5404200007906
+      }
+    }
+  },
+  "feedback_by_run": {
+    "model_20261019_171724_761924": {
+      "valid_logged_samples": {
+        "n": 19,
+        "mean_ms": 111.65946368572277,
+        "median_ms": 93.76429799885955,
+        "p95_ms": 241.6194668912794,
+        "min_ms": 11.147569995955564,
+        "max_ms": 263.1932040094398,
+        "limit_ms": 300,
+        "within_limit": 19,
+        "above_limit": 0
+      },
+      "first_stop_feedback_age_ms": 300.6,
+      "mode": "pretrained-smooth-execute",
+      "passed": false,
+      "admitted_predictions": 1
+    },
+    "model_20261019_172400_763196": {
+      "valid_logged_samples": {
+        "n": 103,
+        "mean_ms": 25.97344451464116,
+        "median_ms": 17.352044000290334,
+        "p95_ms": 84.27791810099733,
+        "min_ms": 4.076741999597289,
+        "max_ms": 143.18794700375292,
+        "limit_ms": 300,
+        "within_limit": 103,
+        "above_limit": 0
+      },
+      "first_stop_feedback_age_ms": null,
+      "mode": "pretrained-smooth-preview",
+      "passed": true,
+      "admitted_predictions": 13
+    },
+    "model_20261019_184551_764663": {
+      "valid_logged_samples": {
+        "n": 18,
+        "mean_ms": 85.60773561233266,
+        "median_ms": 56.193783500930294,
+        "p95_ms": 212.92535770189707,
+        "min_ms": 12.125471999752335,
+        "max_ms": 264.7299319942249,
+        "limit_ms": 300,
+        "within_limit": 18,
+        "above_limit": 0
+      },
+      "first_stop_feedback_age_ms": 305.1,
+      "mode": "pretrained-smooth-execute",
+      "passed": false,
+      "admitted_predictions": 1
+    }
+  },
+  "logged_wait_events": {
+    "n": 12,
+    "mean_ms": 211.6409479149879,
+    "median_ms": 216.67860650311687,
+    "p95_ms": 245.4741296415232,
+    "min_ms": 169.70357599932967,
+    "max_ms": 267.25363298863283,
+    "limit_ms": 150,
+    "within_limit": 0,
+    "above_limit": 12
+  },
+  "sources": [
+    {
+      "path": "lerobot_runs/model_20261019_171724_761924/events.jsonl",
+      "sha256": "27139b7a32874a7d23402ecf40613902f67d58fa1542d0499843d65035c150d1"
+    },
+    {
+      "path": "lerobot_runs/model_20261019_172400_763196/events.jsonl",
+      "sha256": "1bbe131d64d9eb823b426dd0610d97e38170d2b654fa39c80e8d4c0b85632f80"
+    },
+    {
+      "path": "lerobot_runs/model_20261019_184551_764663/events.jsonl",
+      "sha256": "4034d2f00d84f355b62c131492c704f2ea318fcf4d76d9039661411b8aa1822b"
+    }
+  ],
+  "caveats": [
+    "PC pre-inference log is a proxy for model receipt; server receipt timestamp is not logged.",
+    "Ages use SDK source timestamps and configured PC/G1 clock compensation, not independently verified exposure times.",
+    "Per-request model state/joint source age is not persisted in timing events; feedback distributions are control-monitor readings.",
+    "18 attempts include3 results not admitted after stop/deadline;15 admitted include13 preview and only2 execution predictions.",
+    "Frame-wait notices and valid feedback events are rate-limited; percentages describe logged/selected samples, not all sensor packets.",
+    "Valid feedback boxplots exclude rejected samples; first stop ages are plotted separately."
+  ]
+}

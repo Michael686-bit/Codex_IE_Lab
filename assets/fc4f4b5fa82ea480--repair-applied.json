@@ -1,0 +1,102 @@
+{
+  "applied_at_beijing": "2026-10-21T16:34:13.887806+08:00",
+  "repair": "expert-replay-open-microwave-seed200008-v1",
+  "backup": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021/before-repair",
+  "proof": "Original successful rotation candidates selected per native expert phase; two independent native trajectory replays pass unchanged task predicate with identical initial and final state",
+  "original_failure": "Native expert door rebounds; fallback grasp has no reachable target and raises target_pose cannot be None. Validated original expert candidate trajectory preserves the scene and door success thresholds.",
+  "scope": {
+    "task": "open_microwave",
+    "setting": "clean",
+    "seed": 200008,
+    "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-open-microwave-200008.json",
+    "sha256": "2020803c0c5a673e6324284cb13bd2cc4805e01a38f17170ecee99797293bf46",
+    "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions."
+  },
+  "preserved_episodes": 89,
+  "preserved_video_hashes": true,
+  "model_weights_unchanged": true,
+  "old_code_identity": "a32c1c3cfe0f7b1fc157186903d4aef0b59dba45847a0e9aa44bb59d0c7e6a8c",
+  "new_code_identity": "a30fce7f5c9181e64c2eac68a69fae0e235e29182f33faba25515ad464aaeb91",
+  "journal_identity_migration": {
+    "clean/adjust_bottle": {
+      "old": "3265a16975b3577c46418792b867945af1f49213da0dec8c097476f5f4628ddd",
+      "new": "0be0cfe1174703f6c157ec0c6cf92f8d58f521fd89f9a35d13b6636b47693321"
+    },
+    "clean/beat_block_hammer": {
+      "old": "90af9bdbd9003e2c114432b42b76ad25f5f9ef2e26c7e0f92aeb92a36af06c65",
+      "new": "e16bb5d15b60f0cc7fe3010d727e7b86d59e535c5d2772b71959ab03a7106363"
+    },
+    "clean/blocks_ranking_rgb": {
+      "old": "67b137b6bc3417c7aa377f48ac29e0f2c49370c67fdcc07b901d4592fa82eb64",
+      "new": "74ae396d22569e17ab5f773b904fddcdc5b2183e0730578b8b5451b564a08e5f"
+    },
+    "clean/blocks_ranking_size": {
+      "old": "5ed5e14affd57998f90751ff1c855d063d76001def647878f48bb7982b6f05f8",
+      "new": "e6e459da3555580c8bb401b79aa1d79ec2b1ec08f204a1af6179f095a0f89f5a"
+    },
+    "clean/click_alarmclock": {
+      "old": "becb7a677baf3c6e29d20d6bde88eb23c35169f069d3faba20435b4412fda2bb",
+      "new": "2c809d0a5b07eacc46fb8c4549d7e65d56d3f19ab9c4dc6594e25125141863c2"
+    },
+    "clean/click_bell": {
+      "old": "868417c0562a89c0633be4e3e9f1fe8c4d4e8684307eaffdfa185ae0c447b119",
+      "new": "15df7451e74e0d09e2434a9bcf7f9fb08beb5182d1e8c9a02ef3b4f9993eb886"
+    },
+    "clean/dump_bin_bigbin": {
+      "old": "b87a7f2dc2e128ee832746cecdcd981a9421d0f975bef6f9fd8b0aa27006eee7",
+      "new": "36985468e40c4793f594fa9327870841b7500ec6771cb97b30314da4a8dbe62f"
+    },
+    "clean/grab_roller": {
+      "old": "33b138f7c70ed476bf4288414e1f930dfe08d7852cefe7e435ee807dbd7b5007",
+      "new": "7c349cb03aec8941b6da2c8007ba5124bc98ed8df54859de7b956081fc075ecc"
+    },
+    "clean/handover_block": {
+      "old": "529b41d04cc74e75a0e299d548c4829bb6b8e80eb68d811ba3424b57da8e4708",
+      "new": "f9f78ebad342a67a9b18c35a40f2899f666aa434af8ebb70bb9411d0e5b3582e"
+    },
+    "clean/handover_mic": {
+      "old": "14d435ef75f45b2a786e83627c3c7d858618cac42093347a5e96cf67ba766da0",
+      "new": "8cae911af04ff177a753298186bcf89815b5efa85016370da438c50c6e4eadd5"
+    },
+    "clean/hanging_mug": {
+      "old": "bcc781a42267604e14f3d5f6ef7c82a1d59cd5ef9395e73ae43567374c230148",
+      "new": "63b741b8dbe7f7b9e485d1418faa88a6f14f745ab72e25edadd6bef3ea5b91ea"
+    },
+    "clean/lift_pot": {
+      "old": "be42b7fe31a6847dacd018b4af42b5e2bc72bff4a5a1ba09469b89f1291abb3f",
+      "new": "b22cbe69b12f9fee73e34aa58c0e57704334d2f4fa712767aaa67819c0b17f59"
+    },
+    "clean/move_can_pot": {
+      "old": "491bad35a8c9ddf39c48610ec15c47e341ff02e6bf804d44079704fc6675c5f9",
+      "new": "851670a95191239c2421ba7d26375676881f49c7c251077e54c435c4396d4ba1"
+    },
+    "clean/move_pillbottle_pad": {
+      "old": "889a1da71804c3f09564058376a8a864c09e548d8fc32ca198f00450431d814e",
+      "new": "1a3e1c01803ad16811b134dfe79e176ca2e2818fae14859084885bd754e83f4f"
+    },
+    "clean/move_playingcard_away": {
+      "old": "003499826654ee3a90d7a7eb7509618d94b18761a404223028009ba85effa3f5",
+      "new": "b80ff1285dcf5f49dea8c245ee087bbc6a595ff2247fe415b400ff9ba92573a9"
+    },
+    "clean/move_stapler_pad": {
+      "old": "4188c85183f22f181b53b497bb47a859d9aa377ebde265969de79dca801d6fd7",
+      "new": "1c434cfd1c43ec10fa978509fc44a376f2a80fc47ebe4b34a23b99062f13d535"
+    },
+    "clean/open_laptop": {
+      "old": "4b785f2e8f0b2f1645dcb0d7ec7a8a7de2bf8d558240f234eea5799f9a5f575a",
+      "new": "c113711b1a43bd4f72879449d74ed80f39b813d5eb65fccb89d5634c19472339"
+    },
+    "clean/open_microwave": {
+      "old": "51074eb0243afc0808aec6da49c3d26e4a1cdd5dc69671ebdf25250dd79e3ccf",
+      "new": "c5311a56d5565c0fb9bfc91c7ee761a96ba47a380fd60777ad2969d81e3eb920"
+    }
+  },
+  "prior_failures_preserved": {
+    "4:initialization": 2
+  },
+  "active_repaired_budget": {
+    "repair_epoch": 1,
+    "max_failures": 2
+  },
+  "user_authorization": "User explicitly authorized scheduled detection, bounded diagnosis, validated reversible repair, identity migration and resume."
+}

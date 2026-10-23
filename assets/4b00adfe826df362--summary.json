@@ -1,0 +1,34 @@
+{
+  "status": "complete",
+  "overall": {
+    "cases": 100,
+    "episodes": 500,
+    "successes": 68,
+    "success_rate": 0.136
+  },
+  "committed_progress": {
+    "cases": 100,
+    "episodes": 500,
+    "successes": 68,
+    "success_rate": 0.136
+  },
+  "settings": {
+    "clean": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 35,
+      "success_rate": 0.14
+    },
+    "randomized": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 33,
+      "success_rate": 0.132
+    }
+  },
+  "expected_episodes": 500,
+  "blocked_cases": [],
+  "missing_episodes": 0,
+  "error": null,
+  "updated_at": 1792648345.9829416
+}

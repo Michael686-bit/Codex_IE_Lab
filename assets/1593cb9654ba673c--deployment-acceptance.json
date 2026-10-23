@@ -1,0 +1,281 @@
+{
+  "status": "complete",
+  "verified_at": "2026-10-23T10:38:16.516222+08:00",
+  "gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+  "physical_gpu_index": 1,
+  "checks": {
+    "click-bell-scene-check.json": {
+      "status": "pass",
+      "scene": "click_bell demo_clean seed100000",
+      "state_shape": [
+        14
+      ],
+      "camera_shapes": {
+        "head_camera": [
+          240,
+          320,
+          3
+        ],
+        "left_camera": [
+          240,
+          320,
+          3
+        ],
+        "right_camera": [
+          240,
+          320,
+          3
+        ]
+      },
+      "elapsed_seconds": 20.80999293399509,
+      "policy_actions_executed": false,
+      "success_rate_measured": false
+    },
+    "click-bell-expert-clean-check.json": {
+      "expert_success": true,
+      "setting": "clean",
+      "status": "pass",
+      "scene": "click_bell demo_clean seed100000",
+      "state_shape": [
+        14
+      ],
+      "camera_shapes": {
+        "head_camera": [
+          240,
+          320,
+          3
+        ],
+        "left_camera": [
+          240,
+          320,
+          3
+        ],
+        "right_camera": [
+          240,
+          320,
+          3
+        ]
+      },
+      "elapsed_seconds": 18.082678369013593,
+      "policy_actions_executed": false,
+      "success_rate_measured": false
+    },
+    "click-bell-expert-randomized-check.json": {
+      "expert_success": true,
+      "setting": "randomized",
+      "status": "pass",
+      "scene": "click_bell demo_randomized seed100000",
+      "state_shape": [
+        14
+      ],
+      "camera_shapes": {
+        "head_camera": [
+          240,
+          320,
+          3
+        ],
+        "left_camera": [
+          240,
+          320,
+          3
+        ],
+        "right_camera": [
+          240,
+          320,
+          3
+        ]
+      },
+      "elapsed_seconds": 20.273131207970437,
+      "policy_actions_executed": false,
+      "success_rate_measured": false
+    },
+    "model-environment-check.json": {
+      "status": "pass",
+      "device_count": 1,
+      "device": "NVIDIA GeForce RTX 4090",
+      "packages": {
+        "torch": "2.8.0",
+        "transformers": "4.57.3",
+        "peft": "0.15.2",
+        "safetensors": "0.5.3"
+      },
+      "fullbf16_imports": true,
+      "bf16_matmul": true,
+      "checkpoint_loaded": false
+    },
+    "data-mount-check.json": {
+      "status": "pass",
+      "tasks": 50,
+      "base_model_accessible": true,
+      "parent_accessible": true
+    }
+  },
+  "code_sha256": {
+    "manage.py": "48a30469337d0a1b3a1f6b0ea170b6aee15af0a15b54f6165437279a57cceced",
+    "scripts/fdp5k_runner.py": "c142b4103ca75bca4352d9cc67ec6b0bcd5b99877d85661fdd29b7e58f94e8b8",
+    "scripts/fdp5k_policy.py": "6a1f653e3759d00bd3830c9e810820384c84652f6372a58b4cedc6acb59d4fc7",
+    "scripts/pro5000_final_client.py": "f9dca775a82cde5c533f472e46348fc2222663d7a470cea84978aefa91a4bb22",
+    "sources/RoboTwin/envs/_base_task.py": "06b70d29b0ad35a14ae384b1dd3ad33adc8bc0820d0ea5240f386e464cc6fb5d"
+  },
+  "parent_weight_and_norm_sha256_match": true,
+  "latest_fullbf16_30000_loaded": true,
+  "model_success_rate_measured": true,
+  "remote_source_equivalence_verified": true,
+  "limitations": [
+    "Two successful smoke episodes do not estimate success over all 50 tasks.",
+    "Fixed reference normalized internal action tensor max absolute difference across GPUs is 0.140625; no cross-GPU tolerance is configured, so numerical equivalence is not established.",
+    "Whole image filesystem byte identity not verified; core versions and source align."
+  ],
+  "remote_core_source_equivalence_verified": true,
+  "remote_core_dependency_versions_match": true,
+  "source_training_complete": true,
+  "source_checkpoint_step": 30000,
+  "source_checkpoint_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+  "source_model_type": "all_original_weights_unfrozen",
+  "aligned_scene_recheck": {
+    "status": "pass",
+    "scene": "click_bell demo_clean seed100000",
+    "state_shape": [
+      14
+    ],
+    "camera_shapes": {
+      "head_camera": [
+        240,
+        320,
+        3
+      ],
+      "left_camera": [
+        240,
+        320,
+        3
+      ],
+      "right_camera": [
+        240,
+        320,
+        3
+      ]
+    },
+    "elapsed_seconds": 17.26657661399804,
+    "policy_actions_executed": false,
+    "success_rate_measured": false
+  },
+  "updated_at": "2026-10-23T12:39:25.882348+08:00",
+  "checkpoint_transfer_authorized": true,
+  "smoke_evaluation_authorized": true,
+  "pipeline_unit": "lingbo-local-gpu1-full30k-acceptance.service",
+  "pipeline_status_file": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/reports/full30k-acceptance-status.json",
+  "parent_inference_preflight": {
+    "status": "pass",
+    "step": 30000,
+    "kind": "lora",
+    "checkpoint": "/competition/reports/pro5000-full-joint-capacity-20261020/parent",
+    "weight_sha256": "f3a23bef0939242f7a3e11333c5b0451bf2fa5efb094987c6e0e98ce1499cd4d",
+    "cross_gpu_reference_max_abs_error": null,
+    "real_inference_shape": [
+      50,
+      14
+    ],
+    "warmup_seconds": 0.5255867899977602,
+    "precision": "BF16 autocast, FP32 updated weights",
+    "peak_allocated_mib": 12326.1611328125,
+    "free_mib": 11235.25
+  },
+  "model_success_rate_scope": "click_bell clean/randomized, one episode each; deployment smoke only",
+  "checkpoint_import": {
+    "status": "pass",
+    "source_host": "catl@10.34.216.18",
+    "source_directory": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+    "destination": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+    "files": {
+      "metadata.json": {
+        "sha256": "be0689870186268b284875b13ba85fea70efff11a7614da71033445c8c8033f9",
+        "bytes": 6270
+      },
+      "norm_stats.json": {
+        "sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+        "bytes": 6880
+      },
+      "reference_actions.npy": {
+        "sha256": "c8f2f3e247f94f59e68692ac7eea61706380ed131f2b95737298fd9ee117b3d2",
+        "bytes": 11128
+      },
+      "trainable.safetensors": {
+        "sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+        "bytes": 12753841702
+      }
+    },
+    "verified_at": "2026-10-23T14:12:45.643966+08:00"
+  },
+  "smoke_summary": {
+    "status": "complete",
+    "overall": {
+      "cases": 2,
+      "episodes": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    },
+    "committed_progress": {
+      "cases": 2,
+      "episodes": 2,
+      "successes": 2,
+      "success_rate": 1.0
+    },
+    "settings": {
+      "clean": {
+        "cases": 1,
+        "episodes": 1,
+        "successes": 1,
+        "success_rate": 1.0
+      },
+      "randomized": {
+        "cases": 1,
+        "episodes": 1,
+        "successes": 1,
+        "success_rate": 1.0
+      }
+    },
+    "expected_episodes": 2,
+    "error": null,
+    "updated_at": 1792736106.072262
+  },
+  "policy_loaded": {
+    "status": "pass",
+    "step": 30000,
+    "kind": "fullbf16",
+    "checkpoint": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+    "weight_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+    "cross_gpu_reference_max_abs_error": 0.140625,
+    "real_inference_shape": [
+      50,
+      14
+    ],
+    "warmup_seconds": 0.4790526440483518,
+    "precision": "BF16 original weights, FP32 routers and immutable parent LoRA",
+    "peak_allocated_mib": 13661.310546875,
+    "free_mib": 9771.25
+  },
+  "completed_at": "2026-10-23T14:15:09.600412+08:00",
+  "resource_cleanup": {
+    "evaluation_containers_exited": true,
+    "own_ssh_transfers_exited": true,
+    "gpu1_free_mib": 24065,
+    "gpu0_existing_service_running": true
+  },
+  "cross_gpu_reference_interpretation": {
+    "sample": [
+      "adjust_bottle",
+      "clean",
+      5,
+      73
+    ],
+    "seed": 165,
+    "shape": [
+      1,
+      50,
+      55
+    ],
+    "space": "raw normalized model.sample_actions output before unapply and RoboTwin 14D mapping",
+    "max_abs_difference": 0.140625,
+    "tolerance": null
+  }
+}

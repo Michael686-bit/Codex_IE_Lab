@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "source_host": "catl@10.34.216.18",
+  "source_directory": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+  "destination": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+  "files": {
+    "metadata.json": {
+      "sha256": "be0689870186268b284875b13ba85fea70efff11a7614da71033445c8c8033f9",
+      "bytes": 6270
+    },
+    "norm_stats.json": {
+      "sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+      "bytes": 6880
+    },
+    "reference_actions.npy": {
+      "sha256": "c8f2f3e247f94f59e68692ac7eea61706380ed131f2b95737298fd9ee117b3d2",
+      "bytes": 11128
+    },
+    "trainable.safetensors": {
+      "sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+      "bytes": 12753841702
+    }
+  },
+  "verified_at": "2026-10-23T14:12:45.643966+08:00"
+}

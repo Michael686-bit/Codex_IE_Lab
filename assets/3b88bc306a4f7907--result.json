@@ -1,0 +1,90 @@
+{
+  "status": "oom",
+  "exit_code": 1,
+  "gpus": [
+    0,
+    1
+  ],
+  "rank_results": [
+    {
+      "status": "oom",
+      "failure_phase": "construct_ddp",
+      "error": "OutOfMemoryError('CUDA out of memory. Tried to allocate 32.00 MiB. GPU 0 has a total capacity of 23.51 GiB of which 84.88 MiB is free. Process 956272 has 22.30 GiB memory in use. 23.04 GiB allowed; Of the allocated memory 20.95 GiB is allocated by PyTorch, and 13.25 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)')",
+      "manifest": {
+        "all_lora_ranks": 192,
+        "alpha": 384,
+        "trainable_parameters": 1460802871,
+        "groups": {
+          "language": 396361728,
+          "vision": 86900736,
+          "action_attention": 92012544,
+          "action_projections": 128311,
+          "moe_routed": 849346560,
+          "moe_shared": 30523392,
+          "router": 5529600
+        },
+        "trainable_dtype": "float32",
+        "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no offload; no 8bit",
+        "precision": "BF16 autocast",
+        "micro_batch_per_gpu": 1,
+        "world_size": 2,
+        "gradient_accumulation": 8,
+        "global_batch_size": 16,
+        "frozen_parameter_bytes": 12766891520,
+        "trainable_weight_bytes": 5843211484,
+        "gradient_bytes": 5843211484,
+        "adam_moments_bytes": 11686422968,
+        "minimum_parameter_gradient_optimizer_bytes": 36139737456,
+        "initialization": "original action LoRA30K parent plus NEW rank192 adapters; not rank16 continuation"
+      },
+      "rank": 0,
+      "phase": "failed",
+      "elapsed_seconds": 77.73349809646606,
+      "allocated_mib": 17748.0673828125,
+      "reserved_mib": 21462.0,
+      "peak_allocated_mib": 21448.75244140625,
+      "free_mib": 84.875,
+      "total_mib": 24073.875
+    },
+    {
+      "status": "oom",
+      "failure_phase": "construct_ddp",
+      "error": "OutOfMemoryError('CUDA out of memory. Tried to allocate 26.00 MiB. GPU 1 has a total capacity of 23.52 GiB of which 1.81 MiB is free. Process 956273 has 23.49 GiB memory in use. 23.05 GiB allowed; Of the allocated memory 22.13 GiB is allocated by PyTorch, and 19.91 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)')",
+      "manifest": {
+        "all_lora_ranks": 192,
+        "alpha": 384,
+        "trainable_parameters": 1460802871,
+        "groups": {
+          "language": 396361728,
+          "vision": 86900736,
+          "action_attention": 92012544,
+          "action_projections": 128311,
+          "moe_routed": 849346560,
+          "moe_shared": 30523392,
+          "router": 5529600
+        },
+        "trainable_dtype": "float32",
+        "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no offload; no 8bit",
+        "precision": "BF16 autocast",
+        "micro_batch_per_gpu": 1,
+        "world_size": 2,
+        "gradient_accumulation": 8,
+        "global_batch_size": 16,
+        "frozen_parameter_bytes": 12766891520,
+        "trainable_weight_bytes": 5843211484,
+        "gradient_bytes": 5843211484,
+        "adam_moments_bytes": 11686422968,
+        "minimum_parameter_gradient_optimizer_bytes": 36139737456,
+        "initialization": "original action LoRA30K parent plus NEW rank192 adapters; not rank16 continuation"
+      },
+      "rank": 1,
+      "phase": "failed",
+      "elapsed_seconds": 77.7437379360199,
+      "allocated_mib": 17748.0673828125,
+      "reserved_mib": 22682.0,
+      "peak_allocated_mib": 22662.08837890625,
+      "free_mib": 1.8125,
+      "total_mib": 24082.875
+    }
+  ]
+}

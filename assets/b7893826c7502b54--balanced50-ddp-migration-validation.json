@@ -1,0 +1,59 @@
+{
+  "status": "pass",
+  "checked_at_shanghai": "2026-10-20T20:36:19.133040+08:00",
+  "source_step": 8215,
+  "current_step": 8266,
+  "target_step": 30000,
+  "cpu_tests_passed": 10,
+  "checkpoint_reload": {
+    "status": "pass",
+    "checkpoint": "/competition/outputs/balanced50_ddp/balanced50-clean30k-dual/checkpoints/step_008215",
+    "step": 8215,
+    "optimizer_restored": true,
+    "rng_and_sampler_restored": true,
+    "reference_actions_match": true,
+    "identity": "7001e3c03c938bb2b3f86545a9866056e7b3625d6b0dce2b758979bfd74dea8b",
+    "launch_id": "1792499422015954503"
+  },
+  "source_model_weights_preserved": true,
+  "source_optimizer_moments_preserved": true,
+  "global_batch_size": 16,
+  "world_size": 2,
+  "micro_batch_per_gpu": 4,
+  "accumulation_per_gpu": 2,
+  "inherited_best": {
+    "step": 8000,
+    "checkpoint": "ancestors/step_008000",
+    "score": 0.024453814569395035,
+    "losses": {
+      "clean": 0.024453814569395035
+    },
+    "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+  },
+  "retention": "best of each 10K stage + global best + exact 10K milestones + latest2",
+  "worker_pids": [
+    980234,
+    980235
+  ],
+  "rank_gradient_norms": [
+    0.19218383729457855,
+    0.19218383729457855
+  ],
+  "gpu_snapshot": "0, NVIDIA GeForce RTX 4090, GPU-25d3bc21-79e1-c01d-3906-22a120990f4a, 20985 MiB, 3090 MiB, 100 %\n1, NVIDIA GeForce RTX 4090, GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438, 19930 MiB, 4154 MiB, 0 %",
+  "eta": {
+    "seconds_per_step_used": 2.070720244999393,
+    "median_update_seconds": 2.070720244999393,
+    "observed_step_span": 50,
+    "basis": "early median update time plus 3%-10% overhead allowance; provisional",
+    "remaining_hours_range": [
+      12.876440227489253,
+      13.751538107027358
+    ],
+    "finish_shanghai_range": [
+      "2026-10-21T09:28:54.317859+08:00",
+      "2026-10-21T10:21:24.670225+08:00"
+    ]
+  },
+  "old_single_gpu_remains_paused": true,
+  "monitor_automation_id": "4090-gpu0-50"
+}

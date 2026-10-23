@@ -1,0 +1,58 @@
+{
+  "applied_at_beijing": "2026-10-21T12:11:19.318388+08:00",
+  "repair": "expert-replay-seed200014-v1",
+  "backup": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-scene-diagnostic-20261021/before-repair",
+  "proof": "Two independent native trajectory replays passed original task predicate with identical initial and final state",
+  "original_failure": "Expert planner completed, but one ball remained at z1.0713758 outside required0.13..0.25m",
+  "scope": {
+    "task": "dump_bin_bigbin",
+    "setting": "clean",
+    "seed": 200014,
+    "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-200014.json",
+    "sha256": "9241c41da6eff2e2f98e79baf2c7859ec2492cce3257b44d671dc57c8396a924",
+    "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions."
+  },
+  "preserved_episodes": 34,
+  "preserved_video_hashes": true,
+  "model_weights_unchanged": true,
+  "old_code_identity": "7ebf77f0dffc2ec1fcb4dca793d485ed3838c4e2bf9f09faf4337bfa132b998c",
+  "new_code_identity": "8c66449c20c678bfa6cb2d7cbb227522bfce4c702c6a4cb0349954c77ebeb997",
+  "journal_identity_migration": {
+    "clean/adjust_bottle": {
+      "old": "4a0893cab07155145e661a01de42a01a0706d4994e22bef9b2de000740680f6b",
+      "new": "cf82f5f0aaf86a90c86e508d6820f2e7c7f2e7f68ee74d0065c6657e36740c3d"
+    },
+    "clean/beat_block_hammer": {
+      "old": "f726bbbfde12be41b8287be6ce54178772f7596e505409724c4f88729fe1c45d",
+      "new": "266973f16dc33da501ab38f56ff556351ac386a37f30647f34dba6f811eda60b"
+    },
+    "clean/blocks_ranking_rgb": {
+      "old": "3256b6a2e3a363e339873219713ce05ecbaef1ddf588c5a4a2e07cc2773d24e5",
+      "new": "82f8b3fca2aa147f87dad15727a196e122983b8bef5c6c9e4f26b877bd0fcd93"
+    },
+    "clean/blocks_ranking_size": {
+      "old": "5bad7f298b012c7ef9e7559526f2ef16829bdc0b7aea59b518f21a7ee8a4914a",
+      "new": "d43e05237e1e6a9db6b3ca002aa708c8e999a25c3a9af7caa2c3e93b505d2c5b"
+    },
+    "clean/click_alarmclock": {
+      "old": "7148c8d9b70302beea223e0f73ea9a84d7a32caf6ce861bd61c9771766641fb5",
+      "new": "9a13cc0862ca150dcdc16823e2350aa3f325758456449f39a5dd2ad9370d41ee"
+    },
+    "clean/click_bell": {
+      "old": "532b0d5e06da9939a38b78aae0d8a2a014ed32bf1acf630bf00c4507315dc9d9",
+      "new": "f76be62fb800fce6b4d62f05ae351f32ce17e9ac618c92afed2868d6becc8e9b"
+    },
+    "clean/dump_bin_bigbin": {
+      "old": "d8c7be8fd5e0d510d25ffc697207b0f6e0ae1713cb09953dbf8b5048a63b899c",
+      "new": "1763cf3960227313e4d8d8db64f618b80e14465c19052a574323e3b7090f3d40"
+    }
+  },
+  "prior_failures_preserved": {
+    "4:initialization": 2
+  },
+  "active_repaired_budget": {
+    "repair_epoch": 1,
+    "max_failures": 2
+  },
+  "user_authorization": "User requested diagnosis and instructed to continue evaluation after verified repair."
+}

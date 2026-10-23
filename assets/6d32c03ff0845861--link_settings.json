@@ -1,0 +1,9 @@
+{
+  "interface": "eno1",
+  "speed_mbps": 100,
+  "full_duplex": true,
+  "autoneg": true,
+  "supported_mask": 25327,
+  "advertising_mask": 25327,
+  "partner_advertising_mask": 8303
+}

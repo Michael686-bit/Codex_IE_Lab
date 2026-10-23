@@ -1,0 +1,211 @@
+{
+  "scope": "Only2250 clean training episodes; no validation/randomized episodes used",
+  "metric": "Per-episode fraction of adjacent14-dimensional raw action vectors with max absolute difference<1e-6; average episodes then tasks",
+  "task_balanced_fraction": 0.20292774135093286,
+  "interpretation": "Repeated commands are not necessarily invalid or dispensable: settling/contact/holding can be necessary. This is a sampling diagnostic, not an instruction to delete frames.",
+  "training_frames": 495133,
+  "starting_window_draws_at30000_updates_batch4": 120000,
+  "sampling": "uniform task, uniform train episode, uniform start frame; each start supervises a consecutive50-action chunk",
+  "rows": [
+    {
+      "task": "adjust_bottle",
+      "near_identical_adjacent_action_fraction": 0.14749602258411465
+    },
+    {
+      "task": "beat_block_hammer",
+      "near_identical_adjacent_action_fraction": 0.15601978317523763
+    },
+    {
+      "task": "blocks_ranking_rgb",
+      "near_identical_adjacent_action_fraction": 0.18517755443993716
+    },
+    {
+      "task": "blocks_ranking_size",
+      "near_identical_adjacent_action_fraction": 0.1830223962597105
+    },
+    {
+      "task": "click_alarmclock",
+      "near_identical_adjacent_action_fraction": 0.16587219900742056
+    },
+    {
+      "task": "click_bell",
+      "near_identical_adjacent_action_fraction": 0.17095161538932105
+    },
+    {
+      "task": "dump_bin_bigbin",
+      "near_identical_adjacent_action_fraction": 0.15864234924998652
+    },
+    {
+      "task": "grab_roller",
+      "near_identical_adjacent_action_fraction": 0.16153216040641166
+    },
+    {
+      "task": "handover_block",
+      "near_identical_adjacent_action_fraction": 0.18646744169137403
+    },
+    {
+      "task": "handover_mic",
+      "near_identical_adjacent_action_fraction": 0.18352551961070415
+    },
+    {
+      "task": "hanging_mug",
+      "near_identical_adjacent_action_fraction": 0.17753630594408634
+    },
+    {
+      "task": "lift_pot",
+      "near_identical_adjacent_action_fraction": 0.19762455821992553
+    },
+    {
+      "task": "move_can_pot",
+      "near_identical_adjacent_action_fraction": 0.1805107965456858
+    },
+    {
+      "task": "move_pillbottle_pad",
+      "near_identical_adjacent_action_fraction": 0.18561906617820542
+    },
+    {
+      "task": "move_playingcard_away",
+      "near_identical_adjacent_action_fraction": 0.1959280065450489
+    },
+    {
+      "task": "move_stapler_pad",
+      "near_identical_adjacent_action_fraction": 0.17581744947961125
+    },
+    {
+      "task": "open_laptop",
+      "near_identical_adjacent_action_fraction": 0.46938700801199895
+    },
+    {
+      "task": "open_microwave",
+      "near_identical_adjacent_action_fraction": 0.6029870066353015
+    },
+    {
+      "task": "pick_diverse_bottles",
+      "near_identical_adjacent_action_fraction": 0.15267321791853958
+    },
+    {
+      "task": "pick_dual_bottles",
+      "near_identical_adjacent_action_fraction": 0.1537057601514397
+    },
+    {
+      "task": "place_a2b_left",
+      "near_identical_adjacent_action_fraction": 0.1798233839497488
+    },
+    {
+      "task": "place_a2b_right",
+      "near_identical_adjacent_action_fraction": 0.18132281319079968
+    },
+    {
+      "task": "place_bread_basket",
+      "near_identical_adjacent_action_fraction": 0.1946501871499422
+    },
+    {
+      "task": "place_bread_skillet",
+      "near_identical_adjacent_action_fraction": 0.17409846409454816
+    },
+    {
+      "task": "place_burger_fries",
+      "near_identical_adjacent_action_fraction": 0.17925316267971314
+    },
+    {
+      "task": "place_can_basket",
+      "near_identical_adjacent_action_fraction": 0.25552881276671535
+    },
+    {
+      "task": "place_cans_plasticbox",
+      "near_identical_adjacent_action_fraction": 0.16653614988879634
+    },
+    {
+      "task": "place_container_plate",
+      "near_identical_adjacent_action_fraction": 0.17628503683615607
+    },
+    {
+      "task": "place_dual_shoes",
+      "near_identical_adjacent_action_fraction": 0.1813362674487719
+    },
+    {
+      "task": "place_empty_cup",
+      "near_identical_adjacent_action_fraction": 0.20144220241696614
+    },
+    {
+      "task": "place_fan",
+      "near_identical_adjacent_action_fraction": 0.18578937336177917
+    },
+    {
+      "task": "place_mouse_pad",
+      "near_identical_adjacent_action_fraction": 0.18028668735950001
+    },
+    {
+      "task": "place_object_basket",
+      "near_identical_adjacent_action_fraction": 0.1794350415193451
+    },
+    {
+      "task": "place_object_scale",
+      "near_identical_adjacent_action_fraction": 0.1823427361703393
+    },
+    {
+      "task": "place_object_stand",
+      "near_identical_adjacent_action_fraction": 0.19109097009120152
+    },
+    {
+      "task": "place_phone_stand",
+      "near_identical_adjacent_action_fraction": 0.19230652545096716
+    },
+    {
+      "task": "place_shoe",
+      "near_identical_adjacent_action_fraction": 0.2777687243763697
+    },
+    {
+      "task": "press_stapler",
+      "near_identical_adjacent_action_fraction": 0.48250024030744765
+    },
+    {
+      "task": "put_bottles_dustbin",
+      "near_identical_adjacent_action_fraction": 0.19370273613920785
+    },
+    {
+      "task": "put_object_cabinet",
+      "near_identical_adjacent_action_fraction": 0.17149899539183153
+    },
+    {
+      "task": "rotate_qrcode",
+      "near_identical_adjacent_action_fraction": 0.17723188516815502
+    },
+    {
+      "task": "scan_object",
+      "near_identical_adjacent_action_fraction": 0.13943404540563167
+    },
+    {
+      "task": "shake_bottle",
+      "near_identical_adjacent_action_fraction": 0.12569541035740858
+    },
+    {
+      "task": "shake_bottle_horizontally",
+      "near_identical_adjacent_action_fraction": 0.12171580850278886
+    },
+    {
+      "task": "stack_blocks_three",
+      "near_identical_adjacent_action_fraction": 0.1805262969625375
+    },
+    {
+      "task": "stack_blocks_two",
+      "near_identical_adjacent_action_fraction": 0.18211574008615392
+    },
+    {
+      "task": "stack_bowls_three",
+      "near_identical_adjacent_action_fraction": 0.18076016446452742
+    },
+    {
+      "task": "stack_bowls_two",
+      "near_identical_adjacent_action_fraction": 0.1800737766510059
+    },
+    {
+      "task": "stamp_seal",
+      "near_identical_adjacent_action_fraction": 0.18422165673985813
+    },
+    {
+      "task": "turn_switch",
+      "near_identical_adjacent_action_fraction": 0.3571175551743669
+    }
+  ]
+}

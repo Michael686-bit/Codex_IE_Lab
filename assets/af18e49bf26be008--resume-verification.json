@@ -1,0 +1,29 @@
+{
+  "checked_at_beijing": "2026-10-21T16:36:14.809385+08:00",
+  "previous89_episodes_unchanged": true,
+  "original_blocked_seed_completed": true,
+  "blocked_seed_policy_success": true,
+  "blocked_seed_action_steps": 36,
+  "expert_actual_success_proof": [
+    "VERIFIED_EXPERT_REPLAY {\"seed\": 200008, \"plan_success\": true, \"task_success\": true, \"left_paths\": 50, \"right_paths\": 0}"
+  ],
+  "old_failure_counts_retained": {
+    "4:initialization": 2
+  },
+  "current_case": "clean/pick_diverse_bottles",
+  "reference_max_abs_error": 0.0,
+  "second_progress_observation": {
+    "episode": 1,
+    "seed": 200002,
+    "execution_horizon": 50,
+    "predicted_actions": 50,
+    "steps_before": 50,
+    "steps_after": 100,
+    "inference_seconds": 0.7003255460003857,
+    "success": false
+  },
+  "formal_protocol_and_gpu_identity_verified": true,
+  "repair_job_state": "resolved",
+  "diagnostic_trials": 8,
+  "repair_candidates": 1
+}

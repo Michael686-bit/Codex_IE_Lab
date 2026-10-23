@@ -1,0 +1,879 @@
+{
+  "measured_at_local": "2026-10-19T19:55:01.545920+08:00",
+  "scope": "Current stationary read-only SDK measurements,12s per case; no model inference or motion. Rates count distinct source timestamps observed at PC, not servo/controller/hardware specifications.",
+  "comparisons": {
+    "state_only": {
+      "duration_s": 12.000182242001756,
+      "joint_update_hz": 60.626789770423294,
+      "max_joint_new_sample_gap_ms": 110.252118,
+      "max_joint_age_ms": 135.936742,
+      "joint_samples_over300ms": 0,
+      "host_udp_rcvbuf_errors_during_init_and_warmup": 2875,
+      "host_udp_rcvbuf_errors_during_measurement": 0,
+      "cleanup_confirmed": true
+    },
+    "policy_images": {
+      "duration_s": 12.000094381000963,
+      "joint_update_hz": 61.07546728021087,
+      "max_joint_new_sample_gap_ms": 99.932043,
+      "max_joint_age_ms": 116.308671,
+      "joint_samples_over300ms": 0,
+      "host_udp_rcvbuf_errors_during_init_and_warmup": 3743,
+      "host_udp_rcvbuf_errors_during_measurement": 0,
+      "cleanup_confirmed": true
+    },
+    "policy_three": {
+      "duration_s": 12.00011346800602,
+      "joint_update_hz": 61.57834113558116,
+      "max_joint_new_sample_gap_ms": 65.146532,
+      "max_joint_age_ms": 76.440224,
+      "joint_samples_over300ms": 0,
+      "host_udp_rcvbuf_errors_during_init_and_warmup": 14360,
+      "host_udp_rcvbuf_errors_during_measurement": 0,
+      "cleanup_confirmed": true
+    }
+  },
+  "three_client_streams": {
+    "head_joint1": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "head_joint2": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "head_left_rgb": {
+      "read_count": 527,
+      "unique_updates": 181,
+      "observed_update_hz": 15.031401087898388,
+      "source_step_ms": {
+        "mean": 66.50628333333333,
+        "p50": 67.989484,
+        "p95": 68.038032,
+        "min": 63.922,
+        "max": 68.068
+      },
+      "observed_update_gap_ms": {
+        "mean": 66.52739782222223,
+        "p50": 69.8075525,
+        "p95": 75.0392722,
+        "min": 44.598608,
+        "max": 90.150099
+      },
+      "source_age_ms_all_reads": {
+        "mean": 87.53135731688805,
+        "p50": 87.576157,
+        "p95": 116.8430444,
+        "min": 52.659003,
+        "max": 124.007873
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_arm_joint1": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_arm_joint2": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_arm_joint3": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_arm_joint4": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_arm_joint5": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_arm_joint6": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_arm_joint7": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_gripper": {
+      "read_count": 2400,
+      "unique_updates": 1442,
+      "observed_update_hz": 120.13291946725018,
+      "source_step_ms": {
+        "mean": 8.340207478140181,
+        "p50": 8.009728,
+        "p95": 10.537216,
+        "min": 1.853184,
+        "max": 52.61056
+      },
+      "observed_update_gap_ms": {
+        "mean": 8.324113027758502,
+        "p50": 9.887824,
+        "p95": 10.308836,
+        "min": 4.40788,
+        "max": 60.125984
+      },
+      "source_age_ms_all_reads": {
+        "mean": 4.86442251875,
+        "p50": 3.8409985,
+        "p95": 14.246935099999973,
+        "min": -1.965092,
+        "max": 61.722016
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_wrist_force": {
+      "read_count": 2400,
+      "unique_updates": 1442,
+      "observed_update_hz": 120.13291946725018,
+      "source_step_ms": {
+        "mean": 8.340207495489244,
+        "p50": 8.009666,
+        "p95": 10.537333,
+        "min": 1.853334,
+        "max": 52.610666
+      },
+      "observed_update_gap_ms": {
+        "mean": 8.324113027758502,
+        "p50": 9.888287,
+        "p95": 10.300532,
+        "min": 4.40788,
+        "max": 60.125984
+      },
+      "source_age_ms_all_reads": {
+        "mean": 4.841961994166667,
+        "p50": 3.8165940000000003,
+        "p95": 14.246839149999975,
+        "min": -1.964965,
+        "max": 61.721989
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "left_wrist_rgb": {
+      "read_count": 527,
+      "unique_updates": 181,
+      "observed_update_hz": 15.062936472052122,
+      "source_step_ms": {
+        "mean": 66.64007964444444,
+        "p50": 66.65305599999999,
+        "p95": 66.7051776,
+        "min": 66.532608,
+        "max": 66.710528
+      },
+      "observed_update_gap_ms": {
+        "mean": 66.3881177388889,
+        "p50": 69.8262925,
+        "p95": 84.8796818,
+        "min": 24.817831,
+        "max": 90.069204
+      },
+      "source_age_ms_all_reads": {
+        "mean": 48.14785017647059,
+        "p50": 48.266234,
+        "p95": 78.7329,
+        "min": 11.959638,
+        "max": 83.862897
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "leg_joint1": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "leg_joint2": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "leg_joint3": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "leg_joint4": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "leg_joint5": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_arm_joint1": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_arm_joint2": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_arm_joint3": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_arm_joint4": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_arm_joint5": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_arm_joint6": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_arm_joint7": {
+      "read_count": 2400,
+      "unique_updates": 739,
+      "observed_update_hz": 61.57834113558116,
+      "source_step_ms": {
+        "mean": 16.272927566395666,
+        "p50": 16.010112,
+        "p95": 19.384704,
+        "min": 7.019008,
+        "max": 60.005376
+      },
+      "observed_update_gap_ms": {
+        "mean": 16.239476113821137,
+        "p50": 15.040604,
+        "p95": 24.8583205,
+        "min": 4.692397,
+        "max": 65.146532
+      },
+      "source_age_ms_all_reads": {
+        "mean": 10.86609483875,
+        "p50": 10.2380255,
+        "p95": 22.55359359999999,
+        "min": -0.904122,
+        "max": 76.440224
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_front_rgb": {
+      "read_count": 527,
+      "unique_updates": 121,
+      "observed_update_hz": 10.04195764803475,
+      "source_step_ms": {
+        "mean": 100.00008544166667,
+        "p50": 99.999936,
+        "p95": 100.0,
+        "min": 66.668773,
+        "max": 166.677898
+      },
+      "observed_update_gap_ms": {
+        "mean": 99.58217660833333,
+        "p50": 94.98329050000001,
+        "p95": 120.02893239999999,
+        "min": 44.800649,
+        "max": 159.919931
+      },
+      "source_age_ms_all_reads": {
+        "mean": 164.75546587476282,
+        "p50": 164.298151,
+        "p95": 211.2055484,
+        "min": 110.890402,
+        "max": 265.93935
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_gripper": {
+      "read_count": 2400,
+      "unique_updates": 1442,
+      "observed_update_hz": 120.13291946725018,
+      "source_step_ms": {
+        "mean": 8.340207478140181,
+        "p50": 8.009728,
+        "p95": 10.537216,
+        "min": 1.853184,
+        "max": 52.61056
+      },
+      "observed_update_gap_ms": {
+        "mean": 8.324113027758502,
+        "p50": 9.888287,
+        "p95": 10.308836,
+        "min": 4.40788,
+        "max": 60.125984
+      },
+      "source_age_ms_all_reads": {
+        "mean": 4.847958625416666,
+        "p50": 3.8171065,
+        "p95": 14.246935099999973,
+        "min": -1.965092,
+        "max": 61.722016
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    },
+    "right_wrist_force": {
+      "read_count": 2400,
+      "unique_updates": 1442,
+      "observed_update_hz": 120.13291946725018,
+      "source_step_ms": {
+        "mean": 8.340207495489244,
+        "p50": 8.009666,
+        "p95": 10.537333,
+        "min": 1.853334,
+        "max": 52.610666
+      },
+      "observed_update_gap_ms": {
+        "mean": 8.324113027758502,
+        "p50": 9.888193,
+        "p95": 10.300532,
+        "min": 4.40788,
+        "max": 60.125984
+      },
+      "source_age_ms_all_reads": {
+        "mean": 4.8387415775,
+        "p50": 3.8150485,
+        "p95": 14.246839149999975,
+        "min": -1.964965,
+        "max": 61.721989
+      },
+      "reads_over_300ms": 0,
+      "reads_over_600ms": 0,
+      "timestamp_regressions": 0
+    }
+  },
+  "camera_read_admission": {
+    "head_left_rgb": {
+      "reads": 527,
+      "age_le150ms": 527,
+      "fraction": 1.0,
+      "scope": "Getter snapshots including repeated cached frames, not a camera frame-loss rate"
+    },
+    "left_wrist_rgb": {
+      "reads": 527,
+      "age_le150ms": 527,
+      "fraction": 1.0,
+      "scope": "Getter snapshots including repeated cached frames, not a camera frame-loss rate"
+    },
+    "right_front_rgb": {
+      "reads": 527,
+      "age_le150ms": 186,
+      "fraction": 0.35294117647058826,
+      "scope": "Getter snapshots including repeated cached frames, not a camera frame-loss rate"
+    }
+  },
+  "measured_frame_property": "All21 requested joints had identical source timestamps in every measured sample; frame timestamp span0ms.",
+  "confirmed_failure_trigger": "Historical17:17 and18:45 movement runs stopped after joint feedback source timestamps ceased advancing and exceeded300ms.",
+  "not_proven": [
+    "Exact point where state publication/transport/cache stalls during movement",
+    "Cause of UDP receive-buffer errors and whether related to movement freeze",
+    "Physical interpolation/override compatibility of revised transport"
+  ],
+  "motion_commands_sent": 0,
+  "startup_caveat": "The state_only probe recorded92 incomplete joint reads during warmup; all2400 recorded measurement rows contain the full21-joint frame. No such incomplete reads in the other two cases."
+}

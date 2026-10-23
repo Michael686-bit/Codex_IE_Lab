@@ -1,0 +1,119 @@
+{
+  "identity": "11ee4cd2beaaf0b2fda849e0585d458b74fc7889e3f4451f603c5ff96f2582e8",
+  "inherited_identity": "7001e3c03c938bb2b3f86545a9866056e7b3625d6b0dce2b758979bfd74dea8b",
+  "stage_interval": 5000,
+  "stages": {
+    "5000": {
+      "start_step": 1,
+      "end_step": 5000,
+      "best": null,
+      "availability": "historical_weights_pruned_before_5k_policy",
+      "historical_best": {
+        "step": 5000,
+        "checkpoint": null,
+        "score": 0.028888849972747266,
+        "losses": {
+          "clean": 0.028888849972747266
+        },
+        "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+      }
+    },
+    "10000": {
+      "start_step": 5001,
+      "end_step": 10000,
+      "best": {
+        "step": 10000,
+        "checkpoint": "checkpoints/step_010000",
+        "score": 0.02279828107310459,
+        "losses": {
+          "clean": 0.02279828107310459
+        },
+        "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+      }
+    },
+    "15000": {
+      "start_step": 10001,
+      "end_step": 15000,
+      "best": {
+        "step": 13500,
+        "checkpoint": "checkpoints/step_013500",
+        "score": 0.020285501308739184,
+        "losses": {
+          "clean": 0.020285501308739184
+        },
+        "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+      }
+    },
+    "20000": {
+      "start_step": 15001,
+      "end_step": 20000,
+      "best": {
+        "step": 19500,
+        "checkpoint": "checkpoints/step_019500",
+        "score": 0.01832485818071291,
+        "losses": {
+          "clean": 0.01832485818071291
+        },
+        "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+      }
+    },
+    "25000": {
+      "start_step": 20001,
+      "end_step": 25000,
+      "best": {
+        "step": 24000,
+        "checkpoint": "checkpoints/step_024000",
+        "score": 0.017592341885436326,
+        "losses": {
+          "clean": 0.017592341885436326
+        },
+        "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+      }
+    },
+    "30000": {
+      "start_step": 25001,
+      "end_step": 30000,
+      "best": {
+        "step": 30000,
+        "checkpoint": "checkpoints/step_030000",
+        "score": 0.017400373499374837,
+        "losses": {
+          "clean": 0.017400373499374837
+        },
+        "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+      }
+    }
+  },
+  "global_best": {
+    "step": 30000,
+    "checkpoint": "checkpoints/step_030000",
+    "score": 0.017400373499374837,
+    "losses": {
+      "clean": 0.017400373499374837
+    },
+    "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+  },
+  "milestones": {
+    "10000": {
+      "step": 10000,
+      "checkpoint": "checkpoints/step_010000"
+    },
+    "15000": {
+      "step": 15000,
+      "checkpoint": "checkpoints/step_015000"
+    },
+    "20000": {
+      "step": 20000,
+      "checkpoint": "checkpoints/step_020000"
+    },
+    "25000": {
+      "step": 25000,
+      "checkpoint": "checkpoints/step_025000"
+    },
+    "30000": {
+      "step": 30000,
+      "checkpoint": "checkpoints/step_030000"
+    }
+  },
+  "updated_at": 1792546116.2264366
+}

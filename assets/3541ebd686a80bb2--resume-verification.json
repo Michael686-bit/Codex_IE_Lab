@@ -1,0 +1,58 @@
+{
+  "verified_at_beijing": "2026-10-21T19:02:57.060988+08:00",
+  "formal_expert_gate": {
+    "seed": 200000,
+    "plan_success": true,
+    "task_success": true,
+    "left_paths": 6,
+    "right_paths": 5
+  },
+  "progress_observations": [
+    {
+      "time_beijing": "2026-10-21T19:02:09.885515+08:00",
+      "stage": {
+        "phase": "policy_rollout",
+        "episode": 0,
+        "seed": 200000,
+        "time": 1792580484.8908513
+      },
+      "last_decision": {
+        "episode": 0,
+        "seed": 200000,
+        "execution_horizon": 50,
+        "predicted_actions": 50,
+        "steps_before": 250,
+        "steps_after": 300,
+        "inference_seconds": 0.6838113339617848,
+        "success": false
+      }
+    },
+    {
+      "time_beijing": "2026-10-21T19:02:57.060988+08:00",
+      "last_decision": {
+        "episode": 0,
+        "seed": 200000,
+        "execution_horizon": 50,
+        "predicted_actions": 50,
+        "steps_before": 650,
+        "steps_after": 700,
+        "inference_seconds": 0.7038604510016739,
+        "success": false
+      }
+    }
+  ],
+  "preserved_prior_episodes": 217,
+  "old_failure_counts_preserved": true,
+  "policy_uses_fresh_initial_scene_and_original_actions": true,
+  "status": "resolved",
+  "formal_committed_episode": {
+    "episode": 0,
+    "seed": 200000,
+    "instruction": "Open the slanted wooden cabinet's drawer and set the smartphone with black display inside with the other arm.",
+    "success": false,
+    "action_steps": 700,
+    "step_limit": 700,
+    "video": "put_object_cabinet/episode0_failure.mp4",
+    "video_sha256": "cc6b240bd95f778ed2b4a46b0bc5a605e783ddd673fb162ab40bbf951789ce24"
+  }
+}

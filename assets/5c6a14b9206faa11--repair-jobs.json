@@ -1,0 +1,466 @@
+{
+  "schema_version": 1,
+  "automatic_repair_authorized_at_beijing": "2026-10-21T15:48:01.261089+08:00",
+  "limits_per_incident": {
+    "diagnostic_trials": 10,
+    "distinct_repair_candidates": 2,
+    "diagnostic_validation_minutes": 30,
+    "failures_per_verified_repair_epoch": 2
+  },
+  "jobs": {
+    "dump_bin_bigbin/clean/200014": {
+      "state": "resolved",
+      "historical_repair": true,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-scene-diagnostic-20261021/repair-applied.json",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-scene-diagnostic-20261021/resume-verification.json",
+      "new_automatic_diagnostic_trials": 0,
+      "new_automatic_candidates": 0
+    },
+    "handover_mic/clean/200000": {
+      "state": "resolved",
+      "historical_repair": true,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-handover-mic-repair-20261021/repair-applied.json",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-handover-mic-repair-20261021/resume-verification.json",
+      "new_automatic_diagnostic_trials": 0,
+      "new_automatic_candidates": 0
+    },
+    "clean/open_microwave:episode4:seed200008:expert_target_pose_none": {
+      "state": "resolved",
+      "diagnostic_trials": 8,
+      "repair_candidates": 1,
+      "active_seconds": 258.5095313899219,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021",
+      "started_at_beijing": "2026-10-21T16:22:31.811203+08:00",
+      "root_error": "Expert fallback grasp has no valid pre-grasp pose; action constructor rejects None",
+      "hypothesis": "Native expert planner target selection is unstable or selects an unsuitable original candidate; capture and independently replay a genuinely successful original-criteria trajectory",
+      "last_action": "Blocked scene completed successfully in36 policy steps; subsequent task actions advanced",
+      "worker_pid": null,
+      "selected_capture": "200008-capture-phase-d",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021/repair-applied.json",
+      "new_code_identity": "a30fce7f5c9181e64c2eac68a69fae0e235e29182f33faba25515ad464aaeb91",
+      "runtime_record": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021/resume-launch.json",
+      "last_update_beijing": "2026-10-21T16:34:14.237182+08:00",
+      "resolved_at_beijing": "2026-10-21T16:37:04.278826+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021/resume-verification.json",
+      "progress_observations": [
+        {
+          "case": "clean/open_microwave",
+          "seed": 200008,
+          "completed": true,
+          "policy_steps": 36
+        },
+        {
+          "case": "clean/pick_diverse_bottles",
+          "episode": 1,
+          "seed": 200002,
+          "execution_horizon": 50,
+          "predicted_actions": 50,
+          "steps_before": 50,
+          "steps_after": 100,
+          "inference_seconds": 0.7003255460003857,
+          "success": false
+        }
+      ]
+    },
+    "clean/pick_diverse_bottles:episode2:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "resolution": "controller built-in same-version retry passed expert gate and policy execution advanced",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "checked_at_beijing": "2026-10-21T16:40:32.277526+08:00",
+      "episode_completed": true,
+      "observed_policy_steps": 400,
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/pick_diverse_bottles",
+      "last_action": "no external intervention; preserve per-episode failure counters"
+    },
+    "clean/pick_diverse_bottles:episode3:seed200010:expert_feasibility": {
+      "state": "resolved",
+      "resolution": "controller built-in same-version retry passed expert gate and policy execution advanced",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "checked_at_beijing": "2026-10-21T16:40:32.277526+08:00",
+      "episode_completed": true,
+      "observed_policy_steps": 400,
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/pick_diverse_bottles",
+      "last_action": "no external intervention; preserve per-episode failure counters"
+    },
+    "controller-scene-isolation-v1": {
+      "state": "resolved",
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021",
+      "last_action": "Formal episode count advanced126->127 with blocked case retained",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/resume-verification.json"
+    },
+    "clean/place_can_basket:episode1:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 3,
+      "candidate_count": 1,
+      "active_seconds": 74.5055520980386,
+      "failure_counts_preserved": {
+        "0:initialization": 1,
+        "1:initialization": 2
+      },
+      "last_action": "Formal episode200003 completed700 model steps and committed failure video; subsequent seed200004 executing",
+      "worker_pid": null,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/place-replay-applied.json",
+      "resolved_at_beijing": "2026-10-21T17:35:48.681188+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/resume-verification.json"
+    },
+    "clean/place_empty_cup:episode3:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 5,
+      "repair_candidates": 2,
+      "active_seconds": 109.50522524997359,
+      "started_at_beijing": "2026-10-21T18:10:30.726358+08:00",
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-empty-cup-repair-20261021",
+      "last_action": "Formal original seed passed expert gate and policy actions grew from 150 to 500",
+      "diagnostic_allocator_fraction": 0.25,
+      "worker_pid": null,
+      "candidate_count": 1,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-empty-cup-repair-20261021/repair-applied.json",
+      "root_error": "Native final retreat planning failed after placement already met success condition",
+      "selected_capture": "200003-capture-rotlast",
+      "new_code_identity": "74b2b888384180303206bca2d0a3e9179087314b4d6716c9aa23d297e02c2b53",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-empty-cup-repair-20261021/resume-verification.json",
+      "resolved_at_beijing": "2026-10-21T18:17:45.707091+08:00"
+    },
+    "clean/put_bottles_dustbin:episode1:seed200001:expert_feasibility": {
+      "state": "resolved",
+      "resolution": "Controller same-version single retry passed expert gate; fixed seed completed1700 original policy steps and video committed",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "root_error": "Native expert attempted empty action list after planning failure; subsequent original planning succeeded",
+      "checked_at_beijing": "2026-10-21T18:39:46.829676+08:00",
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/put_bottles_dustbin/attempt-logs/attempt001/failure.json",
+      "episode_completed": true,
+      "last_action": "No intervention; no identity or repair_epoch change; historical failure count preserved"
+    },
+    "clean/put_object_cabinet:episode0:seed200000:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 7,
+      "repair_candidates": 2,
+      "active_seconds": 159.96010596805718,
+      "started_at_beijing": "2026-10-21T18:54:45.214055+08:00",
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-repair-20261021",
+      "last_action": "Formal original seed passed expert gate; original model actions grew from 300 to 700",
+      "diagnostic_allocator_fraction": 0.25,
+      "worker_pid": null,
+      "root_error": "Final place_actor pre-placement right-arm plan fails after drawer opens and object lifts; no placement/release executed",
+      "candidate_definitions": {
+        "1": "Select original rotations for both arms; failed: drawer not opened",
+        "2": "Preserve original drawer-arm grasp; bounded selection among original object-arm rotations; no task action or success-predicate edits"
+      },
+      "selected_capture": "200000-capture-object-rotpick1",
+      "candidate_count": 2,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-repair-20261021/repair-applied.json",
+      "new_code_identity": "a16168011d77115f64707ed38e081c9dcf867653d51a2466b384c7a66da8435c",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-repair-20261021/resume-verification.json",
+      "resolved_at_beijing": "2026-10-21T19:02:57.060988+08:00"
+    },
+    "clean/put_object_cabinet:episode1:seed200008:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 91.40912419988308,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-seed200008-repair-20261021",
+      "started_at_beijing": "2026-10-21T19:09:31.533640+08:00",
+      "worker_pid": null,
+      "last_action": "Original fixed scene expert gate passed; model actions grew 150->600",
+      "root_error": "Original object grasp succeeds, opposite drawer-hand planning fails before any drawer opening",
+      "candidate_definitions": {
+        "1": "Preserve original object-hand grasp; bounded choice among original drawer-hand rotations"
+      },
+      "selected_capture": "200008-capture-drawer-rotpick1",
+      "candidate_count": 1,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-seed200008-repair-20261021/repair-applied.json",
+      "new_code_identity": "a16168011d77115f64707ed38e081c9dcf867653d51a2466b384c7a66da8435c",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-seed200008-repair-20261021/resume-verification.json",
+      "resolved_at_beijing": "2026-10-21T19:15:17.844520+08:00"
+    },
+    "clean/put_object_cabinet:episode4:seed200041:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "resolution": "Built-in same-version retry passed original expert gate; original fixed episode completed and entire five-episode case is complete",
+      "repair_epoch_unchanged": 2,
+      "episode_completed": true,
+      "model_steps": 700,
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/put_object_cabinet/attempt-logs/attempt005/failure.json",
+      "checked_at_beijing": "2026-10-21T19:24:57.597126+08:00",
+      "last_action": "No external intervention or identity change; historical single failure preserved"
+    },
+    "randomized/dump_bin_bigbin:episode3:seed200009:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 8,
+      "repair_candidates": 2,
+      "active_seconds": 238.35976707789814,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-dump-seed200009-repair-20261021",
+      "started_at_beijing": "2026-10-21T20:24:44.828840+08:00",
+      "worker_pid": null,
+      "last_action": "Formal original scene passed original expert and stability checks, completed600 model steps and committed video; next seed200012 progressed",
+      "root_error": "Native expert planning succeeds but deskbin is physically lost and garbage spills during handover/pour",
+      "candidate_definitions": {
+        "1": "Bounded choice among original allowed grasp rotations; retain native contacts, transfer, pour actions and six-second delay",
+        "2": "Fix native environment lifecycle between expert and policy setup, exact scene only; unchanged native stability test, setup arguments and physics"
+      },
+      "selected_capture": "200009-capture-rotpick1",
+      "candidate_count": 1,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/process-isolation-applied.json",
+      "second_root_error": "Original stability check rejects two garbage balls on reused environment policy_setup; no model actions executed",
+      "active_retry_token": "repair1:3:initialization",
+      "active_epoch_failures": 2,
+      "needs_user_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-dump-seed200009-repair-20261021/needs-user.json",
+      "unresolved_error": "UnStableError: original stability check rejects two garbage spheres during fresh policy scene setup",
+      "last_update_beijing": "2026-10-21T20:34:27.459588+08:00",
+      "latest_setup_validation": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/isolation-b/diagnostic.json",
+      "process_isolation_repair": {
+        "historical_auto_candidates_used": 2,
+        "user_directed_candidate": "disposable native expert process",
+        "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/process-isolation-applied.json"
+      },
+      "resolved_at_beijing": "2026-10-22T09:48:04.577897+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/resume-verification.json"
+    },
+    "native-policy-setup-failure-isolation-v1": {
+      "state": "resolved",
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/repair-applied.json",
+      "last_action": "Formal evaluation advanced290->292 while exact unstable scene remained pending",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/resume-verification.json"
+    },
+    "randomized/pick_diverse_bottles:episode4:seed200019:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "repair_epoch_unchanged": 0,
+      "checked_at_beijing": "2026-10-22T10:39:27.107758+08:00",
+      "resolution": "Built-in same-version retry passed original expert gate; fixed seed model rollout advanced normally",
+      "observed_policy_steps": 400,
+      "episode_completed": true,
+      "failure_evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/pick_diverse_bottles/attempt-logs/attempt001/failure.json",
+      "last_action": "No intervention; preserve original pending seed, instruction, model step limit and historical count"
+    },
+    "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 9,
+      "repair_candidates": 2,
+      "active_seconds": 188.30103788315319,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-bread-skillet-seed200004-repair-20261022",
+      "started_at_beijing": "2026-10-22T11:09:21.305679+08:00",
+      "worker_pid": null,
+      "diagnostic_gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+      "diagnostic_torch_allocator_fraction": 0.125,
+      "resource_note": "GPU0 has unrelated protected pretrain service; use available GPU1 only for isolated expert diagnosis; formal bindings unchanged",
+      "last_action": "Original seed200004 advanced200->350->400->500, committed original model failure and valid video; next seed200008 advanced beyond400",
+      "root_error": "All native plans succeed, but final bread horizontal offset is15.6cm/19.4cm instead of below3.5cm; heights pass",
+      "candidate_definitions": {
+        "1": "Bounded choice among original allowed grasp rotation candidates; keep native dual grasp, lift, skillet pose and free placement unchanged",
+        "2": "Select from original bread.iter_contact_points rather than heuristic contact; no new contact geometry or task action changes"
+      },
+      "selected_capture": "200004-capture-contact0",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T12:27:54.563778+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/place_can_basket:episode3:seed200008:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 3,
+      "repair_candidates": 1,
+      "active_seconds": 67.01281521603232,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-can-basket-seed200008-repair-20261022",
+      "started_at_beijing": "2026-10-22T11:20:29.150078+08:00",
+      "worker_pid": null,
+      "diagnostic_gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+      "diagnostic_torch_allocator_fraction": 0.125,
+      "last_action": "Original fixed scene passed native expert check, grew model steps repeatedly, committed real failure and actual video; subsequent fixed scenes advanced",
+      "selected_capture": "200008-capture-native",
+      "root_error": "Native placement uses its original failed-plan fallback; bounded native retry produced a genuinely successful original-criteria trajectory",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T12:46:08.320666+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 100.39919589605415,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-bottles-dustbin-seed200003-repair-20261022",
+      "started_at_beijing": "2026-10-22T12:15:05.486757+08:00",
+      "worker_pid": null,
+      "last_action": "Original fixed scene passed native expert check, grew model steps repeatedly, committed real failure and actual video; subsequent fixed scenes advanced",
+      "candidate_definitions": {
+        "1": "Bounded selection among original task grasp rotation candidates; all original play_once actions and success criteria retained"
+      },
+      "root_error": "First left bottle approach fails before any bottle motion; native next right grasp is empty because planning already failed. Original allowed second feasible rotation solves complete unchanged play_once; all 3 original bottle criteria pass.",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T12:46:08.320666+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 86.31589961796999,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-cabinet-seed200043-repair-20261022",
+      "started_at_beijing": "2026-10-22T12:15:05.486856+08:00",
+      "worker_pid": null,
+      "last_action": "Original fixed seed200043 passed native expert replay, model grew50->100->...->700 and committed real failure/video; all following cabinet episodes and next task advanced",
+      "candidate_definitions": {
+        "1": "Bounded selection among original task grasp rotation candidates; all original play_once actions and success criteria retained"
+      },
+      "root_error": "Drawer opening and object lift pass, final object placement approach planning fails. Select second original feasible rotation only for object hand; preserve native drawer grasp and all original play_once actions.",
+      "substage": "original_formal_scene_committed_and_following_cases_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T13:01:03.237896+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/stack_bowls_three:episode1:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 3,
+      "repair_candidates": 1,
+      "active_seconds": 65.93987195199588,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022",
+      "started_at_beijing": "2026-10-22T13:15:34.684413+08:00",
+      "worker_pid": null,
+      "last_action": "Original seed200003 passed full native7/12 replay; observed repeated model growth100->...->1200; committed real failure and actual video; following seed200004 advanced250",
+      "candidate_definitions": {
+        "1": "Cache a genuinely successful unchanged native play_once trajectory for this exact fixed scene; no rotation, contact, action or physical change"
+      },
+      "selected_capture": "200003-capture-native",
+      "root_error": "Formal original expert feasibility failed twice; independent unchanged expert native trajectory succeeds all original stack conditions. Prior formal logs lack intermediate poses, so exact historical failing segment is unknown; validate reproducible frozen native trajectory before any apply.",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/apply_repair.py",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/validated-candidate.json",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T13:23:31.109259+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/resume-verification.json"
+    },
+    "randomized/stamp_seal:episode1:seed200006:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 80.56809398398036,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022",
+      "started_at_beijing": "2026-10-22T13:45:43.552526+08:00",
+      "worker_pid": null,
+      "last_action": "Original seed200006 model grew repeatedly to400, committed real failure/video; all remaining fixed scenes complete; full500 records and video packets audited",
+      "candidate_definitions": {
+        "1": "Bounded choice of another original feasible grasp rotation; keep task explicit contacts4/5/6/7 and all native play_once actions unchanged"
+      },
+      "root_error": "Original left seal grasp and5cm lift pass; final target placement approach planning fails. Seal remains grasped45contacts and original target xy errors16.08cm/7.81cm fail.",
+      "substage": "original_formal_scene_committed_and_full_evaluation_complete",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/apply_repair.py",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/validated-candidate.json",
+      "selected_capture": "200006-capture-rotpick1",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T14:00:46.683920+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/resume-verification.json"
+    }
+  }
+}

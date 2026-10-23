@@ -1,0 +1,58 @@
+{
+  "created_at_beijing": "2026-10-21T17:32:08.616233+08:00",
+  "problem": "Repeated full-batch termination before policy rollout when fixed scenes fail native expert feasibility checks",
+  "root_causes": [
+    {
+      "cause": "Native expert planning/execution is not fully reproducible across runs and hardware",
+      "evidence": [
+        "place_can_basket/attempt001 fails seed200000; attempt002 accepts same scene then evaluates model",
+        "dump_bin_bigbin, handover_mic, open_microwave previously required verified native expert replay"
+      ]
+    },
+    {
+      "cause": "Per-episode retry exhaustion aborts outer all-task loop and tears down model server",
+      "evidence": "Old runner.py raises failed after retries after any case fails; four distinct launch logs show same outer shutdown"
+    },
+    {
+      "cause": "Pre-rollout failures have no pending journal scene and are labeled initialization",
+      "evidence": "place_can_basket failure_counts 0:initialization=1,1:initialization=2; underlying errors are expert checks"
+    },
+    {
+      "cause": "Scheduled monitoring detects exits after the fact; it cannot replace controller failure isolation",
+      "evidence": "Repeated separate resume logs were required despite a running monitor"
+    }
+  ],
+  "changes": [
+    "Only diagnosed expert-feasibility failures become blocked cases; keep remaining task queue running",
+    "Keep fixed500 target and full missing count; final needs_repair unless every episode is valid",
+    "Persist phase, episode, seed and traceback; archive stage and failure evidence per attempt",
+    "Keep historical retry counters and completed records across restart and identity migration",
+    "Precise successful native replay for place_can_basket/clean/200003; preserve original task fallback including one native failed plan",
+    "Monitor shows blocked cases and current execution phase; latest decision chosen by file modification time after reopening an earlier task"
+  ],
+  "unchanged_conditions": [
+    "30K model weights",
+    "500 paired seeds/instructions",
+    "original scene geometry and physics",
+    "original task success predicate and action step limit",
+    "horizon50",
+    "BF16 computation",
+    "resolution256",
+    "denoiser none"
+  ],
+  "validation": {
+    "controller_fault_injection_tests": 8,
+    "real_client_crash_recovery": "passed; committed prefix, exact pending scene, action limit verified",
+    "precise_expert_replay_tests": 4,
+    "independent_expert_replay_containers": 2,
+    "replay_initial_and_final_states": "identical",
+    "replay_consumed_paths": {
+      "left": 6,
+      "right": 3
+    }
+  },
+  "first_repair_manifest": "reports/balanced50-reliability-20261021/repair-applied.json",
+  "scene_repair_manifest": "reports/balanced50-reliability-20261021/place-replay-applied.json",
+  "monitor_script_sha256": "5e76cd1c21118ebb16bec216570b58c39dbf4d4b3a307abc94ef9c17f8cdd621",
+  "notes": "Scene replay success is not a model success result. Formal policy rollout must still complete on fresh initialization."
+}

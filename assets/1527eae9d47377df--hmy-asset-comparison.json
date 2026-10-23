@@ -1,0 +1,19 @@
+{
+  "remote_count": 20594,
+  "local_count": 20604,
+  "missing_local": [],
+  "extra_local": [
+    ".cache/huggingface/.gitignore",
+    ".cache/huggingface/download/background_texture.zip.lock",
+    ".cache/huggingface/download/background_texture.zip.metadata",
+    ".cache/huggingface/download/embodiments.zip.lock",
+    ".cache/huggingface/download/embodiments.zip.metadata",
+    ".cache/huggingface/download/objects.zip.lock",
+    ".cache/huggingface/download/objects.zip.metadata",
+    "background_texture.zip",
+    "embodiments.zip",
+    "objects.zip"
+  ],
+  "different_size": [],
+  "comparison": "relative filenames and byte lengths; not full asset content hashes"
+}

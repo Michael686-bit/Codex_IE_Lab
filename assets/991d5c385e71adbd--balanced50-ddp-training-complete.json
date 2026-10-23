@@ -1,0 +1,256 @@
+{
+  "status": "complete_verified",
+  "finished_at_shanghai": "2026-10-21T09:28:36.238369+08:00",
+  "checked_at_shanghai": "2026-10-21T09:39:29.282470+08:00",
+  "step": 30000,
+  "identity": "11ee4cd2beaaf0b2fda849e0585d458b74fc7889e3f4451f603c5ff96f2582e8",
+  "wall_hours_including_pauses_and_migrations": 22.619773801234032,
+  "baseline_validation_loss": 0.039953483463265,
+  "best_global": {
+    "step": 30000,
+    "checkpoint": "checkpoints/step_030000",
+    "score": 0.017400373499374837,
+    "losses": {
+      "clean": 0.017400373499374837
+    },
+    "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+  },
+  "validation_loss_reduction_pct": 56.44841953424785,
+  "final_validation": {
+    "step": 30000,
+    "losses": {
+      "clean": 0.017400373499374837
+    },
+    "episodes": {
+      "clean": 250
+    },
+    "task_losses": {
+      "adjust_bottle": 0.012397239729762078,
+      "beat_block_hammer": 0.018792004324495792,
+      "blocks_ranking_rgb": 0.007140913140028715,
+      "blocks_ranking_size": 0.013052231632173061,
+      "click_alarmclock": 0.005378935998305678,
+      "click_bell": 0.0026596569456160068,
+      "dump_bin_bigbin": 0.015609163325279951,
+      "grab_roller": 0.00870051165111363,
+      "handover_block": 0.011594484467059374,
+      "handover_mic": 0.027237164322286844,
+      "hanging_mug": 0.01686987318098545,
+      "lift_pot": 0.008419188018888236,
+      "move_can_pot": 0.014193540252745152,
+      "move_pillbottle_pad": 0.009831214509904384,
+      "move_playingcard_away": 0.016205741465091704,
+      "move_stapler_pad": 0.02292372565716505,
+      "open_laptop": 0.008400218794122338,
+      "open_microwave": 0.0016583973309025168,
+      "pick_diverse_bottles": 0.01310078166425228,
+      "pick_dual_bottles": 0.006508876197040081,
+      "place_a2b_left": 0.03119964264333248,
+      "place_a2b_right": 0.019834070838987826,
+      "place_bread_basket": 0.019213988073170186,
+      "place_bread_skillet": 0.032149638049304485,
+      "place_burger_fries": 0.012669243989512325,
+      "place_can_basket": 0.09991021566092968,
+      "place_cans_plasticbox": 0.0059703643899410965,
+      "place_container_plate": 0.011897973390296102,
+      "place_dual_shoes": 0.03226992175914347,
+      "place_empty_cup": 0.008411075780168175,
+      "place_fan": 0.01238969611003995,
+      "place_mouse_pad": 0.045721566025167706,
+      "place_object_basket": 0.007922782003879547,
+      "place_object_scale": 0.03933665305376053,
+      "place_object_stand": 0.008604978676885366,
+      "place_phone_stand": 0.019975828006863594,
+      "place_shoe": 0.01144927842542529,
+      "press_stapler": 0.008364498661831022,
+      "put_bottles_dustbin": 0.017344089318066837,
+      "put_object_cabinet": 0.005859428690746427,
+      "rotate_qrcode": 0.03280504923313856,
+      "scan_object": 0.019257824309170245,
+      "shake_bottle": 0.013131121546030045,
+      "shake_bottle_horizontally": 0.0316051522269845,
+      "stack_blocks_three": 0.021186650078743697,
+      "stack_blocks_two": 0.01154717905446887,
+      "stack_bowls_three": 0.012962462101131677,
+      "stack_bowls_two": 0.0218886804766953,
+      "stamp_seal": 0.0072269841562956575,
+      "turn_switch": 0.007238775631412864
+    },
+    "scope": "deterministic held-out middle-frame action windows, not rollout success"
+  },
+  "stage_bests": [
+    {
+      "range": [
+        5001,
+        10000
+      ],
+      "step": 10000,
+      "checkpoint": "checkpoints/step_010000",
+      "score": 0.02279828107310459,
+      "losses": {
+        "clean": 0.02279828107310459
+      },
+      "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+    },
+    {
+      "range": [
+        10001,
+        15000
+      ],
+      "step": 13500,
+      "checkpoint": "checkpoints/step_013500",
+      "score": 0.020285501308739184,
+      "losses": {
+        "clean": 0.020285501308739184
+      },
+      "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+    },
+    {
+      "range": [
+        15001,
+        20000
+      ],
+      "step": 19500,
+      "checkpoint": "checkpoints/step_019500",
+      "score": 0.01832485818071291,
+      "losses": {
+        "clean": 0.01832485818071291
+      },
+      "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+    },
+    {
+      "range": [
+        20001,
+        25000
+      ],
+      "step": 24000,
+      "checkpoint": "checkpoints/step_024000",
+      "score": 0.017592341885436326,
+      "losses": {
+        "clean": 0.017592341885436326
+      },
+      "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+    },
+    {
+      "range": [
+        25001,
+        30000
+      ],
+      "step": 30000,
+      "checkpoint": "checkpoints/step_030000",
+      "score": 0.017400373499374837,
+      "losses": {
+        "clean": 0.017400373499374837
+      },
+      "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+    }
+  ],
+  "historical_first5k": {
+    "start_step": 1,
+    "end_step": 5000,
+    "best": null,
+    "availability": "historical_weights_pruned_before_5k_policy",
+    "historical_best": {
+      "step": 5000,
+      "checkpoint": null,
+      "score": 0.028888849972747266,
+      "losses": {
+        "clean": 0.028888849972747266
+      },
+      "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+    }
+  },
+  "verified_checkpoints": [
+    {
+      "checkpoint": "checkpoints/step_010000",
+      "step": 10000,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "15f3b6529ad1c97af8d6f1ed07b51352e0ae72d356cd67044adab96fb17e41cf"
+    },
+    {
+      "checkpoint": "checkpoints/step_013500",
+      "step": 13500,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "5a2e6869140191a13c95b6c33ea08e5c6684f6121805d9e2f9db730370d6da21"
+    },
+    {
+      "checkpoint": "checkpoints/step_015000",
+      "step": 15000,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "5fb22ea73a1bee8996503e57ca4120220c8c3054b20ff4b440277c9ce070c591"
+    },
+    {
+      "checkpoint": "checkpoints/step_019500",
+      "step": 19500,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "607ddbbae535423dfa3ebca5179443bd85edb02d14280bab3c0383597f81a546"
+    },
+    {
+      "checkpoint": "checkpoints/step_020000",
+      "step": 20000,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "1597d37a1275d5ee2e78fa079f3237db14b378724370188745da489f14893d07"
+    },
+    {
+      "checkpoint": "checkpoints/step_024000",
+      "step": 24000,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "3eb14c749ef5c91417af02dde0e398544c3262f64bc408caa56dc1d710bbb518"
+    },
+    {
+      "checkpoint": "checkpoints/step_025000",
+      "step": 25000,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "98ea698cb248d758390de2c2455a018c6322f143f43d347bab26885d6b9fddfa"
+    },
+    {
+      "checkpoint": "checkpoints/step_030000",
+      "step": 30000,
+      "checks": {
+        "trainable.safetensors": true,
+        "training_state.pt": true,
+        "reference_actions.npy": true,
+        "norm_stats.json": true
+      },
+      "weights_sha256": "b9f8282e6919c1089d65ff49276b5a91b43ede5a62dad3ffbd59814513989a7b"
+    }
+  ],
+  "checkpoint_count_verified": 8,
+  "gpu_snapshot": "0, 1282 MiB, 22793 MiB\n1, 15 MiB, 24068 MiB\n",
+  "scope": "Training and fixed held-out FM validation completed; no closed-loop success evaluation of this model yet."
+}

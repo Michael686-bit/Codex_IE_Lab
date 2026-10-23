@@ -1,0 +1,223 @@
+{
+  "checked_at_shanghai": "2026-10-20T20:00:44.239520+08:00",
+  "trials": [
+    {
+      "method": "DDP",
+      "rank": 224,
+      "alpha": 448,
+      "status": "oom",
+      "micro_batch_per_gpu": 1,
+      "accumulation": 8,
+      "global_batch": 16,
+      "trainable_parameters": 1704248631,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no offload; no 8bit",
+      "failure_phases": [
+        "construct_ddp"
+      ],
+      "completed_optimizer_steps": 0,
+      "per_step_max_rank_seconds": [],
+      "steady_mean_seconds_excluding_first": null,
+      "peak_pytorch_allocated_gib_including_init": 22.13284158706665,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 87.8125,
+        "1": 11.8125
+      },
+      "source_report": "reports/balanced50-rank224/dual-b1-adamw-v1/result.json"
+    },
+    {
+      "method": "DDP",
+      "rank": 192,
+      "alpha": 384,
+      "status": "oom",
+      "micro_batch_per_gpu": 1,
+      "accumulation": 8,
+      "global_batch": 16,
+      "trainable_parameters": 1460802871,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no offload; no 8bit",
+      "failure_phases": [
+        "construct_ddp"
+      ],
+      "completed_optimizer_steps": 0,
+      "per_step_max_rank_seconds": [],
+      "steady_mean_seconds_excluding_first": null,
+      "peak_pytorch_allocated_gib_including_init": 22.130945682525635,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 84.875,
+        "1": 1.8125
+      },
+      "source_report": "reports/balanced50-high-rank/r192-dual-b1-adamw-v1/result.json"
+    },
+    {
+      "method": "DDP",
+      "rank": 128,
+      "alpha": 256,
+      "status": "oom",
+      "micro_batch_per_gpu": 1,
+      "accumulation": 8,
+      "global_batch": 16,
+      "trainable_parameters": 973911351,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no offload; no 8bit",
+      "failure_phases": [
+        "backward"
+      ],
+      "completed_optimizer_steps": 0,
+      "per_step_max_rank_seconds": [],
+      "steady_mean_seconds_excluding_first": null,
+      "peak_pytorch_allocated_gib_including_init": 21.940497398376465,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 69.875,
+        "1": 7.8125
+      },
+      "source_report": "reports/balanced50-high-rank/r128-dual-b1-adamw-v1/result.json"
+    },
+    {
+      "method": "FSDP2 all parameters",
+      "rank": 128,
+      "alpha": 256,
+      "status": "pass",
+      "micro_batch_per_gpu": 1,
+      "accumulation": 8,
+      "global_batch": 16,
+      "trainable_parameters": 973911351,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no offload; no 8bit",
+      "failure_phases": [],
+      "completed_optimizer_steps": 2,
+      "per_step_max_rank_seconds": [
+        91.15797973502777,
+        88.23247765697306
+      ],
+      "steady_mean_seconds_excluding_first": 88.23247765697306,
+      "peak_pytorch_allocated_gib_including_init": 16.600756645202637,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 1078.0,
+        "1": 2309.8125
+      },
+      "source_report": "reports/balanced50-fsdp/r128-gpu-v1/result.json"
+    },
+    {
+      "method": "FSDP2 all parameters",
+      "rank": 192,
+      "alpha": 384,
+      "status": "pass",
+      "micro_batch_per_gpu": 1,
+      "accumulation": 8,
+      "global_batch": 16,
+      "trainable_parameters": 1460802871,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no 8bit; GPU state",
+      "failure_phases": [],
+      "completed_optimizer_steps": 2,
+      "per_step_max_rank_seconds": [
+        103.31477074499708,
+        100.52670036299969
+      ],
+      "steady_mean_seconds_excluding_first": 100.52670036299969,
+      "peak_pytorch_allocated_gib_including_init": 20.646708488464355,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 434.875,
+        "1": 383.8125
+      },
+      "source_report": "reports/balanced50-fsdp/r192-gpu-v1/result.json"
+    },
+    {
+      "method": "FSDP2 LoRA only + CPU offload",
+      "rank": 224,
+      "alpha": 448,
+      "status": "pass",
+      "micro_batch_per_gpu": 1,
+      "accumulation": 8,
+      "global_batch": 16,
+      "trainable_parameters": 1704248631,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no 8bit; CPU offload",
+      "failure_phases": [],
+      "completed_optimizer_steps": 2,
+      "per_step_max_rank_seconds": [
+        74.80270839398145,
+        71.125538444001
+      ],
+      "steady_mean_seconds_excluding_first": 71.125538444001,
+      "peak_pytorch_allocated_gib_including_init": 18.24925708770752,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 3239.0625,
+        "1": 4379.8125
+      },
+      "source_report": "reports/balanced50-fsdp/r224-lora-cpu-v1/result.json"
+    },
+    {
+      "method": "FSDP2 LoRA only + CPU offload",
+      "rank": 224,
+      "alpha": 448,
+      "status": "pass",
+      "micro_batch_per_gpu": 4,
+      "accumulation": 2,
+      "global_batch": 16,
+      "trainable_parameters": 1704248631,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no 8bit; CPU offload",
+      "failure_phases": [],
+      "completed_optimizer_steps": 3,
+      "per_step_max_rank_seconds": [
+        23.760206484992523,
+        19.594694589002756,
+        19.769095297990134
+      ],
+      "steady_mean_seconds_excluding_first": 19.681894943496445,
+      "peak_pytorch_allocated_gib_including_init": 18.24925708770752,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 3246.0,
+        "1": 4379.8125
+      },
+      "source_report": "reports/balanced50-fsdp/r224-lora-cpu-b4-v1/result.json"
+    },
+    {
+      "method": "FSDP2 LoRA only + CPU offload",
+      "rank": 224,
+      "alpha": 448,
+      "status": "pass",
+      "micro_batch_per_gpu": 8,
+      "accumulation": 1,
+      "global_batch": 16,
+      "trainable_parameters": 1704248631,
+      "optimizer": "torch.optim.AdamW; foreach=False; fused=False; no 8bit; CPU offload",
+      "failure_phases": [],
+      "completed_optimizer_steps": 3,
+      "per_step_max_rank_seconds": [
+        16.704908959014574,
+        11.984792833012762,
+        11.119488458003616
+      ],
+      "steady_mean_seconds_excluding_first": 11.552140645508189,
+      "peak_pytorch_allocated_gib_including_init": 20.455139636993408,
+      "sampled_minimum_free_mib_by_gpu": {
+        "0": 544.8125,
+        "1": 1699.8125
+      },
+      "source_report": "reports/balanced50-fsdp/r224-lora-cpu-b8-v1/result.json"
+    }
+  ],
+  "original_run": {
+    "status": "paused",
+    "step": 8159,
+    "weights_sha_verified": true
+  },
+  "archive": {
+    "archive": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/archives/balanced50-r16-step008159-20261020-192307",
+    "status": "verified",
+    "step": 8159,
+    "best_step": 8000,
+    "bytes": 2998714359,
+    "file_count": 46
+  },
+  "limitations": [
+    "Only 2 or 3 optimizer updates per passing configuration. No long-run stability or rollout validation.",
+    "FSDP checkpoint save/load and formal continuation not implemented in these probes.",
+    "All high-rank probes start new adapters on original action-LoRA30K parent, not rank16 step8159 continuation.",
+    "Full-shard and LoRA-only CPU-offload use different communication/memory strategies; cross-rank speed numbers are not controlled comparisons of rank alone.",
+    "CPU-offload b8 has only about 0.5 GiB sampled free VRAM on GPU0; b4 is the more conservative candidate."
+  ],
+  "tested_backends": [
+    "DDP",
+    "PyTorch FSDP2",
+    "FSDP2 CPUOffloadPolicy"
+  ],
+  "deepspeed_zero_tested": false,
+  "gpu_snapshot_after_tests": "0, 1138 MiB, 22937 MiB\n1, 15 MiB, 24068 MiB\n"
+}

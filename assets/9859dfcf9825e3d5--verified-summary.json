@@ -1,0 +1,91 @@
+{
+  "scope": "Pro 5000 resource and end-to-end execution feasibility; not model quality acceptance",
+  "resource_feasibility": "pass",
+  "numerical_equivalence": "unresolved_reference_check_failed",
+  "result": {
+    "status": "pass",
+    "started_at": 1792459298.208388,
+    "cases": [
+      {
+        "setting": "clean",
+        "episodes": [
+          {
+            "episode": 0,
+            "seed": 500000,
+            "instruction": "Move red block and green block to the center and place green block atop red block.",
+            "success": false,
+            "action_steps": 800,
+            "step_limit": 800,
+            "video": "stack_blocks_two/episode0_failure.mp4",
+            "video_sha256": "2c44a11ca3c489090f78f818dab7f254a4fea684d8c117b3abb05fc76e255c5a"
+          }
+        ]
+      },
+      {
+        "setting": "randomized",
+        "episodes": [
+          {
+            "episode": 0,
+            "seed": 500001,
+            "instruction": "Place red block in the middle, then stack green block on it.",
+            "success": false,
+            "action_steps": 800,
+            "step_limit": 800,
+            "video": "stack_blocks_two/episode0_failure.mp4",
+            "video_sha256": "0e7c2f7471015c30de70dfffa2f3ce191955a8e1add9ca437c0d396416923592"
+          }
+        ]
+      }
+    ],
+    "reserve_mib": 6144,
+    "initial_free_mib": 47800,
+    "policy": {
+      "status": "loaded",
+      "step": 10000,
+      "sha256": "47d0b9625df0081cfd8089a3afb99eabbfb4625380d236cf34650ef6fda35c92",
+      "reference_max_abs_error": 0.109375,
+      "reference_atol": 0.03,
+      "reference_rtol": 0.03,
+      "reference_close": false,
+      "allocator_cap_mib": 18432,
+      "policy_calls": 35,
+      "peak_allocated_mib": 12942.30712890625,
+      "peak_reserved_mib": 13016.0,
+      "warmup_pass": true,
+      "gpu_allocated_mib": 12740.77783203125
+    },
+    "finished_at": 1792459510.271465,
+    "minimum_free_mib": 29123,
+    "maximum_total_used_mib": 19273
+  },
+  "evidence_checks": [
+    {
+      "setting": "clean",
+      "policy_calls": 16,
+      "inference_seconds_median": 0.5487858519772999,
+      "video_hash_verified": true
+    },
+    {
+      "setting": "randomized",
+      "policy_calls": 16,
+      "inference_seconds_median": 0.5508425094885752,
+      "video_hash_verified": true
+    }
+  ],
+  "tested_configuration": {
+    "task": "stack_blocks_two",
+    "settings": [
+      "clean",
+      "randomized"
+    ],
+    "episodes_per_setting": 1,
+    "input_resolution": [
+      256,
+      256
+    ],
+    "execution_horizon": 50,
+    "policy_allocator_cap_mib": 18432,
+    "minimum_free_guard_mib": 6144
+  },
+  "completed_shanghai": "2026-10-20T09:25:10.271465+08:00"
+}

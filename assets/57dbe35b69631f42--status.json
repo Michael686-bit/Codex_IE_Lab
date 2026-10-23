@@ -1,0 +1,39 @@
+{
+  "status": "paused",
+  "step": 23501,
+  "max_steps": 30000,
+  "identity": "13c566574f5332696735479049afcf50e7230fc530b92a68d859bacb0c72993c",
+  "world_size": 1,
+  "global_batch_size": 16,
+  "rank_metrics": [
+    {
+      "rank": 0,
+      "loss": 0.007493899902328849,
+      "seconds": 2.9800760689831804,
+      "free_mib": 5107.8125,
+      "peak_allocated_mib": 17787.65869140625,
+      "gradient_norm": 0.11916337162256241,
+      "samples": {
+        "replay_clean": 94021,
+        "target_clean": 93942,
+        "target_randomized": 188053
+      }
+    }
+  ],
+  "validation": {
+    "step": 23500,
+    "losses": {
+      "replay_clean": 0.023918132811215603,
+      "target_clean": 0.008193562291562557,
+      "target_randomized": 0.010958290304988622
+    },
+    "episodes": {
+      "replay_clean": 225,
+      "target_clean": 25,
+      "target_randomized": 50
+    },
+    "scope": "deterministic held-out action loss, not rollout success"
+  },
+  "updated_at": 1792493486.4649477,
+  "launch_id": "1792420252037144458"
+}

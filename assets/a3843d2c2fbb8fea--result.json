@@ -1,0 +1,346 @@
+{
+  "status": "pass",
+  "scope": "language_vision",
+  "resolution": 256,
+  "steps_requested": 8,
+  "formal_training": false,
+  "loss": "action flow matching",
+  "non_vlm_frozen": false,
+  "action_scope": "attention q/k/v/o LoRA + state/action in/out projections; MoE frozen",
+  "rank": 16,
+  "alpha": 32,
+  "micro_batch": 1,
+  "started_at": 1792398384.911847,
+  "metrics": [
+    {
+      "step": 1,
+      "loss": 0.10212688148021698,
+      "seconds": 2.0036256650055293,
+      "grad_norm": 0.8161830306053162,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 45.14519970677793
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 49.24400166794658
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 138.01224635244353
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 82.43883967399597
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13477.603515625,
+      "peak_reserved_mib": 14032.0,
+      "gpu_free_mib": 9549.8125
+    },
+    {
+      "step": 2,
+      "loss": 0.14818157255649567,
+      "seconds": 0.4803670770052122,
+      "grad_norm": 1.023386836051941,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 53.80529111955548
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 48.86254320792068
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 137.4351252155773
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 97.52562671899796
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13840.94189453125,
+      "peak_reserved_mib": 14036.0,
+      "gpu_free_mib": 9545.8125
+    },
+    {
+      "step": 3,
+      "loss": 0.14063836634159088,
+      "seconds": 0.6315410259994678,
+      "grad_norm": 0.9373949766159058,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 50.651120471888134
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 47.425516811596026
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 131.5252439544832
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 84.97530448436737
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13840.94189453125,
+      "peak_reserved_mib": 14036.0,
+      "gpu_free_mib": 9545.8125
+    },
+    {
+      "step": 4,
+      "loss": 0.13889582455158234,
+      "seconds": 0.4758984319923911,
+      "grad_norm": 1.0842832326889038,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 80.53515283206798
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 65.63881182619298
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 183.8962927399749
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 116.61204040050507
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13840.94189453125,
+      "peak_reserved_mib": 14036.0,
+      "gpu_free_mib": 9545.8125
+    },
+    {
+      "step": 5,
+      "loss": 0.16934438049793243,
+      "seconds": 0.4706882879982004,
+      "grad_norm": 1.395503044128418,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 104.44857578685333
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 66.92738214296696
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 337.80043440324755
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 178.9588327407837
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13840.94189453125,
+      "peak_reserved_mib": 14036.0,
+      "gpu_free_mib": 9545.8125
+    },
+    {
+      "step": 6,
+      "loss": 0.5611081123352051,
+      "seconds": 0.48183236800832674,
+      "grad_norm": 2.0584073066711426,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 70.97341248901648
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 82.49313803610858
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 105.1940197782283
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 142.8715159893036
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13840.94189453125,
+      "peak_reserved_mib": 14036.0,
+      "gpu_free_mib": 9545.8125
+    },
+    {
+      "step": 7,
+      "loss": 0.09197729825973511,
+      "seconds": 0.4692886639968492,
+      "grad_norm": 0.7591708302497864,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 49.54596154190949
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 52.097467572450114
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 157.9114246863274
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 77.52058619260788
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13840.94189453125,
+      "peak_reserved_mib": 14036.0,
+      "gpu_free_mib": 9545.8125
+    },
+    {
+      "step": 8,
+      "loss": 0.5103519558906555,
+      "seconds": 0.4720592559897341,
+      "grad_norm": 2.149609088897705,
+      "gradient_coverage": {
+        "language": {
+          "tensors_with_grad": 496,
+          "abs_sum": 194.1231977705902
+        },
+        "vision": {
+          "tensors_with_grad": 208,
+          "abs_sum": 237.4559256217326
+        },
+        "action_attention": {
+          "tensors_with_grad": 288,
+          "abs_sum": 391.7750216884357
+        },
+        "action_projections": {
+          "tensors_with_grad": 6,
+          "abs_sum": 212.49670588970184
+        }
+      },
+      "allocated_mib": 12996.916015625,
+      "peak_allocated_mib": 13840.94189453125,
+      "peak_reserved_mib": 14036.0,
+      "gpu_free_mib": 9545.8125
+    }
+  ],
+  "base_parameter_counts": {
+    "language": 4022468096,
+    "vision": 415347712,
+    "non_vlm": 1938090551
+  },
+  "trainable_parameters": 48067895,
+  "target_modules": {
+    "vlm": 356,
+    "action_attention": 144
+  },
+  "trainable_by_group": {
+    "language": 33030144,
+    "vision": 7241728,
+    "action_attention": 7667712,
+    "action_projections": 128311
+  },
+  "versions": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.3",
+    "peft": "0.15.2"
+  },
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "device_memory_mib": 24082.875,
+  "batch_shapes": {
+    "images": [
+      1,
+      3,
+      256,
+      1536
+    ],
+    "img_masks": [
+      1,
+      3
+    ],
+    "state": [
+      1,
+      55
+    ],
+    "lang_tokens": [
+      1,
+      72
+    ],
+    "lang_masks": [
+      1,
+      72
+    ],
+    "actions": [
+      1,
+      50,
+      55
+    ],
+    "action_is_pad": [
+      1,
+      50
+    ],
+    "joint_mask": [
+      1,
+      50,
+      55
+    ],
+    "image_grid_thw": [
+      1,
+      3,
+      3
+    ]
+  },
+  "image_grid_thw": [
+    [
+      [
+        1,
+        16,
+        16
+      ],
+      [
+        1,
+        16,
+        16
+      ],
+      [
+        1,
+        16,
+        16
+      ]
+    ]
+  ],
+  "validation_loss_before": 0.11029429733753204,
+  "learning_rates": {
+    "language": 2e-05,
+    "vision": 5e-06,
+    "action_attention": 0.0001,
+    "action_projections": 0.0001
+  },
+  "validation_loss_after": 0.10877282172441483,
+  "frozen_parameters_sha256_before": "ee698db50fa8480e406d9912366a45426cdddf5d84a87896a658f760ea2b8c84",
+  "frozen_parameters_sha256_after": "ee698db50fa8480e406d9912366a45426cdddf5d84a87896a658f760ea2b8c84",
+  "adapter_changed": true,
+  "changed_by_group": {
+    "language": true,
+    "vision": true,
+    "action_attention": true,
+    "action_projections": true
+  },
+  "median_step_seconds_excluding_first_two": 0.4739788439910626,
+  "peak_allocated_mib": 13840.94189453125,
+  "peak_reserved_mib": 14036.0,
+  "finished_at": 1792398442.371046
+}

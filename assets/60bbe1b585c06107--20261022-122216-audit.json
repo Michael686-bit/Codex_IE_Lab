@@ -1,0 +1,202 @@
+{
+  "checked_at_beijing": "2026-10-22T12:22:16.337488+08:00",
+  "status": "evaluating",
+  "completed_episodes": 445,
+  "successes": 57,
+  "settings": {
+    "clean": {
+      "episodes": 250,
+      "successes": 35,
+      "success_rate": 0.14
+    },
+    "randomized": {
+      "episodes": 195,
+      "successes": 22,
+      "success_rate": 0.11282051282051282
+    }
+  },
+  "blocked_cases": {
+    "randomized/place_bread_skillet": {
+      "blocked_episode": 0,
+      "missing_episodes": 5,
+      "failure_evidence": {
+        "phase": "expert_check",
+        "episode": 0,
+        "seed": 200004,
+        "time": 1792637838.525877,
+        "error": "RuntimeError('Pinned scene 200004 failed expert feasibility check')",
+        "traceback": "Traceback (most recent call last):\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 517, in <module>\n    main(usr_args)\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 186, in main\n    st_seed, suc_num = eval_policy(task_name,\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 310, in eval_policy\n    raise RuntimeError(f'Pinned scene {now_seed} failed expert feasibility check')\nRuntimeError: Pinned scene 200004 failed expert feasibility check\n",
+        "kind": "expert_feasibility",
+        "source": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/place_bread_skillet/failure.json"
+      }
+    },
+    "randomized/place_can_basket": {
+      "blocked_episode": 3,
+      "missing_episodes": 2,
+      "failure_evidence": {
+        "phase": "expert_check",
+        "episode": 3,
+        "seed": 200008,
+        "time": 1792638634.0122342,
+        "error": "RuntimeError('Pinned scene 200008 failed expert feasibility check')",
+        "traceback": "Traceback (most recent call last):\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 517, in <module>\n    main(usr_args)\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 186, in main\n    st_seed, suc_num = eval_policy(task_name,\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 310, in eval_policy\n    raise RuntimeError(f'Pinned scene {now_seed} failed expert feasibility check')\nRuntimeError: Pinned scene 200008 failed expert feasibility check\n",
+        "kind": "expert_feasibility",
+        "source": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/place_can_basket/failure.json"
+      }
+    },
+    "randomized/put_bottles_dustbin": {
+      "blocked_episode": 1,
+      "missing_episodes": 4,
+      "failure_evidence": {
+        "phase": "expert_check",
+        "episode": 1,
+        "seed": 200003,
+        "time": 1792642230.1468298,
+        "error": "RuntimeError('Pinned scene 200003 feasibility check failed')",
+        "traceback": "Traceback (most recent call last):\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 279, in eval_policy\n    episode_info = TASK_ENV.play_once()\n  File \"/competition/sources/RoboTwin/./envs/put_bottles_dustbin.py\", line 97, in play_once\n    right_action[1][0].target_pose[2] += delta_dis\nIndexError: list index out of range\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 517, in <module>\n    main(usr_args)\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 186, in main\n    st_seed, suc_num = eval_policy(task_name,\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 294, in eval_policy\n    raise RuntimeError(f'Pinned scene {now_seed} feasibility check failed') from e\nRuntimeError: Pinned scene 200003 feasibility check failed\n",
+        "kind": "expert_feasibility",
+        "source": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/put_bottles_dustbin/failure.json"
+      }
+    },
+    "randomized/put_object_cabinet": {
+      "blocked_episode": 1,
+      "missing_episodes": 4,
+      "failure_evidence": {
+        "phase": "expert_check",
+        "episode": 1,
+        "seed": 200043,
+        "time": 1792642369.3120131,
+        "error": "RuntimeError('Pinned scene 200043 failed expert feasibility check')",
+        "traceback": "Traceback (most recent call last):\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 517, in <module>\n    main(usr_args)\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 186, in main\n    st_seed, suc_num = eval_policy(task_name,\n  File \"/competition/reports/balanced50-eval500-20261021/code/client.py\", line 310, in eval_policy\n    raise RuntimeError(f'Pinned scene {now_seed} failed expert feasibility check')\nRuntimeError: Pinned scene 200043 failed expert feasibility check\n",
+        "kind": "expert_feasibility",
+        "source": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/put_object_cabinet/failure.json"
+      }
+    }
+  },
+  "missing_episodes": 55,
+  "integrity": "actual model weight, code/protocol, episode journals/videos, fixed specs, full-group summary, reference and runner/container GPU identities verified",
+  "container_bindings": {
+    "balanced50-eval500-30k-policy": {
+      "running": true,
+      "gpu": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438"
+    },
+    "balanced50-eval500-30k-sim": {
+      "running": true,
+      "gpu": "GPU-25d3bc21-79e1-c01d-3906-22a120990f4a"
+    }
+  },
+  "replay_entries": 8,
+  "recent_completed_growth": 27,
+  "recent_window_seconds": 1363.0076839923859,
+  "recent_episodes_per_hour": 71.31287749992097,
+  "mean_inference_seconds": 0.677145011304868,
+  "retry_counts": {
+    "clean/dump_bin_bigbin": {
+      "4:initialization": 2
+    },
+    "clean/handover_block": {
+      "3:initialization": 1
+    },
+    "clean/handover_mic": {
+      "0:initialization": 2
+    },
+    "clean/open_microwave": {
+      "4:initialization": 2
+    },
+    "clean/pick_diverse_bottles": {
+      "2:initialization": 1,
+      "3:initialization": 1,
+      "4:initialization": 1
+    },
+    "clean/place_bread_skillet": {
+      "0:initialization": 1
+    },
+    "clean/place_can_basket": {
+      "0:initialization": 1,
+      "1:initialization": 2
+    },
+    "clean/place_empty_cup": {
+      "3:initialization": 2
+    },
+    "clean/put_bottles_dustbin": {
+      "1:initialization": 1
+    },
+    "clean/put_object_cabinet": {
+      "0:initialization": 2,
+      "repair1:1:initialization": 2,
+      "repair2:4:initialization": 1
+    },
+    "randomized/dump_bin_bigbin": {
+      "3:initialization": 2,
+      "repair1:3:initialization": 2
+    },
+    "randomized/pick_diverse_bottles": {
+      "4:initialization": 1
+    },
+    "randomized/place_bread_skillet": {
+      "0:initialization": 2
+    },
+    "randomized/place_can_basket": {
+      "1:initialization": 1,
+      "3:initialization": 2
+    },
+    "randomized/put_bottles_dustbin": {
+      "1:initialization": 2
+    },
+    "randomized/put_object_cabinet": {
+      "1:initialization": 2
+    },
+    "randomized/scan_object": {
+      "3:initialization": 1
+    }
+  },
+  "eta": null,
+  "resource_wait": {
+    "status": "validated_waiting_resources",
+    "resources": {
+      "policy_gpu_uuid": {
+        "free_mib": 10556,
+        "formal_owned_mib": 13504,
+        "projected_free_after_formal_pause_mib": 24060
+      },
+      "sim_gpu_uuid": {
+        "free_mib": 4302,
+        "formal_owned_mib": 5635,
+        "projected_free_after_formal_pause_mib": 9937
+      }
+    },
+    "incidents": [
+      "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+      "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+      "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+      "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+    ],
+    "formal_evaluation_unchanged": true,
+    "required_free_mib_per_gpu": 21000
+  },
+  "validated_candidates": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+  "validated_not_applied": true,
+  "diagnostic_budgets": {
+    "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility": {
+      "diagnostic_trials": 9,
+      "repair_candidates": 2,
+      "active_seconds": 188.30103788315319
+    },
+    "randomized/place_can_basket:episode3:seed200008:expert_feasibility": {
+      "diagnostic_trials": 3,
+      "repair_candidates": 1,
+      "active_seconds": 67.01281521603232
+    },
+    "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility": {
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 100.39919589605415
+    },
+    "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility": {
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 86.31589961796999
+    }
+  },
+  "formal_evaluation_left_running": true
+}

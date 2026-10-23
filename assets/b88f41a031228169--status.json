@@ -1,0 +1,7 @@
+{
+  "phase": "paused",
+  "updated_at": 1792493512.3068786,
+  "run_name": "targeted30k-20261019",
+  "config": "configs/targeted-full-lora-30k.json",
+  "error": "RuntimeError('Pipeline stop requested; inspect saved latest checkpoint')"
+}

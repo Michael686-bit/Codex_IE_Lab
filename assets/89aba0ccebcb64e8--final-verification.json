@@ -1,0 +1,2445 @@
+{
+  "checked_at_beijing": "2026-10-22T14:00:46.683920+08:00",
+  "status": "complete_verified",
+  "completed_at_beijing": "2026-10-22T13:52:25.980884+08:00",
+  "overall": {
+    "cases": 100,
+    "episodes": 500,
+    "successes": 68,
+    "success_rate": 0.136
+  },
+  "settings": {
+    "clean": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 35,
+      "success_rate": 0.14
+    },
+    "randomized": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 33,
+      "success_rate": 0.132
+    }
+  },
+  "valid_video_count": 500,
+  "video_sha256_and_all_packets_verified": true,
+  "fixed_seeds_and_instructions_all_match": true,
+  "results_journals_summary_all_match": true,
+  "all_496_pre_repair_records_and_actual_videos_unchanged": true,
+  "historical_failure_counts_preserved": true,
+  "no_pending_or_blocked_cases": true,
+  "all_repair_jobs_resolved": true,
+  "model_checkpoint": "outputs/balanced50_ddp/balanced50-clean30k-dual/checkpoints/step_030000",
+  "weight_sha256": "b9f8282e6919c1089d65ff49276b5a91b43ede5a62dad3ffbd59814513989a7b",
+  "code_identity": "78cda5cfd7968e00ed46e89654961bbd83b48cba7bb31521e292d3d9e5976ecd",
+  "reference_comparison": {
+    "max_abs_error": 0.0,
+    "mean_abs_error": 0.0,
+    "close": true,
+    "atol": 1e-05,
+    "rtol": 1e-05
+  },
+  "protocol": {
+    "settings": [
+      "clean",
+      "randomized"
+    ],
+    "episodes": 5,
+    "seed_group": 1,
+    "torch_seed_per_reset": 42,
+    "precision": "BF16 autocast, FP32 updated weights",
+    "resolution": [
+      256,
+      256
+    ],
+    "action_chunk": 50,
+    "execution_horizon": 50,
+    "instruction_type": "unseen",
+    "denoiser": "none",
+    "raytracing_samples_per_pixel": 32,
+    "purpose_mode": "verification",
+    "retry_policy": "maximum2 failures per pending episode; preserve prefix; quarantine expert and native scene setup failures; continue remaining cases",
+    "inactivity_timeout_seconds": 300,
+    "tasks": [
+      "adjust_bottle",
+      "beat_block_hammer",
+      "blocks_ranking_rgb",
+      "blocks_ranking_size",
+      "click_alarmclock",
+      "click_bell",
+      "dump_bin_bigbin",
+      "grab_roller",
+      "handover_block",
+      "handover_mic",
+      "hanging_mug",
+      "lift_pot",
+      "move_can_pot",
+      "move_pillbottle_pad",
+      "move_playingcard_away",
+      "move_stapler_pad",
+      "open_laptop",
+      "open_microwave",
+      "pick_diverse_bottles",
+      "pick_dual_bottles",
+      "place_a2b_left",
+      "place_a2b_right",
+      "place_bread_basket",
+      "place_bread_skillet",
+      "place_burger_fries",
+      "place_can_basket",
+      "place_cans_plasticbox",
+      "place_container_plate",
+      "place_dual_shoes",
+      "place_empty_cup",
+      "place_fan",
+      "place_mouse_pad",
+      "place_object_basket",
+      "place_object_scale",
+      "place_object_stand",
+      "place_phone_stand",
+      "place_shoe",
+      "press_stapler",
+      "put_bottles_dustbin",
+      "put_object_cabinet",
+      "rotate_qrcode",
+      "scan_object",
+      "shake_bottle",
+      "shake_bottle_horizontally",
+      "stack_blocks_three",
+      "stack_blocks_two",
+      "stack_bowls_three",
+      "stack_bowls_two",
+      "stamp_seal",
+      "turn_switch"
+    ],
+    "images": {
+      "lingbo-competition-model-train:be969b8": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+      "lingbo-competition-sim:13c3c47": "sha256:adee5219ad5464c2e84d635ccb174151b0dd9e2bc01a05e99d1117dfe3312e4d"
+    },
+    "manifest_sha256": "1a317724e083571ff7e3b9fe9a6f75ec9256e70ab9df7aae9bc0956e7f6005ad",
+    "norm_sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+    "code_identity": "78cda5cfd7968e00ed46e89654961bbd83b48cba7bb31521e292d3d9e5976ecd",
+    "expert_replay": {
+      "task": "dump_bin_bigbin",
+      "setting": "clean",
+      "seed": 200014,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-200014.json",
+      "sha256": "9241c41da6eff2e2f98e79baf2c7859ec2492cce3257b44d671dc57c8396a924",
+      "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions."
+    },
+    "expert_replays": [
+      {
+        "task": "dump_bin_bigbin",
+        "setting": "clean",
+        "seed": 200014,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-200014.json",
+        "sha256": "9241c41da6eff2e2f98e79baf2c7859ec2492cce3257b44d671dc57c8396a924",
+        "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions."
+      },
+      {
+        "task": "handover_mic",
+        "setting": "clean",
+        "seed": 200000,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-handover-mic-200000.json",
+        "sha256": "23643d874adcdd2fcc730261654004b9c39a3065a15dc79381682303eb4b64b6",
+        "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions."
+      },
+      {
+        "task": "open_microwave",
+        "setting": "clean",
+        "seed": 200008,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-open-microwave-200008.json",
+        "sha256": "2020803c0c5a673e6324284cb13bd2cc4805e01a38f17170ecee99797293bf46",
+        "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions."
+      },
+      {
+        "task": "place_can_basket",
+        "setting": "clean",
+        "seed": 200003,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-place-can-basket-200003.json",
+        "sha256": "b04781610233bd490376bf1b39c2043368eb8eef7c5b5d1acc1051db76faefae",
+        "purpose": "Two independent successful native expert replays including original failed-placement fallback; policy uses fresh setup and original model actions"
+      },
+      {
+        "task": "place_empty_cup",
+        "setting": "clean",
+        "seed": 200003,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-place-empty-cup-200003.json",
+        "sha256": "2a33892bf0c673710a234256f3198af0d39b51cbcb780801fa29d76d1c284c72",
+        "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions"
+      },
+      {
+        "task": "put_object_cabinet",
+        "setting": "clean",
+        "seed": 200000,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-put-object-cabinet-200000.json",
+        "sha256": "28650e8a80531feb67345b1333a9a1bc9bd736db8c4a10f24daecdb9229f71ee",
+        "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions"
+      },
+      {
+        "task": "put_object_cabinet",
+        "setting": "clean",
+        "seed": 200008,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-put-object-cabinet-200008.json",
+        "sha256": "960d95e8c03223cd2386b2ec659c061b0643005087c993b8f10d7f7e2a713b44",
+        "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions"
+      },
+      {
+        "task": "dump_bin_bigbin",
+        "setting": "randomized",
+        "seed": 200009,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-dump-bin-bigbin-200009.json",
+        "sha256": "6d21854f7ffa8eb02faf652f1bdcccffc956e193a0247c9d8db6be8c841dc51c",
+        "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions"
+      },
+      {
+        "task": "place_bread_skillet",
+        "setting": "randomized",
+        "seed": 200004,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-place-bread-skillet-200004.json",
+        "sha256": "e4935e713844bb4757783137bc497d746006b194f18ecedd1e9445dab5783b53",
+        "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged"
+      },
+      {
+        "task": "place_can_basket",
+        "setting": "randomized",
+        "seed": 200008,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-place-can-basket-200008.json",
+        "sha256": "4d13d728dd82a82f6d990205a87de6f4d66eb22efbfb1f9aa8b36bd08dc1db13",
+        "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged"
+      },
+      {
+        "task": "put_bottles_dustbin",
+        "setting": "randomized",
+        "seed": 200003,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-put-bottles-dustbin-200003.json",
+        "sha256": "8a3ad1afc4b57e1f41a80838016f58550693cade68bf2d1c3cc8f4e446804d0d",
+        "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged"
+      },
+      {
+        "task": "put_object_cabinet",
+        "setting": "randomized",
+        "seed": 200043,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-put-object-cabinet-200043.json",
+        "sha256": "0683f8e070a4e521b8f68e9b5e12e554d8a486a781ebc143f48f0f7ec27a49a1",
+        "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged"
+      },
+      {
+        "task": "stack_bowls_three",
+        "setting": "randomized",
+        "seed": 200003,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-stack-bowls-three-200003.json",
+        "sha256": "dff8f38f8b9ed4a7755faaba5431895c853e5d83141f2fc09a6c50b2a1bca9c3",
+        "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged"
+      },
+      {
+        "task": "stamp_seal",
+        "setting": "randomized",
+        "seed": 200006,
+        "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-stamp-seal-200006.json",
+        "sha256": "72a950d3c7d18ca2061a90127e378bacf5eeed99edd477ba520bd8bd05c71f02",
+        "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged"
+      }
+    ]
+  },
+  "policy_decisions_accepted": 5482,
+  "total_policy_inference_seconds": 3695.1430173615518,
+  "mean_policy_inference_seconds": 0.6740501673406698,
+  "all_case_attempt_seconds": 32711.733010231546,
+  "elapsed_wall_hours_including_pauses": 28.04967522064845,
+  "replay_repair_scenes": [
+    {
+      "task": "dump_bin_bigbin",
+      "setting": "clean",
+      "seed": 200014,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-200014.json",
+      "sha256": "9241c41da6eff2e2f98e79baf2c7859ec2492cce3257b44d671dc57c8396a924",
+      "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions.",
+      "formal_episode": 4,
+      "formal_model_success": false,
+      "formal_action_steps": 600,
+      "formal_video_sha256": "089296ea4bb51d292c62d3c5dd5460b79c180a3bfa80a5115a188bef0337714e"
+    },
+    {
+      "task": "handover_mic",
+      "setting": "clean",
+      "seed": 200000,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-handover-mic-200000.json",
+      "sha256": "23643d874adcdd2fcc730261654004b9c39a3065a15dc79381682303eb4b64b6",
+      "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions.",
+      "formal_episode": 0,
+      "formal_model_success": false,
+      "formal_action_steps": 600,
+      "formal_video_sha256": "9628b31bde55fc8b8e1a24929707e73690670005a095d0268e1229c0446c765b"
+    },
+    {
+      "task": "open_microwave",
+      "setting": "clean",
+      "seed": 200008,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-open-microwave-200008.json",
+      "sha256": "2020803c0c5a673e6324284cb13bd2cc4805e01a38f17170ecee99797293bf46",
+      "purpose": "Replay verified native expert joint paths, then enforce original success predicate. Policy episode uses original fresh setup and model actions.",
+      "formal_episode": 4,
+      "formal_model_success": true,
+      "formal_action_steps": 36,
+      "formal_video_sha256": "44e895b5ce3e563f5fdb7b5a4e2b561b74d1c3021d20e06b49e02986123904e7"
+    },
+    {
+      "task": "place_can_basket",
+      "setting": "clean",
+      "seed": 200003,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-place-can-basket-200003.json",
+      "sha256": "b04781610233bd490376bf1b39c2043368eb8eef7c5b5d1acc1051db76faefae",
+      "purpose": "Two independent successful native expert replays including original failed-placement fallback; policy uses fresh setup and original model actions",
+      "formal_episode": 1,
+      "formal_model_success": false,
+      "formal_action_steps": 700,
+      "formal_video_sha256": "e46fe76e947047620ee5c7c2dd2a32542e268302cae47b086fd63657e38d164e"
+    },
+    {
+      "task": "place_empty_cup",
+      "setting": "clean",
+      "seed": 200003,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-place-empty-cup-200003.json",
+      "sha256": "2a33892bf0c673710a234256f3198af0d39b51cbcb780801fa29d76d1c284c72",
+      "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions",
+      "formal_episode": 3,
+      "formal_model_success": false,
+      "formal_action_steps": 500,
+      "formal_video_sha256": "2c6142757eee8e77caffebb56f0884e7131395da4759b77cc601983fc7c5e32f"
+    },
+    {
+      "task": "put_object_cabinet",
+      "setting": "clean",
+      "seed": 200000,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-put-object-cabinet-200000.json",
+      "sha256": "28650e8a80531feb67345b1333a9a1bc9bd736db8c4a10f24daecdb9229f71ee",
+      "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions",
+      "formal_episode": 0,
+      "formal_model_success": false,
+      "formal_action_steps": 700,
+      "formal_video_sha256": "cc6b240bd95f778ed2b4a46b0bc5a605e783ddd673fb162ab40bbf951789ce24"
+    },
+    {
+      "task": "put_object_cabinet",
+      "setting": "clean",
+      "seed": 200008,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-put-object-cabinet-200008.json",
+      "sha256": "960d95e8c03223cd2386b2ec659c061b0643005087c993b8f10d7f7e2a713b44",
+      "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions",
+      "formal_episode": 1,
+      "formal_model_success": false,
+      "formal_action_steps": 700,
+      "formal_video_sha256": "ac5ccc0d9805c225c651a20ef21181821813f39253ae3c3595d72bedd9306fd4"
+    },
+    {
+      "task": "dump_bin_bigbin",
+      "setting": "randomized",
+      "seed": 200009,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-dump-bin-bigbin-200009.json",
+      "sha256": "6d21854f7ffa8eb02faf652f1bdcccffc956e193a0247c9d8db6be8c841dc51c",
+      "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions",
+      "formal_episode": 3,
+      "formal_model_success": false,
+      "formal_action_steps": 600,
+      "formal_video_sha256": "65bcdf63bb63b298161f63195f73f798c773f79cef7ec18190641160dae1b507"
+    },
+    {
+      "task": "place_bread_skillet",
+      "setting": "randomized",
+      "seed": 200004,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-place-bread-skillet-200004.json",
+      "sha256": "e4935e713844bb4757783137bc497d746006b194f18ecedd1e9445dab5783b53",
+      "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged",
+      "formal_episode": 0,
+      "formal_model_success": false,
+      "formal_action_steps": 500,
+      "formal_video_sha256": "d45e3b575ec3114e68a7a68c5695107d45d5078d34f87db6ca8cafbc799c3904"
+    },
+    {
+      "task": "place_can_basket",
+      "setting": "randomized",
+      "seed": 200008,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-place-can-basket-200008.json",
+      "sha256": "4d13d728dd82a82f6d990205a87de6f4d66eb22efbfb1f9aa8b36bd08dc1db13",
+      "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged",
+      "formal_episode": 3,
+      "formal_model_success": false,
+      "formal_action_steps": 700,
+      "formal_video_sha256": "9a683b01a7ad5e56aa293e554ecf83f226b0380bd6e48f6e2a7a03283eb5c359"
+    },
+    {
+      "task": "put_bottles_dustbin",
+      "setting": "randomized",
+      "seed": 200003,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-put-bottles-dustbin-200003.json",
+      "sha256": "8a3ad1afc4b57e1f41a80838016f58550693cade68bf2d1c3cc8f4e446804d0d",
+      "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged",
+      "formal_episode": 1,
+      "formal_model_success": false,
+      "formal_action_steps": 1700,
+      "formal_video_sha256": "cb8456f5afd6ec72dc6b60459a933dce73720e65611f560fd30226d803e060f0"
+    },
+    {
+      "task": "put_object_cabinet",
+      "setting": "randomized",
+      "seed": 200043,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-put-object-cabinet-200043.json",
+      "sha256": "0683f8e070a4e521b8f68e9b5e12e554d8a486a781ebc143f48f0f7ec27a49a1",
+      "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged",
+      "formal_episode": 1,
+      "formal_model_success": false,
+      "formal_action_steps": 700,
+      "formal_video_sha256": "eae6f08d084293fcaca0227033342bda53d973afd65a1fdfd9dfc2595e5f8cc6"
+    },
+    {
+      "task": "stack_bowls_three",
+      "setting": "randomized",
+      "seed": 200003,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-stack-bowls-three-200003.json",
+      "sha256": "dff8f38f8b9ed4a7755faaba5431895c853e5d83141f2fc09a6c50b2a1bca9c3",
+      "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged",
+      "formal_episode": 1,
+      "formal_model_success": false,
+      "formal_action_steps": 1200,
+      "formal_video_sha256": "6b7a75d349bbc5fefc7e0363dddad04c5b759b45f57a73e5e78e8c58a7dab7cd"
+    },
+    {
+      "task": "stamp_seal",
+      "setting": "randomized",
+      "seed": 200006,
+      "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-randomized-stamp-seal-200006.json",
+      "sha256": "72a950d3c7d18ca2061a90127e378bacf5eeed99edd477ba520bd8bd05c71f02",
+      "purpose": "Independently validated full native expert replay and original policy initialization; native task actions and success predicate unchanged",
+      "formal_episode": 1,
+      "formal_model_success": false,
+      "formal_action_steps": 400,
+      "formal_video_sha256": "75726e6b009860e01139bf4a467fd7a680ee2ecfa13987b8e81f5385584e0089"
+    }
+  ],
+  "repair_jobs": {
+    "dump_bin_bigbin/clean/200014": {
+      "state": "resolved",
+      "historical_repair": true,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-scene-diagnostic-20261021/repair-applied.json",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-scene-diagnostic-20261021/resume-verification.json",
+      "new_automatic_diagnostic_trials": 0,
+      "new_automatic_candidates": 0
+    },
+    "handover_mic/clean/200000": {
+      "state": "resolved",
+      "historical_repair": true,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-handover-mic-repair-20261021/repair-applied.json",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-handover-mic-repair-20261021/resume-verification.json",
+      "new_automatic_diagnostic_trials": 0,
+      "new_automatic_candidates": 0
+    },
+    "clean/open_microwave:episode4:seed200008:expert_target_pose_none": {
+      "state": "resolved",
+      "diagnostic_trials": 8,
+      "repair_candidates": 1,
+      "active_seconds": 258.5095313899219,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021",
+      "started_at_beijing": "2026-10-21T16:22:31.811203+08:00",
+      "root_error": "Expert fallback grasp has no valid pre-grasp pose; action constructor rejects None",
+      "hypothesis": "Native expert planner target selection is unstable or selects an unsuitable original candidate; capture and independently replay a genuinely successful original-criteria trajectory",
+      "last_action": "Blocked scene completed successfully in36 policy steps; subsequent task actions advanced",
+      "worker_pid": null,
+      "selected_capture": "200008-capture-phase-d",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021/repair-applied.json",
+      "new_code_identity": "a30fce7f5c9181e64c2eac68a69fae0e235e29182f33faba25515ad464aaeb91",
+      "runtime_record": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021/resume-launch.json",
+      "last_update_beijing": "2026-10-21T16:34:14.237182+08:00",
+      "resolved_at_beijing": "2026-10-21T16:37:04.278826+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-open-microwave-repair-20261021/resume-verification.json",
+      "progress_observations": [
+        {
+          "case": "clean/open_microwave",
+          "seed": 200008,
+          "completed": true,
+          "policy_steps": 36
+        },
+        {
+          "case": "clean/pick_diverse_bottles",
+          "episode": 1,
+          "seed": 200002,
+          "execution_horizon": 50,
+          "predicted_actions": 50,
+          "steps_before": 50,
+          "steps_after": 100,
+          "inference_seconds": 0.7003255460003857,
+          "success": false
+        }
+      ]
+    },
+    "clean/pick_diverse_bottles:episode2:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "resolution": "controller built-in same-version retry passed expert gate and policy execution advanced",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "checked_at_beijing": "2026-10-21T16:40:32.277526+08:00",
+      "episode_completed": true,
+      "observed_policy_steps": 400,
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/pick_diverse_bottles",
+      "last_action": "no external intervention; preserve per-episode failure counters"
+    },
+    "clean/pick_diverse_bottles:episode3:seed200010:expert_feasibility": {
+      "state": "resolved",
+      "resolution": "controller built-in same-version retry passed expert gate and policy execution advanced",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "checked_at_beijing": "2026-10-21T16:40:32.277526+08:00",
+      "episode_completed": true,
+      "observed_policy_steps": 400,
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/pick_diverse_bottles",
+      "last_action": "no external intervention; preserve per-episode failure counters"
+    },
+    "controller-scene-isolation-v1": {
+      "state": "resolved",
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021",
+      "last_action": "Formal episode count advanced126->127 with blocked case retained",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/resume-verification.json"
+    },
+    "clean/place_can_basket:episode1:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 3,
+      "candidate_count": 1,
+      "active_seconds": 74.5055520980386,
+      "failure_counts_preserved": {
+        "0:initialization": 1,
+        "1:initialization": 2
+      },
+      "last_action": "Formal episode200003 completed700 model steps and committed failure video; subsequent seed200004 executing",
+      "worker_pid": null,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/place-replay-applied.json",
+      "resolved_at_beijing": "2026-10-21T17:35:48.681188+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-reliability-20261021/resume-verification.json"
+    },
+    "clean/place_empty_cup:episode3:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 5,
+      "repair_candidates": 2,
+      "active_seconds": 109.50522524997359,
+      "started_at_beijing": "2026-10-21T18:10:30.726358+08:00",
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-empty-cup-repair-20261021",
+      "last_action": "Formal original seed passed expert gate and policy actions grew from 150 to 500",
+      "diagnostic_allocator_fraction": 0.25,
+      "worker_pid": null,
+      "candidate_count": 1,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-empty-cup-repair-20261021/repair-applied.json",
+      "root_error": "Native final retreat planning failed after placement already met success condition",
+      "selected_capture": "200003-capture-rotlast",
+      "new_code_identity": "74b2b888384180303206bca2d0a3e9179087314b4d6716c9aa23d297e02c2b53",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-empty-cup-repair-20261021/resume-verification.json",
+      "resolved_at_beijing": "2026-10-21T18:17:45.707091+08:00"
+    },
+    "clean/put_bottles_dustbin:episode1:seed200001:expert_feasibility": {
+      "state": "resolved",
+      "resolution": "Controller same-version single retry passed expert gate; fixed seed completed1700 original policy steps and video committed",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "root_error": "Native expert attempted empty action list after planning failure; subsequent original planning succeeded",
+      "checked_at_beijing": "2026-10-21T18:39:46.829676+08:00",
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/put_bottles_dustbin/attempt-logs/attempt001/failure.json",
+      "episode_completed": true,
+      "last_action": "No intervention; no identity or repair_epoch change; historical failure count preserved"
+    },
+    "clean/put_object_cabinet:episode0:seed200000:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 7,
+      "repair_candidates": 2,
+      "active_seconds": 159.96010596805718,
+      "started_at_beijing": "2026-10-21T18:54:45.214055+08:00",
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-repair-20261021",
+      "last_action": "Formal original seed passed expert gate; original model actions grew from 300 to 700",
+      "diagnostic_allocator_fraction": 0.25,
+      "worker_pid": null,
+      "root_error": "Final place_actor pre-placement right-arm plan fails after drawer opens and object lifts; no placement/release executed",
+      "candidate_definitions": {
+        "1": "Select original rotations for both arms; failed: drawer not opened",
+        "2": "Preserve original drawer-arm grasp; bounded selection among original object-arm rotations; no task action or success-predicate edits"
+      },
+      "selected_capture": "200000-capture-object-rotpick1",
+      "candidate_count": 2,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-repair-20261021/repair-applied.json",
+      "new_code_identity": "a16168011d77115f64707ed38e081c9dcf867653d51a2466b384c7a66da8435c",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-repair-20261021/resume-verification.json",
+      "resolved_at_beijing": "2026-10-21T19:02:57.060988+08:00"
+    },
+    "clean/put_object_cabinet:episode1:seed200008:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 91.40912419988308,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-seed200008-repair-20261021",
+      "started_at_beijing": "2026-10-21T19:09:31.533640+08:00",
+      "worker_pid": null,
+      "last_action": "Original fixed scene expert gate passed; model actions grew 150->600",
+      "root_error": "Original object grasp succeeds, opposite drawer-hand planning fails before any drawer opening",
+      "candidate_definitions": {
+        "1": "Preserve original object-hand grasp; bounded choice among original drawer-hand rotations"
+      },
+      "selected_capture": "200008-capture-drawer-rotpick1",
+      "candidate_count": 1,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-seed200008-repair-20261021/repair-applied.json",
+      "new_code_identity": "a16168011d77115f64707ed38e081c9dcf867653d51a2466b384c7a66da8435c",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-seed200008-repair-20261021/resume-verification.json",
+      "resolved_at_beijing": "2026-10-21T19:15:17.844520+08:00"
+    },
+    "clean/put_object_cabinet:episode4:seed200041:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "resolution": "Built-in same-version retry passed original expert gate; original fixed episode completed and entire five-episode case is complete",
+      "repair_epoch_unchanged": 2,
+      "episode_completed": true,
+      "model_steps": 700,
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/put_object_cabinet/attempt-logs/attempt005/failure.json",
+      "checked_at_beijing": "2026-10-21T19:24:57.597126+08:00",
+      "last_action": "No external intervention or identity change; historical single failure preserved"
+    },
+    "randomized/dump_bin_bigbin:episode3:seed200009:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 8,
+      "repair_candidates": 2,
+      "active_seconds": 238.35976707789814,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-dump-seed200009-repair-20261021",
+      "started_at_beijing": "2026-10-21T20:24:44.828840+08:00",
+      "worker_pid": null,
+      "last_action": "Formal original scene passed original expert and stability checks, completed600 model steps and committed video; next seed200012 progressed",
+      "root_error": "Native expert planning succeeds but deskbin is physically lost and garbage spills during handover/pour",
+      "candidate_definitions": {
+        "1": "Bounded choice among original allowed grasp rotations; retain native contacts, transfer, pour actions and six-second delay",
+        "2": "Fix native environment lifecycle between expert and policy setup, exact scene only; unchanged native stability test, setup arguments and physics"
+      },
+      "selected_capture": "200009-capture-rotpick1",
+      "candidate_count": 1,
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/process-isolation-applied.json",
+      "second_root_error": "Original stability check rejects two garbage balls on reused environment policy_setup; no model actions executed",
+      "active_retry_token": "repair1:3:initialization",
+      "active_epoch_failures": 2,
+      "needs_user_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-dump-seed200009-repair-20261021/needs-user.json",
+      "unresolved_error": "UnStableError: original stability check rejects two garbage spheres during fresh policy scene setup",
+      "last_update_beijing": "2026-10-21T20:34:27.459588+08:00",
+      "latest_setup_validation": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/isolation-b/diagnostic.json",
+      "process_isolation_repair": {
+        "historical_auto_candidates_used": 2,
+        "user_directed_candidate": "disposable native expert process",
+        "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/process-isolation-applied.json"
+      },
+      "resolved_at_beijing": "2026-10-22T09:48:04.577897+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/resume-verification.json"
+    },
+    "native-policy-setup-failure-isolation-v1": {
+      "state": "resolved",
+      "evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/repair-applied.json",
+      "last_action": "Formal evaluation advanced290->292 while exact unstable scene remained pending",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/resume-verification.json"
+    },
+    "randomized/pick_diverse_bottles:episode4:seed200019:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 0,
+      "repair_candidates": 0,
+      "active_seconds": 0,
+      "internal_failure_count": 1,
+      "external_restart_count": 0,
+      "repair_epoch_unchanged": 0,
+      "checked_at_beijing": "2026-10-22T10:39:27.107758+08:00",
+      "resolution": "Built-in same-version retry passed original expert gate; fixed seed model rollout advanced normally",
+      "observed_policy_steps": 400,
+      "episode_completed": true,
+      "failure_evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/pick_diverse_bottles/attempt-logs/attempt001/failure.json",
+      "last_action": "No intervention; preserve original pending seed, instruction, model step limit and historical count"
+    },
+    "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 9,
+      "repair_candidates": 2,
+      "active_seconds": 188.30103788315319,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-bread-skillet-seed200004-repair-20261022",
+      "started_at_beijing": "2026-10-22T11:09:21.305679+08:00",
+      "worker_pid": null,
+      "diagnostic_gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+      "diagnostic_torch_allocator_fraction": 0.125,
+      "resource_note": "GPU0 has unrelated protected pretrain service; use available GPU1 only for isolated expert diagnosis; formal bindings unchanged",
+      "last_action": "Original seed200004 advanced200->350->400->500, committed original model failure and valid video; next seed200008 advanced beyond400",
+      "root_error": "All native plans succeed, but final bread horizontal offset is15.6cm/19.4cm instead of below3.5cm; heights pass",
+      "candidate_definitions": {
+        "1": "Bounded choice among original allowed grasp rotation candidates; keep native dual grasp, lift, skillet pose and free placement unchanged",
+        "2": "Select from original bread.iter_contact_points rather than heuristic contact; no new contact geometry or task action changes"
+      },
+      "selected_capture": "200004-capture-contact0",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T12:27:54.563778+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/place_can_basket:episode3:seed200008:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 3,
+      "repair_candidates": 1,
+      "active_seconds": 67.01281521603232,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-can-basket-seed200008-repair-20261022",
+      "started_at_beijing": "2026-10-22T11:20:29.150078+08:00",
+      "worker_pid": null,
+      "diagnostic_gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+      "diagnostic_torch_allocator_fraction": 0.125,
+      "last_action": "Original fixed scene passed native expert check, grew model steps repeatedly, committed real failure and actual video; subsequent fixed scenes advanced",
+      "selected_capture": "200008-capture-native",
+      "root_error": "Native placement uses its original failed-plan fallback; bounded native retry produced a genuinely successful original-criteria trajectory",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T12:46:08.320666+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 100.39919589605415,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-bottles-dustbin-seed200003-repair-20261022",
+      "started_at_beijing": "2026-10-22T12:15:05.486757+08:00",
+      "worker_pid": null,
+      "last_action": "Original fixed scene passed native expert check, grew model steps repeatedly, committed real failure and actual video; subsequent fixed scenes advanced",
+      "candidate_definitions": {
+        "1": "Bounded selection among original task grasp rotation candidates; all original play_once actions and success criteria retained"
+      },
+      "root_error": "First left bottle approach fails before any bottle motion; native next right grasp is empty because planning already failed. Original allowed second feasible rotation solves complete unchanged play_once; all 3 original bottle criteria pass.",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T12:46:08.320666+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 86.31589961796999,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-cabinet-seed200043-repair-20261022",
+      "started_at_beijing": "2026-10-22T12:15:05.486856+08:00",
+      "worker_pid": null,
+      "last_action": "Original fixed seed200043 passed native expert replay, model grew50->100->...->700 and committed real failure/video; all following cabinet episodes and next task advanced",
+      "candidate_definitions": {
+        "1": "Bounded selection among original task grasp rotation candidates; all original play_once actions and success criteria retained"
+      },
+      "root_error": "Drawer opening and object lift pass, final object placement approach planning fails. Select second original feasible rotation only for object hand; preserve native drawer grasp and all original play_once actions.",
+      "substage": "original_formal_scene_committed_and_following_cases_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/apply_repair.py",
+      "joint_apply_incidents": [
+        "randomized/place_bread_skillet:episode0:seed200004:expert_feasibility",
+        "randomized/place_can_basket:episode3:seed200008:expert_feasibility",
+        "randomized/put_bottles_dustbin:episode1:seed200003:expert_feasibility",
+        "randomized/put_object_cabinet:episode1:seed200043:expert_feasibility"
+      ],
+      "last_update_beijing": "2026-10-22T12:20:41.996454+08:00",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/validated-candidates.json",
+      "resource_projection": {
+        "policy_gpu_uuid": {
+          "free_mib": 10556,
+          "formal_owned_mib": 13504,
+          "projected_free_after_formal_pause_mib": 24060
+        },
+        "sim_gpu_uuid": {
+          "free_mib": 4302,
+          "formal_owned_mib": 5635,
+          "projected_free_after_formal_pause_mib": 9937
+        }
+      },
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T13:01:03.237896+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-verification.json"
+    },
+    "randomized/stack_bowls_three:episode1:seed200003:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 3,
+      "repair_candidates": 1,
+      "active_seconds": 65.93987195199588,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022",
+      "started_at_beijing": "2026-10-22T13:15:34.684413+08:00",
+      "worker_pid": null,
+      "last_action": "Original seed200003 passed full native7/12 replay; observed repeated model growth100->...->1200; committed real failure and actual video; following seed200004 advanced250",
+      "candidate_definitions": {
+        "1": "Cache a genuinely successful unchanged native play_once trajectory for this exact fixed scene; no rotation, contact, action or physical change"
+      },
+      "selected_capture": "200003-capture-native",
+      "root_error": "Formal original expert feasibility failed twice; independent unchanged expert native trajectory succeeds all original stack conditions. Prior formal logs lack intermediate poses, so exact historical failing segment is unknown; validate reproducible frozen native trajectory before any apply.",
+      "substage": "original_formal_scene_committed_and_following_seed_advancing",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/apply_repair.py",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/validated-candidate.json",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T13:23:31.109259+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stack-bowls-three-seed200003-repair-20261022/resume-verification.json"
+    },
+    "randomized/stamp_seal:episode1:seed200006:expert_feasibility": {
+      "state": "resolved",
+      "diagnostic_trials": 4,
+      "repair_candidates": 1,
+      "active_seconds": 80.56809398398036,
+      "directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022",
+      "started_at_beijing": "2026-10-22T13:45:43.552526+08:00",
+      "worker_pid": null,
+      "last_action": "Original seed200006 model grew repeatedly to400, committed real failure/video; all remaining fixed scenes complete; full500 records and video packets audited",
+      "candidate_definitions": {
+        "1": "Bounded choice of another original feasible grasp rotation; keep task explicit contacts4/5/6/7 and all native play_once actions unchanged"
+      },
+      "root_error": "Original left seal grasp and5cm lift pass; final target placement approach planning fails. Seal remains grasped45contacts and original target xy errors16.08cm/7.81cm fail.",
+      "substage": "original_formal_scene_committed_and_full_evaluation_complete",
+      "candidate_validated": true,
+      "apply_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/apply_repair.py",
+      "validation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/validated-candidate.json",
+      "selected_capture": "200006-capture-rotpick1",
+      "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/repair-applied.json",
+      "resolved_at_beijing": "2026-10-22T14:00:46.683920+08:00",
+      "verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-stamp-seal-seed200006-repair-20261022/resume-verification.json"
+    }
+  },
+  "tasks": [
+    {
+      "task": "adjust_bottle",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "beat_block_hammer",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "blocks_ranking_rgb",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "blocks_ranking_size",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "click_alarmclock",
+      "clean_successes": 5,
+      "clean_episodes": 5,
+      "randomized_successes": 2,
+      "randomized_episodes": 5,
+      "total_successes": 7,
+      "total_episodes": 10,
+      "success_rate": 0.7
+    },
+    {
+      "task": "click_bell",
+      "clean_successes": 5,
+      "clean_episodes": 5,
+      "randomized_successes": 5,
+      "randomized_episodes": 5,
+      "total_successes": 10,
+      "total_episodes": 10,
+      "success_rate": 1.0
+    },
+    {
+      "task": "dump_bin_bigbin",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "grab_roller",
+      "clean_successes": 1,
+      "clean_episodes": 5,
+      "randomized_successes": 1,
+      "randomized_episodes": 5,
+      "total_successes": 2,
+      "total_episodes": 10,
+      "success_rate": 0.2
+    },
+    {
+      "task": "handover_block",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "handover_mic",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "hanging_mug",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "lift_pot",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "move_can_pot",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "move_pillbottle_pad",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "move_playingcard_away",
+      "clean_successes": 2,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 2,
+      "total_episodes": 10,
+      "success_rate": 0.2
+    },
+    {
+      "task": "move_stapler_pad",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "open_laptop",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 1,
+      "randomized_episodes": 5,
+      "total_successes": 1,
+      "total_episodes": 10,
+      "success_rate": 0.1
+    },
+    {
+      "task": "open_microwave",
+      "clean_successes": 4,
+      "clean_episodes": 5,
+      "randomized_successes": 5,
+      "randomized_episodes": 5,
+      "total_successes": 9,
+      "total_episodes": 10,
+      "success_rate": 0.9
+    },
+    {
+      "task": "pick_diverse_bottles",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "pick_dual_bottles",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_a2b_left",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 1,
+      "randomized_episodes": 5,
+      "total_successes": 1,
+      "total_episodes": 10,
+      "success_rate": 0.1
+    },
+    {
+      "task": "place_a2b_right",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_bread_basket",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_bread_skillet",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_burger_fries",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_can_basket",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_cans_plasticbox",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_container_plate",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_dual_shoes",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_empty_cup",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_fan",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_mouse_pad",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_object_basket",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_object_scale",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_object_stand",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 1,
+      "randomized_episodes": 5,
+      "total_successes": 1,
+      "total_episodes": 10,
+      "success_rate": 0.1
+    },
+    {
+      "task": "place_phone_stand",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "place_shoe",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 1,
+      "randomized_episodes": 5,
+      "total_successes": 1,
+      "total_episodes": 10,
+      "success_rate": 0.1
+    },
+    {
+      "task": "press_stapler",
+      "clean_successes": 5,
+      "clean_episodes": 5,
+      "randomized_successes": 5,
+      "randomized_episodes": 5,
+      "total_successes": 10,
+      "total_episodes": 10,
+      "success_rate": 1.0
+    },
+    {
+      "task": "put_bottles_dustbin",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "put_object_cabinet",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "rotate_qrcode",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "scan_object",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "shake_bottle",
+      "clean_successes": 5,
+      "clean_episodes": 5,
+      "randomized_successes": 4,
+      "randomized_episodes": 5,
+      "total_successes": 9,
+      "total_episodes": 10,
+      "success_rate": 0.9
+    },
+    {
+      "task": "shake_bottle_horizontally",
+      "clean_successes": 5,
+      "clean_episodes": 5,
+      "randomized_successes": 5,
+      "randomized_episodes": 5,
+      "total_successes": 10,
+      "total_episodes": 10,
+      "success_rate": 1.0
+    },
+    {
+      "task": "stack_blocks_three",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "stack_blocks_two",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "stack_bowls_three",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "stack_bowls_two",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "stamp_seal",
+      "clean_successes": 0,
+      "clean_episodes": 5,
+      "randomized_successes": 0,
+      "randomized_episodes": 5,
+      "total_successes": 0,
+      "total_episodes": 10,
+      "success_rate": 0.0
+    },
+    {
+      "task": "turn_switch",
+      "clean_successes": 3,
+      "clean_episodes": 5,
+      "randomized_successes": 2,
+      "randomized_episodes": 5,
+      "total_successes": 5,
+      "total_episodes": 10,
+      "success_rate": 0.5
+    }
+  ],
+  "case_results": {
+    "clean/adjust_bottle": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.308048249979038,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/beat_block_hammer": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.06327795604011,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/blocks_ranking_rgb": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 81.75158531704801,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/blocks_ranking_size": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 82.10017318517203,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/click_alarmclock": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 557,
+      "policy_calls": 14,
+      "inference_seconds": 9.560350904066581,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/click_bell": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 271,
+      "policy_calls": 7,
+      "inference_seconds": 4.778857164026704,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/dump_bin_bigbin": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3000,
+      "policy_calls": 60,
+      "inference_seconds": 40.76144641294377,
+      "failure_counts": {
+        "4:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "clean/grab_roller": {
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "action_steps": 1819,
+      "policy_calls": 37,
+      "inference_seconds": 25.475327189953532,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/handover_block": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4000,
+      "policy_calls": 80,
+      "inference_seconds": 55.272947935096454,
+      "failure_counts": {
+        "3:initialization": 1
+      },
+      "repair_epoch": 0
+    },
+    "clean/handover_mic": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3000,
+      "policy_calls": 60,
+      "inference_seconds": 41.19570934312651,
+      "failure_counts": {
+        "0:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "clean/hanging_mug": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4500,
+      "policy_calls": 90,
+      "inference_seconds": 61.525174451904604,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/lift_pot": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.435131850041216,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/move_can_pot": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.243143760919338,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/move_pillbottle_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.098636212060228,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/move_playingcard_away": {
+      "episodes": 5,
+      "successes": 2,
+      "success_rate": 0.4,
+      "action_steps": 1348,
+      "policy_calls": 28,
+      "inference_seconds": 19.170837341051083,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/move_stapler_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.39883716701297,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/open_laptop": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 48.02262694487581,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/open_microwave": {
+      "episodes": 5,
+      "successes": 4,
+      "success_rate": 0.8,
+      "action_steps": 2497,
+      "policy_calls": 52,
+      "inference_seconds": 35.373445200995775,
+      "failure_counts": {
+        "4:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "clean/pick_diverse_bottles": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.4895656130102,
+      "failure_counts": {
+        "2:initialization": 1,
+        "3:initialization": 1,
+        "4:initialization": 1
+      },
+      "repair_epoch": 0
+    },
+    "clean/pick_dual_bottles": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.29645078899921,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_a2b_left": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.336370452016126,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_a2b_right": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.50434185398626,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_bread_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 48.10807822502102,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_bread_skillet": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 34.50837960705394,
+      "failure_counts": {
+        "0:initialization": 1
+      },
+      "repair_epoch": 0
+    },
+    "clean/place_burger_fries": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 34.2594763286761,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_can_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 48.06226676382357,
+      "failure_counts": {
+        "0:initialization": 1,
+        "1:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "clean/place_cans_plasticbox": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4000,
+      "policy_calls": 80,
+      "inference_seconds": 54.615825692075305,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_container_plate": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.23243626509793,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_dual_shoes": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3000,
+      "policy_calls": 60,
+      "inference_seconds": 41.015442210191395,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_empty_cup": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 34.1301824899856,
+      "failure_counts": {
+        "3:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "clean/place_fan": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.13235420512501,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_mouse_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.987677553028334,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_object_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 47.78394675580785,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_object_scale": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.27150676207384,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_object_stand": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.011900954996236,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_phone_stand": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.080584312032443,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/place_shoe": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 33.82899506017566,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/press_stapler": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 233,
+      "policy_calls": 6,
+      "inference_seconds": 4.0279605610412546,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/put_bottles_dustbin": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 8500,
+      "policy_calls": 170,
+      "inference_seconds": 115.06925547530409,
+      "failure_counts": {
+        "1:initialization": 1
+      },
+      "repair_epoch": 0
+    },
+    "clean/put_object_cabinet": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 47.992475158243906,
+      "failure_counts": {
+        "0:initialization": 2,
+        "repair1:1:initialization": 2,
+        "repair2:4:initialization": 1
+      },
+      "repair_epoch": 2
+    },
+    "clean/rotate_qrcode": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.849868004908785,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/scan_object": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 33.832573899882846,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/shake_bottle": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 241,
+      "policy_calls": 8,
+      "inference_seconds": 5.42194922210183,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/shake_bottle_horizontally": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 212,
+      "policy_calls": 6,
+      "inference_seconds": 4.030875354015734,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/stack_blocks_three": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 81.6672786330455,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/stack_blocks_two": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4000,
+      "policy_calls": 80,
+      "inference_seconds": 54.73727349401452,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/stack_bowls_three": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 82.33153076737653,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/stack_bowls_two": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4500,
+      "policy_calls": 90,
+      "inference_seconds": 61.350035640993156,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/stamp_seal": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.296415111981332,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "clean/turn_switch": {
+      "episodes": 5,
+      "successes": 3,
+      "success_rate": 0.6,
+      "action_steps": 930,
+      "policy_calls": 19,
+      "inference_seconds": 12.904807981045451,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/adjust_bottle": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.24452968814876,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/beat_block_hammer": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.3167195210699,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/blocks_ranking_rgb": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 82.72119386179838,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/blocks_ranking_size": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 82.29853904643096,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/click_alarmclock": {
+      "episodes": 5,
+      "successes": 2,
+      "success_rate": 0.4,
+      "action_steps": 1335,
+      "policy_calls": 28,
+      "inference_seconds": 19.19178779696813,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/click_bell": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 509,
+      "policy_calls": 13,
+      "inference_seconds": 8.909733001084533,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/dump_bin_bigbin": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3000,
+      "policy_calls": 60,
+      "inference_seconds": 40.768930821854156,
+      "failure_counts": {
+        "3:initialization": 2,
+        "repair1:3:initialization": 2
+      },
+      "repair_epoch": 2
+    },
+    "randomized/grab_roller": {
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "action_steps": 1801,
+      "policy_calls": 37,
+      "inference_seconds": 25.28050232201349,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/handover_block": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4000,
+      "policy_calls": 80,
+      "inference_seconds": 54.19030859990744,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/handover_mic": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3000,
+      "policy_calls": 60,
+      "inference_seconds": 40.486946993973106,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/hanging_mug": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4500,
+      "policy_calls": 90,
+      "inference_seconds": 60.296532548207324,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/lift_pot": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 27.05613616394112,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/move_can_pot": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.82708039856516,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/move_pillbottle_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.605970333213918,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/move_playingcard_away": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.50240452896105,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/move_stapler_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.37248602701584,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/open_laptop": {
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "action_steps": 2851,
+      "policy_calls": 58,
+      "inference_seconds": 38.5122003457509,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/open_microwave": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 544,
+      "policy_calls": 14,
+      "inference_seconds": 9.303612413816154,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/pick_diverse_bottles": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.520262779144105,
+      "failure_counts": {
+        "4:initialization": 1
+      },
+      "repair_epoch": 0
+    },
+    "randomized/pick_dual_bottles": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.421870659163687,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_a2b_left": {
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "action_steps": 1734,
+      "policy_calls": 35,
+      "inference_seconds": 23.367576308955904,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_a2b_right": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.542759836127516,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_bread_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 46.52318520605331,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_bread_skillet": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 33.44026350689819,
+      "failure_counts": {
+        "0:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "randomized/place_burger_fries": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 33.426929256063886,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_can_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 46.28767708572559,
+      "failure_counts": {
+        "1:initialization": 1,
+        "3:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "randomized/place_cans_plasticbox": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4000,
+      "policy_calls": 80,
+      "inference_seconds": 53.709127488778904,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_container_plate": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.909457500849385,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_dual_shoes": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3000,
+      "policy_calls": 60,
+      "inference_seconds": 39.7695584440371,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_empty_cup": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 32.94951127294917,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_fan": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.381847427226603,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_mouse_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.129120139346924,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_object_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 45.95163434901042,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_object_scale": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.245610685786232,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_object_stand": {
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "action_steps": 1767,
+      "policy_calls": 36,
+      "inference_seconds": 23.617769605189096,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_phone_stand": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.26644448278239,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/place_shoe": {
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "action_steps": 2129,
+      "policy_calls": 43,
+      "inference_seconds": 28.108091252099257,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/press_stapler": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 165,
+      "policy_calls": 5,
+      "inference_seconds": 3.3966777190798894,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/put_bottles_dustbin": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 8500,
+      "policy_calls": 170,
+      "inference_seconds": 110.8675264159101,
+      "failure_counts": {
+        "1:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "randomized/put_object_cabinet": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 3500,
+      "policy_calls": 70,
+      "inference_seconds": 45.85722387419082,
+      "failure_counts": {
+        "1:initialization": 2,
+        "repair1:4:initialization": 1
+      },
+      "repair_epoch": 1
+    },
+    "randomized/rotate_qrcode": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.372047952376306,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/scan_object": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2500,
+      "policy_calls": 50,
+      "inference_seconds": 34.26587263215333,
+      "failure_counts": {
+        "3:initialization": 1
+      },
+      "repair_epoch": 0
+    },
+    "randomized/shake_bottle": {
+      "episodes": 5,
+      "successes": 4,
+      "success_rate": 0.8,
+      "action_steps": 867,
+      "policy_calls": 19,
+      "inference_seconds": 12.759164836956188,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/shake_bottle_horizontally": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "action_steps": 319,
+      "policy_calls": 9,
+      "inference_seconds": 5.8565231239190325,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/stack_blocks_three": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 78.57213493465679,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/stack_blocks_two": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4000,
+      "policy_calls": 80,
+      "inference_seconds": 51.68750711978646,
+      "failure_counts": {},
+      "repair_epoch": 0
+    },
+    "randomized/stack_bowls_three": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 6000,
+      "policy_calls": 120,
+      "inference_seconds": 78.08124367007986,
+      "failure_counts": {
+        "1:initialization": 2,
+        "repair1:2:initialization": 1
+      },
+      "repair_epoch": 1
+    },
+    "randomized/stack_bowls_two": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 4500,
+      "policy_calls": 90,
+      "inference_seconds": 59.915449763298966,
+      "failure_counts": {
+        "4:initialization": 1
+      },
+      "repair_epoch": 0
+    },
+    "randomized/stamp_seal": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "action_steps": 2000,
+      "policy_calls": 40,
+      "inference_seconds": 26.257457664818503,
+      "failure_counts": {
+        "1:initialization": 2
+      },
+      "repair_epoch": 1
+    },
+    "randomized/turn_switch": {
+      "episodes": 5,
+      "successes": 2,
+      "success_rate": 0.4,
+      "action_steps": 1361,
+      "policy_calls": 28,
+      "inference_seconds": 18.0962381719728,
+      "failure_counts": {},
+      "repair_epoch": 0
+    }
+  },
+  "limitations": [
+    "Historical parent72/500 uses paired fixed seeds/instructions but different hardware and simulator image; difference is descriptive, not a controlled causal comparison.",
+    "Expert feasibility repairs and process isolation are audited; diagnostic expert executions and zero-policy setup checks are excluded from all500 official policy episodes."
+  ],
+  "files": {
+    "task_results": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-eval500-monitor/final-task-results.json",
+    "episode_evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-eval500-monitor/final-episode-evidence.json",
+    "video_verification": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-eval500-monitor/final-video-verification.json"
+  },
+  "monitor_automation": {
+    "id": "4090-gpu0-50",
+    "status": "PAUSED",
+    "confirmed_by_automation_update": true,
+    "confirmed_at_beijing": "2026-10-22T14:02:06.055081+08:00"
+  }
+}

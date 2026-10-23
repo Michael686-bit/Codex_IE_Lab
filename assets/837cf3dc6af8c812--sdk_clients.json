@@ -1,0 +1,21 @@
+{
+  "mode": "read_only_three_sdk_clients",
+  "passed": false,
+  "inference_enabled": false,
+  "age_rejections": 0,
+  "error": "ValueError: ValueError: Stale/future left_arm_camera: 0.839s",
+  "observations": 0,
+  "samples": {
+    "observer": 0,
+    "executor_read_only": 0,
+    "stopper_read_only": 0
+  },
+  "advances": {
+    "observer": 0,
+    "executor_read_only": 0,
+    "stopper_read_only": 0
+  },
+  "cleanup_confirmed": 3,
+  "motion_commands_sent": 0,
+  "scope": "Observer plus two feedback-only clients with actuator-client sensor initialization. No apply, stop, gripper, or controller-change RPCs."
+}

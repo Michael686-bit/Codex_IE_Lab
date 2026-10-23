@@ -1,0 +1,941 @@
+{
+  "captured_at": 1792414897.1155705,
+  "scope": "v4 internal10-task development comparison; not formal50-task results",
+  "summaries": {
+    "50": {
+      "elapsed_seconds": 3534.8711009025574,
+      "case_seconds": 3133.807693137205,
+      "policy_calls": 725,
+      "action_steps": 35236,
+      "clean": 22,
+      "randomized": 21,
+      "total": 43,
+      "episodes": 100,
+      "retried_cases": [
+        "clean/place_a2b_right"
+      ]
+    },
+    "25": {
+      "elapsed_seconds": 3398.7843351364136,
+      "case_seconds": 3357.4415929709794,
+      "policy_calls": 1390,
+      "action_steps": 34155,
+      "clean": 24,
+      "randomized": 21,
+      "total": 45,
+      "episodes": 100,
+      "retried_cases": []
+    }
+  },
+  "cases": {
+    "clean/open_laptop": {
+      "h50": 1,
+      "h25": 3,
+      "episodes": 5,
+      "h50_seconds": 342.9269642670406,
+      "h25_seconds": 217.35523313400336
+    },
+    "clean/open_microwave": {
+      "h50": 5,
+      "h25": 5,
+      "episodes": 5,
+      "h50_seconds": 105.87163849303033,
+      "h25_seconds": 128.13738557801116
+    },
+    "clean/click_bell": {
+      "h50": 5,
+      "h25": 5,
+      "episodes": 5,
+      "h50_seconds": 51.24081890902016,
+      "h25_seconds": 53.20655541296583
+    },
+    "clean/press_stapler": {
+      "h50": 5,
+      "h25": 5,
+      "episodes": 5,
+      "h50_seconds": 45.12031708692666,
+      "h25_seconds": 45.21154037700035
+    },
+    "clean/turn_switch": {
+      "h50": 2,
+      "h25": 2,
+      "episodes": 5,
+      "h50_seconds": 132.19585235998966,
+      "h25_seconds": 146.38768073706888
+    },
+    "clean/shake_bottle": {
+      "h50": 3,
+      "h25": 3,
+      "episodes": 5,
+      "h50_seconds": 122.09581519302446,
+      "h25_seconds": 138.29691872792318
+    },
+    "clean/place_a2b_left": {
+      "h50": 0,
+      "h25": 0,
+      "episodes": 5,
+      "h50_seconds": 164.56958793802187,
+      "h25_seconds": 180.69787867099512
+    },
+    "clean/place_a2b_right": {
+      "h50": 0,
+      "h25": 0,
+      "episodes": 5,
+      "h50_seconds": 160.52075129607692,
+      "h25_seconds": 178.80266718298662
+    },
+    "clean/grab_roller": {
+      "h50": 1,
+      "h25": 1,
+      "episodes": 5,
+      "h50_seconds": 140.29951046803035,
+      "h25_seconds": 154.58076189109124
+    },
+    "clean/stack_blocks_two": {
+      "h50": 0,
+      "h25": 0,
+      "episodes": 5,
+      "h50_seconds": 284.09469877695665,
+      "h25_seconds": 320.586444486049
+    },
+    "randomized/open_laptop": {
+      "h50": 2,
+      "h25": 1,
+      "episodes": 5,
+      "h50_seconds": 217.24171069997828,
+      "h25_seconds": 391.56285539106466
+    },
+    "randomized/open_microwave": {
+      "h50": 5,
+      "h25": 5,
+      "episodes": 5,
+      "h50_seconds": 105.8910587800201,
+      "h25_seconds": 120.10682912589982
+    },
+    "randomized/click_bell": {
+      "h50": 3,
+      "h25": 4,
+      "episodes": 5,
+      "h50_seconds": 122.03933672804851,
+      "h25_seconds": 83.57900953793433
+    },
+    "randomized/press_stapler": {
+      "h50": 5,
+      "h25": 5,
+      "episodes": 5,
+      "h50_seconds": 65.35913777595852,
+      "h25_seconds": 57.25545386399608
+    },
+    "randomized/turn_switch": {
+      "h50": 2,
+      "h25": 1,
+      "episodes": 5,
+      "h50_seconds": 130.16731063299812,
+      "h25_seconds": 158.56196182698477
+    },
+    "randomized/shake_bottle": {
+      "h50": 3,
+      "h25": 4,
+      "episodes": 5,
+      "h50_seconds": 144.29027769109234,
+      "h25_seconds": 115.97796072205529
+    },
+    "randomized/place_a2b_left": {
+      "h50": 0,
+      "h25": 1,
+      "episodes": 5,
+      "h50_seconds": 172.72547297400888,
+      "h25_seconds": 164.60728768992703
+    },
+    "randomized/place_a2b_right": {
+      "h50": 0,
+      "h25": 0,
+      "episodes": 5,
+      "h50_seconds": 170.61732885905076,
+      "h25_seconds": 186.92268624401186
+    },
+    "randomized/grab_roller": {
+      "h50": 1,
+      "h25": 0,
+      "episodes": 5,
+      "h50_seconds": 160.41824241599534,
+      "h25_seconds": 184.87459264800418
+    },
+    "randomized/stack_blocks_two": {
+      "h50": 0,
+      "h25": 0,
+      "episodes": 5,
+      "h50_seconds": 296.1218617919367,
+      "h25_seconds": 330.72988972300664
+    }
+  },
+  "pairs": [
+    {
+      "case": "clean/open_laptop",
+      "seed": 100000,
+      "instruction": "Open the foldable laptop with one motion.",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100001,
+      "instruction": "Lift the foldable laptop using the right arm",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100002,
+      "instruction": "Grab the silver laptop and open it.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100003,
+      "instruction": "Open the laptop with black cover and bottom with one motion.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/open_laptop",
+      "seed": 100004,
+      "instruction": "Open the black laptop with shiny hinges with one motion.",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100000,
+      "instruction": "Use the left arm to pull the handle of the medium gray microwave with top vents.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100001,
+      "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100002,
+      "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100003,
+      "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/open_microwave",
+      "seed": 100005,
+      "instruction": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100000,
+      "instruction": "Click the top center of the palm-sized bell.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100001,
+      "instruction": "Use the right arm to press the palm-sized bell's top center.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100002,
+      "instruction": "Use the left arm to press the palm-sized bell's top center.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100003,
+      "instruction": "Direct the right arm to click the smooth metal bell's top.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/click_bell",
+      "seed": 100004,
+      "instruction": "Use the left arm to press the bell with raised round top's top center.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100000,
+      "instruction": "Press down on the rectangular stapler with curved corners with the left arm.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100002,
+      "instruction": "Use the left arm to press the red stapler with silver chamber.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100003,
+      "instruction": "Press down on the stapler with white loading section firmly using the right arm.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100004,
+      "instruction": "Use the left arm to press the stapler the red plastic stapler.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/press_stapler",
+      "seed": 100005,
+      "instruction": "Use the right arm to press the stapler the red stapler with silver chamber.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100000,
+      "instruction": "Activate the switch at the switch flat tan top brown rectangle",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100001,
+      "instruction": "Press the small beige switch with angular sides using the right arm",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100002,
+      "instruction": "Direct the right arm to click the lightweight plastic switch angled edges",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100004,
+      "instruction": "Use the left arm to press the rectangular black switch.",
+      "h50_success": true,
+      "h25_success": false
+    },
+    {
+      "case": "clean/turn_switch",
+      "seed": 100005,
+      "instruction": "Direct the right arm to click the smooth gray base switch",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100000,
+      "instruction": "Grab the medium bottle and shake it.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100001,
+      "instruction": "Use the left arm to pick the blue-capped plastic bottle.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100003,
+      "instruction": "Shake the bottle with coffee-colored body after picking it with the right arm.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100004,
+      "instruction": "Use the left arm to pick the bottle with curved neck design.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/shake_bottle",
+      "seed": 100005,
+      "instruction": "Pick up the yellow bottle with white cap and shake it.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100000,
+      "instruction": "Set the bright blue soap bar to the left of the plastic toycar with four spinning wheels",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100001,
+      "instruction": "Pick the medium bread loaf with soft crust and set it left of the wireless mouse with left and right buttons.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100002,
+      "instruction": "Place the dark phone with shiny finish to the left of the stapler with silver metal top using the left arm",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100003,
+      "instruction": "Use the right arm to put the palm-sized bell left of the dark gray wireless mouse.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_left",
+      "seed": 100004,
+      "instruction": "Set the hard black box for card deck on the left side of the tea-box with small handle",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100000,
+      "instruction": "Grab the bright blue soap bar and place it right of the teal toycar.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100001,
+      "instruction": "Put the bread loaf with golden baked top to the right of the hand-sized black-gray mouse.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100002,
+      "instruction": "Place the rounded oval bread rightward of the pink toycar with white bumper using the right arm",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100003,
+      "instruction": "Place the blue bell with glossy finish on the right of the hand-sized black-gray mouse.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/place_a2b_right",
+      "seed": 100004,
+      "instruction": "Put the coffee box with dark brown top to the right of the smartphone with black display.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100000,
+      "instruction": "Grab the light brown cylindrical roller with both arms.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100001,
+      "instruction": "Grab the light brown wooden roller on the table using arms",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100002,
+      "instruction": "Grab the roller with tapered tips on the table.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100003,
+      "instruction": "Reach and grab the roller with tapered tips with both arms",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/grab_roller",
+      "seed": 100004,
+      "instruction": "Use both arms to grab the light brown wooden roller.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100000,
+      "instruction": "Grab red block, place it at the center, then stack green block on red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100001,
+      "instruction": "Move red block and green block to the center and place green block atop red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100002,
+      "instruction": "Grab red block, place it at the center, then stack green block on red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100003,
+      "instruction": "Move red block and green block to the center and place green block atop red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "clean/stack_blocks_two",
+      "seed": 100004,
+      "instruction": "Grab red block, place it at the center, then stack green block on red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100000,
+      "instruction": "Pull up the flat orange laptop's lid.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100001,
+      "instruction": "Open the hinged laptop with keyboard and screen using the left arm.",
+      "h50_success": true,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100002,
+      "instruction": "Lift the flat orange laptop's lid fully.",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100004,
+      "instruction": "Pull up the hinged laptop with keyboard and screen's lid.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/open_laptop",
+      "seed": 100006,
+      "instruction": "Grab the foldable laptop and open it.",
+      "h50_success": true,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100000,
+      "instruction": "Move the left arm and open the gray and yellow rectangular microwave.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100001,
+      "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100002,
+      "instruction": "Move the left arm and open the medium gray microwave with top vents.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100003,
+      "instruction": "Open the medium-sized rectangular microwave with textured top using the left arm.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/open_microwave",
+      "seed": 100005,
+      "instruction": "Use the left arm to open the medium gray microwave with top vents.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100000,
+      "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100001,
+      "instruction": "Click the top center of the lightweight bell with smooth surface.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100002,
+      "instruction": "Use the right arm to press the medium-sized bell's top center.",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100003,
+      "instruction": "Click the top center of the smooth metal bell.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/click_bell",
+      "seed": 100004,
+      "instruction": "Direct the right arm to click the blue bell with glossy finish's top.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100000,
+      "instruction": "Use the left arm to press on the blue stapler with smooth finish",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100001,
+      "instruction": "Use the left arm to press the stapler the palm-sized black stapler.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100002,
+      "instruction": "Use the right arm to press on the blue stapler for holding papers",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100003,
+      "instruction": "Press the stapler the white stapler with metal tray with the arm the right arm.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/press_stapler",
+      "seed": 100004,
+      "instruction": "Use the right arm to press the shiny red plastic stapler.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100000,
+      "instruction": "Click the smooth gray base switch with the left arm",
+      "h50_success": true,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100001,
+      "instruction": "Click the hand-sized square electrical switch with the left arm.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100002,
+      "instruction": "Click the hand-sized square electrical switch using the left arm",
+      "h50_success": true,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100003,
+      "instruction": "Activate the switch at the hand-sized square electrical switch",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/turn_switch",
+      "seed": 100005,
+      "instruction": "Use the right arm to press the curved toggle switch.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100001,
+      "instruction": "Shake the yellow bottle with white cap after picking it with the left arm.",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100002,
+      "instruction": "Pick up the medium-sized plastic bottle with capped top with the right arm and shake.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100004,
+      "instruction": "Use the right arm to grab the curvy orange bottle with white section and shake.",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100007,
+      "instruction": "Pick and shake the the liquid container dark brown plastic with the left arm.",
+      "h50_success": true,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/shake_bottle",
+      "seed": 100008,
+      "instruction": "Pick and shake the the brown bottle with the right arm.",
+      "h50_success": true,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100000,
+      "instruction": "Use the left arm to put the white-sided phone left of the white stapler.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100004,
+      "instruction": "Use the right arm to put the medium coffee-box left of the palm-sized bell.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100005,
+      "instruction": "Pick the hand-sized black-gray mouse and set it left of the small packet of playingcards.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100006,
+      "instruction": "Set the dark gray wireless mouse to the left of the rubikscube for twisting and turning",
+      "h50_success": false,
+      "h25_success": true
+    },
+    {
+      "case": "randomized/place_a2b_left",
+      "seed": 100008,
+      "instruction": "Set the handheld phone with silver frame on the left side of the coffee box with slanted sides",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100000,
+      "instruction": "Put the medium-sized bell to the right of the light yellow soap for hygiene",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100001,
+      "instruction": "Put the blue toycar to the right of the playingcards with red packaging.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100002,
+      "instruction": "Put the hand-sized dark gray mouse to the right of the bell with raised round top",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100004,
+      "instruction": "Place the hard black box for card deck on the bright blue soap bar's right side.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/place_a2b_right",
+      "seed": 100006,
+      "instruction": "Place the dark bar soap rightward of the handheld phone with silver frame using the right arm",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100000,
+      "instruction": "Hold the roller with tapered tips with both arms.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100001,
+      "instruction": "Reach and grab the light brown cylindrical roller with both arms",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100002,
+      "instruction": "Reach and grab the light brown cylindrical roller with both arms",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100004,
+      "instruction": "Grab the wooden roller on the table with arms.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/grab_roller",
+      "seed": 100006,
+      "instruction": "Use arms to grab the light brown wooden roller.",
+      "h50_success": true,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100000,
+      "instruction": "Place red block in the center, then stack green block on it.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100001,
+      "instruction": "Take red block and green block, move them to the table's center, then stack green block on red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100002,
+      "instruction": "Move red block and green block to the center, then stack green block on red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100003,
+      "instruction": "Move red block and green block to the table's center, then stack green block on red block.",
+      "h50_success": false,
+      "h25_success": false
+    },
+    {
+      "case": "randomized/stack_blocks_two",
+      "seed": 100004,
+      "instruction": "Place red block in the middle, then stack green block on it.",
+      "h50_success": false,
+      "h25_success": false
+    }
+  ],
+  "task_results": {
+    "click_bell": {
+      "h50_successes": 8,
+      "h25_successes": 9,
+      "episodes": 10
+    },
+    "grab_roller": {
+      "h50_successes": 2,
+      "h25_successes": 1,
+      "episodes": 10
+    },
+    "open_laptop": {
+      "h50_successes": 3,
+      "h25_successes": 4,
+      "episodes": 10
+    },
+    "open_microwave": {
+      "h50_successes": 10,
+      "h25_successes": 10,
+      "episodes": 10
+    },
+    "place_a2b_left": {
+      "h50_successes": 0,
+      "h25_successes": 1,
+      "episodes": 10
+    },
+    "place_a2b_right": {
+      "h50_successes": 0,
+      "h25_successes": 0,
+      "episodes": 10
+    },
+    "press_stapler": {
+      "h50_successes": 10,
+      "h25_successes": 10,
+      "episodes": 10
+    },
+    "shake_bottle": {
+      "h50_successes": 6,
+      "h25_successes": 7,
+      "episodes": 10
+    },
+    "stack_blocks_two": {
+      "h50_successes": 0,
+      "h25_successes": 0,
+      "episodes": 10
+    },
+    "turn_switch": {
+      "h50_successes": 4,
+      "h25_successes": 3,
+      "episodes": 10
+    }
+  },
+  "gain_episodes": 9,
+  "lost_episodes": 7,
+  "unchanged_episodes": 84,
+  "success_delta": 2,
+  "exploratory_paired_exact_binomial_p": 0.803619384765625,
+  "elapsed_time_ratio": 0.9615016327663555,
+  "gate_checks": {
+    "additional_successes_at_least5": false,
+    "tasks_improved_at_least3": true,
+    "clean_loss_at_most1": true,
+    "elapsed_time_at_most2x": true
+  },
+  "improved_tasks": 4,
+  "promote_h25": false,
+  "decision": "Do not promote h25: +2/100 is below the predefined +5 minimum; finish h10 and retain horizon50 unless another candidate passes all gates."
+}

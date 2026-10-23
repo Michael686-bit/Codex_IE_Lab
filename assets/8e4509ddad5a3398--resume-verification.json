@@ -1,0 +1,127 @@
+{
+  "checked_at_beijing": "2026-10-22T13:01:03.237896+08:00",
+  "status": "all_four_original_scenes_verified_and_following_cases_advancing",
+  "runtime": {
+    "updated_at_beijing": "2026-10-22T12:24:36.463763+08:00",
+    "pid": 1722879,
+    "log": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume.log",
+    "config": "configs/balanced50-eval500-30k.json",
+    "output": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000",
+    "code_identity": "326399faaafc64cb8da2018c7c3ed1b2e2c8b510f030d30933bcd3eed8087cd0",
+    "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/repair-applied.json",
+    "launch_record": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-launch.json"
+  },
+  "policy_health": "OK",
+  "formal_container_gpu_bindings": {
+    "balanced50-eval500-30k-policy": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+    "balanced50-eval500-30k-sim": "GPU-25d3bc21-79e1-c01d-3906-22a120990f4a"
+  },
+  "preserved_450_records_videos_pending_scene_and_historical_counts_verified": true,
+  "model_weight_and_reference_verified": true,
+  "completed_episodes": 472,
+  "successes": 66,
+  "verified_original_scene": {
+    "randomized/place_bread_skillet": {
+      "record": {
+        "episode": 0,
+        "seed": 200004,
+        "instruction": "Grab the bread loaf with soft surface and set it in the round black skillet",
+        "success": false,
+        "action_steps": 500,
+        "step_limit": 500,
+        "video": "place_bread_skillet/episode0_failure.mp4",
+        "video_sha256": "d45e3b575ec3114e68a7a68c5695107d45d5078d34f87db6ca8cafbc799c3904"
+      },
+      "positive_growth_observations": 4,
+      "actual_video_sha_verified": true,
+      "original_fixed_scene_committed": true
+    },
+    "randomized/place_can_basket": {
+      "record": {
+        "episode": 3,
+        "seed": 200008,
+        "instruction": "Pick the red can with white top, put it in the yellow rectangular basket with dual grips, then lift the yellow rectangular basket with dual grips.",
+        "success": false,
+        "action_steps": 700,
+        "step_limit": 700,
+        "video": "place_can_basket/episode3_failure.mp4",
+        "video_sha256": "9a683b01a7ad5e56aa293e554ecf83f226b0380bd6e48f6e2a7a03283eb5c359"
+      },
+      "positive_growth_observations": 11,
+      "actual_video_sha_verified": true,
+      "original_fixed_scene_committed": true
+    },
+    "randomized/put_bottles_dustbin": {
+      "record": {
+        "episode": 1,
+        "seed": 200003,
+        "instruction": "Pick the yellow plastic bottle, drop it into the simple black garbage bin, repeat for the bottle with ridges and the bottle with red screw cap.",
+        "success": false,
+        "action_steps": 1700,
+        "step_limit": 1700,
+        "video": "put_bottles_dustbin/episode1_failure.mp4",
+        "video_sha256": "cb8456f5afd6ec72dc6b60459a933dce73720e65611f560fd30226d803e060f0"
+      },
+      "positive_growth_observations": 15,
+      "actual_video_sha_verified": true,
+      "original_fixed_scene_committed": true
+    },
+    "randomized/put_object_cabinet": {
+      "record": {
+        "episode": 1,
+        "seed": 200043,
+        "instruction": "Pull out the drawer of the slanted wooden cabinet and set the toycar with smooth finish into it.",
+        "success": false,
+        "action_steps": 700,
+        "step_limit": 700,
+        "video": "put_object_cabinet/episode1_failure.mp4",
+        "video_sha256": "eae6f08d084293fcaca0227033342bda53d973afd65a1fdfd9dfc2595e5f8cc6"
+      },
+      "positive_growth_observations": 11,
+      "actual_video_sha_verified": true,
+      "original_fixed_scene_committed": true
+    }
+  },
+  "following_scene": {
+    "case": "randomized/stack_blocks_three",
+    "episode": 2,
+    "seed": 200004,
+    "execution_horizon": 50,
+    "predicted_actions": 50,
+    "steps_before": 600,
+    "steps_after": 650,
+    "inference_seconds": 0.6749861550051719,
+    "success": false
+  },
+  "remaining_formal_verifications": [],
+  "observation_processes": [],
+  "observation_report": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-additional-repairs-20261022/resume-observations.json",
+  "eta": {
+    "center_beijing": "2026-10-22T13:37:27+08:00",
+    "range_beijing": [
+      "2026-10-22T13:31:49+08:00",
+      "2026-10-22T13:43:04+08:00"
+    ],
+    "remaining_hours": 0.6247675151070383,
+    "scale_vs_historical_matched_cases": 1.1362395001492154,
+    "complete_cases_for_scale": 94,
+    "method": "Sum historical same-scene task-case durations weighted by remaining episodes, scaled by completed same cases; prior local4090/Pro5000 elapsed ratio until first case completes. Early task mix and changed policy make ETA uncertain."
+  },
+  "observer_completed_normally": true,
+  "all_450_old_records_actual_videos_and_historical_failure_counts_reverified": true,
+  "transient_following_cabinet_seed_200115": {
+    "expert_attempt_failures": 1,
+    "same_version_retry_succeeded": true,
+    "formal_model_record": {
+      "episode": 4,
+      "seed": 200115,
+      "instruction": "Open the cabinet with smooth finish's drawer and set the medium tea-box for gatherings inside with the other arm.",
+      "success": false,
+      "action_steps": 700,
+      "step_limit": 700,
+      "video": "put_object_cabinet/episode4_failure.mp4",
+      "video_sha256": "22105d66e74f22446281f61c3097d7cbf35c12432b53ada0099ca338f8c33a1c"
+    },
+    "retry_count_retained": 1
+  }
+}

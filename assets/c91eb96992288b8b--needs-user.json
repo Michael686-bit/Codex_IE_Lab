@@ -1,0 +1,28 @@
+{
+  "checked_at_beijing": "2026-10-21T20:34:27.459588+08:00",
+  "status": "needs_user",
+  "incident": "randomized/dump_bin_bigbin:episode3:seed200009:expert_feasibility",
+  "formal_state": "failed",
+  "completed_episodes_preserved": 290,
+  "all_video_sha_verified": true,
+  "expert_replay_validated": true,
+  "formal_expert_gate_passed": true,
+  "formal_policy_actions_for_seed200009": 0,
+  "remaining_error": "UnStableError: original stability check rejects two garbage spheres during fresh policy scene setup",
+  "formal_failure_evidence": [
+    "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/dump_bin_bigbin/attempt-logs/attempt003/failure.json",
+    "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/randomized/dump_bin_bigbin/attempt-logs/attempt004/failure.json"
+  ],
+  "candidate1": "Verified original allowed grasp rotation1 passes expert conditions and independent replays; later native policy initialization fails twice",
+  "candidate2": "Dispose old environment and instantiate a fresh native environment; original setup/stability still fails in isolated validation",
+  "candidate2_evidence": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-random-dump-seed200009-repair-20261021/200009-replay-fresh-a/diagnostic.json",
+  "candidates_used": 2,
+  "budget_source": "User automation: each incident at most2 distinct repair candidates",
+  "failure_counts_preserved": {
+    "3:initialization": 2,
+    "repair1:3:initialization": 2
+  },
+  "production_python_unchanged": true,
+  "no_more_restarts_performed": true,
+  "next_reviewable_proposal": "Additional candidate budget to validate expert check and model scene initialization in separate processes, preserving original stability check and all scene/model/evaluation conditions"
+}

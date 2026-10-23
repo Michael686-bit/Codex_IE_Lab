@@ -1,0 +1,3561 @@
+{
+  "captured_at": 1792412063.3958933,
+  "revision": "v4",
+  "model_freeze": "2026-10-20T18:00:00+08:00",
+  "official_deadline": "2026-10-27T00:00:00+08:00",
+  "services": {
+    "evaluation_service": "active",
+    "followon_service": "active",
+    "watchdog_service": "active"
+  },
+  "gpu": "23943 MiB, 24453 MiB, 0 %",
+  "containers": "pro5000-opt-v4-expert30-h25-sim Up 5 minutes\npro5000-opt-v4-expert30-h25-policy Up 32 minutes",
+  "queue-status.json": {
+    "status": "running",
+    "started_at": 1792390374.1545167,
+    "queue": [
+      "configs/pro5000-opt-v4-lora30-h50.json",
+      "configs/pro5000-opt-v4-lora30-h25.json",
+      "configs/pro5000-opt-v4-lora30-h10.json",
+      "configs/pro5000-opt-v4-expert30-h50.json",
+      "configs/pro5000-opt-v4-expert30-h25.json",
+      "configs/pro5000-opt-v4-expert30-h10.json"
+    ],
+    "completed": [
+      "configs/pro5000-opt-v4-lora30-h50.json",
+      "configs/pro5000-opt-v4-lora30-h25.json",
+      "configs/pro5000-opt-v4-lora30-h10.json",
+      "configs/pro5000-opt-v4-expert30-h50.json"
+    ],
+    "current": "configs/pro5000-opt-v4-expert30-h25.json",
+    "updated_at": 1792410116.032602
+  },
+  "followon-status.json": {
+    "status": "waiting_for_screen",
+    "started_at": 1792390374.162859,
+    "updated_at": 1792412035.413698
+  },
+  "watchdog-status.json": {
+    "status": "monitoring",
+    "updated_at": 1792412046.0843375,
+    "threshold_seconds": 300,
+    "scope": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4"
+  },
+  "watchdog-events.jsonl": [
+    {
+      "time": 1792402601.8306003,
+      "container": "pro5000-opt-v4-lora30-h10-sim",
+      "case": "clean/stack_blocks_two",
+      "attempt": 1,
+      "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/stack_blocks_two_attempt01",
+      "inactive_seconds": 311.9292514324188,
+      "action": "stop_stalled_owned_simulator_for_existing_retry",
+      "last_decision": {
+        "episode": 0,
+        "seed": 100000,
+        "execution_horizon": 10,
+        "predicted_actions": 50,
+        "steps_before": 640,
+        "steps_after": 650,
+        "inference_seconds": 0.41860019497107714,
+        "success": false
+      },
+      "stop_returncode": 0,
+      "stop_stderr": ""
+    },
+    {
+      "time": 1792405263.151647,
+      "container": "pro5000-opt-v4-lora30-h10-sim",
+      "case": "randomized/place_a2b_left",
+      "attempt": 1,
+      "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/place_a2b_left_attempt01",
+      "inactive_seconds": 312.74724769592285,
+      "action": "stop_stalled_owned_simulator_for_existing_retry",
+      "last_decision": {
+        "episode": 3,
+        "seed": 100006,
+        "execution_horizon": 10,
+        "predicted_actions": 50,
+        "steps_before": 280,
+        "steps_after": 290,
+        "inference_seconds": 0.4178292289143428,
+        "success": false
+      },
+      "stop_returncode": 0,
+      "stop_stderr": ""
+    },
+    {
+      "time": 1792407944.7119038,
+      "container": "pro5000-opt-v4-expert30-h50-sim",
+      "case": "clean/place_a2b_right",
+      "attempt": 1,
+      "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/place_a2b_right_attempt01",
+      "inactive_seconds": 316.4308850765228,
+      "action": "stop_stalled_owned_simulator_for_existing_retry",
+      "last_decision": {
+        "episode": 0,
+        "seed": 100000,
+        "execution_horizon": 50,
+        "predicted_actions": 50,
+        "steps_before": 250,
+        "steps_after": 300,
+        "inference_seconds": 0.39103744307067245,
+        "success": false
+      },
+      "stop_returncode": 0,
+      "stop_stderr": ""
+    }
+  ],
+  "watchdog-errors.jsonl": [],
+  "suites": {
+    "pro5000-opt-v4-lora30-h25/eval_lora_30000/status.json": {
+      "summary": {
+        "status": "complete",
+        "overall": {
+          "cases": 20,
+          "episodes": 100,
+          "successes": 45,
+          "success_rate": 0.45
+        },
+        "settings": {
+          "clean": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 23,
+            "success_rate": 0.46
+          },
+          "randomized": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 22,
+            "success_rate": 0.44
+          }
+        },
+        "expected_episodes": 100,
+        "error": null,
+        "updated_at": 1792397867.2969
+      },
+      "status": {
+        "status": "complete",
+        "cases": {
+          "clean/open_laptop": {
+            "setting": "clean",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/open_laptop_attempt01",
+            "policy_calls": 124,
+            "action_steps": 3064,
+            "inference_seconds": 52.05868664785521,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Open the foldable laptop with one motion."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Lift the foldable laptop using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the silver laptop and open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the laptop with black cover and bottom with one motion."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Open the black laptop with shiny hinges with one motion."
+              }
+            ],
+            "seconds": 401.56064953800524
+          },
+          "clean/open_microwave": {
+            "setting": "clean",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/open_microwave_attempt01",
+            "policy_calls": 26,
+            "action_steps": 585,
+            "inference_seconds": 10.87596898083575,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+              }
+            ],
+            "seconds": 85.64196425303817
+          },
+          "clean/click_bell": {
+            "setting": "clean",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/click_bell_attempt01",
+            "policy_calls": 20,
+            "action_steps": 421,
+            "inference_seconds": 8.405494131962769,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the top center of the palm-sized bell."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the right arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Direct the right arm to click the smooth metal bell's top."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the bell with raised round top's top center."
+              }
+            ],
+            "seconds": 67.3791964960401
+          },
+          "clean/press_stapler": {
+            "setting": "clean",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/press_stapler_attempt01",
+            "policy_calls": 10,
+            "action_steps": 187,
+            "inference_seconds": 4.1878156589809805,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Press down on the rectangular stapler with curved corners with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the red stapler with silver chamber."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press down on the stapler with white loading section firmly using the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the stapler the red plastic stapler."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the stapler the red stapler with silver chamber."
+              }
+            ],
+            "seconds": 47.125979670963716
+          },
+          "clean/turn_switch": {
+            "setting": "clean",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/turn_switch_attempt01",
+            "policy_calls": 66,
+            "action_steps": 1632,
+            "inference_seconds": 27.695821849047206,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Activate the switch at the switch flat tan top brown rectangle"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Press the small beige switch with angular sides using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Direct the right arm to click the lightweight plastic switch angled edges"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the rectangular black switch."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Direct the right arm to click the smooth gray base switch"
+              }
+            ],
+            "seconds": 168.65044999599922
+          },
+          "clean/shake_bottle": {
+            "setting": "clean",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/shake_bottle_attempt01",
+            "policy_calls": 62,
+            "action_steps": 1531,
+            "inference_seconds": 26.008983662934043,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the medium bottle and shake it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to pick the blue-capped plastic bottle."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Shake the bottle with coffee-colored body after picking it with the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to pick the bottle with curved neck design."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick up the yellow bottle with white cap and shake it."
+              }
+            ],
+            "seconds": 156.3872182330233
+          },
+          "clean/place_a2b_left": {
+            "setting": "clean",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/place_a2b_left_attempt01",
+            "policy_calls": 73,
+            "action_steps": 1809,
+            "inference_seconds": 30.52255635295296,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Set the bright blue soap bar to the left of the plastic toycar with four spinning wheels"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Pick the medium bread loaf with soft crust and set it left of the wireless mouse with left and right buttons."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the dark phone with shiny finish to the left of the stapler with silver metal top using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Use the right arm to put the palm-sized bell left of the dark gray wireless mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Set the hard black box for card deck on the left side of the tea-box with small handle"
+              }
+            ],
+            "seconds": 188.90415713901166
+          },
+          "clean/place_a2b_right": {
+            "setting": "clean",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/place_a2b_right_attempt01",
+            "policy_calls": 67,
+            "action_steps": 1666,
+            "inference_seconds": 28.091075192787685,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the bright blue soap bar and place it right of the teal toycar."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the bread loaf with golden baked top to the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the rounded oval bread rightward of the pink toycar with white bumper using the right arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Place the blue bell with glossy finish on the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Put the coffee box with dark brown top to the right of the smartphone with black display."
+              }
+            ],
+            "seconds": 172.7156230339897
+          },
+          "clean/grab_roller": {
+            "setting": "clean",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/grab_roller_attempt01",
+            "policy_calls": 80,
+            "action_steps": 2000,
+            "inference_seconds": 33.470551363774575,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the light brown cylindrical roller with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Grab the light brown wooden roller on the table using arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the roller with tapered tips on the table."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Reach and grab the roller with tapered tips with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use both arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 211.20947913604323
+          },
+          "clean/stack_blocks_two": {
+            "setting": "clean",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/clean/stack_blocks_two_attempt01",
+            "policy_calls": 160,
+            "action_steps": 4000,
+            "inference_seconds": 66.81126120494446,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              }
+            ],
+            "seconds": 365.1608271509758
+          },
+          "randomized/open_laptop": {
+            "setting": "randomized",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/open_laptop_attempt01",
+            "policy_calls": 114,
+            "action_steps": 2835,
+            "inference_seconds": 47.69909734243993,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Pull up the flat orange laptop's lid."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the hinged laptop with keyboard and screen using the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Lift the flat orange laptop's lid fully."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Pull up the hinged laptop with keyboard and screen's lid."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Grab the foldable laptop and open it."
+              }
+            ],
+            "seconds": 362.98267857695464
+          },
+          "randomized/open_microwave": {
+            "setting": "randomized",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/open_microwave_attempt01",
+            "policy_calls": 98,
+            "action_steps": 2413,
+            "inference_seconds": 40.972727026150096,
+            "episodes": 5,
+            "successes": 4,
+            "success_rate": 0.8,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Move the left arm and open the gray and yellow rectangular microwave."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move the left arm and open the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the medium-sized rectangular microwave with textured top using the left arm."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the left arm to open the medium gray microwave with top vents."
+              }
+            ],
+            "seconds": 253.62088065198623
+          },
+          "randomized/click_bell": {
+            "setting": "randomized",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/click_bell_attempt01",
+            "policy_calls": 31,
+            "action_steps": 717,
+            "inference_seconds": 12.934081972984131,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the top center of the lightweight bell with smooth surface."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press the medium-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Click the top center of the smooth metal bell."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Direct the right arm to click the blue bell with glossy finish's top."
+              }
+            ],
+            "seconds": 107.87307047500508
+          },
+          "randomized/press_stapler": {
+            "setting": "randomized",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/press_stapler_attempt01",
+            "policy_calls": 11,
+            "action_steps": 221,
+            "inference_seconds": 4.595235258922912,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press on the blue stapler with smooth finish"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to press the stapler the palm-sized black stapler."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press on the blue stapler for holding papers"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press the stapler the white stapler with metal tray with the arm the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to press the shiny red plastic stapler."
+              }
+            ],
+            "seconds": 63.34299401298631
+          },
+          "randomized/turn_switch": {
+            "setting": "randomized",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/turn_switch_attempt01",
+            "policy_calls": 67,
+            "action_steps": 1648,
+            "inference_seconds": 28.078686336171813,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the smooth gray base switch with the left arm"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the hand-sized square electrical switch with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Click the hand-sized square electrical switch using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Activate the switch at the hand-sized square electrical switch"
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the curved toggle switch."
+              }
+            ],
+            "seconds": 182.74703414697433
+          },
+          "randomized/shake_bottle": {
+            "setting": "randomized",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/shake_bottle_attempt01",
+            "policy_calls": 46,
+            "action_steps": 1096,
+            "inference_seconds": 19.240996723121498,
+            "episodes": 5,
+            "successes": 4,
+            "success_rate": 0.8,
+            "episode_specs": [
+              {
+                "seed": 100001,
+                "instruction": "Shake the yellow bottle with white cap after picking it with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Pick up the medium-sized plastic bottle with capped top with the right arm and shake."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to grab the curvy orange bottle with white section and shake."
+              },
+              {
+                "seed": 100007,
+                "instruction": "Pick and shake the the liquid container dark brown plastic with the left arm."
+              },
+              {
+                "seed": 100008,
+                "instruction": "Pick and shake the the brown bottle with the right arm."
+              }
+            ],
+            "seconds": 128.15594324900303
+          },
+          "randomized/place_a2b_left": {
+            "setting": "randomized",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/place_a2b_left_attempt01",
+            "policy_calls": 80,
+            "action_steps": 2000,
+            "inference_seconds": 33.38223399594426,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to put the white-sided phone left of the white stapler."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to put the medium coffee-box left of the palm-sized bell."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick the hand-sized black-gray mouse and set it left of the small packet of playingcards."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Set the dark gray wireless mouse to the left of the rubikscube for twisting and turning"
+              },
+              {
+                "seed": 100008,
+                "instruction": "Set the handheld phone with silver frame on the left side of the coffee box with slanted sides"
+              }
+            ],
+            "seconds": 223.27793716499582
+          },
+          "randomized/place_a2b_right": {
+            "setting": "randomized",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/place_a2b_right_attempt01",
+            "policy_calls": 67,
+            "action_steps": 1669,
+            "inference_seconds": 27.97011176001979,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Put the medium-sized bell to the right of the light yellow soap for hygiene"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the blue toycar to the right of the playingcards with red packaging."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Put the hand-sized dark gray mouse to the right of the bell with raised round top"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place the hard black box for card deck on the bright blue soap bar's right side."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Place the dark bar soap rightward of the handheld phone with silver frame using the right arm"
+              }
+            ],
+            "seconds": 186.87438016798114
+          },
+          "randomized/grab_roller": {
+            "setting": "randomized",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/grab_roller_attempt01",
+            "policy_calls": 80,
+            "action_steps": 2000,
+            "inference_seconds": 33.50228553789202,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Hold the roller with tapered tips with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab the wooden roller on the table with arms."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Use arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 215.26559435098898
+          },
+          "randomized/stack_blocks_two": {
+            "setting": "randomized",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h25/eval_lora_30000/attempts/randomized/stack_blocks_two_attempt01",
+            "policy_calls": 160,
+            "action_steps": 4000,
+            "inference_seconds": 66.9465862500947,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Place red block in the center, then stack green block on it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Take red block and green block, move them to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move red block and green block to the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place red block in the middle, then stack green block on it."
+              }
+            ],
+            "seconds": 385.3541204549838
+          }
+        },
+        "started_at": 1792393855.0057058,
+        "updated_at": 1792397867.296563,
+        "current_case": null,
+        "finished_at": 1792397867.2965617
+      },
+      "live": null
+    },
+    "pro5000-opt-v4-lora30-h50/eval_lora_30000/status.json": {
+      "summary": {
+        "status": "complete",
+        "overall": {
+          "cases": 20,
+          "episodes": 100,
+          "successes": 49,
+          "success_rate": 0.49
+        },
+        "settings": {
+          "clean": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 29,
+            "success_rate": 0.58
+          },
+          "randomized": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 20,
+            "success_rate": 0.4
+          }
+        },
+        "expected_episodes": 100,
+        "error": null,
+        "updated_at": 1792393854.5437613
+      },
+      "status": {
+        "status": "complete",
+        "cases": {
+          "clean/open_laptop": {
+            "setting": "clean",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/open_laptop_attempt01",
+            "policy_calls": 46,
+            "action_steps": 2266,
+            "inference_seconds": 19.436921226850245,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Open the foldable laptop with one motion."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Lift the foldable laptop using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the silver laptop and open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the laptop with black cover and bottom with one motion."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Open the black laptop with shiny hinges with one motion."
+              }
+            ],
+            "seconds": 257.75293676700676
+          },
+          "clean/open_microwave": {
+            "setting": "clean",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/open_microwave_attempt01",
+            "policy_calls": 19,
+            "action_steps": 848,
+            "inference_seconds": 7.997985891008284,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+              }
+            ],
+            "seconds": 105.85536687396234
+          },
+          "clean/click_bell": {
+            "setting": "clean",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/click_bell_attempt01",
+            "policy_calls": 12,
+            "action_steps": 481,
+            "inference_seconds": 5.061049159034155,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the top center of the palm-sized bell."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the right arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Direct the right arm to click the smooth metal bell's top."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the bell with raised round top's top center."
+              }
+            ],
+            "seconds": 67.37824806204299
+          },
+          "clean/press_stapler": {
+            "setting": "clean",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/press_stapler_attempt01",
+            "policy_calls": 5,
+            "action_steps": 181,
+            "inference_seconds": 2.1038959200959653,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Press down on the rectangular stapler with curved corners with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the red stapler with silver chamber."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press down on the stapler with white loading section firmly using the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the stapler the red plastic stapler."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the stapler the red stapler with silver chamber."
+              }
+            ],
+            "seconds": 44.99643746804213
+          },
+          "clean/turn_switch": {
+            "setting": "clean",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/turn_switch_attempt01",
+            "policy_calls": 28,
+            "action_steps": 1335,
+            "inference_seconds": 11.777497928822413,
+            "episodes": 5,
+            "successes": 4,
+            "success_rate": 0.8,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Activate the switch at the switch flat tan top brown rectangle"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Press the small beige switch with angular sides using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Direct the right arm to click the lightweight plastic switch angled edges"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the rectangular black switch."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Direct the right arm to click the smooth gray base switch"
+              }
+            ],
+            "seconds": 134.2214130940265
+          },
+          "clean/shake_bottle": {
+            "setting": "clean",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/shake_bottle_attempt01",
+            "policy_calls": 20,
+            "action_steps": 890,
+            "inference_seconds": 8.40570105588995,
+            "episodes": 5,
+            "successes": 4,
+            "success_rate": 0.8,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the medium bottle and shake it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to pick the blue-capped plastic bottle."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Shake the bottle with coffee-colored body after picking it with the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to pick the bottle with curved neck design."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick up the yellow bottle with white cap and shake it."
+              }
+            ],
+            "seconds": 93.63372551597422
+          },
+          "clean/place_a2b_left": {
+            "setting": "clean",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/place_a2b_left_attempt01",
+            "policy_calls": 34,
+            "action_steps": 1657,
+            "inference_seconds": 14.320335316238925,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Set the bright blue soap bar to the left of the plastic toycar with four spinning wheels"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Pick the medium bread loaf with soft crust and set it left of the wireless mouse with left and right buttons."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the dark phone with shiny finish to the left of the stapler with silver metal top using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Use the right arm to put the palm-sized bell left of the dark gray wireless mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Set the hard black box for card deck on the left side of the tea-box with small handle"
+              }
+            ],
+            "seconds": 162.56337690504733
+          },
+          "clean/place_a2b_right": {
+            "setting": "clean",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/place_a2b_right_attempt01",
+            "policy_calls": 38,
+            "action_steps": 1860,
+            "inference_seconds": 15.971574752300512,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the bright blue soap bar and place it right of the teal toycar."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the bread loaf with golden baked top to the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the rounded oval bread rightward of the pink toycar with white bumper using the right arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Place the blue bell with glossy finish on the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Put the coffee box with dark brown top to the right of the smartphone with black display."
+              }
+            ],
+            "seconds": 172.67293700901791
+          },
+          "clean/grab_roller": {
+            "setting": "clean",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/grab_roller_attempt01",
+            "policy_calls": 35,
+            "action_steps": 1687,
+            "inference_seconds": 14.791781027102843,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the light brown cylindrical roller with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Grab the light brown wooden roller on the table using arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the roller with tapered tips on the table."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Reach and grab the roller with tapered tips with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use both arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 162.59227316000033
+          },
+          "clean/stack_blocks_two": {
+            "setting": "clean",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/clean/stack_blocks_two_attempt01",
+            "policy_calls": 80,
+            "action_steps": 4000,
+            "inference_seconds": 33.749293768254574,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              }
+            ],
+            "seconds": 326.61893199401675
+          },
+          "randomized/open_laptop": {
+            "setting": "randomized",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/open_laptop_attempt01",
+            "policy_calls": 48,
+            "action_steps": 2360,
+            "inference_seconds": 20.26176919223508,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Pull up the flat orange laptop's lid."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the hinged laptop with keyboard and screen using the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Lift the flat orange laptop's lid fully."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Pull up the hinged laptop with keyboard and screen's lid."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Grab the foldable laptop and open it."
+              }
+            ],
+            "seconds": 282.0050978779909
+          },
+          "randomized/open_microwave": {
+            "setting": "randomized",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/open_microwave_attempt01",
+            "policy_calls": 23,
+            "action_steps": 1003,
+            "inference_seconds": 9.70184381888248,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Move the left arm and open the gray and yellow rectangular microwave."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move the left arm and open the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the medium-sized rectangular microwave with textured top using the left arm."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the left arm to open the medium gray microwave with top vents."
+              }
+            ],
+            "seconds": 117.98464816901833
+          },
+          "randomized/click_bell": {
+            "setting": "randomized",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/click_bell_attempt01",
+            "policy_calls": 27,
+            "action_steps": 1198,
+            "inference_seconds": 11.390884802793153,
+            "episodes": 5,
+            "successes": 4,
+            "success_rate": 0.8,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the top center of the lightweight bell with smooth surface."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press the medium-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Click the top center of the smooth metal bell."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Direct the right arm to click the blue bell with glossy finish's top."
+              }
+            ],
+            "seconds": 148.37486400600756
+          },
+          "randomized/press_stapler": {
+            "setting": "randomized",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/press_stapler_attempt01",
+            "policy_calls": 8,
+            "action_steps": 336,
+            "inference_seconds": 3.375166490965057,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press on the blue stapler with smooth finish"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to press the stapler the palm-sized black stapler."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press on the blue stapler for holding papers"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press the stapler the white stapler with metal tray with the arm the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to press the shiny red plastic stapler."
+              }
+            ],
+            "seconds": 77.55155600397848
+          },
+          "randomized/turn_switch": {
+            "setting": "randomized",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/turn_switch_attempt01",
+            "policy_calls": 28,
+            "action_steps": 1389,
+            "inference_seconds": 11.803654061048292,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the smooth gray base switch with the left arm"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the hand-sized square electrical switch with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Click the hand-sized square electrical switch using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Activate the switch at the hand-sized square electrical switch"
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the curved toggle switch."
+              }
+            ],
+            "seconds": 146.36729158699745
+          },
+          "randomized/shake_bottle": {
+            "setting": "randomized",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/shake_bottle_attempt01",
+            "policy_calls": 45,
+            "action_steps": 2207,
+            "inference_seconds": 19.011905385821592,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100001,
+                "instruction": "Shake the yellow bottle with white cap after picking it with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Pick up the medium-sized plastic bottle with capped top with the right arm and shake."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to grab the curvy orange bottle with white section and shake."
+              },
+              {
+                "seed": 100007,
+                "instruction": "Pick and shake the the liquid container dark brown plastic with the left arm."
+              },
+              {
+                "seed": 100008,
+                "instruction": "Pick and shake the the brown bottle with the right arm."
+              }
+            ],
+            "seconds": 203.0876889739884
+          },
+          "randomized/place_a2b_left": {
+            "setting": "randomized",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/place_a2b_left_attempt01",
+            "policy_calls": 40,
+            "action_steps": 2000,
+            "inference_seconds": 16.855341958173085,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to put the white-sided phone left of the white stapler."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to put the medium coffee-box left of the palm-sized bell."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick the hand-sized black-gray mouse and set it left of the small packet of playingcards."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Set the dark gray wireless mouse to the left of the rubikscube for twisting and turning"
+              },
+              {
+                "seed": 100008,
+                "instruction": "Set the handheld phone with silver frame on the left side of the coffee box with slanted sides"
+              }
+            ],
+            "seconds": 201.02562506799586
+          },
+          "randomized/place_a2b_right": {
+            "setting": "randomized",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/place_a2b_right_attempt01",
+            "policy_calls": 40,
+            "action_steps": 2000,
+            "inference_seconds": 16.96195806306787,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Put the medium-sized bell to the right of the light yellow soap for hygiene"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the blue toycar to the right of the playingcards with red packaging."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Put the hand-sized dark gray mouse to the right of the bell with raised round top"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place the hard black box for card deck on the bright blue soap bar's right side."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Place the dark bar soap rightward of the handheld phone with silver frame using the right arm"
+              }
+            ],
+            "seconds": 197.01020480901934
+          },
+          "randomized/grab_roller": {
+            "setting": "randomized",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/grab_roller_attempt01",
+            "policy_calls": 40,
+            "action_steps": 2000,
+            "inference_seconds": 16.859223602048587,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Hold the roller with tapered tips with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab the wooden roller on the table with arms."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Use arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 190.98978197795805
+          },
+          "randomized/stack_blocks_two": {
+            "setting": "randomized",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h50/eval_lora_30000/attempts/randomized/stack_blocks_two_attempt01",
+            "policy_calls": 80,
+            "action_steps": 4000,
+            "inference_seconds": 33.76137222908437,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Place red block in the center, then stack green block on it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Take red block and green block, move them to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move red block and green block to the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place red block in the middle, then stack green block on it."
+              }
+            ],
+            "seconds": 346.8363075979869
+          }
+        },
+        "started_at": 1792390374.1990411,
+        "updated_at": 1792393854.543365,
+        "current_case": null,
+        "finished_at": 1792393854.5433633
+      },
+      "live": null
+    },
+    "pro5000-opt-v4-expert30-h50/eval_expert_30000/status.json": {
+      "summary": {
+        "status": "complete",
+        "overall": {
+          "cases": 20,
+          "episodes": 100,
+          "successes": 43,
+          "success_rate": 0.43
+        },
+        "settings": {
+          "clean": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 22,
+            "success_rate": 0.44
+          },
+          "randomized": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 21,
+            "success_rate": 0.42
+          }
+        },
+        "expected_episodes": 100,
+        "error": null,
+        "updated_at": 1792410115.600267
+      },
+      "status": {
+        "status": "complete",
+        "cases": {
+          "clean/open_laptop": {
+            "setting": "clean",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/open_laptop_attempt01",
+            "policy_calls": 66,
+            "action_steps": 3256,
+            "inference_seconds": 25.763303267536685,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Open the foldable laptop with one motion."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Lift the foldable laptop using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the silver laptop and open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the laptop with black cover and bottom with one motion."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Open the black laptop with shiny hinges with one motion."
+              }
+            ],
+            "seconds": 342.9269642670406
+          },
+          "clean/open_microwave": {
+            "setting": "clean",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/open_microwave_attempt01",
+            "policy_calls": 24,
+            "action_steps": 1084,
+            "inference_seconds": 9.335932571208104,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+              }
+            ],
+            "seconds": 105.87163849303033
+          },
+          "clean/click_bell": {
+            "setting": "clean",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/click_bell_attempt01",
+            "policy_calls": 10,
+            "action_steps": 326,
+            "inference_seconds": 3.8970570099772885,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the top center of the palm-sized bell."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the right arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Direct the right arm to click the smooth metal bell's top."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the bell with raised round top's top center."
+              }
+            ],
+            "seconds": 51.24081890902016
+          },
+          "clean/press_stapler": {
+            "setting": "clean",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/press_stapler_attempt01",
+            "policy_calls": 5,
+            "action_steps": 207,
+            "inference_seconds": 1.947791709098965,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Press down on the rectangular stapler with curved corners with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the red stapler with silver chamber."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press down on the stapler with white loading section firmly using the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the stapler the red plastic stapler."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the stapler the red stapler with silver chamber."
+              }
+            ],
+            "seconds": 45.12031708692666
+          },
+          "clean/turn_switch": {
+            "setting": "clean",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/turn_switch_attempt01",
+            "policy_calls": 33,
+            "action_steps": 1577,
+            "inference_seconds": 12.88402862509247,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Activate the switch at the switch flat tan top brown rectangle"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Press the small beige switch with angular sides using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Direct the right arm to click the lightweight plastic switch angled edges"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the rectangular black switch."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Direct the right arm to click the smooth gray base switch"
+              }
+            ],
+            "seconds": 132.19585235998966
+          },
+          "clean/shake_bottle": {
+            "setting": "clean",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/shake_bottle_attempt01",
+            "policy_calls": 31,
+            "action_steps": 1513,
+            "inference_seconds": 12.097548687714152,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the medium bottle and shake it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to pick the blue-capped plastic bottle."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Shake the bottle with coffee-colored body after picking it with the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to pick the bottle with curved neck design."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick up the yellow bottle with white cap and shake it."
+              }
+            ],
+            "seconds": 122.09581519302446
+          },
+          "clean/place_a2b_left": {
+            "setting": "clean",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/place_a2b_left_attempt01",
+            "policy_calls": 40,
+            "action_steps": 2000,
+            "inference_seconds": 15.626071902457625,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Set the bright blue soap bar to the left of the plastic toycar with four spinning wheels"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Pick the medium bread loaf with soft crust and set it left of the wireless mouse with left and right buttons."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the dark phone with shiny finish to the left of the stapler with silver metal top using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Use the right arm to put the palm-sized bell left of the dark gray wireless mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Set the hard black box for card deck on the left side of the tea-box with small handle"
+              }
+            ],
+            "seconds": 164.56958793802187
+          },
+          "clean/place_a2b_right": {
+            "setting": "clean",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 2,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/place_a2b_right_attempt02",
+            "policy_calls": 40,
+            "action_steps": 2000,
+            "inference_seconds": 15.595958528108895,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the bright blue soap bar and place it right of the teal toycar."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the bread loaf with golden baked top to the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the rounded oval bread rightward of the pink toycar with white bumper using the right arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Place the blue bell with glossy finish on the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Put the coffee box with dark brown top to the right of the smartphone with black display."
+              }
+            ],
+            "seconds": 160.52075129607692
+          },
+          "clean/grab_roller": {
+            "setting": "clean",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/grab_roller_attempt01",
+            "policy_calls": 34,
+            "action_steps": 1678,
+            "inference_seconds": 13.245031968224794,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the light brown cylindrical roller with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Grab the light brown wooden roller on the table using arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the roller with tapered tips on the table."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Reach and grab the roller with tapered tips with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use both arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 140.29951046803035
+          },
+          "clean/stack_blocks_two": {
+            "setting": "clean",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/clean/stack_blocks_two_attempt01",
+            "policy_calls": 80,
+            "action_steps": 4000,
+            "inference_seconds": 31.257314668036997,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              }
+            ],
+            "seconds": 284.09469877695665
+          },
+          "randomized/open_laptop": {
+            "setting": "randomized",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/open_laptop_attempt01",
+            "policy_calls": 46,
+            "action_steps": 2267,
+            "inference_seconds": 18.098521531908773,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Pull up the flat orange laptop's lid."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the hinged laptop with keyboard and screen using the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Lift the flat orange laptop's lid fully."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Pull up the hinged laptop with keyboard and screen's lid."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Grab the foldable laptop and open it."
+              }
+            ],
+            "seconds": 217.24171069997828
+          },
+          "randomized/open_microwave": {
+            "setting": "randomized",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/open_microwave_attempt01",
+            "policy_calls": 23,
+            "action_steps": 1009,
+            "inference_seconds": 8.972587812342681,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Move the left arm and open the gray and yellow rectangular microwave."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move the left arm and open the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the medium-sized rectangular microwave with textured top using the left arm."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the left arm to open the medium gray microwave with top vents."
+              }
+            ],
+            "seconds": 105.8910587800201
+          },
+          "randomized/click_bell": {
+            "setting": "randomized",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/click_bell_attempt01",
+            "policy_calls": 24,
+            "action_steps": 1122,
+            "inference_seconds": 9.33442896429915,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the top center of the lightweight bell with smooth surface."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press the medium-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Click the top center of the smooth metal bell."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Direct the right arm to click the blue bell with glossy finish's top."
+              }
+            ],
+            "seconds": 122.03933672804851
+          },
+          "randomized/press_stapler": {
+            "setting": "randomized",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/press_stapler_attempt01",
+            "policy_calls": 8,
+            "action_steps": 295,
+            "inference_seconds": 3.1120405070250854,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press on the blue stapler with smooth finish"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to press the stapler the palm-sized black stapler."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press on the blue stapler for holding papers"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press the stapler the white stapler with metal tray with the arm the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to press the shiny red plastic stapler."
+              }
+            ],
+            "seconds": 65.35913777595852
+          },
+          "randomized/turn_switch": {
+            "setting": "randomized",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/turn_switch_attempt01",
+            "policy_calls": 30,
+            "action_steps": 1453,
+            "inference_seconds": 11.701064620981924,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the smooth gray base switch with the left arm"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the hand-sized square electrical switch with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Click the hand-sized square electrical switch using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Activate the switch at the hand-sized square electrical switch"
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the curved toggle switch."
+              }
+            ],
+            "seconds": 130.16731063299812
+          },
+          "randomized/shake_bottle": {
+            "setting": "randomized",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/shake_bottle_attempt01",
+            "policy_calls": 33,
+            "action_steps": 1587,
+            "inference_seconds": 12.88303755770903,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100001,
+                "instruction": "Shake the yellow bottle with white cap after picking it with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Pick up the medium-sized plastic bottle with capped top with the right arm and shake."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to grab the curvy orange bottle with white section and shake."
+              },
+              {
+                "seed": 100007,
+                "instruction": "Pick and shake the the liquid container dark brown plastic with the left arm."
+              },
+              {
+                "seed": 100008,
+                "instruction": "Pick and shake the the brown bottle with the right arm."
+              }
+            ],
+            "seconds": 144.29027769109234
+          },
+          "randomized/place_a2b_left": {
+            "setting": "randomized",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/place_a2b_left_attempt01",
+            "policy_calls": 40,
+            "action_steps": 2000,
+            "inference_seconds": 15.600019853911363,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to put the white-sided phone left of the white stapler."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to put the medium coffee-box left of the palm-sized bell."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick the hand-sized black-gray mouse and set it left of the small packet of playingcards."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Set the dark gray wireless mouse to the left of the rubikscube for twisting and turning"
+              },
+              {
+                "seed": 100008,
+                "instruction": "Set the handheld phone with silver frame on the left side of the coffee box with slanted sides"
+              }
+            ],
+            "seconds": 172.72547297400888
+          },
+          "randomized/place_a2b_right": {
+            "setting": "randomized",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/place_a2b_right_attempt01",
+            "policy_calls": 40,
+            "action_steps": 2000,
+            "inference_seconds": 15.593028023838997,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Put the medium-sized bell to the right of the light yellow soap for hygiene"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the blue toycar to the right of the playingcards with red packaging."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Put the hand-sized dark gray mouse to the right of the bell with raised round top"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place the hard black box for card deck on the bright blue soap bar's right side."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Place the dark bar soap rightward of the handheld phone with silver frame using the right arm"
+              }
+            ],
+            "seconds": 170.61732885905076
+          },
+          "randomized/grab_roller": {
+            "setting": "randomized",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/grab_roller_attempt01",
+            "policy_calls": 38,
+            "action_steps": 1862,
+            "inference_seconds": 14.815375237725675,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Hold the roller with tapered tips with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab the wooden roller on the table with arms."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Use arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 160.41824241599534
+          },
+          "randomized/stack_blocks_two": {
+            "setting": "randomized",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h50/eval_expert_30000/attempts/randomized/stack_blocks_two_attempt01",
+            "policy_calls": 80,
+            "action_steps": 4000,
+            "inference_seconds": 31.163133300025947,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Place red block in the center, then stack green block on it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Take red block and green block, move them to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move red block and green block to the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place red block in the middle, then stack green block on it."
+              }
+            ],
+            "seconds": 296.1218617919367
+          }
+        },
+        "started_at": 1792406580.7287452,
+        "updated_at": 1792410115.5998478,
+        "current_case": null,
+        "finished_at": 1792410115.5998461
+      },
+      "live": null
+    },
+    "pro5000-opt-v4-expert30-h25/eval_expert_30000/status.json": {
+      "summary": {
+        "status": "evaluating",
+        "overall": {
+          "cases": 10,
+          "episodes": 50,
+          "successes": 24,
+          "success_rate": 0.48
+        },
+        "settings": {
+          "clean": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 24,
+            "success_rate": 0.48
+          },
+          "randomized": {
+            "cases": 0,
+            "episodes": 0,
+            "successes": 0,
+            "success_rate": null
+          }
+        },
+        "expected_episodes": 100,
+        "error": null,
+        "updated_at": 1792411723.3950663
+      },
+      "status": {
+        "status": "evaluating",
+        "cases": {
+          "clean/open_laptop": {
+            "setting": "clean",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/open_laptop_attempt01",
+            "policy_calls": 72,
+            "action_steps": 1751,
+            "inference_seconds": 28.090297580580227,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Open the foldable laptop with one motion."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Lift the foldable laptop using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the silver laptop and open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the laptop with black cover and bottom with one motion."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Open the black laptop with shiny hinges with one motion."
+              }
+            ],
+            "seconds": 217.35523313400336
+          },
+          "clean/open_microwave": {
+            "setting": "clean",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/open_microwave_attempt01",
+            "policy_calls": 53,
+            "action_steps": 1227,
+            "inference_seconds": 20.6797099057585,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+              }
+            ],
+            "seconds": 128.13738557801116
+          },
+          "clean/click_bell": {
+            "setting": "clean",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/click_bell_attempt01",
+            "policy_calls": 15,
+            "action_steps": 317,
+            "inference_seconds": 5.85979948239401,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the top center of the palm-sized bell."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the right arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Direct the right arm to click the smooth metal bell's top."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the bell with raised round top's top center."
+              }
+            ],
+            "seconds": 53.20655541296583
+          },
+          "clean/press_stapler": {
+            "setting": "clean",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/press_stapler_attempt01",
+            "policy_calls": 10,
+            "action_steps": 191,
+            "inference_seconds": 3.8998896279372275,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Press down on the rectangular stapler with curved corners with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the red stapler with silver chamber."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press down on the stapler with white loading section firmly using the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the stapler the red plastic stapler."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the stapler the red stapler with silver chamber."
+              }
+            ],
+            "seconds": 45.21154037700035
+          },
+          "clean/turn_switch": {
+            "setting": "clean",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/turn_switch_attempt01",
+            "policy_calls": 65,
+            "action_steps": 1609,
+            "inference_seconds": 25.387257864698768,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Activate the switch at the switch flat tan top brown rectangle"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Press the small beige switch with angular sides using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Direct the right arm to click the lightweight plastic switch angled edges"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the rectangular black switch."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Direct the right arm to click the smooth gray base switch"
+              }
+            ],
+            "seconds": 146.38768073706888
+          },
+          "clean/shake_bottle": {
+            "setting": "clean",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/shake_bottle_attempt01",
+            "policy_calls": 64,
+            "action_steps": 1557,
+            "inference_seconds": 24.94799505197443,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the medium bottle and shake it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to pick the blue-capped plastic bottle."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Shake the bottle with coffee-colored body after picking it with the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to pick the bottle with curved neck design."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick up the yellow bottle with white cap and shake it."
+              }
+            ],
+            "seconds": 138.29691872792318
+          },
+          "clean/place_a2b_left": {
+            "setting": "clean",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/place_a2b_left_attempt01",
+            "policy_calls": 80,
+            "action_steps": 2000,
+            "inference_seconds": 31.33453026530333,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Set the bright blue soap bar to the left of the plastic toycar with four spinning wheels"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Pick the medium bread loaf with soft crust and set it left of the wireless mouse with left and right buttons."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the dark phone with shiny finish to the left of the stapler with silver metal top using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Use the right arm to put the palm-sized bell left of the dark gray wireless mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Set the hard black box for card deck on the left side of the tea-box with small handle"
+              }
+            ],
+            "seconds": 180.69787867099512
+          },
+          "clean/place_a2b_right": {
+            "setting": "clean",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/place_a2b_right_attempt01",
+            "policy_calls": 80,
+            "action_steps": 2000,
+            "inference_seconds": 31.258688527857885,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the bright blue soap bar and place it right of the teal toycar."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the bread loaf with golden baked top to the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the rounded oval bread rightward of the pink toycar with white bumper using the right arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Place the blue bell with glossy finish on the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Put the coffee box with dark brown top to the right of the smartphone with black display."
+              }
+            ],
+            "seconds": 178.80266718298662
+          },
+          "clean/grab_roller": {
+            "setting": "clean",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/grab_roller_attempt01",
+            "policy_calls": 68,
+            "action_steps": 1696,
+            "inference_seconds": 26.52871778421104,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the light brown cylindrical roller with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Grab the light brown wooden roller on the table using arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the roller with tapered tips on the table."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Reach and grab the roller with tapered tips with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use both arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 154.58076189109124
+          },
+          "clean/stack_blocks_two": {
+            "setting": "clean",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/clean/stack_blocks_two_attempt01",
+            "policy_calls": 160,
+            "action_steps": 4000,
+            "inference_seconds": 62.46087435877416,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              }
+            ],
+            "seconds": 320.586444486049
+          },
+          "randomized/open_laptop": {
+            "setting": "randomized",
+            "task": "open_laptop",
+            "status": "running",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-expert30-h25/eval_expert_30000/attempts/randomized/open_laptop_attempt01"
+          }
+        },
+        "started_at": 1792410118.80789,
+        "updated_at": 1792411723.3947968,
+        "current_case": "randomized/open_laptop"
+      },
+      "live": {
+        "decisions": 122,
+        "last": {
+          "episode": 4,
+          "seed": 100006,
+          "execution_horizon": 25,
+          "predicted_actions": 50,
+          "steps_before": 275,
+          "steps_after": 300,
+          "inference_seconds": 0.38972686196211725,
+          "success": false
+        },
+        "age": 1.2666997909545898
+      }
+    },
+    "pro5000-opt-v4-lora30-h10/eval_lora_30000/status.json": {
+      "summary": {
+        "status": "complete",
+        "overall": {
+          "cases": 20,
+          "episodes": 100,
+          "successes": 36,
+          "success_rate": 0.36
+        },
+        "settings": {
+          "clean": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 15,
+            "success_rate": 0.3
+          },
+          "randomized": {
+            "cases": 10,
+            "episodes": 50,
+            "successes": 21,
+            "success_rate": 0.42
+          }
+        },
+        "expected_episodes": 100,
+        "error": null,
+        "updated_at": 1792406577.5008078
+      },
+      "status": {
+        "status": "complete",
+        "cases": {
+          "clean/open_laptop": {
+            "setting": "clean",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/open_laptop_attempt01",
+            "policy_calls": 274,
+            "action_steps": 2722,
+            "inference_seconds": 114.69307005614974,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Open the foldable laptop with one motion."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Lift the foldable laptop using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the silver laptop and open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the laptop with black cover and bottom with one motion."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Open the black laptop with shiny hinges with one motion."
+              }
+            ],
+            "seconds": 423.98961701994995
+          },
+          "clean/open_microwave": {
+            "setting": "clean",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 2,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/open_microwave_attempt02",
+            "policy_calls": 543,
+            "action_steps": 5410,
+            "inference_seconds": 226.89180191291962,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to pull the handle of the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the kitchen microwave with slanted shape by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the medium gray microwave with top vents's handle and pull to open it."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Grab the medium-sized rectangular microwave with textured top's handle and pull to open it."
+              }
+            ],
+            "seconds": 691.4039819299942
+          },
+          "clean/click_bell": {
+            "setting": "clean",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/click_bell_attempt01",
+            "policy_calls": 111,
+            "action_steps": 1099,
+            "inference_seconds": 46.37709928676486,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the top center of the palm-sized bell."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the right arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the palm-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Direct the right arm to click the smooth metal bell's top."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the bell with raised round top's top center."
+              }
+            ],
+            "seconds": 194.97690375795355
+          },
+          "clean/press_stapler": {
+            "setting": "clean",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/press_stapler_attempt01",
+            "policy_calls": 101,
+            "action_steps": 983,
+            "inference_seconds": 42.25433198467363,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Press down on the rectangular stapler with curved corners with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the left arm to press the red stapler with silver chamber."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press down on the stapler with white loading section firmly using the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the stapler the red plastic stapler."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the stapler the red stapler with silver chamber."
+              }
+            ],
+            "seconds": 182.84298470790964
+          },
+          "clean/turn_switch": {
+            "setting": "clean",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/turn_switch_attempt01",
+            "policy_calls": 135,
+            "action_steps": 1333,
+            "inference_seconds": 56.33224721730221,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Activate the switch at the switch flat tan top brown rectangle"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Press the small beige switch with angular sides using the right arm"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Direct the right arm to click the lightweight plastic switch angled edges"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to press the rectangular black switch."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Direct the right arm to click the smooth gray base switch"
+              }
+            ],
+            "seconds": 194.96382846694905
+          },
+          "clean/shake_bottle": {
+            "setting": "clean",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/shake_bottle_attempt01",
+            "policy_calls": 285,
+            "action_steps": 2841,
+            "inference_seconds": 119.0697247418575,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the medium bottle and shake it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to pick the blue-capped plastic bottle."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Shake the bottle with coffee-colored body after picking it with the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the left arm to pick the bottle with curved neck design."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick up the yellow bottle with white cap and shake it."
+              }
+            ],
+            "seconds": 377.38756907498464
+          },
+          "clean/place_a2b_left": {
+            "setting": "clean",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/place_a2b_left_attempt01",
+            "policy_calls": 200,
+            "action_steps": 2000,
+            "inference_seconds": 83.56568971334491,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Set the bright blue soap bar to the left of the plastic toycar with four spinning wheels"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Pick the medium bread loaf with soft crust and set it left of the wireless mouse with left and right buttons."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the dark phone with shiny finish to the left of the stapler with silver metal top using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Use the right arm to put the palm-sized bell left of the dark gray wireless mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Set the hard black box for card deck on the left side of the tea-box with small handle"
+              }
+            ],
+            "seconds": 276.0650289859623
+          },
+          "clean/place_a2b_right": {
+            "setting": "clean",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/place_a2b_right_attempt01",
+            "policy_calls": 200,
+            "action_steps": 2000,
+            "inference_seconds": 83.644010918797,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the bright blue soap bar and place it right of the teal toycar."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the bread loaf with golden baked top to the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Place the rounded oval bread rightward of the pink toycar with white bumper using the right arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Place the blue bell with glossy finish on the right of the hand-sized black-gray mouse."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Put the coffee box with dark brown top to the right of the smartphone with black display."
+              }
+            ],
+            "seconds": 263.89974962500855
+          },
+          "clean/grab_roller": {
+            "setting": "clean",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/grab_roller_attempt01",
+            "policy_calls": 200,
+            "action_steps": 2000,
+            "inference_seconds": 83.38945700973272,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab the light brown cylindrical roller with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Grab the light brown wooden roller on the table using arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab the roller with tapered tips on the table."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Reach and grab the roller with tapered tips with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use both arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 261.8810758580221
+          },
+          "clean/stack_blocks_two": {
+            "setting": "clean",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 2,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/clean/stack_blocks_two_attempt02",
+            "policy_calls": 400,
+            "action_steps": 4000,
+            "inference_seconds": 167.01245655235834,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the center and place green block atop red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab red block, place it at the center, then stack green block on red block."
+              }
+            ],
+            "seconds": 488.80546279391274
+          },
+          "randomized/open_laptop": {
+            "setting": "randomized",
+            "task": "open_laptop",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/open_laptop_attempt01",
+            "policy_calls": 309,
+            "action_steps": 3085,
+            "inference_seconds": 128.98776691022795,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Pull up the flat orange laptop's lid."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the hinged laptop with keyboard and screen using the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Lift the flat orange laptop's lid fully."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Pull up the hinged laptop with keyboard and screen's lid."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Grab the foldable laptop and open it."
+              }
+            ],
+            "seconds": 496.91051862796303
+          },
+          "randomized/open_microwave": {
+            "setting": "randomized",
+            "task": "open_microwave",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/open_microwave_attempt01",
+            "policy_calls": 341,
+            "action_steps": 3380,
+            "inference_seconds": 142.38277501321863,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Move the left arm and open the gray and yellow rectangular microwave."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Open the medium-sized rectangular microwave with textured top by pulling its door handle."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move the left arm and open the medium gray microwave with top vents."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Open the medium-sized rectangular microwave with textured top using the left arm."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the left arm to open the medium gray microwave with top vents."
+              }
+            ],
+            "seconds": 446.31807608297095
+          },
+          "randomized/click_bell": {
+            "setting": "randomized",
+            "task": "click_bell",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/click_bell_attempt01",
+            "policy_calls": 108,
+            "action_steps": 1060,
+            "inference_seconds": 45.11811121588107,
+            "episodes": 5,
+            "successes": 3,
+            "success_rate": 0.6,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press the lightweight bell with smooth surface's top center."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the top center of the lightweight bell with smooth surface."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press the medium-sized bell's top center."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Click the top center of the smooth metal bell."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Direct the right arm to click the blue bell with glossy finish's top."
+              }
+            ],
+            "seconds": 166.65037757297978
+          },
+          "randomized/press_stapler": {
+            "setting": "randomized",
+            "task": "press_stapler",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/press_stapler_attempt01",
+            "policy_calls": 72,
+            "action_steps": 692,
+            "inference_seconds": 30.054754524026066,
+            "episodes": 5,
+            "successes": 5,
+            "success_rate": 1.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to press on the blue stapler with smooth finish"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Use the left arm to press the stapler the palm-sized black stapler."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Use the right arm to press on the blue stapler for holding papers"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Press the stapler the white stapler with metal tray with the arm the right arm."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to press the shiny red plastic stapler."
+              }
+            ],
+            "seconds": 152.49196037300862
+          },
+          "randomized/turn_switch": {
+            "setting": "randomized",
+            "task": "turn_switch",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/turn_switch_attempt01",
+            "policy_calls": 139,
+            "action_steps": 1382,
+            "inference_seconds": 58.13376065774355,
+            "episodes": 5,
+            "successes": 2,
+            "success_rate": 0.4,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Click the smooth gray base switch with the left arm"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Click the hand-sized square electrical switch with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Click the hand-sized square electrical switch using the left arm"
+              },
+              {
+                "seed": 100003,
+                "instruction": "Activate the switch at the hand-sized square electrical switch"
+              },
+              {
+                "seed": 100005,
+                "instruction": "Use the right arm to press the curved toggle switch."
+              }
+            ],
+            "seconds": 205.1429946309654
+          },
+          "randomized/shake_bottle": {
+            "setting": "randomized",
+            "task": "shake_bottle",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/shake_bottle_attempt01",
+            "policy_calls": 156,
+            "action_steps": 1540,
+            "inference_seconds": 65.24841413239483,
+            "episodes": 5,
+            "successes": 4,
+            "success_rate": 0.8,
+            "episode_specs": [
+              {
+                "seed": 100001,
+                "instruction": "Shake the yellow bottle with white cap after picking it with the left arm."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Pick up the medium-sized plastic bottle with capped top with the right arm and shake."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to grab the curvy orange bottle with white section and shake."
+              },
+              {
+                "seed": 100007,
+                "instruction": "Pick and shake the the liquid container dark brown plastic with the left arm."
+              },
+              {
+                "seed": 100008,
+                "instruction": "Pick and shake the the brown bottle with the right arm."
+              }
+            ],
+            "seconds": 221.2589050650131
+          },
+          "randomized/place_a2b_left": {
+            "setting": "randomized",
+            "task": "place_a2b_left",
+            "status": "complete",
+            "attempt": 2,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/place_a2b_left_attempt02",
+            "policy_calls": 167,
+            "action_steps": 1661,
+            "inference_seconds": 69.67751526285429,
+            "episodes": 5,
+            "successes": 1,
+            "success_rate": 0.2,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Use the left arm to put the white-sided phone left of the white stapler."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Use the right arm to put the medium coffee-box left of the palm-sized bell."
+              },
+              {
+                "seed": 100005,
+                "instruction": "Pick the hand-sized black-gray mouse and set it left of the small packet of playingcards."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Set the dark gray wireless mouse to the left of the rubikscube for twisting and turning"
+              },
+              {
+                "seed": 100008,
+                "instruction": "Set the handheld phone with silver frame on the left side of the coffee box with slanted sides"
+              }
+            ],
+            "seconds": 239.65591014793608
+          },
+          "randomized/place_a2b_right": {
+            "setting": "randomized",
+            "task": "place_a2b_right",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/place_a2b_right_attempt01",
+            "policy_calls": 200,
+            "action_steps": 2000,
+            "inference_seconds": 83.52375501499046,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Put the medium-sized bell to the right of the light yellow soap for hygiene"
+              },
+              {
+                "seed": 100001,
+                "instruction": "Put the blue toycar to the right of the playingcards with red packaging."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Put the hand-sized dark gray mouse to the right of the bell with raised round top"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place the hard black box for card deck on the bright blue soap bar's right side."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Place the dark bar soap rightward of the handheld phone with silver frame using the right arm"
+              }
+            ],
+            "seconds": 280.180825663032
+          },
+          "randomized/grab_roller": {
+            "setting": "randomized",
+            "task": "grab_roller",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/grab_roller_attempt01",
+            "policy_calls": 200,
+            "action_steps": 2000,
+            "inference_seconds": 83.52145226101857,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Hold the roller with tapered tips with both arms."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100002,
+                "instruction": "Reach and grab the light brown cylindrical roller with both arms"
+              },
+              {
+                "seed": 100004,
+                "instruction": "Grab the wooden roller on the table with arms."
+              },
+              {
+                "seed": 100006,
+                "instruction": "Use arms to grab the light brown wooden roller."
+              }
+            ],
+            "seconds": 276.10416786698624
+          },
+          "randomized/stack_blocks_two": {
+            "setting": "randomized",
+            "task": "stack_blocks_two",
+            "status": "complete",
+            "attempt": 1,
+            "attempt_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_optimization_v4/pro5000-opt-v4-lora30-h10/eval_lora_30000/attempts/randomized/stack_blocks_two_attempt01",
+            "policy_calls": 400,
+            "action_steps": 4000,
+            "inference_seconds": 166.9141252626432,
+            "episodes": 5,
+            "successes": 0,
+            "success_rate": 0.0,
+            "episode_specs": [
+              {
+                "seed": 100000,
+                "instruction": "Place red block in the center, then stack green block on it."
+              },
+              {
+                "seed": 100001,
+                "instruction": "Take red block and green block, move them to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100002,
+                "instruction": "Move red block and green block to the center, then stack green block on red block."
+              },
+              {
+                "seed": 100003,
+                "instruction": "Move red block and green block to the table's center, then stack green block on red block."
+              },
+              {
+                "seed": 100004,
+                "instruction": "Place red block in the middle, then stack green block on it."
+              }
+            ],
+            "seconds": 517.2613876559772
+          }
+        },
+        "started_at": 1792397867.744242,
+        "updated_at": 1792406577.5003932,
+        "current_case": null,
+        "finished_at": 1792406577.5003917
+      },
+      "live": null
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent_zero_adapter_max_error": 0.0,
+  "trainable_parameters": 121851191,
+  "frozen_digest": "11e2cb520621c79fcea48a12dc761a30fa017a92119405e2704b8e94e4c06c46",
+  "groups": {
+    "language": 33030144,
+    "vision": 7241728,
+    "action_attention": 7667712,
+    "action_projections": 128311,
+    "moe_routed": 70778880,
+    "moe_shared": 2543616,
+    "router": 460800
+  }
+}

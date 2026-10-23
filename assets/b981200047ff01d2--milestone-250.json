@@ -1,0 +1,2885 @@
+{
+  "observed_at_beijing": "2026-10-21T19:54:47.581971+08:00",
+  "milestone": 250,
+  "actual_progress": 260,
+  "clean_successes": 35,
+  "clean_episodes": 250,
+  "clean_success_rate": 0.14,
+  "clean_task_details": {
+    "adjust_bottle": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Lift the plastic soda bottle from the table using the right arm.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "adjust_bottle/episode0_failure.mp4",
+          "video_sha256": "6539c122f1dcaa9ef17a19e57ab1a69fd588b916dc798ef4a8b884f3b4147838"
+        },
+        {
+          "episode": 1,
+          "seed": 200002,
+          "instruction": "Use the right arm to grab the bottle the bottle with red screw cap",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "adjust_bottle/episode1_failure.mp4",
+          "video_sha256": "3d68e52229ed1f14231a99d4375a80dbcc266fe6cfa41d7acbf606c66b326159"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Use the left arm to grab the brown bottle upright",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "adjust_bottle/episode2_failure.mp4",
+          "video_sha256": "36f9900d9ed718b2208c6e1f1b8888c41b8b652e7827dc25ca601b9e025ab5b0"
+        },
+        {
+          "episode": 3,
+          "seed": 200005,
+          "instruction": "Grab the bottle with red screw cap from the table with the right arm",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "adjust_bottle/episode3_failure.mp4",
+          "video_sha256": "3ac21c9e3ff84a6bc962ae9d030008ecd970d8c58545e2aa5460426792440437"
+        },
+        {
+          "episode": 4,
+          "seed": 200006,
+          "instruction": "Pick up the green bottle with white label carefully using the left arm",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "adjust_bottle/episode4_failure.mp4",
+          "video_sha256": "67e337eef2d2f848cb67563197486ed986b1a21940c0508795cdbb4a38a8ff14"
+        }
+      ]
+    },
+    "beat_block_hammer": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab the hammer with claw and smooth head and hit the block",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "beat_block_hammer/episode0_failure.mp4",
+          "video_sha256": "626eb036ab869f4cce4493be19169ad36cbff445fea43f5dfa0a1e8e8b1390b8"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the hammer with black handle and hit the block",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "beat_block_hammer/episode1_failure.mp4",
+          "video_sha256": "faac62f511702cf48350ce6850f5a6f6649d8596986bfd18e23eba79a4db2f3b"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Grab the hammer with black handle and beat the block",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "beat_block_hammer/episode2_failure.mp4",
+          "video_sha256": "b4a5f20e553fac0e9e7339a59cd824b948349bf0f0f39eaace672cf8d50b8afb"
+        },
+        {
+          "episode": 3,
+          "seed": 200005,
+          "instruction": "Grab the hammer with black handle and beat the block.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "beat_block_hammer/episode3_failure.mp4",
+          "video_sha256": "bcd5f7430560f3d68db4533c56c35394a87044dd157d3ffb7074234477ba4e68"
+        },
+        {
+          "episode": 4,
+          "seed": 200006,
+          "instruction": "Use the silver hammer head and claw to strike the block",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "beat_block_hammer/episode4_failure.mp4",
+          "video_sha256": "1b6ca578fc8cfb80857d24cfeb66e7d3f392eeb6d2c0a099f37284ba43dd0dc0"
+        }
+      ]
+    },
+    "blocks_ranking_rgb": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use the right arm to arrange red block first, then use the left arm for green block, and finally use the left arm for blue block in a row.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_rgb/episode0_failure.mp4",
+          "video_sha256": "262f0897b089561e20de78029b4e5caa31a62b93d145a013f39a34e70cd0a11a"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Start by placing red block to the left, followed by green block next to red block, and end with blue block on the far right.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_rgb/episode1_failure.mp4",
+          "video_sha256": "351350dd4fdaf7ece76a80b3213a220755ea464000f6e50ea139b44fcad8c67b"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Start by placing red block to the left, followed by green block next to red block, and end with blue block on the far right.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_rgb/episode2_failure.mp4",
+          "video_sha256": "ef019608c9e9f436544a0bd79984ebc171b69db7f459fd6386df273ce5ea3179"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Arrange red block, green block, and blue block from left to right in a row.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_rgb/episode3_failure.mp4",
+          "video_sha256": "e65cc3fe41e6b8322aa92b64a75a9ed2a94310b8914303f51449efcee95d76a7"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Pick up red block, set it on the left. Then grab green block, position it next to red block. Finally, place blue block to the right of green block.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_rgb/episode4_failure.mp4",
+          "video_sha256": "98ff2f647fcb2708f55ccd9d9eaa0ae536d95ada3c773a31abe19a84e99e4c28"
+        }
+      ]
+    },
+    "blocks_ranking_size": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Move large block, medium block, and small block to the center table.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_size/episode0_failure.mp4",
+          "video_sha256": "2d73e665a921469d0d2b19030396d02b79ac0b7072c97dc8c0200546356187ec"
+        },
+        {
+          "episode": 1,
+          "seed": 200002,
+          "instruction": "Move large block, medium block, and small block to the center table.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_size/episode1_failure.mp4",
+          "video_sha256": "8e5b3848179fb17277016bcfdbd2930e61d57ac0f70e56f64e936c0812971a56"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Move large block, medium block, and small block to the center, arrange left to right.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_size/episode2_failure.mp4",
+          "video_sha256": "86a3572a76334c5a5831cca4afe13f17a1aef3e11edb1ca6d60fa3d32f4339d3"
+        },
+        {
+          "episode": 3,
+          "seed": 200004,
+          "instruction": "Place large block, medium block, and small block in order at the center.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_size/episode3_failure.mp4",
+          "video_sha256": "f34b60ad08e1085029cad2e1d706634c95b364355ebc8b3ad041f32df8bc0438"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Take large block, medium block, and small block to the table center.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "blocks_ranking_size/episode4_failure.mp4",
+          "video_sha256": "aed201fc984db1f4a7229469515d19ff51b7018bae9e683126e3e82069d4bb83"
+        }
+      ]
+    },
+    "click_alarmclock": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Press the compact alarm clock's top center button.",
+          "success": true,
+          "action_steps": 75,
+          "step_limit": 400,
+          "video": "click_alarmclock/episode0_success.mp4",
+          "video_sha256": "f381c68e31931c5951501edfa0b546a32a44329c25cb7afcf938a68479407653"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Click the central top button on the alarm-clock for bedside table.",
+          "success": true,
+          "action_steps": 312,
+          "step_limit": 400,
+          "video": "click_alarmclock/episode1_success.mp4",
+          "video_sha256": "9bdf67ac3e4c879c224c423355d2b91aded9b9c273e1da319503c8ce2151ea58"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Press the alarm-clock for bedside table's center top button",
+          "success": true,
+          "action_steps": 53,
+          "step_limit": 400,
+          "video": "click_alarmclock/episode2_success.mp4",
+          "video_sha256": "9b979626faf69f4113f1037170b77068c4ae12d4ec942f9e35ba49e88956b817"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Click the central top button on the alarm-clock with large numbers.",
+          "success": true,
+          "action_steps": 47,
+          "step_limit": 400,
+          "video": "click_alarmclock/episode3_success.mp4",
+          "video_sha256": "16e5c9a79b702e04ed9d238ca369b00f23dd6bce9efe724a4ffeeb4c465b0ba9"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Press the top center of the alarm clock with smooth finish.",
+          "success": true,
+          "action_steps": 70,
+          "step_limit": 400,
+          "video": "click_alarmclock/episode4_success.mp4",
+          "video_sha256": "de2f7feab66624ef58e341a6fbdadcf79761185fafc2bbdcec6b907db3f0b544"
+        }
+      ]
+    },
+    "click_bell": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use the right arm to press the palm-sized bell's top center.",
+          "success": true,
+          "action_steps": 74,
+          "step_limit": 400,
+          "video": "click_bell/episode0_success.mp4",
+          "video_sha256": "9159146975acc3a8b49f700fde3c9915fb833de2217c67e43b95f6767e78697c"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Click the top center of the blue bell with glossy finish.",
+          "success": true,
+          "action_steps": 48,
+          "step_limit": 400,
+          "video": "click_bell/episode1_success.mp4",
+          "video_sha256": "16962806614c43758e0ede82ce4a5973b2187b602ad176893900eed3888ded35"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Use the left arm to press the smooth metal bell's top center.",
+          "success": true,
+          "action_steps": 44,
+          "step_limit": 400,
+          "video": "click_bell/episode2_success.mp4",
+          "video_sha256": "1b29e8e8a97d5ad07b27bc6dc4efa824fbcced8e7cf215febd2d9ac8e59f9f38"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Use the left arm to press the palm-sized bell's top center.",
+          "success": true,
+          "action_steps": 48,
+          "step_limit": 400,
+          "video": "click_bell/episode3_success.mp4",
+          "video_sha256": "99a13b9b9063f1b1f6f91c019bffc87783c22094194478334f89e48e98706288"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Click the bell with raised round top's top center on the table.",
+          "success": true,
+          "action_steps": 57,
+          "step_limit": 400,
+          "video": "click_bell/episode4_success.mp4",
+          "video_sha256": "9cec098a856041fe65d431d086a19d0f8797e933ee3be6941e5cbae2bada16dd"
+        }
+      ]
+    },
+    "dump_bin_bigbin": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200002,
+          "instruction": "Grab the lightweight round tabletop trashbin and pour the balls.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "dump_bin_bigbin/episode0_failure.mp4",
+          "video_sha256": "f33ad5c858c601c1437cb217da6500158f1cc345fd8fd4179fe70ed758ded54e"
+        },
+        {
+          "episode": 1,
+          "seed": 200003,
+          "instruction": "Take the small smooth gray trashbin and empty it.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "dump_bin_bigbin/episode1_failure.mp4",
+          "video_sha256": "0b8154ef0df6c27c1962d8456a173386e73e60c26f03b01d7f983c3c89703ea5"
+        },
+        {
+          "episode": 2,
+          "seed": 200004,
+          "instruction": "Grab the smooth plastic tabletrashbin and pour balls.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "dump_bin_bigbin/episode2_failure.mp4",
+          "video_sha256": "2ac75da95aad97521a129b030c2ae6d67eed1f6bcd55e64d262cbe940d3a777f"
+        },
+        {
+          "episode": 3,
+          "seed": 200010,
+          "instruction": "Grab the lightweight round tabletop trashbin and pour balls.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "dump_bin_bigbin/episode3_failure.mp4",
+          "video_sha256": "c5f0a10f02db46001227ad7af7cdb3760b18e1ad6824ef1bacf63a46c754da6f"
+        },
+        {
+          "episode": 4,
+          "seed": 200014,
+          "instruction": "Pick up the desktop tabletrashbin for small trash and pour it.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "dump_bin_bigbin/episode4_failure.mp4",
+          "video_sha256": "089296ea4bb51d292c62d3c5dd5460b79c180a3bfa80a5115a188bef0337714e"
+        }
+      ]
+    },
+    "grab_roller": {
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use both arms to grab the roller with tapered tips.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "grab_roller/episode0_failure.mp4",
+          "video_sha256": "6cacda8a8b792753004ddec3ed9774a683a6c9d55560c30523bdd9cfbfcafc06"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the light brown wooden roller on the table with arms.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "grab_roller/episode1_failure.mp4",
+          "video_sha256": "c36dc6cd1e6f909cafb3ae1fc8ba7b6c67d2891965eeaddb49bb667043c348ee"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Use both arms to grab the wooden roller.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "grab_roller/episode2_failure.mp4",
+          "video_sha256": "2e1c82e29d0df35bf341443d29c74dea3a91cc7a8dd096b987fc067ae37a3542"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Use both arms to grab the roller with tapered tips.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "grab_roller/episode3_failure.mp4",
+          "video_sha256": "010522a099e527124242344d6abb38f8902c814c4d833e6d22dd7f1b7f995e27"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Grab the light brown cylindrical roller on the table with arms.",
+          "success": true,
+          "action_steps": 219,
+          "step_limit": 400,
+          "video": "grab_roller/episode4_success.mp4",
+          "video_sha256": "84fd2b2b82e374507d755d9189d484bdaee547c944165552951cb693c5c2c469"
+        }
+      ]
+    },
+    "handover_block": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "handover_block/episode0_failure.mp4",
+          "video_sha256": "5574c170cd643cb8f6cbdb5391dca6b7b840f9c07c65746686873d12501238f3"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Pick up the red block with the left arm, transfer it to the right, and place it on the blue pad.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "handover_block/episode1_failure.mp4",
+          "video_sha256": "b94135ec1dc1479449dcab79f6db16aa447a2317e1066fad3339a1868de5a36f"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Grab the red block with the left arm, switch to the right arm, and set it on the blue pad.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "handover_block/episode2_failure.mp4",
+          "video_sha256": "49eb3db66d7526ce7effc13fc0c6ce7ee56ca384b74bc0ced657a2a654e830f6"
+        },
+        {
+          "episode": 3,
+          "seed": 200004,
+          "instruction": "Pass the red block to the right arm and set it down.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "handover_block/episode3_failure.mp4",
+          "video_sha256": "33cbc698209b2dee854fe334278d4b1e72986ee5e1ce9d5ed60d2aa81b4793b4"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Grab the red block using the left arm.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "handover_block/episode4_failure.mp4",
+          "video_sha256": "732e0afef44ee632ab581c8d49d5d8e7d12b0ba19d31fb8df03562ad51cb67de"
+        }
+      ]
+    },
+    "handover_mic": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Take hold of the compact microphone with two parts and hand it over.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "handover_mic/episode0_failure.mp4",
+          "video_sha256": "9628b31bde55fc8b8e1a24929707e73690670005a095d0268e1229c0446c765b"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Pick up the handheld microphone and transfer it to the other hand.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "handover_mic/episode1_failure.mp4",
+          "video_sha256": "b4a76b60f527dd8b9f9741f025a8ca7b422b343bc83dcd57f8aef76fde051672"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Take hold of the microphone used for audio input and hand it over.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "handover_mic/episode2_failure.mp4",
+          "video_sha256": "fca1db066c4f01d24ff4d4be57d1e511b0a9eafe6188a53c4be936e090435c0a"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pick up the compact microphone with two parts and transfer it to the other hand.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "handover_mic/episode3_failure.mp4",
+          "video_sha256": "4cf58bd0a0aa56954b689717d77848e27478ed43db31ba47d9b31ebcb9c83e49"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Take hold of the handheld microphone and hand it over.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "handover_mic/episode4_failure.mp4",
+          "video_sha256": "b0a61a13262c64ee2a0ad7e912531e3e04105f78ba910bb5aa376476628093b8"
+        }
+      ]
+    },
+    "hanging_mug": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab the beige mug from the table, rotate it, and set it in the center. Then hang the beige mug on the rack with straight and slanted rods.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "hanging_mug/episode0_failure.mp4",
+          "video_sha256": "2d858d8b3fa678b5a57e603b7fdcb1dea346ad79b0793679f207c1c5ae3e3ded"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Pick the simple white cylindrical mug with the left arm, rotate, place it, then hang it on the medium-sized rack.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "hanging_mug/episode1_failure.mp4",
+          "video_sha256": "bc97717c64be54e603e6ba360a86bf6954e35b1c7b40909136631728c14f7720"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Lift the mug with rounded bottom and handle, rotate it, put it down, then attach it to the medium-sized rack.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "hanging_mug/episode2_failure.mp4",
+          "video_sha256": "f8598a769ad2912c235e8b60fa7376520acb87957aa759430b33354b1809fa32"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Lift the mug with smooth texture from the table, spin it, set it down, and hang it on the rack with straight and slanted rods.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "hanging_mug/episode3_failure.mp4",
+          "video_sha256": "fca26b93195fc189411e53ca5efa22302e07b7678ed8137bff81d50e3f093907"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Pick up the simple white cylindrical mug, rotate it, place it on the table, and hang it on the medium-sized rack.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "hanging_mug/episode4_failure.mp4",
+          "video_sha256": "caf3c1f7774078a25c406217b1b99346bb4ab412889ef90e067b9b6e95a733eb"
+        }
+      ]
+    },
+    "lift_pot": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200003,
+          "instruction": "Use both arms to lift the dark gray cooking kitchenpot",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "lift_pot/episode0_failure.mp4",
+          "video_sha256": "495bea2d7cf7fe256f0d6730f4be60e01a7ce8bb39fe26fd01806c7b2b989b67"
+        },
+        {
+          "episode": 1,
+          "seed": 200004,
+          "instruction": "Lift the dark gray cooking kitchenpot with both arms",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "lift_pot/episode1_failure.mp4",
+          "video_sha256": "7f2937b223d9bbe9be3dd71eebc6524e726d00d88b66c4714d3049577a7fdeab"
+        },
+        {
+          "episode": 2,
+          "seed": 200006,
+          "instruction": "Use both arms for the gray kitchenpot with rounded edges",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "lift_pot/episode2_failure.mp4",
+          "video_sha256": "6e52e07ea8ab5dde08343500eba6cfa27f33b78589046c63083deb909f77a383"
+        },
+        {
+          "episode": 3,
+          "seed": 200008,
+          "instruction": "Lift the kitchenpot with two side handles with both arms",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "lift_pot/episode3_failure.mp4",
+          "video_sha256": "897c7ea4c54123fbac5d145278f9e4b8984ed10b597e1c51a78e38f18be0b6ae"
+        },
+        {
+          "episode": 4,
+          "seed": 200010,
+          "instruction": "Lift the gray kitchenpot with rounded edges with both arms",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "lift_pot/episode4_failure.mp4",
+          "video_sha256": "88ee502080c7e004e4fa0f67a94af51c7bf937e9366d453e116e6b883d99e398"
+        }
+      ]
+    },
+    "move_can_pot": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use the left arm to grab the smooth cylindrical sauce can and place it by the round black kitchenpot",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_can_pot/episode0_failure.mp4",
+          "video_sha256": "e041ed1aedb213ce946e9d02cd811bdece468f857b9d96546665a0b0829d6622"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the sauce can with red lid and place it beside the kitchenpot with smooth matte body",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_can_pot/episode1_failure.mp4",
+          "video_sha256": "d308f9215491ef5cd0c05374b6df80958ffe421451c1238af6b692bfc8bf8918"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Grab the red can with white text and move it near the smooth gray pot with matte finish",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_can_pot/episode2_failure.mp4",
+          "video_sha256": "468edb1b41636c71d66475b145c9fb942a4ec1c7557ee921dd314ba57af66dbb"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Grab the red sauce can and move it near the kitchenpot for stovetop boiling",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_can_pot/episode3_failure.mp4",
+          "video_sha256": "8fd3d6609a6f06a742526fa786309921934038fef24e303837a31f714128250d"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Use the right arm to grab the sauce can with red lid and place it by the kitchenpot for stovetop boiling",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_can_pot/episode4_failure.mp4",
+          "video_sha256": "730d7a02cc7542e56bd446010f2ac80a0aefe3b97d718eb790cd8054a015488e"
+        }
+      ]
+    },
+    "move_pillbottle_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use the right arm to move the bottle capped with textured white lid onto the pad",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_pillbottle_pad/episode0_failure.mp4",
+          "video_sha256": "0171f4fbfde3a334991ec143b46296db3dfacccb115bc7ea29bf48d4980a2967"
+        },
+        {
+          "episode": 1,
+          "seed": 200003,
+          "instruction": "Pick the white cylindrical bottle and set it on the pad",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_pillbottle_pad/episode1_failure.mp4",
+          "video_sha256": "3363408794352e200304762f59fb67936e6d1e1b86dcb210f1514baf709b99c2"
+        },
+        {
+          "episode": 2,
+          "seed": 200004,
+          "instruction": "Use the left arm to move the bottle with white screw-on cap onto the pad",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_pillbottle_pad/episode2_failure.mp4",
+          "video_sha256": "96082e107187cf5470c785b6c6467e934f1706397185cfcd38e3cf8b0fae6640"
+        },
+        {
+          "episode": 3,
+          "seed": 200005,
+          "instruction": "Use the right arm to grab the hand-sized bottle with screw cap and place it",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_pillbottle_pad/episode3_failure.mp4",
+          "video_sha256": "e1c25c641367487a637ac32570b1ed4e6db5266bf183f047e5fd0a85489a74a8"
+        },
+        {
+          "episode": 4,
+          "seed": 200006,
+          "instruction": "Pick the orange bottle and set it onto the pad.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_pillbottle_pad/episode4_failure.mp4",
+          "video_sha256": "458ac1b6b6e41630127d16dc6efa4913ef0b6d4230f412c9db846837e056fdf2"
+        }
+      ]
+    },
+    "move_playingcard_away": {
+      "episodes": 5,
+      "successes": 2,
+      "success_rate": 0.4,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use the right arm to grab the rectangular red playingcards holder and move it outward.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_playingcard_away/episode0_failure.mp4",
+          "video_sha256": "378f822c4348a66be70d2e7f501fc37e5291f58de454e2f7e5c835b4be297b4c"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Use the left arm to grab the rectangular playingcards pack and relocate it.",
+          "success": true,
+          "action_steps": 40,
+          "step_limit": 400,
+          "video": "move_playingcard_away/episode1_success.mp4",
+          "video_sha256": "ec16fc4c4f135cc0f5aef3199bf20f8cc1534b395a919f217f37ceb5a493d70e"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Pick up the rectangular playingcards case with patterns and move it outward.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_playingcard_away/episode2_failure.mp4",
+          "video_sha256": "a3cc63d94cbfbedb0ef9b4f7822f95999088169aced768110040fabaa3593645"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Use the left arm to grab the black box with smooth surface and relocate it.",
+          "success": true,
+          "action_steps": 108,
+          "step_limit": 400,
+          "video": "move_playingcard_away/episode3_success.mp4",
+          "video_sha256": "2d8638f7a63d83e755514f51f915c2647420ef290b2f41495eb9ad61833559b4"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Pick up the rectangular red playingcards holder and move it outward.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_playingcard_away/episode4_failure.mp4",
+          "video_sha256": "0b1a7fc67ccbe312a7ee01b52fa36adfb37847801b6c53073e1e90f97e8b9358"
+        }
+      ]
+    },
+    "move_stapler_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Move the white stapler to the Gray mat.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_stapler_pad/episode0_failure.mp4",
+          "video_sha256": "287e2142233e2721d55b66300b415438e8c97b1a7bffffcfe3deef92233240d5"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Move the small stapler with simple design to the Cyan colored mat",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_stapler_pad/episode1_failure.mp4",
+          "video_sha256": "5d2a950e157d6ca1ad0398d16bed54b4f7231dca10cf094d76222b0cffc7cc58"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Move the red stapler with silver chamber to the Blue colored mat",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_stapler_pad/episode2_failure.mp4",
+          "video_sha256": "cfa391a9e227be8ea3538237cc9e3e9304bdc3851133bddee58dcbdb0b29c0e9"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Move the stapler with white loading section to the Yellow mat",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_stapler_pad/episode3_failure.mp4",
+          "video_sha256": "c6464c79fa914dab9c5219f49c599c8be7c48c7459eb862d07ae2e82c6d41c0f"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Move the stapler with smooth plastic body to the Magenta colored mat",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "move_stapler_pad/episode4_failure.mp4",
+          "video_sha256": "95bf5d959142a769c4d14c14c0580b092c899be7cb146107c0108933be0e9ec0"
+        }
+      ]
+    },
+    "open_laptop": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Open the medium-sized laptop for portable use with care",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "open_laptop/episode0_failure.mp4",
+          "video_sha256": "8c76c8134b9ec581b2a0c5fb1bf3b51a92cb2cfb37059bfa8380bef9f91c7e5d"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Lift the laptop with patterned keyboard surface using the left arm.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "open_laptop/episode1_failure.mp4",
+          "video_sha256": "e5255e782aabb1c262395aba62cb93f3ff93fbf7282e591bb3790acb92bf64ac"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Open the laptop with smooth edges and flat case with one motion.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "open_laptop/episode2_failure.mp4",
+          "video_sha256": "a925c31b5b0ae0cee84731c67091ffbdd0847ca3eca272f283a86d617884e1d2"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pull up the silver laptop's lid.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "open_laptop/episode3_failure.mp4",
+          "video_sha256": "da6022bc8d5cb7ca1e95b695bb2af2224a1d56ef46ff6f4bc8853015a56fd4a5"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Lift the medium laptop with silver body using the left arm.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "open_laptop/episode4_failure.mp4",
+          "video_sha256": "81bac700aa93ae27de0f2cd0b8b02a46ae564bc39449e60a3e6ae3d7e2accdd2"
+        }
+      ]
+    },
+    "open_microwave": {
+      "episodes": 5,
+      "successes": 4,
+      "success_rate": 0.8,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Locate the kitchen microwave with slanted shape and open it using the left arm.",
+          "success": true,
+          "action_steps": 31,
+          "step_limit": 1500,
+          "video": "open_microwave/episode0_success.mp4",
+          "video_sha256": "0a14afb1dae7b3508ace81113f904cf23c1381cb7cdc2b870759a440b0ca0c84"
+        },
+        {
+          "episode": 1,
+          "seed": 200003,
+          "instruction": "Open the medium gray microwave with top vents using the left arm.",
+          "success": true,
+          "action_steps": 213,
+          "step_limit": 1500,
+          "video": "open_microwave/episode1_success.mp4",
+          "video_sha256": "805a6ca2fcba9fbfe99827d5d7c90d5f8ca5c25359f170487fab4e05949079e3"
+        },
+        {
+          "episode": 2,
+          "seed": 200006,
+          "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle.",
+          "success": false,
+          "action_steps": 1500,
+          "step_limit": 1500,
+          "video": "open_microwave/episode2_failure.mp4",
+          "video_sha256": "c2f173a935753044d0a8c8b198f6a18655fd54b89dd19ec2c3934ad5e2e27e45"
+        },
+        {
+          "episode": 3,
+          "seed": 200007,
+          "instruction": "Use the left arm to pull the handle of the gray and yellow rectangular microwave.",
+          "success": true,
+          "action_steps": 717,
+          "step_limit": 1500,
+          "video": "open_microwave/episode3_success.mp4",
+          "video_sha256": "6c68448d4736a86af19fed29555aa921959e8ae3fbbf2c471d7f1d297a6ded91"
+        },
+        {
+          "episode": 4,
+          "seed": 200008,
+          "instruction": "Open the gray and yellow rectangular microwave by pulling its door handle.",
+          "success": true,
+          "action_steps": 36,
+          "step_limit": 1500,
+          "video": "open_microwave/episode4_success.mp4",
+          "video_sha256": "44e895b5ce3e563f5fdb7b5a4e2b561b74d1c3021d20e06b49e02986123904e7"
+        }
+      ]
+    },
+    "pick_diverse_bottles": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Pick up the medium-sized drink bottle and take the medium plastic bottle together.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_diverse_bottles/episode0_failure.mp4",
+          "video_sha256": "9576642751eaad16066154dbc098d44446f3602ce11dae88ad547eb7240e62c0"
+        },
+        {
+          "episode": 1,
+          "seed": 200002,
+          "instruction": "Pick up the bottle with red screw cap and the bottle with white cap together.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_diverse_bottles/episode1_failure.mp4",
+          "video_sha256": "e584737c32b2808a60ada6c29da17bffca0599da75d6a5113cbd232968be8947"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Pick up the light gray bottle with one arm, grab the brown bottle with the other.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_diverse_bottles/episode2_failure.mp4",
+          "video_sha256": "cd8eb34eb417b58e4c82986f8d124bc55e85e231ae83250e9527e70f0af7d6df"
+        },
+        {
+          "episode": 3,
+          "seed": 200010,
+          "instruction": "Grab the bottle with curved neck design and grab the yellow bottle for liquid storage at once.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_diverse_bottles/episode3_failure.mp4",
+          "video_sha256": "49deca718f19f3faf6817070cdcbe338c17e2985b15bf98ef2103d48c10945ba"
+        },
+        {
+          "episode": 4,
+          "seed": 200012,
+          "instruction": "Use each arm to grab the liquid container dark brown plastic and the brown bottle with glossy swirls.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_diverse_bottles/episode4_failure.mp4",
+          "video_sha256": "0d5fb93eb0a2cd13039c4653e6a69bb725d015f38db936f0ed8baff392635bc7"
+        }
+      ]
+    },
+    "pick_dual_bottles": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab the bottle with red screw cap with one arm, grab the green bottle with the other.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_dual_bottles/episode0_failure.mp4",
+          "video_sha256": "f7b9896f1c32ae934384301ee7cf8a11675e09d6347a8b1931982335bc9ab475"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Pick up the bottle with red screw cap and the green bottle using both arms.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_dual_bottles/episode1_failure.mp4",
+          "video_sha256": "b1ba3ed25f7c0bf2c1cac9a24adac6d77e99c88ddf3337cd86ded455822545f7"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Pick the plastic soda bottle, then pick the green plastic bottle with ridged bottom.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_dual_bottles/episode2_failure.mp4",
+          "video_sha256": "ddaa0d06be9e03ba53ec433d1081b0d9a53b7d5bb94a3e00ca285c9e30836ae2"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Use one arm to grab the brown bottle, the other for the green bottle.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_dual_bottles/episode3_failure.mp4",
+          "video_sha256": "4c419c1bc6438e3215bcd411d50532f34935d666abae648e708b571c5b41ac0f"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Grab the bottle with red screw cap with one arm, grab the green plastic bottle with ridged bottom with the other.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "pick_dual_bottles/episode4_failure.mp4",
+          "video_sha256": "3b8c4bd5af1c4e4689ac2735bb0be56510ef37eaaa398e3b41579e1ddc8ef9d2"
+        }
+      ]
+    },
+    "place_a2b_left": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Place the small packet of playingcards to the left of the lightweight bell with smooth surface using the left arm",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_left/episode0_failure.mp4",
+          "video_sha256": "1b99e527da8fd857e7057437b719b1b644ac54d309115af418d92fdc855a5ff1"
+        },
+        {
+          "episode": 1,
+          "seed": 200002,
+          "instruction": "Use the left arm to put the red, blue, green, yellow rubikscube left of the compact tea box.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_left/episode1_failure.mp4",
+          "video_sha256": "4341003df2626f8684d3dc3999de910ef46ac5497275b14618b15379b540e091"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Grab the light yellow cleaning soap and place left of the phone with flat rectangular back",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_left/episode2_failure.mp4",
+          "video_sha256": "ededb9afcd47d9706158ec535c18e6503a1af9a89255ef9e5a270fd2a661c728"
+        },
+        {
+          "episode": 3,
+          "seed": 200006,
+          "instruction": "Set the coffee-box featuring cup and beans image on the left side of the soft rectangular bread loaf.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_left/episode3_failure.mp4",
+          "video_sha256": "17010b985f14019fc569facf2595a16b8b60fb32be7fcdfd4616460f3f426620"
+        },
+        {
+          "episode": 4,
+          "seed": 200007,
+          "instruction": "Pick the black tea-box with golden details and set it left of the coffee box with dark brown top.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_left/episode4_failure.mp4",
+          "video_sha256": "43c4a001c1b30101d4b3da7bdeacbe2e311957755534e9d8c9b4480105d30fdf"
+        }
+      ]
+    },
+    "place_a2b_right": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Put the spongy golden brown bread to the right of the smooth metal bell.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_right/episode0_failure.mp4",
+          "video_sha256": "84890ab6e663c988ceea02c6b07ab8417b3f5600fc260bd4c7622f8719fb2873"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Place the rectangular playingcards case with patterns on the medium-sized bell's right side.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_right/episode1_failure.mp4",
+          "video_sha256": "3a7e36292bcc5320c73351f7131b52214b68f16357b26db85ed525eb33b737df"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Place the toy cube with orange and blue squares on the right of the compact tea box.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_right/episode2_failure.mp4",
+          "video_sha256": "46915a91f6da08adc04b23e5c62ad9727a53fc0c2ccf0be1a1e72f6dfc6f5bfe"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Put the light yellow soap for hygiene to the right of the phone with flat rectangular back.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_right/episode3_failure.mp4",
+          "video_sha256": "18b00e4746d4474eccb7d70dba6855740c15e87d1c46055d992e51928450e21b"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Grab the rounded oval bread and place it right of the hand-sized gray soap.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_a2b_right/episode4_failure.mp4",
+          "video_sha256": "b5e712358bbf30b1c128e07267de1087fb48eeca8715122b8bdd02e2dd08b9b1"
+        }
+      ]
+    },
+    "place_bread_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab the braided top round bread and drop it into the rectangular light brown breadbasket.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_bread_basket/episode0_failure.mp4",
+          "video_sha256": "33416faea8c69aaa655adaddd0130acda7b068ff89b201c14e9d12c2ea2bc85a"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the small loaf-shaped bread and the round braided loaf and drop them into the woven shallow breadbasket.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_bread_basket/episode1_failure.mp4",
+          "video_sha256": "32468ae7f584de6cedc056c1e9e6d7434c9fddcfd71e2283025111725351ecd9"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Grab the small loaf-shaped bread and the rectangular bread loaf with two arms, place in the round beige breadbasket.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_bread_basket/episode2_failure.mp4",
+          "video_sha256": "29766b883ad959af000c901a4849dc470b3b14aa1b6dcbb53af2b19cd0f1e0f1"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Grab the bread loaf medium-sized and the oval-shaped soft bread with two arms, place in the breadbasket with woven pattern.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_bread_basket/episode3_failure.mp4",
+          "video_sha256": "aaef88628b690beea1707c530760cf1e60ca7714c6f9ba8f54604a73ad2cea23"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Grab the rectangular bread loaf and drop it into the rectangular light brown breadbasket.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_bread_basket/episode4_failure.mp4",
+          "video_sha256": "5a1ceb314753951ca4dd4494f0239ea9506c51edc6ce6da7bfe4c3b43be5374c"
+        }
+      ]
+    },
+    "place_bread_skillet": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Take the bread with golden crust and put it in the iron skillet for frying foods",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_bread_skillet/episode0_failure.mp4",
+          "video_sha256": "637178d05a44cc83d838ae935a27c65fb37a35292374cb271735e6be3a3d9bf2"
+        },
+        {
+          "episode": 1,
+          "seed": 200003,
+          "instruction": "Pick the oval bread up and place it in the versatile skillet for frying and sauteing",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_bread_skillet/episode1_failure.mp4",
+          "video_sha256": "1cd3476dd90f1ed87e951310c4cc2399793f49994c1b9ba0a9405f1b2acd78cd"
+        },
+        {
+          "episode": 2,
+          "seed": 200005,
+          "instruction": "Pick the rounded oval bread up and place it in the black skillet",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_bread_skillet/episode2_failure.mp4",
+          "video_sha256": "58b76abe07ac2794387f3d2d20cfa38dcdc88981c1b6358f98c71f129e54ca78"
+        },
+        {
+          "episode": 3,
+          "seed": 200008,
+          "instruction": "Grab the soft rectangular bread loaf and set it in the dark skillet with shiny finish",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_bread_skillet/episode3_failure.mp4",
+          "video_sha256": "5a9079334c2a3fe80ce30590948119287dce3fe1427dc096c1ff75b109c064e2"
+        },
+        {
+          "episode": 4,
+          "seed": 200011,
+          "instruction": "Move the small loaf-shaped bread to the black skillet using the right arm.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_bread_skillet/episode4_failure.mp4",
+          "video_sha256": "f5bebca4bb804257dbcc7fa71b6ec8f00286daf9bd274258e41d674bbd0a0812"
+        }
+      ]
+    },
+    "place_burger_fries": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use both arms to grab the hamburg pack with printed details and the golden fries in red holder and set them on the tray for carrying items.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_burger_fries/episode0_failure.mp4",
+          "video_sha256": "1d1def6f14f11da333829e296723d46b571796f30e2ac4f1ca22253c1b9f9be9"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Pick the hamburg pack with printed details and the Crispy potato fries with red box, then place them on the rectangular beige tray.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_burger_fries/episode1_failure.mp4",
+          "video_sha256": "2cb47b9f6545e198142e1960a0cca6ee94357bca3f8d0887a56573dedf38b72e"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Pick up the compact hamburg box and the golden crispy fries inside red box and place them on the rectangular beige tray.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_burger_fries/episode2_failure.mp4",
+          "video_sha256": "7c0406cde4a2d2328ef396acc70e79baa943b09c5bf0240d2ad2bb9a7892e905"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pick up the golden brown hamburg and the golden crispy fries inside red box, then place on the rectangular bright orange serving tray.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_burger_fries/episode3_failure.mp4",
+          "video_sha256": "651fd08b064d8daf5819bf1b03ceaf74f3c0d4fbf868b60e6ff3c441fabfc7bf"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Pick the golden brown hamburg and the hand-sized fries container, then place them on the medium-sized tray with rounded corners.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_burger_fries/episode4_failure.mp4",
+          "video_sha256": "d252383bf0fb2d32a8d5240caac289ebae369b35a7c5805b5f309162165a87ec"
+        }
+      ]
+    },
+    "place_can_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab the small red soda can and put it in the yellow basket with open slots, then lift the yellow basket with open slots.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_can_basket/episode0_failure.mp4",
+          "video_sha256": "0e8d7eb59d214ab967348d750aa3d25adcf5fb0d9834b1db4154a55c9f4c33f3"
+        },
+        {
+          "episode": 1,
+          "seed": 200003,
+          "instruction": "Grab the small red soda can and put it in the medium basket with smooth texture, then lift the medium basket with smooth texture.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_can_basket/episode1_failure.mp4",
+          "video_sha256": "e46fe76e947047620ee5c7c2dd2a32542e268302cae47b086fd63657e38d164e"
+        },
+        {
+          "episode": 2,
+          "seed": 200004,
+          "instruction": "Grab the lightweight cylindrical metal can, drop it into the yellow basket with open slots, lift the yellow basket with open slots with another arm.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_can_basket/episode2_failure.mp4",
+          "video_sha256": "7630406ccc1702df8975b4c98c3300fd642c537af8f4808a1a857bb34f395766"
+        },
+        {
+          "episode": 3,
+          "seed": 200006,
+          "instruction": "Use the left arm to grab the red can, put it in the yellow rectangular basket with dual grips, and lift the yellow rectangular basket with dual grips.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_can_basket/episode3_failure.mp4",
+          "video_sha256": "991050f41131c81bc1a11262297152f31cb032d06ac96a5b9751dc219ab21f62"
+        },
+        {
+          "episode": 4,
+          "seed": 200008,
+          "instruction": "Grab the red can with white top, drop it in the yellow basket with open slots, and lift the yellow basket with open slots.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_can_basket/episode4_failure.mp4",
+          "video_sha256": "eca4774c61be81789b53f3374ff9c313fff302d17e9b2e185f83785adb1e5f17"
+        }
+      ]
+    },
+    "place_cans_plasticbox": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Pick up the light brown cylindrical can and the light brown cylindrical can, drop them together into the smooth exterior blue plasticbox",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "place_cans_plasticbox/episode0_failure.mp4",
+          "video_sha256": "fb06a7c5a38c884c8577e9e77fc19ed407361f4dd8ea204393f35e3f636e18b2"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the cylindrical brown drink can with white markings, drop it into the rectangular plasticbox with locking clips. Repeat for the can with gold logo design.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "place_cans_plasticbox/episode1_failure.mp4",
+          "video_sha256": "22fd019974cef53265818e4cb3f1f0f04a578a69ab676ffa81fb671d0c946514"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Move the red can with white top into the rectangular plasticbox with locking clips, then move the gold and red soda can into the rectangular plasticbox with locking clips.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "place_cans_plasticbox/episode2_failure.mp4",
+          "video_sha256": "2a588a3893ffbe624d9ca0901b7b49d4d9ea5f0bf20bfc22fb61914d9617bce3"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Grab the palm-sized red metal Coca-Cola can and the rounded can with smooth printed surface and place them in the rectangular plasticbox",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "place_cans_plasticbox/episode3_failure.mp4",
+          "video_sha256": "35de06be1063fa284bb9c18a3a6cf132aeb5fe3238273997306b458030a74027"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Grab the small red soda can and the rounded can with smooth printed surface and place them in the hard plastic rectangular box",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "place_cans_plasticbox/episode4_failure.mp4",
+          "video_sha256": "9df4073e15bb70c8bed98656200839beb0c5fd7f20b81498759b6af4b245e67b"
+        }
+      ]
+    },
+    "place_container_plate": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Set the container on the smooth round plate for serving with the rusty-looking grayish metallic cup.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_container_plate/episode0_failure.mp4",
+          "video_sha256": "bc9d61fb999537f502e3ed184c0495af64b97ebfef93580d5d4dd5a344b1475c"
+        },
+        {
+          "episode": 1,
+          "seed": 200002,
+          "instruction": "Place the container onto the gray plate for dining with the light gray smooth round bowl",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_container_plate/episode1_failure.mp4",
+          "video_sha256": "0bf5694613841543c59e75e27a85cd4b31c1875e95a75c377aba5f64292081d3"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Move the ceramic cup featuring blue flower prints to set the container on the gray plate for dining",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_container_plate/episode2_failure.mp4",
+          "video_sha256": "89ec0e1373e8dcaf79461075649cbf49f92972026683a1a9336d3d76a0991e3d"
+        },
+        {
+          "episode": 3,
+          "seed": 200005,
+          "instruction": "Place the container onto the gray plate with the glossy cup with floral patterns",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_container_plate/episode3_failure.mp4",
+          "video_sha256": "7ab27daee3e2268e9a486b0c2d7c051897313af541e52231a3b01f51abee9bff"
+        },
+        {
+          "episode": 4,
+          "seed": 200006,
+          "instruction": "Set the container on the gray plate for dining with the smooth light gray bowl.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_container_plate/episode4_failure.mp4",
+          "video_sha256": "d476cb05f8518e8f7d73f5ebbd5255a298d0bd037d73deb970996017833b3925"
+        }
+      ]
+    },
+    "place_dual_shoes": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab a pair of the shoe model with ribbed sole, place left tips in the orange box for keeping shoes.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "place_dual_shoes/episode0_failure.mp4",
+          "video_sha256": "014467230dea6bcb0fa56398d672a15f9580ba2a3e5838ceca08f2f72437e8fc"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab two the smooth white shoe with laces and set them in the orange box for keeping shoes, tips left.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "place_dual_shoes/episode1_failure.mp4",
+          "video_sha256": "d35489f1aa25938659cb60ee1e802588919db5aaed39417737eeeabf94ec68a0"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Use both arms to move two the running shoe with laces to the orange box for keeping shoes, tips pointing left.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "place_dual_shoes/episode2_failure.mp4",
+          "video_sha256": "1e748568da1ee355c1483ba22bf23aa183f601a7b0a7c7d09ad100c4237a17ea"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pick up two the shoe with striped design, tips left, into the orange box for keeping shoes.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "place_dual_shoes/episode3_failure.mp4",
+          "video_sha256": "e57df70982626a6f35c9d20d2c6f14ff89e130cb490d0cbbf7f9ecadda2c7d09"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Lift two the casual brown shoe, tips pointing left, into the rectangular Nike box for shoes.",
+          "success": false,
+          "action_steps": 600,
+          "step_limit": 600,
+          "video": "place_dual_shoes/episode4_failure.mp4",
+          "video_sha256": "bc9253b91355f8b647ef04d9ad8e6e971e1f37c7ba0d04a405667e369912639a"
+        }
+      ]
+    },
+    "place_empty_cup": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Place the blue cup on top of the disc-shaped light gray coaster.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_empty_cup/episode0_failure.mp4",
+          "video_sha256": "97cac889ba41c5fdab5146cbc29957528430e9f8c9b370172bdde0daccbdd5f6"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Place the blue cup carefully onto the disc-shaped light gray coaster",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_empty_cup/episode1_failure.mp4",
+          "video_sha256": "54531ceaac3bf17d15874b16cc0cfa7e899357d5b7793afe673325619e7503a0"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Place the handheld round blue cup onto the small drink-protecting wooden coaster",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_empty_cup/episode2_failure.mp4",
+          "video_sha256": "53fc260c124ff16c57ba27cc40f95531d5173ef38ed82a67f057e9766fb74e07"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pick the handheld round blue cup and position it on the disc-shaped light gray coaster",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_empty_cup/episode3_failure.mp4",
+          "video_sha256": "2c6142757eee8e77caffebb56f0884e7131395da4759b77cc601983fc7c5e32f"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Use arm to set the handheld round blue cup on the small drink-protecting wooden coaster",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_empty_cup/episode4_failure.mp4",
+          "video_sha256": "87274fda90120cab53dc2bc477bf43275d3ff394b4bdb00c0f099877a0927a55"
+        }
+      ]
+    },
+    "place_fan": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Place the portable curved handle fan onto the Pink colored mat facing the robot.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_fan/episode0_failure.mp4",
+          "video_sha256": "ea5d77d09d29c9b8c01a91e44cbbf8504e57cba085917afed6ce8d75e49e10a8"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the plastic fan with the left arm and position it on the Beige mat facing the robot.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_fan/episode1_failure.mp4",
+          "video_sha256": "5452f8e2e0fe8616ef17f160a35f6119a0a66de3d0242a837545d922aa6b3cc3"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Use the left arm to grab the fan with small round shape, then place it on the Blue mat facing the robot.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_fan/episode2_failure.mp4",
+          "video_sha256": "c6227c7277d934f65a99422a3e2365d875c9c5765cd30ffaf80b2b7208650758"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Grab the portable curved handle fan with the left arm and position it on the Cyan mat facing the robot.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_fan/episode3_failure.mp4",
+          "video_sha256": "d7611532ab6f20e81e5d02866a4470fd1a9a1e1b59c6e3e0b2b32e95a3900449"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Grab the off-white fan with beige accents with the left arm and position it on the Olive mat facing the robot.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_fan/episode4_failure.mp4",
+          "video_sha256": "9faf1b8818d3ff5e59075c1185134098d7eaa59c2f184671a16f3308768f40eb"
+        }
+      ]
+    },
+    "place_mouse_pad": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Pick up the the mouse with scroll wheel and set it on the Yellow mat.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_mouse_pad/episode0_failure.mp4",
+          "video_sha256": "aea70ccec01278eab230cc0863a63df88b2958cdeffc47794b1931d35bef43c9"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Use the left arm to pick up the dark gray computer mouse with logo and drop it on Cyan mat.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_mouse_pad/episode1_failure.mp4",
+          "video_sha256": "d2eb796fb92d578fce856af92fb750201437669a5eba21237a3a6cc3fc5b7411"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Pick up the the small rounded plastic mouse and set it on the Blue mat.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_mouse_pad/episode2_failure.mp4",
+          "video_sha256": "74704c794314d7fbd8bf2c8d3198437722d9582e73509d2c4528ab1ddfc29e55"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pick up the wireless mouse with left and right buttons with the left arm and drop it onto the Yellow mat.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_mouse_pad/episode3_failure.mp4",
+          "video_sha256": "a5c9e4f06c53694dc4ad87c3436f04d669075e9eea76d74b4aeff1804fd7b72b"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Use the left arm to pick up the flat-bottomed mouse and drop it on Magenta mat.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_mouse_pad/episode4_failure.mp4",
+          "video_sha256": "aebc896690917107990fa95e5cf85a0ab3a554a19021692f65f45f8a0a04c035"
+        }
+      ]
+    },
+    "place_object_basket": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use one arm to grab the toycar with rounded edges, place it in the yellow rectangular basket with dual grips.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_object_basket/episode0_failure.mp4",
+          "video_sha256": "3f7fee50d040df3d823d73d57052228cf58003d75776a1371c0b913a16528c2a"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Move the toycar with rounded body to the medium basket with smooth texture, then shift the medium basket with smooth texture.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_object_basket/episode1_failure.mp4",
+          "video_sha256": "3598e13aa9a62e3768456739ac8db754d453bc4619de71724a3795bd0e62f6af"
+        },
+        {
+          "episode": 2,
+          "seed": 200008,
+          "instruction": "Pick up the rectangular red playingcards holder, place it in the yellow rectangular basket with dual grips, move the yellow rectangular basket with dual grips.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_object_basket/episode2_failure.mp4",
+          "video_sha256": "a717e7965b11ced87cb553301c132a1223c825da7ebde6123a66a7f57c6fa3ee"
+        },
+        {
+          "episode": 3,
+          "seed": 200009,
+          "instruction": "Pick up the small packet of playingcards, place it in the yellow rectangular basket with dual grips, move the yellow rectangular basket with dual grips.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_object_basket/episode3_failure.mp4",
+          "video_sha256": "38605f10d46c0eec27ff61d2d0d711608080cf3575dcd75621f444170b4a46c9"
+        },
+        {
+          "episode": 4,
+          "seed": 200012,
+          "instruction": "Grab the rectangular red playingcards holder and put it in the basket with rounded edges.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "place_object_basket/episode4_failure.mp4",
+          "video_sha256": "a1ecbf421f48bf4807497305d92a9201c55e0789fac46246d09e6a5966334975"
+        }
+      ]
+    },
+    "place_object_scale": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use one arm to pick the blue and white stapler for the gold circular platform electronicscale",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_scale/episode0_failure.mp4",
+          "video_sha256": "28ad906efe572c2023e18bb410644d95e2f71cf35c66f6a86c0e5532b8c87e7a"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the mouse with scroll wheel and place it on the handheld electronicscale with smooth finish",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_scale/episode1_failure.mp4",
+          "video_sha256": "3201aa94df66c1eccd9c61dce871379b863fa7debbed41b140a50282a030aadf"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Pick the hand-sized wireless mouse up and put it on the electronicscale with circular platform",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_scale/episode2_failure.mp4",
+          "video_sha256": "7875df38e2ffe1a80ec9a0e130a11e6e4e6910b53b65ad8e266afa085d83275b"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Use the left arm to put the bell with raised round top on the electronicscale.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_scale/episode3_failure.mp4",
+          "video_sha256": "61c16e8ca5b7e36fea88effe89b74a0ccd812726f0f4ae94d6f13be031c23dbf"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "With the left arm, grab the red stapler with silver chamber and position it on the scale with rounded edges",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_scale/episode4_failure.mp4",
+          "video_sha256": "d02a5f4366ec926a626bcd10e8685d0abf0b0182b637498f3fe4fa9fdf763442"
+        }
+      ]
+    },
+    "place_object_stand": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use the left arm to grab the smooth metal bell and place it on the black frame displaystand with open sides",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_stand/episode0_failure.mp4",
+          "video_sha256": "33f7cf3d746f88648f5d2ccb88363974f8d29ed52ccf0b3c743c891bb2ba1fc4"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Place the mouse with scroll wheel on the compact black hollow displaystand with the left arm.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_stand/episode1_failure.mp4",
+          "video_sha256": "3398fe3f87d11aee413ee6260f73ac0bf91eafef8cad50300b94107e8b9466b6"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Use the left arm to grab the bright green toycar and place it on the rectangular displaystand",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_stand/episode2_failure.mp4",
+          "video_sha256": "1b32fe127c18adacf7db0240244a625c8b80f167a21ab9024366eaf77caa0543"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Set the bell with raised round top onto the medium-sized displaystand using the right arm.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_stand/episode3_failure.mp4",
+          "video_sha256": "6bf289ff2b780dc1a5e5f8cbb5cd40bb953166ad9fcbb3035fdbbf8857edd03a"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Place the rectangular remotecontrol on the medium brown displaystand with slot with the left arm.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_object_stand/episode4_failure.mp4",
+          "video_sha256": "cd9523af73e8a06a3b2c23d3db1c92204e7fabfc5d72f818db64b06d93f075e1"
+        }
+      ]
+    },
+    "place_phone_stand": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Set the phone with rounded edges on the L-shaped smooth brown phonestand.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_phone_stand/episode0_failure.mp4",
+          "video_sha256": "1126774259e316c2d59a37a36c800a529af678c5524ebb5ba1094ee0a8fccd54"
+        },
+        {
+          "episode": 1,
+          "seed": 200003,
+          "instruction": "Set the rectangular phone with curved edges on the angled brown phonestand.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_phone_stand/episode1_failure.mp4",
+          "video_sha256": "0e8722bbc428572d90b17be97e743aea1c6fd8bc400787261d8f51809bf3f2ab"
+        },
+        {
+          "episode": 2,
+          "seed": 200004,
+          "instruction": "Set the modern phone on the L-shaped smooth brown phonestand.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_phone_stand/episode2_failure.mp4",
+          "video_sha256": "422f22ca95a7064ebe4b1cab61778c11ee0d34549c27eca4ac72698827a2c597"
+        },
+        {
+          "episode": 3,
+          "seed": 200005,
+          "instruction": "Set the rectangular phone with curved edges on the silver arm phonestand.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_phone_stand/episode3_failure.mp4",
+          "video_sha256": "2f12407b501f9273357d07bf9046e1744085fa2c79be101c18c4b23ef072841d"
+        },
+        {
+          "episode": 4,
+          "seed": 200008,
+          "instruction": "Set the rectangular silver phone with rounded edges on the angled brown phonestand.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "place_phone_stand/episode4_failure.mp4",
+          "video_sha256": "c1dc48602ea4ba2347707689679fe3d4586ed9a009c06cb3224648456422162b"
+        }
+      ]
+    },
+    "place_shoe": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Pick up the shoe with padded collar and tongue from the table and set it on the mat",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_shoe/episode0_failure.mp4",
+          "video_sha256": "ff4e172091d8b12bece1dbab6be9a72ab3502b0908321077e63310af46594f9a"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Use the left arm to lift the black shoe with white midsole and drop it on the mat",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_shoe/episode1_failure.mp4",
+          "video_sha256": "1d821d7677ce61c854c07ab89880aefa3822379be0c2127cf1a91759e510eac0"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Grab the brown shoe with green red stripes and set it on the mat",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_shoe/episode2_failure.mp4",
+          "video_sha256": "cf864cc6bf4db1357e4f2fb5b4ecf6290b7415db4a7c71658dcf2ed0cfd4bf08"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Grab the shoe with black stripes from the table and place it on the mat",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_shoe/episode3_failure.mp4",
+          "video_sha256": "c06900c25961aaf12187756571ea136ccd9957eced0a22c20f4b1850fe1ad177"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Pick up the smooth plastic shoe from the table and set it on the mat",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "place_shoe/episode4_failure.mp4",
+          "video_sha256": "189f7e796aba6909ad2e1efb01c34b8a4a14813a35d1aa5cf4f0b199fedfb223"
+        }
+      ]
+    },
+    "press_stapler": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Press down on the white stapler firmly using the right arm.",
+          "success": true,
+          "action_steps": 74,
+          "step_limit": 400,
+          "video": "press_stapler/episode0_success.mp4",
+          "video_sha256": "0a25e066b478d61b248f3464357959b5a4f3091ecbc386db05a8ab5b1eb87ee2"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Use the left arm to press on the small stapler with simple design",
+          "success": true,
+          "action_steps": 39,
+          "step_limit": 400,
+          "video": "press_stapler/episode1_success.mp4",
+          "video_sha256": "ef0b89c1a4fcfb371c8a87b0e385465114a21206fc7ee9561783ec6f98bd616d"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Press down on the red stapler with silver chamber firmly using the left arm.",
+          "success": true,
+          "action_steps": 35,
+          "step_limit": 400,
+          "video": "press_stapler/episode2_success.mp4",
+          "video_sha256": "c8eff0905e104a3d9b78de68141ad568a20081b1008f724f6e2aa32118bcb113"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Use the left arm to press down on the shiny red plastic stapler.",
+          "success": true,
+          "action_steps": 46,
+          "step_limit": 400,
+          "video": "press_stapler/episode3_success.mp4",
+          "video_sha256": "b684048cd77fea97dcc1869d540d59f16a0fd5d1c674d897926106cdd2f87394"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Press the stapler the stapler with smooth plastic body with the arm the left arm.",
+          "success": true,
+          "action_steps": 39,
+          "step_limit": 400,
+          "video": "press_stapler/episode4_success.mp4",
+          "video_sha256": "c438defe0dcfbdaf78aaa6540f30477b4f6b58ddd052f6b2212b057fac062feb"
+        }
+      ]
+    },
+    "put_bottles_dustbin": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Pick up the yellow bottle with elongated cylinder body and toss it into the simple black garbage bin; repeat for the bottle with blue highlights and the plastic bottle with ridges near bottom.",
+          "success": false,
+          "action_steps": 1700,
+          "step_limit": 1700,
+          "video": "put_bottles_dustbin/episode0_failure.mp4",
+          "video_sha256": "3c8d5abbd233cb2645855a76238e6880b53954ae92fd23997ba6bf7e88ce3e56"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Use arms to grab the yellow bottle with elongated cylinder body, the bottle with blue highlights, and the bottle with red screw cap, placing each into the curved rectangular trash can.",
+          "success": false,
+          "action_steps": 1700,
+          "step_limit": 1700,
+          "video": "put_bottles_dustbin/episode1_failure.mp4",
+          "video_sha256": "9ba65569a9d8afbce7621165c02b1a537000a566fe41df1169c1000cab33765d"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Use arms to grab the plastic bottle with two distinct parts, the plastic bottle, and the bottle with red screw cap and drop them into the curved rectangular trash can.",
+          "success": false,
+          "action_steps": 1700,
+          "step_limit": 1700,
+          "video": "put_bottles_dustbin/episode2_failure.mp4",
+          "video_sha256": "bd74116e5f447cd48dcf7f49afa6b1a7544d2a4a14bfc8e8e04765d20004cfbc"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pick up the yellow plastic bottle, drop it into the smooth surface dustbin, then repeat for the plastic bottle and the medium black bottle.",
+          "success": false,
+          "action_steps": 1700,
+          "step_limit": 1700,
+          "video": "put_bottles_dustbin/episode3_failure.mp4",
+          "video_sha256": "87aef109704d6d130422ca3b9e7c9d75dbfea34b1dabe85c6296e431a8a9b5b7"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Pick up the plastic bottle with two distinct parts and toss it into the smooth surface dustbin; repeat for the bottle with blue highlights and the medium black bottle.",
+          "success": false,
+          "action_steps": 1700,
+          "step_limit": 1700,
+          "video": "put_bottles_dustbin/episode4_failure.mp4",
+          "video_sha256": "845d5cdf011798907dd79eeca6c497435482caf9993bd805da9ecc376f9eed58"
+        }
+      ]
+    },
+    "put_object_cabinet": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Open the slanted wooden cabinet's drawer and set the smartphone with black display inside with the other arm.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "put_object_cabinet/episode0_failure.mp4",
+          "video_sha256": "cc6b240bd95f778ed2b4a46b0bc5a605e783ddd673fb162ab40bbf951789ce24"
+        },
+        {
+          "episode": 1,
+          "seed": 200008,
+          "instruction": "Pull out the drawer of the cabinet with smooth finish and set the gold text on playing cards box into it.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "put_object_cabinet/episode1_failure.mp4",
+          "video_sha256": "ac5ccc0d9805c225c651a20ef21181821813f39253ae3c3595d72bedd9306fd4"
+        },
+        {
+          "episode": 2,
+          "seed": 200010,
+          "instruction": "Pull out the drawer of the cabinet with smooth finish and set the soap with smooth grooves into it.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "put_object_cabinet/episode2_failure.mp4",
+          "video_sha256": "50bfe76717fa6726b60fa549fe3f2c58fb32cb25f72265897d2172ac4ef98b40"
+        },
+        {
+          "episode": 3,
+          "seed": 200028,
+          "instruction": "Pull out the drawer of the cabinet with smooth finish and set the hard black box for card deck into it.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "put_object_cabinet/episode3_failure.mp4",
+          "video_sha256": "965aebe6bcd45c53b569faaa83790079a8cd3189a6c6678575d34ae820ed520c"
+        },
+        {
+          "episode": 4,
+          "seed": 200041,
+          "instruction": "Open the slanted wooden cabinet's drawer and set the skincare soap bar inside with the other arm.",
+          "success": false,
+          "action_steps": 700,
+          "step_limit": 700,
+          "video": "put_object_cabinet/episode4_failure.mp4",
+          "video_sha256": "89051f2440f649883c1cf03f3decf108ff0a45cd4e48a916547c74f5eb009740"
+        }
+      ]
+    },
+    "rotate_qrcode": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Catch the paymentsign with smooth base stand on the table and pick it up.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "rotate_qrcode/episode0_failure.mp4",
+          "video_sha256": "f6859c9f0daad21fd9094410d11499d953acb479a776436de53d235a66072dfc"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Catch the paymentsign with QR code on the table and pick it up.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "rotate_qrcode/episode1_failure.mp4",
+          "video_sha256": "6067c3d108dcaf4e04c2e0a878508cff1e1765389d04894866a07b680b4152d8"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Catch the tabletop paymentsign on the table and pick it up.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "rotate_qrcode/episode2_failure.mp4",
+          "video_sha256": "a8ec62118c3d658c328c8a351b4c9d8aeb4b32e012562c0e0468695fdb9e7752"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Grab the black triangular stand, lift it, and rotate until the QR code faces you.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "rotate_qrcode/episode3_failure.mp4",
+          "video_sha256": "b6c51d8e616c3640a45a01ea354068b3e078456bcfe28d5d370478160d841e3f"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Catch the paymentsign with angled support bars from the table and rotate it",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "rotate_qrcode/episode4_failure.mp4",
+          "video_sha256": "2f472bf3886db5b9c89befb5cee52a2dbadef629d5b152753ef344eb7d106119"
+        }
+      ]
+    },
+    "scan_object": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Pick up the scanner with wide top section, hold the box with green leafy patterns, and scan it with the scanner with wide top section",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "scan_object/episode0_failure.mp4",
+          "video_sha256": "7ec4f56003069090f9cc9877174524aa5cfd27ca047be583a70e73b447287a8a"
+        },
+        {
+          "episode": 1,
+          "seed": 200007,
+          "instruction": "Pick up the barcode scanner, then pick the decorative golden tea box, and scan the decorative golden tea box using the barcode scanner.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "scan_object/episode1_failure.mp4",
+          "video_sha256": "49583b078c83b50eddecbcfd65d7ff2bfce76bff547b9c0eb6eb292081f086d3"
+        },
+        {
+          "episode": 2,
+          "seed": 200009,
+          "instruction": "Grab the small scanner fits in hand in one hand and the compact tea box in the other, then scan the compact tea box with the small scanner fits in hand.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "scan_object/episode2_failure.mp4",
+          "video_sha256": "1fcac1207774483c11829b97dcfc47cf84f2371ee03f1eabb8ce0ae58b908efd"
+        },
+        {
+          "episode": 3,
+          "seed": 200010,
+          "instruction": "Take the handheld scanner, pick the black tea-box with golden details, and use the scanner to perform the scan.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "scan_object/episode3_failure.mp4",
+          "video_sha256": "1ae554b3275a423c9f6c725e1ac811b61f10a6f28d1352065d1378e6c6d4efd8"
+        },
+        {
+          "episode": 4,
+          "seed": 200014,
+          "instruction": "Grab the black scanner with ergonomic handle, then pick up the black tea-box with golden details, and use the black scanner with ergonomic handle to scan the black tea-box with golden details.",
+          "success": false,
+          "action_steps": 500,
+          "step_limit": 500,
+          "video": "scan_object/episode4_failure.mp4",
+          "video_sha256": "61f513359c997913d0c8060e1e68ec8e16156df5b085556a6c50e2d71fb02acd"
+        }
+      ]
+    },
+    "shake_bottle": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Pick up the bottle with green label and white lid with the left arm and shake.",
+          "success": true,
+          "action_steps": 25,
+          "step_limit": 700,
+          "video": "shake_bottle/episode0_success.mp4",
+          "video_sha256": "8c3461c4a41f9f8b342d440ed19023a8f49a726f81cb356fa2d7a58eae3cad1c"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Shake the green bottle after picking it with the left arm.",
+          "success": true,
+          "action_steps": 63,
+          "step_limit": 700,
+          "video": "shake_bottle/episode1_success.mp4",
+          "video_sha256": "2bb7b8b442eb59cdd0b95c155c4c93e0623a5f2034b6c151e6eb0e6d7fdbcf2e"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Shake the bottle with red screw cap after picking it with the left arm.",
+          "success": true,
+          "action_steps": 62,
+          "step_limit": 700,
+          "video": "shake_bottle/episode2_success.mp4",
+          "video_sha256": "4fe95bf17a9445907f9321e1c9ba8848431d3eb06113f5d3c4916bc934d15be6"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Pick up the hand-sized bottle with ridged bottom and shake it.",
+          "success": true,
+          "action_steps": 51,
+          "step_limit": 700,
+          "video": "shake_bottle/episode3_success.mp4",
+          "video_sha256": "0be09c2661e38bd85a51b7377e307e6df79c6c7521fc235efabfaa5c6fd62f2b"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Pick and shake the the plastic soda bottle with the left arm.",
+          "success": true,
+          "action_steps": 40,
+          "step_limit": 700,
+          "video": "shake_bottle/episode4_success.mp4",
+          "video_sha256": "63e79f26cceca60afaf231cfee5efea2d3eed4fc6c230c5bfa62a66c8e69ee02"
+        }
+      ]
+    },
+    "shake_bottle_horizontally": {
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Grab the bottle with green label and white lid with the left arm, shake horizontally.",
+          "success": true,
+          "action_steps": 25,
+          "step_limit": 700,
+          "video": "shake_bottle_horizontally/episode0_success.mp4",
+          "video_sha256": "d6df0c11d5403e5b639c01844707683fa1da4dda2e870b2cf5e980ea54e37284"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Grab the green bottle with the left arm, shake horizontally.",
+          "success": true,
+          "action_steps": 68,
+          "step_limit": 700,
+          "video": "shake_bottle_horizontally/episode1_success.mp4",
+          "video_sha256": "d79cb25a9f85433868047bbcc784720543c1ac542343be3203115432f49744ab"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Grip the brown bottle and shake it horizontally.",
+          "success": true,
+          "action_steps": 46,
+          "step_limit": 700,
+          "video": "shake_bottle_horizontally/episode2_success.mp4",
+          "video_sha256": "fd5ec583e4615de7b173ea9eba0ec8a5381a05050077e33c3dfd92a0a50ed637"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Grip the bottle with ridges near base and shake it horizontally.",
+          "success": true,
+          "action_steps": 34,
+          "step_limit": 700,
+          "video": "shake_bottle_horizontally/episode3_success.mp4",
+          "video_sha256": "cc2bba23a60f5e4d975c98bc8768fed90f0736930b326f37b642af6fcb587d9d"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Shake the bottle with red screw cap horizontally after grabbing it.",
+          "success": true,
+          "action_steps": 39,
+          "step_limit": 700,
+          "video": "shake_bottle_horizontally/episode4_success.mp4",
+          "video_sha256": "f7317660cebcd262487328e1d47a45fdd5969ee5f74268f44b201259525e2b2f"
+        }
+      ]
+    },
+    "stack_blocks_three": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Place red block, green block, and blue block at the table's center, then stack blue block on green block and green block on red block.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_blocks_three/episode0_failure.mp4",
+          "video_sha256": "1cd990a49cb2cbf7cd5a81c9373becdc7798824fbf67a9488b06f466411360aa"
+        },
+        {
+          "episode": 1,
+          "seed": 200002,
+          "instruction": "Bring red block, green block, and blue block to the table's center. Stack green block on red block and blue block on green block.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_blocks_three/episode1_failure.mp4",
+          "video_sha256": "0e3da05ef7ea07364ae02c9b0a1a95ceb4dc792d41f3e1d42cb3f4f30a1d2b04"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Move red block, green block, and blue block to the center of the table, then stack blue block on green block and green block on red block.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_blocks_three/episode2_failure.mp4",
+          "video_sha256": "dc3975565c218465dc1642dfa20e93d2e42d4ef0e1278f45fe4ad339195a9f90"
+        },
+        {
+          "episode": 3,
+          "seed": 200004,
+          "instruction": "Transfer red block, green block, and blue block to the middle, then stack blue block over green block and green block over red block.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_blocks_three/episode3_failure.mp4",
+          "video_sha256": "c99fd9a87ec3dc157f139e253129b4020cd714e236afb8c75d038df8004405ab"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Move red block, green block, and blue block to the center, then stack blue block on green block and green block on red block.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_blocks_three/episode4_failure.mp4",
+          "video_sha256": "2b609d65d32a8a5233f6664bd48204b47f1e966cb91aa84368ccf26a610e8956"
+        }
+      ]
+    },
+    "stack_blocks_two": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Place red block in the middle, then stack green block on it.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "stack_blocks_two/episode0_failure.mp4",
+          "video_sha256": "257b77d7ca52468f753f48bbfe78bc386a511d4ff444ab7ac60351db08b38e9f"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Move red block and green block to the center and place green block atop red block.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "stack_blocks_two/episode1_failure.mp4",
+          "video_sha256": "03386165cf704334d4c664cdd07e2aa809752457553d974b3056125db6f7283c"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Use the left arm to move red block to the center, then set the left arm and stack green block on red block.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "stack_blocks_two/episode2_failure.mp4",
+          "video_sha256": "caba78d8aecd8dda762eb8bf88b2837ec417c4ecf337487df268f841dccd5b92"
+        },
+        {
+          "episode": 3,
+          "seed": 200003,
+          "instruction": "Use the left arm to move red block to the center, then set the right arm and stack green block on red block.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "stack_blocks_two/episode3_failure.mp4",
+          "video_sha256": "f260ea6a675081bce0fc673473e416ba67f6a2fe00f33c770b1cb31258963902"
+        },
+        {
+          "episode": 4,
+          "seed": 200004,
+          "instruction": "Bring red block and green block to the center, then position green block above red block.",
+          "success": false,
+          "action_steps": 800,
+          "step_limit": 800,
+          "video": "stack_blocks_two/episode4_failure.mp4",
+          "video_sha256": "cc8446405f654cd3528a8e6d2a91a8c62145636674ff4795a9e1a61be75a6541"
+        }
+      ]
+    },
+    "stack_bowls_three": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200002,
+          "instruction": "Grab the first the smooth bowl with glossy finish and stack the others on top.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_bowls_three/episode0_failure.mp4",
+          "video_sha256": "e47053cf540402b2a535b1e11ba04c2da1907de4326573547fdecf972f042dfb"
+        },
+        {
+          "episode": 1,
+          "seed": 200003,
+          "instruction": "Position one the small smooth brown-rimmed bowl and stack two others on it.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_bowls_three/episode1_failure.mp4",
+          "video_sha256": "f685d793e52b1eb347123421fc89aea0b20ea54745819224a2c7826ccef4420c"
+        },
+        {
+          "episode": 2,
+          "seed": 200005,
+          "instruction": "Stack the light blue bowl with darkened rim together one by one.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_bowls_three/episode2_failure.mp4",
+          "video_sha256": "a05294ab70d490e54ac79cb2fda6936b37b9687ea124385726edf0b983e70a47"
+        },
+        {
+          "episode": 3,
+          "seed": 200006,
+          "instruction": "Grab the first the light blue bowl with darkened rim and stack the others on top.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_bowls_three/episode3_failure.mp4",
+          "video_sha256": "6af1e09e49d6ce9d672c24ac5bf0710d722b99438006490109211184f37c78cb"
+        },
+        {
+          "episode": 4,
+          "seed": 200008,
+          "instruction": "Grab the first the light blue bowl with darkened rim and stack the others on top.",
+          "success": false,
+          "action_steps": 1200,
+          "step_limit": 1200,
+          "video": "stack_bowls_three/episode4_failure.mp4",
+          "video_sha256": "713d1070b23aaea00d61abcd49425a9732e91479e5d832b964cd76562b8ba3b4"
+        }
+      ]
+    },
+    "stack_bowls_two": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200001,
+          "instruction": "Stack the small smooth brown-rimmed bowl on top of the smooth bowl with glossy finish.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "stack_bowls_two/episode0_failure.mp4",
+          "video_sha256": "981937cbdf4b04ec1e59a2afdaba7855c624b7d2e0e397f25035fe7f6d7725cc"
+        },
+        {
+          "episode": 1,
+          "seed": 200002,
+          "instruction": "Pick up the small smooth brown-rimmed bowl and stack the smooth bowl with glossy finish above.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "stack_bowls_two/episode1_failure.mp4",
+          "video_sha256": "31c24577d29a9a48dbf9c09a138592938b66523f93215f478b0e078c1d4a1e73"
+        },
+        {
+          "episode": 2,
+          "seed": 200003,
+          "instruction": "Stack the small smooth brown-rimmed bowl on top of the small smooth brown-rimmed bowl.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "stack_bowls_two/episode2_failure.mp4",
+          "video_sha256": "a45c60a0dccf82b2c7bb5297916ebedb7f0d3ca3e7c9b40816ea585961896b37"
+        },
+        {
+          "episode": 3,
+          "seed": 200005,
+          "instruction": "Place the light blue bowl with darkened rim carefully over the light blue bowl with darkened rim to stack them.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "stack_bowls_two/episode3_failure.mp4",
+          "video_sha256": "a952c84be75883fc8ab940795bccfbb176f79db1e9f87a4d718af8dca387b0b9"
+        },
+        {
+          "episode": 4,
+          "seed": 200007,
+          "instruction": "Grab the small smooth brown-rimmed bowl and stack the smooth bowl with glossy finish on it.",
+          "success": false,
+          "action_steps": 900,
+          "step_limit": 900,
+          "video": "stack_bowls_two/episode4_failure.mp4",
+          "video_sha256": "1c4891cca986daca9fbf3f580093be7bbc7ba4b9ad1f7903be39f992b7f4e28c"
+        }
+      ]
+    },
+    "stamp_seal": {
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200004,
+          "instruction": "Use the left arm to grab the brown seal with leaf carvings, stamp Olive.",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "stamp_seal/episode0_failure.mp4",
+          "video_sha256": "5781593accd97565eceaa15ce2859cef4075a99f594dedb8b805bc5c3ea15d05"
+        },
+        {
+          "episode": 1,
+          "seed": 200005,
+          "instruction": "Pick the round base seal and stamp on Purple",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "stamp_seal/episode1_failure.mp4",
+          "video_sha256": "3d8c258f75089e5d5d456f29f44cabcd7015b9289fa155efd7d2e652dc153f0c"
+        },
+        {
+          "episode": 2,
+          "seed": 200006,
+          "instruction": "Grab the block-shaped seal with angled edges and stamp Yellow",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "stamp_seal/episode2_failure.mp4",
+          "video_sha256": "a23640fda34ee27c2237e4f34f4066390e53696eb3256ad3ec1a3080270ef671"
+        },
+        {
+          "episode": 3,
+          "seed": 200008,
+          "instruction": "Pick the solid brown seal and stamp on Tan",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "stamp_seal/episode3_failure.mp4",
+          "video_sha256": "3db71aa3640d874a736c1d5f01c50e0d8022b2a6f56557251247174393f388a4"
+        },
+        {
+          "episode": 4,
+          "seed": 200009,
+          "instruction": "Stamp Lime using the small slanted-edged brown seal",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "stamp_seal/episode4_failure.mp4",
+          "video_sha256": "ee48726d32eb30d72c6e6301618d725699fb918bcac513857e83348b87b2e944"
+        }
+      ]
+    },
+    "turn_switch": {
+      "episodes": 5,
+      "successes": 3,
+      "success_rate": 0.6,
+      "records": [
+        {
+          "episode": 0,
+          "seed": 200000,
+          "instruction": "Use the right arm to press the red ON OFF labeled toggle switch",
+          "success": true,
+          "action_steps": 46,
+          "step_limit": 400,
+          "video": "turn_switch/episode0_success.mp4",
+          "video_sha256": "83770e63b6855e4a3ab39cd7eaa21affb035ef896362234d6753968f73daf6fc"
+        },
+        {
+          "episode": 1,
+          "seed": 200001,
+          "instruction": "Click the small beige switch with angular sides with the left arm.",
+          "success": true,
+          "action_steps": 39,
+          "step_limit": 400,
+          "video": "turn_switch/episode1_success.mp4",
+          "video_sha256": "19f59fe086cdcf58e4d441118f65d62a0f1c2ebc3344828ed95fa76f5da6d575"
+        },
+        {
+          "episode": 2,
+          "seed": 200002,
+          "instruction": "Click the switch with angled edges using the right arm",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "turn_switch/episode2_failure.mp4",
+          "video_sha256": "14af869a04b7e48f06aea504c119dd9e9a8ae3fd9ec63906894c34ad7e6f7a68"
+        },
+        {
+          "episode": 3,
+          "seed": 200004,
+          "instruction": "Use the left arm to press the switch flat tan top brown rectangle",
+          "success": true,
+          "action_steps": 45,
+          "step_limit": 400,
+          "video": "turn_switch/episode3_success.mp4",
+          "video_sha256": "10d2a48414cfaf6926e8189e0b52494a7ee1d965817797fa9ec5ff38373ca44d"
+        },
+        {
+          "episode": 4,
+          "seed": 200005,
+          "instruction": "Activate the switch at the gray switch with slanted sides",
+          "success": false,
+          "action_steps": 400,
+          "step_limit": 400,
+          "video": "turn_switch/episode4_failure.mp4",
+          "video_sha256": "3ea56dd33bfc8c4793ef9c5196bced5043debd0f9b36962b3a20dbf9086a1bec"
+        }
+      ]
+    }
+  },
+  "settings": {
+    "clean": {
+      "episodes": 250,
+      "successes": 35,
+      "success_rate": 0.14
+    },
+    "randomized": {
+      "episodes": 10,
+      "successes": 0,
+      "success_rate": 0.0
+    }
+  },
+  "eta": {
+    "center_beijing": "2026-10-22T00:32:21+08:00",
+    "range_beijing": [
+      "2026-10-21T23:50:37+08:00",
+      "2026-10-22T01:14:05+08:00"
+    ],
+    "remaining_hours": 4.6374933819666735,
+    "scale_vs_historical_matched_cases": 1.149721869899711,
+    "complete_cases_for_scale": 52,
+    "method": "Sum historical same-scene task-case durations weighted by remaining episodes, scaled by completed same cases; prior local4090/Pro5000 elapsed ratio until first case completes. Early task mix and changed policy make ETA uncertain."
+  },
+  "verified_all_video_sha_and_fixed_scenes": true,
+  "model_sha256": "b9f8282e6919c1089d65ff49276b5a91b43ede5a62dad3ffbd59814513989a7b"
+}

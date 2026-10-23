@@ -1,0 +1,6 @@
+{
+  "max_abs_error": 0.109375,
+  "mean_abs_error": 0.005015436559915543,
+  "close_at_003": false,
+  "scope": "resource feasibility only; cross-device numerical equivalence unresolved"
+}

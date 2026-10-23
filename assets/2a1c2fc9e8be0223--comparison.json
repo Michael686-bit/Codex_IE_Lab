@@ -1,0 +1,35 @@
+{
+  "rviz_running": {
+    "n": 10,
+    "rtt_min_ms": 659.2767889960669,
+    "rtt_max_ms": 794.241163006518,
+    "rtt_mean_ms": 754.4329852040391,
+    "server_mean_ms": 752.8430208913051,
+    "over600ms": 10,
+    "non_inference_mean_ms": 1.5899643127340823,
+    "health_errors": [],
+    "all_returned_25_actions": true
+  },
+  "rviz_paused": {
+    "n": 10,
+    "rtt_min_ms": 358.16558805527166,
+    "rtt_max_ms": 388.55964899994433,
+    "rtt_mean_ms": 369.5865609042812,
+    "server_mean_ms": 367.9710187134333,
+    "over600ms": 0,
+    "non_inference_mean_ms": 1.6155421908479184,
+    "health_errors": [],
+    "all_returned_25_actions": true
+  },
+  "rviz_resumed": {
+    "n": 3,
+    "rtt_min_ms": 654.7180440393277,
+    "rtt_max_ms": 807.8925770241767,
+    "rtt_mean_ms": 720.2761796846365,
+    "server_mean_ms": 718.8007966421234,
+    "over600ms": 3,
+    "non_inference_mean_ms": 1.4753830425130825,
+    "health_errors": [],
+    "all_returned_25_actions": true
+  }
+}

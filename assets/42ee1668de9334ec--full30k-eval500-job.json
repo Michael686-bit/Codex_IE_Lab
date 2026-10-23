@@ -1,0 +1,15 @@
+{
+  "unit": "lingbo-local-gpu1-full30k-eval500.service",
+  "started_at": "2026-10-23T14:18:06+08:00",
+  "verified_at": "2026-10-23T14:20:22.918517+08:00",
+  "status_at_verification": "evaluating",
+  "current_case_at_verification": "clean/adjust_bottle",
+  "expected_episodes": 500,
+  "gpu_index": 1,
+  "gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+  "checkpoint_step": 30000,
+  "checkpoint_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+  "config_sha256": "4532bf623260fd686869d9299dd53fe06c26fa64bfaaec8a18f9c387379eadc5",
+  "output_dir": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/outputs/evaluation/full30k_gpu1_500/eval_fullbf16_30000",
+  "launcher_log": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/reports/full30k-eval500-launch.log"
+}

@@ -1,0 +1,37 @@
+{
+  "detected_at_beijing": "2026-10-21T10:26:19.304997+08:00",
+  "failed_at_beijing": "2026-10-21T10:22:49.921522+08:00",
+  "status": "needs_user_action",
+  "fingerprint": "clean/dump_bin_bigbin:episode4:seed200014:expert_feasibility:2",
+  "root_error": "Pinned scene 200014 failed expert feasibility check",
+  "stage": "expert feasibility before policy episode starts",
+  "scene_seed": 200014,
+  "episode_index": 4,
+  "task": "dump_bin_bigbin",
+  "setting": "clean",
+  "failures": 2,
+  "retry_budget_exhausted": true,
+  "completed_episodes": 34,
+  "successes": 10,
+  "partial_success_rate": 0.29411764705882354,
+  "historical_same_scene": {
+    "episode": 4,
+    "seed": 200014,
+    "instruction": "Pick up the desktop tabletrashbin for small trash and pour it.",
+    "success": false,
+    "action_steps": 600,
+    "step_limit": 600,
+    "video": "dump_bin_bigbin/episode4_failure.mp4",
+    "video_sha256": "c72a0b4c29f46226e2f00a99cad56f7b1392cbab68801ce79b70cc859fd96248"
+  },
+  "cause_assessment": "Same historical scene passed expert feasibility on Pro5000; local simulator/runtime/hardware differ. Exact cause not established; no evidence of model inference or GPU OOM failure.",
+  "model_sha256_unchanged": "b9f8282e6919c1089d65ff49276b5a91b43ede5a62dad3ffbd59814513989a7b",
+  "reference_max_abs_error": 0,
+  "preserved_logs": [
+    "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/dump_bin_bigbin/attempt-logs/attempt001/simulator.log",
+    "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000/cases/clean/dump_bin_bigbin/attempt-logs/attempt002/simulator.log"
+  ],
+  "auto_resume_allowed": false,
+  "eta": null,
+  "notification": "Fault reported to user; do not repeat identical incident each heartbeat."
+}

@@ -1,0 +1,15 @@
+{
+  "checked_at_beijing": "2026-10-21T15:34:36.504273+08:00",
+  "prior45_episode_records_unchanged": true,
+  "status": "evaluating",
+  "current_case": "clean/handover_mic",
+  "reference_max_abs_error": 0.0,
+  "blocked_seed_completed_formally": true,
+  "blocked_seed_policy_success": false,
+  "expert_replay_log": [
+    "VERIFIED_EXPERT_REPLAY {\"seed\": 200000, \"plan_success\": true, \"task_success\": true, \"left_paths\": 3, \"right_paths\": 6}"
+  ],
+  "preserved_old_failure_counts": {
+    "0:initialization": 2
+  }
+}

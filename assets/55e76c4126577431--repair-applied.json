@@ -1,0 +1,243 @@
+{
+  "repair": "put-object-cabinet-native-expert-replay-v1",
+  "backup": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-cabinet-repair-20261021/before-repair",
+  "preserved_episodes": 217,
+  "model_weights_unchanged": true,
+  "preserved_episode_records_and_video_hashes": true,
+  "old_code_identity": "74b2b888384180303206bca2d0a3e9179087314b4d6716c9aa23d297e02c2b53",
+  "new_code_identity": "a16168011d77115f64707ed38e081c9dcf867653d51a2466b384c7a66da8435c",
+  "journal_identity_migration": {
+    "clean/adjust_bottle": {
+      "old": "3d288eb27402181df27a3728ce67c23a7bf322bfc34183aa37fdf70c767a6a9f",
+      "new": "fe87bef4408c9bbd16d1fb1ae728a024f938855a9b82baf985c3073d8cd1ac1a"
+    },
+    "clean/beat_block_hammer": {
+      "old": "d61a79fdfe9c699f0463f237f7f09418ec768b3f50eabd04a41ee148b59af959",
+      "new": "d6cd047ad51243c48215776a6d63442355a10525ef1942b6f089a4c7f9ef665f"
+    },
+    "clean/blocks_ranking_rgb": {
+      "old": "ce26212f9fb815a9917c357f8e57f33a53a3f364fd922da0dc108857066e0362",
+      "new": "f72fdec4b59f6b503ac697d2f470f0cd259ce7d32289700db53d77baba88a9ae"
+    },
+    "clean/blocks_ranking_size": {
+      "old": "f17e757725f2c4851094777bff626066c267394caac1097a2afb89156636d48b",
+      "new": "2dd25431bacd944d90e8bd953a98573befa837b8c19ee854cb5093b77fc7beec"
+    },
+    "clean/click_alarmclock": {
+      "old": "d3ea8ca1d2f42dc944f9f809dfcfc0a9ed161d84b45bd596a44a813a4f0d1e3b",
+      "new": "7914d170c353b16c96e7b10f5b916847a7805f77986d237a9f5305d2b29c04d9"
+    },
+    "clean/click_bell": {
+      "old": "73e24a931c13b4a895a0069f9c0b73f7e1900847b993cf745950e36560ebec64",
+      "new": "d18ed14f2b8f07ebb056c96f8ef0895e827ce819d546c81447145313f388bd44"
+    },
+    "clean/dump_bin_bigbin": {
+      "old": "5aeb52d8ab1b7c4668343bad3fe4aba69ad3029fcb63895106779f3192b0af43",
+      "new": "ada20e1b2c4e7585e9862d4e7e69b79fc2673ef7cb796af8b3538a8d5a60769b"
+    },
+    "clean/grab_roller": {
+      "old": "6898bd7b21fa9d75858728aabdfc27e3d5b470c90b49c96612a8f10407641af9",
+      "new": "d27b9ce4c500738af1267c056693c3c81e8a8c3b6f75ddccd0caec55b29aebe3"
+    },
+    "clean/handover_block": {
+      "old": "c4e7cadc269ad2bc1423e6ff7c4d9deb7c01e4b9b62ee68bc6c91a9bbdebc492",
+      "new": "f32f292b2f413d3cdfe3914b8a553e9b73e724fd0f3327130b9c4150b743d68b"
+    },
+    "clean/handover_mic": {
+      "old": "b51f7e1d07fda42b1202bf1c574e15512e43de70a5f6cb881de31c2a0d058db5",
+      "new": "d74d564f5d42095bd97222d7b46262c4ad0b77ba0eae01b49f9e8de1c524430a"
+    },
+    "clean/hanging_mug": {
+      "old": "7006b90ef1669fe151333ba9d97853e5b469b0812fdf0340698c2c9459dd1986",
+      "new": "bb13c1b774298761e4557f6715ffa5ad49d5513dd19b37a553ac8c37f80b8a0a"
+    },
+    "clean/lift_pot": {
+      "old": "ea16948b2c94884675b040dd9c7449c054e6ccc81f2eb14369de1e3b05fd03ca",
+      "new": "cb3e66c6dc329604c8a45f8b621196cd7fc9d7dcf97f23fea3321f42d343ec9c"
+    },
+    "clean/move_can_pot": {
+      "old": "d49e80d5c1b50b174c92ca341e927dd02e389c5b53e0906a97c56d65aa781de9",
+      "new": "1ea96894ee96f0e862666c2e18748aa4ae2256fbd7b4d0c48fa03e7e358bae94"
+    },
+    "clean/move_pillbottle_pad": {
+      "old": "3021f9041a44f99f9a07d65ec179a12d78cba1894fd8dcc31fe60a9655de8dce",
+      "new": "4ffd23c0c629fce80a63a6ed4a38b8663498ae7a15b86f6dfecdcde7baa841f7"
+    },
+    "clean/move_playingcard_away": {
+      "old": "4d910bd98628306c028fab150f3cda6a7a39826d9746494f9ee3c2c6c9058d9f",
+      "new": "3d865b2e5740681ae4eb865af8bdcba14729dcca1f47c6bbe8eba76284d214e4"
+    },
+    "clean/move_stapler_pad": {
+      "old": "1498f00203c755cc428bb5a89a51bf2f6e3427783bbf473e80a6924027d8de3e",
+      "new": "c34ae0a89c09277e3a6b30712aa3b1041d2e5759dda52c1cb707b8818b08cd42"
+    },
+    "clean/open_laptop": {
+      "old": "909cb5d96d1e56ed3375e90a9356bf8c2c694668657c31a29082e57228df9cdf",
+      "new": "ea55ef57360abaac0644f70557fb8d16fb007439fef0fba46e92c190f83e9cf2"
+    },
+    "clean/open_microwave": {
+      "old": "631fc2973ad2a83c4b93288ff27ea73327ba6d10f7ef4268762d6d45eaec7f45",
+      "new": "628e53b9ea7aaa3ca7acafb69b3bd8dedeeda57537e15d87f2f2c284dfde161b"
+    },
+    "clean/pick_diverse_bottles": {
+      "old": "98eb3be6c1da4129fe583ef11b10501340ce010dd5d44370e7b9b2969e3aeb5d",
+      "new": "dddc0113fd5f629944c0b796883397314195145d0de3f2171a1d3791e726e821"
+    },
+    "clean/pick_dual_bottles": {
+      "old": "de7fed279bbc4f383f9865aba53d131ddfc7d0e47eb913045bf4c223e7614540",
+      "new": "c250af3681b1a5027ace33695dd74104b1464109b71936415a4a8a2acfb42910"
+    },
+    "clean/place_a2b_left": {
+      "old": "5d07cade742c35d876853d5f9e27e52f4540179511704866098ddbd4177653a5",
+      "new": "b7332bbf7e59a0b8383ab175d13413bbdd30b12a6878586fcde9fe59d1ddd026"
+    },
+    "clean/place_a2b_right": {
+      "old": "d702487ca2498992c84641c2d0a01dac52d2729150eb09acf2de221204b48fef",
+      "new": "74a92296a98bde653fd49c793e7b95ae523018834f12af65d541c817d5f24a65"
+    },
+    "clean/place_bread_basket": {
+      "old": "00b8a7e5f4ae52796814eb10dc19e2c12e24d63451793d75359f2ae45b570185",
+      "new": "2d2fbbbb2a432aac1cef56866cb6b06401b619dbe926913e170623d7c417b2cb"
+    },
+    "clean/place_bread_skillet": {
+      "old": "4b0d4731d8375a44dafd40e944050b5e3cd1495a942ca840cf5d9ac46bfe14e9",
+      "new": "89dd2023cef0ff1add5ecab36046ef6b61c1a3fcbaa54691a9fab6dcfe469f95"
+    },
+    "clean/place_burger_fries": {
+      "old": "e70f3dfe7500d11c26c56f5af8540fa79b7d88e7eeab47f212800739c2357054",
+      "new": "cd0163d4a924827b4f4b4e3162a4cb677db28c49affccac2b53ee5b00713dc90"
+    },
+    "clean/place_can_basket": {
+      "old": "97f70ebb919ffeae8c422041f3ae0af675a2823d8b4db50577d219d86d714444",
+      "new": "2423a4002abd30fb2c29a573f382f7b9aba49357bb09cf230534dcfd2a93dfde"
+    },
+    "clean/place_cans_plasticbox": {
+      "old": "bf9aea3721cac74c04d8464c454df578fc256a2d98c459089a821cf58a7b466e",
+      "new": "3aee07f9227210f81cd7a13801c1bd76023496cb87988bfa94a4ec590185f0d7"
+    },
+    "clean/place_container_plate": {
+      "old": "e37131edf5dc96585aed76b55af2782700dd68aedda4f4d64e58c0e515b39072",
+      "new": "4b34cb73eaebe42a38c071c960a0418e920daee512b4a3b2c6c8cfceba1d2cae"
+    },
+    "clean/place_dual_shoes": {
+      "old": "a2b54b84a38c1f0586e556f5b2c1d319984a358d43d2722dc25a43b9b090b60f",
+      "new": "8dc7438e794765678cdfb11f52993dc456a2aff44616ee3349c3f0186e8fed1b"
+    },
+    "clean/place_empty_cup": {
+      "old": "917bc53fa98fd0e0d1dcf8ddd64e11c7f25ba1910d6422326c2f0e786e9f12ea",
+      "new": "aa01306e87fd4c9fbe7fb597dff2d2c8bb889e35b08487a4d6f361c69c9814cd"
+    },
+    "clean/place_fan": {
+      "old": "adda90b63290f1b1d8a005a6f4a6499e843ceb6d269d59effaf07929dd06f6c2",
+      "new": "e393ebf75a17d4c1f48beb1d84ad41139781eac5b7182df4a71b86ffa8d8856b"
+    },
+    "clean/place_mouse_pad": {
+      "old": "31827d3409ae823f5962856bb4f61d43aedef6dee77d79093c53f14316abd9cd",
+      "new": "e5f2186b3582786e6fe01d587c50e774e344e704f2f9661cacc74a9f731cfafa"
+    },
+    "clean/place_object_basket": {
+      "old": "ac2e4c293260be9094e408719d5331fade11d6bcb6e03152d02ed6e1e890b46d",
+      "new": "38a16d2d34400231d613657b9437b1bfb97458267908e53748d6932c15077aea"
+    },
+    "clean/place_object_scale": {
+      "old": "4aeee18db831c10bf705b54c42b861ac3307cce5386d9b05d7bcba6a85e9a32c",
+      "new": "8da31ede2fdcbde71789eb3f323a279b8c494ae43c588402e274b2fd7c540124"
+    },
+    "clean/place_object_stand": {
+      "old": "ae066c4ed7e850c58e19a61387eb0ae70d9ec8e1d00492af11c63c0de6a9379f",
+      "new": "7b61034017976223f5a50d1a0b5b232c47e60b843cb33e449b06d6b2c31473a6"
+    },
+    "clean/place_phone_stand": {
+      "old": "e6f0e4aeea81d4182850d82b77c674451c5b1eaa60859af030bef4b6f18a0557",
+      "new": "5273bbf5c95deb92bb8ee8192df63090ffb365e124f24e14618d40e6894bb4ae"
+    },
+    "clean/place_shoe": {
+      "old": "276e47e1e29a8aaf77a2f9f8e4805f65c9e989f8dde262f51b19004ac2badccd",
+      "new": "c3cf9045e5d1cefa128d8162701c7cd85ac867f67aafa8fe35fbfbd425d2dae5"
+    },
+    "clean/press_stapler": {
+      "old": "82884a87a13d6bf88d008c37c03dbc47595cea2cf8edb45d43507a2e5ffda63f",
+      "new": "e8918bb76f0babdd45bd6b033daabf0ec833231abac66c1c9fceec527c01aeb9"
+    },
+    "clean/put_bottles_dustbin": {
+      "old": "780a6c6e72384dc6e5aaa2aaaa3b70d110865c4a842023f9d9ee5219ad2b2bc0",
+      "new": "88b0cc076656b8383d7e133fc09643e440745b7a18f16bd38398ceabaed6aa5a"
+    },
+    "clean/put_object_cabinet": {
+      "old": "1a234518c11722904c79271a0aa6aa676a35e8e61b8fe9f7eead1c464c20f531",
+      "new": "1e10d212bacfcb0aa5c4c86de14ca08c1a7b717ef395fb2984ee69746b044862"
+    },
+    "clean/rotate_qrcode": {
+      "old": "3f3a3d1353236e4126de0036e3804622796cf0468602b64be41d65f349895dd6",
+      "new": "6e27d073f7286e1759872c44d8844267d7eb10bd58a2eb38265a8d1765c3593e"
+    },
+    "clean/scan_object": {
+      "old": "166eaebb693eafffff3e8ec1911761d2ffc085d3ac4b7f4dc50f74668cafef5a",
+      "new": "9e95b4fdb400ec1a8f77a70c7acd3884087600e7198904bc73234a275901b547"
+    },
+    "clean/shake_bottle": {
+      "old": "530c7446ce4db0f8a9c08670e8c2a6609e8e60c2cc0564d4561099f91003ba9c",
+      "new": "72a42320867c39c2a74bf8b8f7ad0b107ea1a8334be26f10f0741b8c2a306404"
+    },
+    "clean/shake_bottle_horizontally": {
+      "old": "4fd042312e17ee6fd938afd296a8a79e02e3ad080be162977e9960222d1cd4f0",
+      "new": "f11e279f6bba0b0233af96ffe838183cc7d3cf1ddcb325b009ce16974bd407e4"
+    },
+    "clean/stack_blocks_three": {
+      "old": "afe76b7afde52206286d69e767c3672b715a6a08e5adec6c6fad0ecf31509534",
+      "new": "4dba2cf829656034903752bfd0dbb211b1c80a26bf02821f3e6b17ad178b0963"
+    }
+  },
+  "scene": {
+    "task": "put_object_cabinet",
+    "setting": "clean",
+    "seed": 200000,
+    "path": "/competition/reports/balanced50-eval500-20261021/code/expert-replay-put-object-cabinet-200000.json",
+    "sha256": "28650e8a80531feb67345b1333a9a1bc9bd736db8c4a10f24daecdb9229f71ee",
+    "purpose": "Two independent successful complete native expert replays with original permitted rotation candidate; policy uses fresh setup and original model actions"
+  },
+  "proofs": [
+    "200000-capture-object-rotpick1",
+    "200000-replay-a",
+    "200000-replay-b"
+  ],
+  "tests": {
+    "all_passed": true,
+    "results": [
+      {
+        "test": "test_cabinet.py",
+        "exit_code": 0,
+        "tail": "test_exact_scene_and_no_model_argument_mutation (__main__.Tests) ... ok\ntest_incomplete_replay_rejected (__main__.Tests) ... ok\ntest_model_and_initial_state_drift_rejected (__main__.Tests) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.022s\n\nOK\n"
+      },
+      {
+        "test": "test_empty_cup.py",
+        "exit_code": 0,
+        "tail": "test_exact_scene_only_and_parent_args_not_mutated (__main__.ReplayTests) ... ok\ntest_incomplete_consumption_rejected (__main__.ReplayTests) ... ok\ntest_initial_pose_and_orientation_drift_rejected (__main__.ReplayTests) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.012s\n\nOK\n"
+      },
+      {
+        "test": "test_place_replay.py",
+        "exit_code": 0,
+        "tail": "test_different_scene_cannot_use_this_cache (__main__.ReplayTests) ... ok\ntest_failure_in_any_other_path_is_rejected (__main__.ReplayTests) ... ok\ntest_initial_object_drift_is_rejected (__main__.ReplayTests) ... ok\ntest_native_fallback_failure_is_preserved_exactly (__main__.ReplayTests) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 0.066s\n\nOK\n"
+      },
+      {
+        "test": "test_reliability.py",
+        "exit_code": 0,
+        "tail": "test_legacy_failure_is_detected_without_resetting_counts (__main__.ReliabilityTests) ... ok\ntest_resource_errors_are_not_quarantined_as_scenes (__main__.ReliabilityTests) ... ok\ntest_retry_keeps_prefix_and_stable_folder (__main__.ReliabilityTests) ... CASE lora clean/fake failed None\nCASE lora clean/fake complete 0\nok\ntest_same_pending_scene_stops_after_two_failures (__main__.ReliabilityTests) ... CASE lora clean/fake failed None\nCASE lora clean/fake failed None\nok\ntest_scene_failure_does_not_abort_remaining_cases_or_reset_budget (__main__.ReliabilityTests) ... CASE lora clean/fake failed None\nCASE lora clean/fake blocked None\nBLOCKED clean/fake preserved for repair; evaluating remaining cases\nCASE lora randomized/fake complete 0\nok\ntest_scene_stage_is_persisted_with_exact_seed (__main__.ReliabilityTests) ... ok\ntest_stop_request_does_not_launch_gpu_work (__main__.ReliabilityTests) ... ok\ntest_trace_uses_only_last_resumed_segment (__main__.ReliabilityTests) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.037s\n\nOK\n"
+      },
+      {
+        "test": "test_client.py",
+        "exit_code": 0,
+        "tail": "PASS real-loop crash recovery: completed2 episodes preserved; exact pending scene resumed; only remaining episode ran; step limit respected\n"
+      }
+    ]
+  },
+  "original_rotation_index": 1,
+  "native_rotation_candidates": 10,
+  "drawer_grasp_unchanged": true,
+  "root_cause": "Original expert failed final cabinet placement planning. The validated original permitted object-arm rotation preserves the original drawer grasp and all original native actions; no plan_success/check_success override.",
+  "old_failure_counts_preserved": {
+    "0:initialization": 2
+  },
+  "repair_epoch": 1,
+  "applied_at_beijing": "2026-10-21T19:00:15.076283+08:00"
+}

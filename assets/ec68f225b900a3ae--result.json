@@ -1,0 +1,108 @@
+{
+  "scope": "Synthetic inference and HTTP diagnostics only; 10s HTTP timeout is diagnostic only. No robot SDK or motion commands.",
+  "health": [
+    {
+      "phase": "idle",
+      "roundtrip_ms": 1.8036739784292877,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    },
+    {
+      "phase": "idle",
+      "roundtrip_ms": 1.1496350052766502,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    },
+    {
+      "phase": "idle",
+      "roundtrip_ms": 1.8777530058287084,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    },
+    {
+      "phase": "idle",
+      "roundtrip_ms": 1.3133409665897489,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    },
+    {
+      "phase": "idle",
+      "roundtrip_ms": 2.933281008154154,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    },
+    {
+      "phase": "after_predict",
+      "roundtrip_ms": 1.1143640149384737,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    },
+    {
+      "phase": "after_predict",
+      "roundtrip_ms": 1.2629689881578088,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    },
+    {
+      "phase": "after_predict",
+      "roundtrip_ms": 1.1093139764852822,
+      "busy": false,
+      "ready": true,
+      "last_error": null
+    }
+  ],
+  "predictions": [
+    {
+      "image_size": [
+        256,
+        256
+      ],
+      "round": 1,
+      "roundtrip_ms": 394.5933760260232,
+      "server_inference_ms": 392.74819602724165,
+      "action_rows": 25,
+      "error": null
+    },
+    {
+      "image_size": [
+        256,
+        256
+      ],
+      "round": 2,
+      "roundtrip_ms": 361.1180039588362,
+      "server_inference_ms": 359.5827889512293,
+      "action_rows": 25,
+      "error": null
+    },
+    {
+      "image_size": [
+        256,
+        256
+      ],
+      "round": 3,
+      "roundtrip_ms": 358.9225229807198,
+      "server_inference_ms": 357.5114969862625,
+      "action_rows": 25,
+      "error": null
+    }
+  ],
+  "motion_commands_sent": 0,
+  "reset_ms": 10.67967398557812,
+  "instance_id": "de31baa9ebd2497b9ca48296baa6f32b",
+  "final_health": {
+    "instance_id": "de31baa9ebd2497b9ca48296baa6f32b",
+    "model_loaded": true,
+    "ready": true,
+    "warmed": true,
+    "busy": false,
+    "prediction_count": 53,
+    "last_error": null
+  }
+}

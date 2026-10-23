@@ -1,0 +1,128 @@
+{
+  "created_at": "2026-10-20T12:50:21.834408+00:00",
+  "host": "catl@10.34.216.18",
+  "remote_root": "/home/catl/文档/LSY_ssh/lingbo-competition",
+  "formal_run": "outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020",
+  "preflight_run": "outputs/pro5000_fullbf16_adam8/preflight-20261020-v2",
+  "configuration": {
+    "schema_version": 1,
+    "model_image": "lingbo-competition-model-train:be969b8",
+    "source_checkpoint": "reports/pro5000-full-joint-capacity-20261020/parent",
+    "source_weight_sha256": "f3a23bef0939242f7a3e11333c5b0451bf2fa5efb094987c6e0e98ce1499cd4d",
+    "norm_sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+    "base_checkpoint": "outputs/pretrained_click_bell_smoke/checkpoints/global_step_0/hf_ckpt",
+    "clean_manifest": "reports/robotwin50-data-manifest.json",
+    "dataset_repo": "TianxingChen/RoboTwin2.0",
+    "dataset_revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "sampling": {
+      "clean": 1.0
+    },
+    "micro_batch_size": 1,
+    "gradient_accumulation": 16,
+    "max_steps": 30000,
+    "warmup_steps": 500,
+    "checkpoint_interval": 500,
+    "validation_interval": 500,
+    "preflight_steps": 32,
+    "learning_rates": {
+      "language": 1e-05,
+      "vision": 2e-06,
+      "action_attention": 1e-05,
+      "action_projections": 5e-06,
+      "moe_routed": 1e-05,
+      "moe_shared": 1e-05,
+      "router": 1e-06,
+      "other": 5e-06
+    },
+    "minimum_lr_ratio": 0.1,
+    "weight_decay": 0.01,
+    "gradient_clip": 1,
+    "resolution": 256,
+    "chunk_size": 50,
+    "seed": 42,
+    "precision": "bf16",
+    "gpu_minimum_free_mib": 46000,
+    "gpu_reserve_mib": 6144,
+    "allocator_fraction": 0.86,
+    "disk_reserve_gib": 60,
+    "validation_episodes_per_task": 5,
+    "output_parent": "outputs/pro5000_fullbf16_adam8",
+    "stage_interval": 5000,
+    "keep_latest_checkpoints": 2,
+    "selection_weights": {
+      "clean": 1.0
+    },
+    "experiment": "fullbf16_adam8_parent30k_clean50",
+    "data_policy": "uniform_task_clean50",
+    "physical_gpu": 0,
+    "physical_gpu_uuid": "GPU-bf88a688-d563-4e0b-c1d6-283b0592ea4a",
+    "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+    "clean_manifest_sha256": "1a317724e083571ff7e3b9fe9a6f75ec9256e70ab9df7aae9bc0956e7f6005ad",
+    "training_mode": "all_original_weights_unfrozen",
+    "optimizer": "bitsandbytes.AdamW8bit",
+    "optimizer_kwargs": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    },
+    "fp32_master_weights": false,
+    "gradient_checkpointing": {
+      "use_reentrant": false
+    },
+    "input_image_views": 3,
+    "attention": "flex_cached",
+    "auxiliary_losses": false,
+    "effective_batch": 16,
+    "bitsandbytes_version": "0.50.2",
+    "trainable_dtype": "bfloat16 except FP32 MoE router weights",
+    "parent_lora_frozen": true,
+    "small_update_rounding_requires_quality_validation": true
+  },
+  "source_sha256": {
+    "scripts/fullbf16_pro5000/sampler.py": "9b7bb070a63551114ec19e04f26bd54786f2ef71a7a0371239c931ed904134d8",
+    "scripts/fullbf16_pro5000/__init__.py": "5b5e70a0b5986653373dff33f391993d88d1990ed971f50faf396cffd7caf335",
+    "scripts/fullbf16_pro5000/data.py": "c5a718fa0865701acf412f9f08a3d7dd62b032b7138cb4014b1ee1ede34f86ab",
+    "scripts/fullbf16_pro5000/selection.py": "c7f95af3e2a31b578c543400a09c8861ab657fafbf9a643318df51e9c18b6973",
+    "scripts/fullbf16_pro5000/tests.py": "445b6d62a256e7d962efb1a4f49da4bd7db0f74d7c76e8641e1f1d8c9c8c2360",
+    "scripts/fullbf16_pro5000/train.py": "72e9f6870c95c1db13c79158c7b4e21cdb10baff6e4ada0e997645a2d38dbc29",
+    "scripts/fullbf16_pro5000/parquet_reader.py": "0af61dd1c8dd20f664b8242e4fa1fdcb341c754b946ba2a64121bb51eaae8be9",
+    "scripts/fullbf16_pro5000/model.py": "2c644512a54a9d15ddb220c05ba2c8a6ec0c955fb30bc2a3455efd6dd6d31a91",
+    "scripts/fullbf16_pro5000/common.py": "b99986ec885d4eda89b13bfcdc41c4ec4c455282bcf939cc0db6b6d925a3af20",
+    "scripts/fullbf16_pro5000/launch.py": "53dba3271eb1ec73eca30b0835c53b8bac0fc8097f3b2305ec40719d89da2f4f",
+    "scripts/serve_pro5000_fullbf16.py": "c96451dde614e3db10b8b27cb7c1aa0e1c906c4f19dab5e1b8000a97e63f8e87",
+    "scripts/pro5000_fullbf16_pipeline.py": "b1c709be36a3a98b49ab8ff5d44d4971e375998808976aa931c09a5b1c7e35dd",
+    "scripts/pro5000_fullbf16_status.py": "4e3d5e1bc6560bebb5d663a8b526b0a3a64e1f8d2d15969592fbd3121989cd27",
+    "configs/pro5000-fullbf16-adam8-30k.json": "c5c9a762db8794fa8433268b69e3a1acd79b3e929c3713bb74d9596cb8d29454"
+  },
+  "startup_gates": [
+    "parent and dataset integrity: pass",
+    "five sampling/split/retention tests: pass",
+    "100-step training/validation/checkpoint preflight: pass",
+    "32-step repeat after nested state verifier correction: pass",
+    "exact next-update equality after separate-process checkpoint restore: pass",
+    "real inference matches saved action reference: pass"
+  ],
+  "selection": "one clean validation best per independent 5000-update interval; retain exact milestones and latest two recovery checkpoints",
+  "preflight_history": [
+    {
+      "run": "preflight-20261020-v1",
+      "training_steps": 100,
+      "training_validation_checkpoint": "pass",
+      "restore_verifier": "Nested optimizer dictionary comparison failed; corrected to recursive tensor/dtype/value comparison."
+    },
+    {
+      "run": "preflight-20261020-v2",
+      "training_steps": 32,
+      "purpose": "Repeat full integration with corrected state verifier; original 100-step evidence preserved."
+    }
+  ],
+  "runtime_identity": "ee5d1d790cf2afe4f94f5b07ed13065c8b2ad3c68b2ca403dd33f45b0f6706d7",
+  "launch_confirmed": {
+    "formal_step": 5,
+    "observed_at": 1792501878.2226777,
+    "status": "training"
+  }
+}

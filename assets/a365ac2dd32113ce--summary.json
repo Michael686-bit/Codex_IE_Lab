@@ -1,0 +1,31 @@
+{
+  "status": "complete",
+  "checkpoint_step": 30000,
+  "expected_episodes": 500,
+  "overall": {
+    "cases": 100,
+    "episodes": 500,
+    "successes": 73,
+    "success_rate": 0.146
+  },
+  "settings": {
+    "clean": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 33,
+      "success_rate": 0.132
+    },
+    "randomized": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 40,
+      "success_rate": 0.16
+    }
+  },
+  "gpu_min_free_mib": {
+    "0": 15565,
+    "1": 11146
+  },
+  "error": null,
+  "elapsed_seconds": 33848.687967062
+}

@@ -1,0 +1,29 @@
+{
+  "identity": "b83c93478e9e8fe09f76e66214d87a95d3ce27225b2eb79cdb5e0cad42522519",
+  "stages": {
+    "10000": {
+      "start_step": 1,
+      "end_step": 10000,
+      "best": {
+        "step": 8000,
+        "checkpoint": "checkpoints/step_008000",
+        "score": 0.024453814569395035,
+        "losses": {
+          "clean": 0.024453814569395035
+        },
+        "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+      }
+    }
+  },
+  "global_best": {
+    "step": 8000,
+    "checkpoint": "checkpoints/step_008000",
+    "score": 0.024453814569395035,
+    "losses": {
+      "clean": 0.024453814569395035
+    },
+    "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+  },
+  "milestones": {},
+  "updated_at": 1792499073.9576507
+}

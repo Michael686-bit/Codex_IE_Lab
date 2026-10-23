@@ -1,0 +1,37 @@
+{
+  "checked_at_shanghai": "2026-10-20T19:26:52.671017+08:00",
+  "result": "OOM on both GPUs during DDP construction; no backward or AdamW update completed",
+  "scope": "Full joint LoRA rank224 across language,vision,action_attention,MoE routed/shared experts,router; FP32 adapters and ordinary AdamW, BF16 autocast, 2-GPU DDP, microbatch1, accumulation8, no sharding/offload/8bit",
+  "trainable_parameters": 1704248631,
+  "memory_gib": {
+    "frozen_parameter_bytes": 11.89009428024292,
+    "trainable_weight_bytes": 6.3488208912312984,
+    "gradient_bytes": 6.3488208912312984,
+    "adam_moments_bytes": 12.697641782462597,
+    "minimum_parameter_gradient_optimizer_bytes": 37.285377845168114
+  },
+  "memory_estimate_excludes": [
+    "activations",
+    "DDP communication buffers",
+    "temporary tensors",
+    "CUDA runtime"
+  ],
+  "archive": {
+    "archive": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/archives/balanced50-r16-step008159-20261020-192307",
+    "status": "verified",
+    "step": 8159,
+    "best_step": 8000,
+    "bytes": 2998714359,
+    "file_count": 46
+  },
+  "original_formal_run": {
+    "status": "paused",
+    "step": 8159
+  },
+  "gpu_snapshot": "0, 1339 MiB, 22736 MiB\n1, 15 MiB, 24068 MiB\n",
+  "next_options_not_tested": [
+    "FSDP or ZeRO state/parameter sharding",
+    "CPU optimizer offload",
+    "smaller/mixed adapter ranks"
+  ]
+}

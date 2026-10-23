@@ -1,0 +1,40 @@
+{
+  "checked_at_beijing": "2026-10-22T09:48:04.577897+08:00",
+  "status": "verified_and_evaluating",
+  "completed_episodes": 295,
+  "successes": 43,
+  "current_case": "randomized/handover_mic",
+  "repaired_scene_result": {
+    "episode": 3,
+    "seed": 200009,
+    "instruction": "Lift the desktop tabletrashbin for small trash and empty it.",
+    "success": false,
+    "action_steps": 600,
+    "step_limit": 600,
+    "video": "dump_bin_bigbin/episode3_failure.mp4",
+    "video_sha256": "65bcdf63bb63b298161f63195f73f798c773f79cef7ec18190641160dae1b507"
+  },
+  "old_290_and_293_episode_prefixes_unchanged": true,
+  "all_video_sha256_and_paired_specs_verified": true,
+  "model_weights_reference_and_executor_identity_verified": true,
+  "container_ownership_and_gpu_bindings_verified": true,
+  "historical_failure_counts_preserved": {
+    "3:initialization": 2,
+    "repair1:3:initialization": 2
+  },
+  "no_blocked_cases": true,
+  "process_isolation_proofs": [
+    "isolation-a/diagnostic.json",
+    "isolation-b/diagnostic.json"
+  ],
+  "runtime": {
+    "updated_at_beijing": "2026-10-22T09:44:33.644283+08:00",
+    "pid": 1525232,
+    "log": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/process-isolation-resume.log",
+    "config": "configs/balanced50-eval500-30k.json",
+    "output": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/evaluation/balanced50_step030000_seed1_500_v1/eval_balanced50_30000",
+    "code_identity": "8754649fdecb057e921f0bc48c5a3ac63800d80d13544be671495558fe3a0cb2",
+    "repair_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/process-isolation-applied.json",
+    "launch_record": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/balanced50-resume-20261022/process-isolation-resume-launch.json"
+  }
+}

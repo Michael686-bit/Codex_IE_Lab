@@ -1,0 +1,59 @@
+{
+  "checked_at_shanghai": "2026-10-20T20:21:37.963716+08:00",
+  "run": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/outputs/balanced50_full_lora/balanced50-clean30k",
+  "status": "training",
+  "step": 8169,
+  "max_steps": 30000,
+  "status_age_seconds": 2.830878734588623,
+  "trainer_processes": [
+    {
+      "pid": 977197,
+      "argv": [
+        "/opt/lingbot-env/bin/python",
+        "-u",
+        "-m",
+        "balanced50_lora.train",
+        "resume",
+        "--config",
+        "configs/balanced50-full-lora-30k.json",
+        "--run-name",
+        "balanced50-clean30k"
+      ]
+    }
+  ],
+  "stop_requested": false,
+  "latest": {
+    "checkpoint": "checkpoints/step_008159",
+    "step": 8159
+  },
+  "best_global": {
+    "step": 8000,
+    "checkpoint": "checkpoints/step_008000",
+    "score": 0.024453814569395035,
+    "losses": {
+      "clean": 0.024453814569395035
+    },
+    "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+  },
+  "loss": 0.01517188991419971,
+  "gradient_norm": 0.19790852069854736,
+  "free_mib_last_update": 4005.8125,
+  "validation": null,
+  "error": null,
+  "eta": {
+    "seconds_per_step_used": 3.745135437013232,
+    "median_update_seconds": 3.745135437013232,
+    "observed_step_span": 9,
+    "basis": "early median update time plus 3%-10% overhead allowance; provisional",
+    "remaining_hours_range": [
+      23.392459243666377,
+      24.982238027216518
+    ],
+    "finish_shanghai_range": [
+      "2026-10-21T19:45:10.816993+08:00",
+      "2026-10-21T21:20:34.020613+08:00"
+    ]
+  },
+  "gpu_snapshot": "0, NVIDIA GeForce RTX 4090, GPU-25d3bc21-79e1-c01d-3906-22a120990f4a, 20069 MiB, 4006 MiB, 91 %\n1, NVIDIA GeForce RTX 4090, GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438, 15 MiB, 24068 MiB, 0 %",
+  "disk_free_gib": 97.71384811401367
+}

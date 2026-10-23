@@ -1,0 +1,75 @@
+{
+  "observed_at": 1792501878.2226777,
+  "remote_root": "/home/catl/文档/LSY_ssh/lingbo-competition",
+  "pipeline": {
+    "stage": "formal_training",
+    "formal_run": "clean50-parent30k-20261020",
+    "preflight_run": "preflight-20261020-v2",
+    "updated_at": 1792501744.3602407
+  },
+  "preflight": {
+    "status": "pass",
+    "step": 32,
+    "max_steps": 32,
+    "updated_at": 1792501545.3124962,
+    "finished_at": 1792501560.9432397,
+    "identity": "ee5d1d790cf2afe4f94f5b07ed13065c8b2ad3c68b2ca403dd33f45b0f6706d7",
+    "loss": 0.01886101413401775,
+    "gradient_norm": 0.19205839931964874,
+    "free_gib": 8.69134521484375,
+    "peak_allocated_gib": 36.600464820861816,
+    "tasks_sampled": 50,
+    "samples": 512,
+    "median_update_seconds": 7.946519904537126,
+    "remaining_compute_hours": null,
+    "recent_wall_seconds_per_step": 10.948751872585666,
+    "latest": {
+      "checkpoint": "checkpoints/step_000032",
+      "step": 32
+    },
+    "selection": null
+  },
+  "training": {
+    "status": "training",
+    "step": 5,
+    "max_steps": 30000,
+    "updated_at": 1792501871.0358024,
+    "identity": "ee5d1d790cf2afe4f94f5b07ed13065c8b2ad3c68b2ca403dd33f45b0f6706d7",
+    "loss": 0.02552031891536899,
+    "gradient_norm": 0.2429809719324112,
+    "free_gib": 8.7275390625,
+    "peak_allocated_gib": 36.600464820861816,
+    "tasks_sampled": 37,
+    "samples": 80,
+    "median_update_seconds": 7.833693463937379,
+    "remaining_compute_hours": 65.2698987363338,
+    "recent_wall_seconds_per_step": 8.022251427173615,
+    "latest": null,
+    "selection": null
+  },
+  "resume_verification": {
+    "status": "pass",
+    "checkpoint": "/competition/outputs/pro5000_fullbf16_adam8/preflight-20261020-v2/checkpoints/step_000032",
+    "step": 32,
+    "optimizer_restored": true,
+    "next_update_exact_match": true,
+    "rng_and_sampler_restored": true,
+    "reference_actions_match": true,
+    "identity": "ee5d1d790cf2afe4f94f5b07ed13065c8b2ad3c68b2ca403dd33f45b0f6706d7",
+    "launch_id": "1792501625197355837"
+  },
+  "inference_verification": {
+    "status": "pass",
+    "step": 32,
+    "checkpoint": "/competition/outputs/pro5000_fullbf16_adam8/preflight-20261020-v2/checkpoints/step_000032",
+    "weight_sha256": "3277a5cbe5196b132b903b96f1205cbb37082d26f93263e9c79ed4ca358e0f2f",
+    "reference_actions_match": true,
+    "real_inference_shape": [
+      50,
+      14
+    ],
+    "warmup_seconds": 0.4157932390226051,
+    "precision": "BF16 original weights, FP32 routers and immutable parent LoRA"
+  },
+  "gpu": "NVIDIA RTX PRO 5000 Blackwell, 39461, 8935, 46"
+}

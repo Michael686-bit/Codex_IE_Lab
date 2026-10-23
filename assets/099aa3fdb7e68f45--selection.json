@@ -1,0 +1,80 @@
+{
+  "identity": "13c566574f5332696735479049afcf50e7230fc530b92a68d859bacb0c72993c",
+  "stages": {
+    "10000": {
+      "start_step": 1,
+      "end_step": 10000,
+      "best": {
+        "step": 10000,
+        "checkpoint": "checkpoints/step_010000",
+        "score": 0.01693217429552331,
+        "losses": {
+          "replay_clean": 0.030162837672461237,
+          "target_clean": 0.01044348387978971,
+          "target_randomized": 0.01356118781492114
+        },
+        "replay_guard_passed": true,
+        "replay_loss_limit": 0.045240581523937486,
+        "metric": "fixed held-out weighted action FM loss; not rollout success"
+      }
+    },
+    "20000": {
+      "start_step": 10001,
+      "end_step": 20000,
+      "best": {
+        "step": 20000,
+        "checkpoint": "checkpoints/step_020000",
+        "score": 0.013884557182124505,
+        "losses": {
+          "replay_clean": 0.02513592310870687,
+          "target_clean": 0.008510925909504294,
+          "target_randomized": 0.010945689855143428
+        },
+        "replay_guard_passed": true,
+        "replay_loss_limit": 0.045240581523937486,
+        "metric": "fixed held-out weighted action FM loss; not rollout success"
+      }
+    },
+    "30000": {
+      "start_step": 20001,
+      "end_step": 30000,
+      "best": {
+        "step": 23000,
+        "checkpoint": "checkpoints/step_023000",
+        "score": 0.013420683497356044,
+        "losses": {
+          "replay_clean": 0.023947760845637985,
+          "target_clean": 0.008166634710505605,
+          "target_randomized": 0.010784169216640294
+        },
+        "replay_guard_passed": true,
+        "replay_loss_limit": 0.045240581523937486,
+        "metric": "fixed held-out weighted action FM loss; not rollout success"
+      }
+    }
+  },
+  "global_best": {
+    "step": 23000,
+    "checkpoint": "checkpoints/step_023000",
+    "score": 0.013420683497356044,
+    "losses": {
+      "replay_clean": 0.023947760845637985,
+      "target_clean": 0.008166634710505605,
+      "target_randomized": 0.010784169216640294
+    },
+    "replay_guard_passed": true,
+    "replay_loss_limit": 0.045240581523937486,
+    "metric": "fixed held-out weighted action FM loss; not rollout success"
+  },
+  "milestones": {
+    "10000": {
+      "step": 10000,
+      "checkpoint": "checkpoints/step_010000"
+    },
+    "20000": {
+      "step": 20000,
+      "checkpoint": "checkpoints/step_020000"
+    }
+  },
+  "updated_at": 1792493486.4120955
+}

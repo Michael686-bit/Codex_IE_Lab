@@ -1,0 +1,37 @@
+{
+  "status": "pass_resumed",
+  "backup": "/competition/outputs/archives/balanced50-dual-before-5k-20261020-204759",
+  "step": 8501,
+  "old_identity": "7001e3c03c938bb2b3f86545a9866056e7b3625d6b0dce2b758979bfd74dea8b",
+  "old_stage_interval": 10000,
+  "new_stage_interval": 5000,
+  "started_at": 1792500481.76203,
+  "new_identity": "11ee4cd2beaaf0b2fda849e0585d458b74fc7889e3f4451f603c5ff96f2582e8",
+  "rewritten_checkpoints": [
+    "step_008500",
+    "step_008501"
+  ],
+  "historical_missing": [
+    {
+      "stage_end": 5000,
+      "historical_best_step": 5000,
+      "loss": 0.028888849972747266,
+      "reason": "Weights pruned under original 10K retention; not present in current run or verified archive"
+    }
+  ],
+  "global_best": {
+    "step": 8500,
+    "checkpoint": "checkpoints/step_008500",
+    "score": 0.024093785640317947,
+    "losses": {
+      "clean": 0.024093785640317947
+    },
+    "metric": "250 held-out clean episode middle-frame FM losses, equally weighted; not rollout success"
+  },
+  "weights_reference_optimizer_rng_values": "unchanged; only training_state identity field rewritten",
+  "finished_at": 1792500487.6069117,
+  "resumed_step_observed": 8517,
+  "checked_at_shanghai": "2026-10-20T20:51:35.143923+08:00",
+  "retention_cpu_tests": "pass",
+  "worker_count": 2
+}
