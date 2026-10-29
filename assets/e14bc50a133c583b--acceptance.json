@@ -1,0 +1,122 @@
+{
+  "checked_at": "2026-10-27T14:13:34.960743+08:00",
+  "checkpoint_verification": {
+    "2000": {
+      "step": 2000,
+      "reference_max_abs_error": 0.0,
+      "shape": [
+        1,
+        50,
+        55
+      ],
+      "weights_sha256": "802295a92563c0b6f212e2720fdf3bea1c429e89bb8dec75cfe15e5aec85b762",
+      "materialized_weight_tensors": 252,
+      "materialized_prediction_max_abs_error": 0.0
+    },
+    "20000": {
+      "step": 20000,
+      "reference_max_abs_error": 0.0,
+      "shape": [
+        1,
+        50,
+        55
+      ],
+      "weights_sha256": "f79f8004165f9b660edec89c424f4457086dce90127e5afcc6bd18d63c5e5f77",
+      "materialized_weight_tensors": 252,
+      "materialized_prediction_max_abs_error": 0.0
+    }
+  },
+  "offline_tests": {
+    "count": 37,
+    "passed": true
+  },
+  "http_checks": {
+    "step_002000_http.json": {
+      "step": 2000,
+      "shape": [
+        50,
+        8
+      ],
+      "finite": true,
+      "repeat_max_abs_error": 0.0,
+      "http_elapsed_ms": [
+        468.00298301968724,
+        463.88091100379825,
+        473.6073330277577,
+        466.6075099958107,
+        467.2796130180359,
+        464.2315310193226
+      ],
+      "server_inference_ms_last": 462.01537002343684,
+      "robot_connected": false,
+      "motion_commands": 0
+    },
+    "step_020000_http.json": {
+      "step": 20000,
+      "image_size": [
+        256,
+        256
+      ],
+      "shape": [
+        50,
+        8
+      ],
+      "finite": true,
+      "repeat_max_abs_error": 0.0,
+      "http_elapsed_ms": [
+        465.1714679785073,
+        464.0980240656063,
+        468.4150719549507,
+        459.62088997475803,
+        457.8344610054046,
+        461.60371298901737
+      ],
+      "server_inference_ms_last": 459.75066104438156,
+      "robot_connected": false,
+      "motion_commands": 0
+    },
+    "step_020000_http_720p.json": {
+      "step": 20000,
+      "image_size": [
+        1280,
+        720
+      ],
+      "shape": [
+        50,
+        8
+      ],
+      "finite": true,
+      "repeat_max_abs_error": 0.0,
+      "http_elapsed_ms": [
+        481.61132994573563,
+        472.9432469466701,
+        473.9237669855356,
+        471.05805901810527,
+        472.64924307819456,
+        472.49231103342026
+      ],
+      "server_inference_ms_last": 470.41945497039706,
+      "robot_connected": false,
+      "motion_commands": 0
+    }
+  },
+  "robot_connected": false,
+  "motion_commands": 0,
+  "real_robot_validation": "pending user execution",
+  "source_sha256": {
+    "g1_milk_joint_deploy/server.py": "ce2c3d6bcd7ed323ec722a77ff69a99cdc6ac410f063ba7ad2296e38c90f9c23",
+    "g1_milk_joint_deploy/__init__.py": "68bd431b7430776d9220f140385484c0d498086e1ce71f943a04cc5d2212b671",
+    "g1_milk_joint_deploy/contracts.py": "c4a77d0c0a65df36a6f0ca858b2e1fe1a9cec324a1410d68746cc77140ce6974",
+    "g1_milk_joint_deploy/motion.py": "f4d332d468936e28aa12c9201fae29496f223145b0ebbd1d099e11c4843017d1",
+    "g1_milk_joint_deploy/test_deployment.py": "ddd9b27d051e51d72fae05ca54a0f065fe475b797a9d9178d4b90fbcb2167ddd",
+    "g1_milk_joint_deploy/adapter.py": "a04df5b6a2ff70977061f177f3ed3529d566ebd51a900a463ea9667aed12e94e",
+    "g1_milk_joint_deploy/check_http.py": "9a904ef8b03c2232e0b118af9f91d9695fa51c52b43e3b58d5be63c81411a4da",
+    "g1_milk_joint_deploy/manage.py": "2abba14744ebfd8105d05636c86dd7949a4dd8f4b26380f072109eba0a66b1b0",
+    "g1_milk_joint_deploy/run_2k.sh": "cd5ed92f6b8be99617b4bf5e0faf3f3fe0e441cbfa3a848f8fffcb5223ad71c9",
+    "g1_milk_joint_deploy/run.sh": "ad32a470c66558c080dad2a4cdf8f2f0a9b81dd40666c895704d048d07c0f64d",
+    "g1_milk_joint_deploy/run_20k.sh": "8d9ac7fba42653eedb98a2dd2026030f2e8aae273316de12f30ba5259304f0fe",
+    "g1_milk_joint_deploy/profiles.json": "c9e5a164f6241a704635e712b4e99f878bb0862d2d2bae6d27de1b173b225b7b",
+    "g1_policy_control/pretrained_motion.py": "9fe896eeff3555146078cc62e12a2b951ee0f4dab44eae39929beae24ef8f3de",
+    "g1_policy_control/run_pc.sh": "c5d44a3c2a90a277c770ea8d6c26092ff815aad44b804fbe986e28eab31d7fbf"
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "schema_version": 1,
+  "scope": "Read-only audit of the completed Pro5000 clean50-parent30k-20261020 training run against the official LingBot-VLA-v2 RoboTwin recipe",
+  "remote_training_root": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020",
+  "remote_status": {
+    "status": "complete",
+    "step": 30000,
+    "finished_at_beijing": "2026-10-23T11:15:22+08:00",
+    "trainable_parameters": 6375906359,
+    "global_batch_size": 16
+  },
+  "verified_identical_local_remote_sha256": {
+    "configs/pro5000-fullbf16-adam8-30k.json": "c5c9a762db8794fa8433268b69e3a1acd79b3e929c3713bb74d9596cb8d29454",
+    "scripts/fullbf16_pro5000/model.py": "2c644512a54a9d15ddb220c05ba2c8a6ec0c955fb30bc2a3455efd6dd6d31a91",
+    "scripts/fullbf16_pro5000/train.py": "72e9f6870c95c1db13c79158c7b4e21cdb10baff6e4ada0e997645a2d38dbc29",
+    "scripts/fullbf16_pro5000/data.py": "c5a718fa0865701acf412f9f08a3d7dd62b032b7138cb4014b1ee1ede34f86ab"
+  },
+  "official": {
+    "source": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/configs/vla/robotwin/robotwin.yaml",
+    "local_checkout_revision": "be969b8fd117fb70550c5d4bf4bc328211b5b1b6",
+    "loss_type": "L1_fm",
+    "optimizer": "Muon for matrix weights plus AdamW fallback",
+    "lr": 0.0001,
+    "lr_min": 5e-05,
+    "global_batch_size": 1024,
+    "micro_batch_size": 32,
+    "gpus_in_example": 32,
+    "max_steps": 50000,
+    "enable_fp32": true,
+    "fp32_optimizer_parameters": true,
+    "sequence_wise_loss_coeff": 0.001,
+    "router_z_loss_coeff": 0.0001,
+    "depth_loss_weight": 0.004,
+    "future_depth_loss_weight": 0.004,
+    "future_video_loss_weight": 0.004,
+    "clean_and_randomized_training": true,
+    "default_image_augment": false,
+    "default_weight_decay": 0,
+    "default_lr_warmup_ratio": 0,
+    "routed_expert_lr_multiplier": 2.8284271247461903,
+    "evaluation_source": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/experiment/robotwin/README.md",
+    "release_inference_precision": "FP32",
+    "release_episodes_per_task": 100
+  },
+  "current_implementation": {
+    "loss_type": "fm (MSE / L2 flow matching)",
+    "compute_auxiliary_losses": false,
+    "sequence_wise_loss_coeff": 0,
+    "router_z_loss_coeff": 0,
+    "bias_update_speed": 0,
+    "use_depth_align": false,
+    "use_future_image": false,
+    "image_augment": false,
+    "initializer": "official pretrained base plus frozen project action LoRA 30K and its learned action/state projections",
+    "trainable_dtype": "BF16 original weights except FP32 MoE routers",
+    "fp32_master_weights": false,
+    "optimizer": "bitsandbytes.AdamW8bit",
+    "steps_are_optimizer_updates": true,
+    "evaluation_inference_precision": "BF16 original weights with FP32 routers and immutable parent LoRA"
+  },
+  "data": {
+    "tasks": 50,
+    "train_episodes": 2250,
+    "validation_episodes": 250,
+    "train_frames": 495133,
+    "sampler": "uniform task, then uniform episode, then uniform frame; with replacement",
+    "samples_at_30000_updates": 480000,
+    "sample_to_frame_ratio": 0.9694364948407802,
+    "ratio_caveat": "This is a count ratio, not a completed epoch or unique coverage; action chunks overlap."
+  },
+  "validation_loss": {
+    "metric": "250 held-out clean episode middle-frame action-window FM losses, not closed-loop rollout success",
+    "parent": 0.04201806664932519,
+    "step5000": 0.03263244271371513,
+    "step8500": 0.029982580326031894,
+    "step10000": 0.030585120141506196,
+    "step15000": 0.02892783464305103,
+    "step20000": 0.02917656098585576,
+    "step25000": 0.02880797629104927,
+    "step26500_global_best": 0.028590358288493007,
+    "step30000": 0.028717363885138184
+  },
+  "checkpoint_drift": {
+    "method": "128 deterministic evenly spaced scalar elements per trainable tensor, or all elements when tensor has fewer than 128. Raw stored values read using CPU mmap; no model execution, GPU allocation or remote file writes.",
+    "group_sample_counts": {
+      "other": 11264,
+      "vision": 40320,
+      "language": 50944,
+      "action_attention": 78464,
+      "router": 4608,
+      "moe_routed": 13824,
+      "moe_shared": 13824,
+      "action_projections": 695
+    },
+    "changed_sample_counts_5000_to_30000": {
+      "other": 263,
+      "vision": 546,
+      "language": 3873,
+      "action_attention": 6184,
+      "router": 4582,
+      "moe_routed": 722,
+      "moe_shared": 1160,
+      "action_projections": 10
+    },
+    "changed_sample_counts_25000_to_30000": {
+      "other": 16,
+      "vision": 40,
+      "language": 289,
+      "action_attention": 514,
+      "router": 4563,
+      "moe_routed": 66,
+      "moe_shared": 80,
+      "action_projections": 0
+    },
+    "limitations": [
+      "Net endpoint changes, not the number of individual updates.",
+      "Uniform samples per tensor are not an unbiased element-weighted census of a module.",
+      "Low BF16 drift is consistent with small-update rounding, but checkpoint drift alone does not prove causal attribution or rule out convergence/sparse gradients."
+    ]
+  },
+  "user_shared_comparison": {
+    "title": "Lingbotvla挑战赛day11增广配方公开",
+    "url": "https://xhslink.cn/o/1ReqFw1zlf8",
+    "note_id": "6ad83d5a000000002b029ce2",
+    "author": "好好睡觉💤",
+    "read_status": "Verified from both original note images retrieved through the site's normal mobile share page.",
+    "source_images": [
+      "reports/training-official-audit-20261023/day11-source-1.jpg",
+      "reports/training-official-audit-20261023/day11-source-2.jpg"
+    ],
+    "reported_training": {
+      "steps": 24000,
+      "global_batch_size": 1024,
+      "devices": 8,
+      "device_model": "PPU-ZW810",
+      "memory_per_device_gb": 96,
+      "clean_demonstrations": 2500,
+      "tasks": 50,
+      "demonstrations_per_task": 50,
+      "estimated_main_training_hours": 94,
+      "sample_presentations": 24576000,
+      "ratio_to_current_additional_30k_samples": 51.2
+    },
+    "reported_evaluation": {
+      "clean": {
+        "instruction_type": "seen",
+        "successes": 4256,
+        "episodes": 5000,
+        "success_rate": 0.8512
+      },
+      "randomized": {
+        "instruction_type": "unseen",
+        "successes": 2549,
+        "episodes": 5000,
+        "success_rate": 0.5098
+      },
+      "precision": "FP32",
+      "episodes_per_task_per_setting": 100
+    },
+    "reported_augmentation": {
+      "keep_original_probability": 0.1,
+      "random_combination_branch_probability": 0.9,
+      "operation_probabilities_are_conditional_on_branch": true,
+      "color_temperature_jitter": {
+        "probability": 0.8,
+        "brightness": [
+          0.25,
+          1.1
+        ],
+        "contrast": [
+          0.5,
+          1.5
+        ],
+        "saturation": [
+          0.4,
+          1.6
+        ],
+        "temperature_parameters": "not stated"
+      },
+      "scale_translation": {
+        "probability": 0.5,
+        "scale": [
+          0.9,
+          1.1
+        ],
+        "max_translation_fraction": 0.06,
+        "exposed_border": "black"
+      },
+      "rectangle_occlusion": {
+        "probability": 0.95,
+        "avoid": "detected foreground",
+        "fill_types": [
+          "solid color",
+          "mosaic",
+          "pixel noise"
+        ]
+      },
+      "gaussian_noise_probability": 0.5,
+      "salt_pepper_noise_probability": 0.15,
+      "gaussian_blur_probability": 0.25,
+      "motion_blur_probability": 0.1,
+      "blur_operations_mutually_exclusive": true,
+      "jpeg": {
+        "probability": 0.3,
+        "quality": [
+          35,
+          90
+        ]
+      },
+      "excluded": [
+        "background or material/texture replacement",
+        "pasting or adding real objects",
+        "object or scene geometry changes",
+        "relighting or resetting light sources",
+        "generative model editing",
+        "task semantic changes"
+      ]
+    },
+    "not_disclosed_in_note": [
+      "Optimizer",
+      "Learning rate and schedule",
+      "Full-parameter fine-tuning versus LoRA",
+      "Trainable parameter precision / master weights",
+      "Auxiliary loss settings",
+      "Complete augmentation implementation and foreground detector details",
+      "Ablation evidence attributing improvements to augmentation"
+    ],
+    "evidence_status": "Author-reported aggregate success counts, not independently reproduced or verified from episode logs.",
+    "source_image_sha256": {
+      "reports/training-official-audit-20261023/day11-source-1.jpg": "128d1bf218c3ddfcfceb2be2417c102ca5022ea8a2614617df204bf2593ecd5d",
+      "reports/training-official-audit-20261023/day11-source-2.jpg": "83cb0ff7f3982d17710fbe86b9abd42c9ed6b5db841b5e924d5a4578834c3752"
+    }
+  },
+  "audited_at": "2026-10-23T14:59:16.600559+08:00",
+  "current_config": {
+    "schema_version": 1,
+    "model_image": "lingbo-competition-model-train:be969b8",
+    "source_checkpoint": "reports/pro5000-full-joint-capacity-20261020/parent",
+    "source_weight_sha256": "f3a23bef0939242f7a3e11333c5b0451bf2fa5efb094987c6e0e98ce1499cd4d",
+    "norm_sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+    "base_checkpoint": "outputs/pretrained_click_bell_smoke/checkpoints/global_step_0/hf_ckpt",
+    "clean_manifest": "reports/robotwin50-data-manifest.json",
+    "dataset_repo": "TianxingChen/RoboTwin2.0",
+    "dataset_revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "sampling": {
+      "clean": 1.0
+    },
+    "micro_batch_size": 1,
+    "gradient_accumulation": 16,
+    "max_steps": 30000,
+    "warmup_steps": 500,
+    "checkpoint_interval": 500,
+    "validation_interval": 500,
+    "preflight_steps": 32,
+    "learning_rates": {
+      "language": 1e-05,
+      "vision": 2e-06,
+      "action_attention": 1e-05,
+      "action_projections": 5e-06,
+      "moe_routed": 1e-05,
+      "moe_shared": 1e-05,
+      "router": 1e-06,
+      "other": 5e-06
+    },
+    "minimum_lr_ratio": 0.1,
+    "weight_decay": 0.01,
+    "gradient_clip": 1,
+    "resolution": 256,
+    "chunk_size": 50,
+    "seed": 42,
+    "precision": "bf16",
+    "gpu_minimum_free_mib": 46000,
+    "gpu_reserve_mib": 6144,
+    "allocator_fraction": 0.86,
+    "disk_reserve_gib": 60,
+    "validation_episodes_per_task": 5,
+    "output_parent": "outputs/pro5000_fullbf16_adam8",
+    "stage_interval": 5000,
+    "keep_latest_checkpoints": 2,
+    "selection_weights": {
+      "clean": 1.0
+    },
+    "experiment": "fullbf16_adam8_parent30k_clean50",
+    "data_policy": "uniform_task_clean50",
+    "physical_gpu": 0,
+    "physical_gpu_uuid": "GPU-bf88a688-d563-4e0b-c1d6-283b0592ea4a",
+    "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+    "clean_manifest_sha256": "1a317724e083571ff7e3b9fe9a6f75ec9256e70ab9df7aae9bc0956e7f6005ad",
+    "training_mode": "all_original_weights_unfrozen",
+    "optimizer": "bitsandbytes.AdamW8bit",
+    "optimizer_kwargs": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    },
+    "fp32_master_weights": false,
+    "gradient_checkpointing": {
+      "use_reentrant": false
+    },
+    "input_image_views": 3,
+    "attention": "flex_cached",
+    "auxiliary_losses": false,
+    "effective_batch": 16,
+    "bitsandbytes_version": "0.50.2",
+    "trainable_dtype": "bfloat16 except FP32 MoE router weights",
+    "parent_lora_frozen": true,
+    "small_update_rounding_requires_quality_validation": true
+  },
+  "updated_at": "2026-10-23T15:04:36.279154+08:00",
+  "current_evaluation_config_path": "deployments/local-gpu1/configs/local-gpu1-full30k-500.json",
+  "current_evaluation_config": {
+    "name": "pro5000-verify-local-gpu1-full30k-20261023",
+    "output_dir": "/competition/outputs/evaluation/full30k_gpu1_500",
+    "evaluation": {
+      "tasks": 50,
+      "settings": [
+        "clean",
+        "randomized"
+      ],
+      "episodes": 5,
+      "seed_group": 4,
+      "torch_seed_per_reset": 42,
+      "precision": "BF16 original weights, FP32 routers and immutable parent LoRA",
+      "resolution": [
+        256,
+        256
+      ],
+      "action_chunk": 50,
+      "instruction_type": "unseen",
+      "denoiser": "none",
+      "raytracing_samples_per_pixel": 32,
+      "case_timeout_seconds": 21600,
+      "minimum_gpu_free_mib": 1024,
+      "execution_horizon": 50,
+      "max_failed_attempts_per_episode": 2,
+      "inactivity_timeout_seconds": 300
+    },
+    "model_image": "lingbo-competition-model-train:be969b8",
+    "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+    "sim_image": "lingbo-competition-sim:13c3c47",
+    "sim_image_id": "sha256:adee5219ad5464c2e84d635ccb174151b0dd9e2bc01a05e99d1117dfe3312e4d",
+    "purpose": "Local GPU 1 full parameter 30K verification, 500 episodes; not official 10000-episode result",
+    "purpose_mode": "verification",
+    "kind": "fullbf16",
+    "checkpoint": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+    "checkpoint_step": 30000,
+    "expected_weight_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+    "stop_at": "2026-10-26T23:00:00+08:00"
+  }
+}

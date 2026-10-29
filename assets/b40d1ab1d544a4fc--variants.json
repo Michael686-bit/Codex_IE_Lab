@@ -1,0 +1,126 @@
+{
+  "schema": "g1_milk_language_bank/1",
+  "version": "milk_language_v1",
+  "created_local_date": "2026-10-29",
+  "canonical_id": "train_00",
+  "canonical_instruction": "Pick up the milk bottle from the table and place it into the blue bin.",
+  "semantic_contract": {
+    "object": "milk bottle",
+    "source": "table",
+    "goal": "pick up the bottle and place it inside the blue bin",
+    "destination": "blue bin",
+    "added_constraints": []
+  },
+  "review": {
+    "author": "Codex",
+    "scope": "Text equivalence to the existing canonical instruction; not a new frame-by-frame video or success audit.",
+    "human_review_recorded": false
+  },
+  "heldout_definition": "validation_only and test_only are excluded from this augmentation training pool; this does not prove they were unseen during foundation-model pretraining, and template families share vocabulary.",
+  "policies": {
+    "training_pool": "train only, includes the canonical instruction",
+    "validation": "canonical baseline plus validation_only; development use",
+    "test": "canonical baseline plus test_only; reserved for final evaluation",
+    "episode_split": "inherit the existing source manifest unchanged",
+    "original_data": "read only",
+    "original_training_quality": "inherit existing eligible windows; language augmentation does not certify training readiness"
+  },
+  "variants": [
+    {
+      "id": "train_00",
+      "pool": "train",
+      "text": "Pick up the milk bottle from the table and place it into the blue bin.",
+      "meaning_zh": "把桌上的牛奶瓶拿起来，放入蓝色料箱。",
+      "wording_note": "原始标准指令",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "train_01",
+      "pool": "train",
+      "text": "Pick up the milk bottle from the table and put it in the blue bin.",
+      "meaning_zh": "把桌上的牛奶瓶拿起来，放进蓝色料箱。",
+      "wording_note": "place 换为 put",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "train_02",
+      "pool": "train",
+      "text": "Take the milk bottle off the table and place it inside the blue bin.",
+      "meaning_zh": "把牛奶瓶从桌上拿起，放到蓝色料箱里面。",
+      "wording_note": "take off / inside 表达",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "train_03",
+      "pool": "train",
+      "text": "Lift the milk bottle from the table, then put it into the blue bin.",
+      "meaning_zh": "将牛奶瓶从桌上提起，然后放入蓝色料箱。",
+      "wording_note": "lift / then 表达",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "train_04",
+      "pool": "train",
+      "text": "Grasp the milk bottle on the table and place it in the blue bin.",
+      "meaning_zh": "抓起桌上的牛奶瓶，放进蓝色料箱。",
+      "wording_note": "grasp 表达",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "train_05",
+      "pool": "train",
+      "text": "Pick the milk bottle up off the table and set it down in the blue bin.",
+      "meaning_zh": "从桌上拿起牛奶瓶，将它放在蓝色料箱内。",
+      "wording_note": "分离式 pick up / set down 表达",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "train_06",
+      "pool": "train",
+      "text": "Lift the milk bottle off the table and place it inside the blue bin.",
+      "meaning_zh": "把牛奶瓶从桌上提起来，放入蓝色料箱。",
+      "wording_note": "lift off / place inside 表达",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "train_07",
+      "pool": "train",
+      "text": "Take the milk bottle from the table and put it inside the blue bin.",
+      "meaning_zh": "从桌上拿起牛奶瓶，放到蓝色料箱里面。",
+      "wording_note": "take / put inside 表达",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "validation_00",
+      "pool": "validation_only",
+      "text": "Put the milk bottle in the blue bin by picking it up from the table.",
+      "meaning_zh": "拿起桌上的牛奶瓶，把它放进蓝色料箱。",
+      "wording_note": "目的在前、方式在后",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "validation_01",
+      "pool": "validation_only",
+      "text": "Pick up the milk bottle that is on the table, then place it inside the blue bin.",
+      "meaning_zh": "拿起位于桌上的牛奶瓶，然后放进蓝色料箱。",
+      "wording_note": "关系从句描述起点",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "test_00",
+      "pool": "test_only",
+      "text": "Place the milk bottle inside the blue bin after lifting it from the table.",
+      "meaning_zh": "将牛奶瓶从桌上提起后，放进蓝色料箱。",
+      "wording_note": "after 从句表达动作顺序",
+      "review_status": "assistant_reviewed"
+    },
+    {
+      "id": "test_01",
+      "pool": "test_only",
+      "text": "Pick the milk bottle up from the table and put it down inside the blue bin.",
+      "meaning_zh": "从桌上拿起牛奶瓶，再把它放到蓝色料箱里面。",
+      "wording_note": "分离式 pick up / put down 表达",
+      "review_status": "assistant_reviewed"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "scope": "readonly SDK/socket diagnosis; no movement, no network tuning",
+  "control_feedback_limit_ms": 300,
+  "kernel_reported_socket_receive_budget_bytes": [
+    212992
+  ],
+  "rmem_default_bytes": 212992,
+  "rmem_max_bytes": 16777216,
+  "observed_peak_socket": {
+    "elapsed_s": 9.088676295941696,
+    "wall_ns": 1793155729518873043,
+    "socket": "UNCONN 213760 0       192.168.1.99:23914      0.0.0.0:*",
+    "memory": {
+      "r": 213760,
+      "rb": 212992,
+      "t": 0,
+      "tb": 212992,
+      "f": 3328,
+      "w": 0,
+      "o": 0,
+      "bl": 0,
+      "d": 643
+    }
+  },
+  "raw_read_probe_max_sdk_call_ms": 0.466565,
+  "raw_read_probe_max_parent_rpc_ms": 3.895936,
+  "confirmed": [
+    "SDK UDP receive queues incurred drops",
+    "A receive queue reached its reported memory budget during new SDK client initialization",
+    "Previous two rounds showed multiple independent SDK clients sharing stale source timestamps"
+  ],
+  "not_proven": [
+    "Whether robot-side publication also pauses",
+    "Exact callback/thread scheduling delays within the native SDK",
+    "Whether enlarging per-socket buffers alone eliminates the problem"
+  ],
+  "raw_diagnosis_run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_four_clients_20261028_104840_3223659"
+}

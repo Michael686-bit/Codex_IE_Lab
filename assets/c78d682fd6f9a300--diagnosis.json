@@ -1,0 +1,63 @@
+{
+  "result": "fixed",
+  "cause": "original visual mesh rendering dominates; deleting/recreating markers was additional unnecessary work",
+  "method": "same two logs, same camera, same 1835x1142 render view, same GPU 1; glXSwapBuffers counted separately per drawable; 1x1 Ogre auxiliary drawable excluded",
+  "measurements": {
+    "original_mesh": {
+      "render_view": {
+        "drawable": 153092100,
+        "width": 1835,
+        "height": 1142,
+        "median_fps": 7.061,
+        "fps_min": 5.529,
+        "fps_max": 8.792,
+        "median_swap_ms": 13.39545
+      },
+      "gpu_util_median": 100.0
+    },
+    "optimized_mesh": {
+      "render_view": {
+        "drawable": 153092100,
+        "width": 1835,
+        "height": 1142,
+        "median_fps": 31.2425,
+        "fps_min": 31.179,
+        "fps_max": 31.332,
+        "median_swap_ms": 0.0771
+      },
+      "gpu_util_median": 44.0
+    }
+  },
+  "speedup": 4.42465656422603,
+  "geometry": {
+    "original_triangles": 5378754,
+    "display_triangles": 899880,
+    "reduction_percent": 83.26973124258889,
+    "joint_definitions_preserved": true,
+    "maximum_sampled_surface_error_m": 0.0014135224268012505,
+    "error_note": "finite sampled vertex-to-surface distance, not a certified global error bound"
+  },
+  "changes": [
+    "Cached display-only meshes with per-material reduction; original sources retained",
+    "Static prediction/legend markers published once with transient-local durability",
+    "Stable dynamic marker identifiers; no per-frame DELETEALL",
+    "Status text and status file limited to 5Hz; raw joint replay stays 25Hz"
+  ],
+  "validation": {
+    "duration_s": 20.03718928899616,
+    "status_messages": 500,
+    "joint_messages": 501,
+    "dynamic_marker_arrays": 500,
+    "static_arrays_received_by_late_subscriber": 1,
+    "static_marker_count": 9,
+    "joint_count": 46,
+    "prediction_points_per_run": 50,
+    "cycle_start": 11,
+    "cycle_end": 12,
+    "recorded_joint_match": true,
+    "no_per_frame_delete_all": true,
+    "stop_markers_reset_correctly": true
+  },
+  "initial_probe_note": "benchmark_results.json used an initial aggregate swap counter including a 1x1 auxiliary drawable; its median_fps field counts aggregate swap calls and is not the visible frame rate. comparison.json is the corrected per-drawable measurement.",
+  "gpu_observation": "GPU 1 used by RViz in the user-provided 15:37 output. Later PID 3260109 (python) was also observed with 16410 MiB; no model process was modified by this task."
+}

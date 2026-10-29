@@ -1,0 +1,18 @@
+{
+  "period_s": 0.1,
+  "max_speed_rad_s": 1.0,
+  "max_acceleration_rad_s2": null,
+  "max_target_lead_rad": 0.15,
+  "max_tracking_error_rad": 0.1,
+  "gripper_speed_m_s": 0.06,
+  "gripper_effort": 5.0,
+  "max_prediction_age_s": 1.0,
+  "watchdog_s": 1.2,
+  "feedback_max_age_s": 0.3,
+  "rgb_max_age_s": 1.0,
+  "depth_max_age_s": 0.3,
+  "wrench_max_age_s": 0.3,
+  "inference_reserve_s": 0.22,
+  "gripper_min_m": 0.0,
+  "gripper_max_m": 0.1
+}

@@ -1,0 +1,22 @@
+{
+  "args": [
+    "--rank",
+    "16",
+    "--full-bf16",
+    "--accum",
+    "16",
+    "--steps",
+    "32",
+    "--windows-per-task",
+    "3",
+    "--checkpoint",
+    "--tag",
+    "_stress"
+  ],
+  "minimum_gpu_free_mib": 9251,
+  "maximum_gpu_used_mib": 39145,
+  "samples": 481,
+  "wall_seconds": 248.0989899635315,
+  "stop_reason": null,
+  "exit_code": 0
+}

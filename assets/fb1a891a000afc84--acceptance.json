@@ -1,0 +1,102 @@
+{
+  "completed_at": "2026-10-28",
+  "unit_tests": {
+    "tests": 74,
+    "failures": 0,
+    "errors": 0,
+    "passed": true
+  },
+  "http_check": {
+    "pairs": 12,
+    "serial_vs_parallel_max_abs_error": {
+      "20000": 0.0,
+      "2000": 0.0
+    },
+    "input_hashes_identical": true
+  },
+  "live_run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_teach_20261028_160156_3269010",
+  "live_report": {
+    "mode": "dual-teaching-display-only",
+    "predictions_paired": 60,
+    "failed_pairs": 0,
+    "elapsed_s": 31.409176593995653,
+    "error": null,
+    "sdk_clients": 1,
+    "motion_commands": 0,
+    "cleanup_confirmed": 1,
+    "cleanup_unconfirmed": 0
+  },
+  "live_pair_elapsed_ms": {
+    "median": 503.97823797538877,
+    "p95": 528.7381180096418,
+    "max": 545.1371390372515
+  },
+  "live_input_age_ms": {
+    "median": 670.4157809552646,
+    "p95": 719.5110829417551,
+    "max": 725.8033789979262
+  },
+  "live_model_inference_ms": {
+    "20000": {
+      "median": 488.62698301672935,
+      "p95": 502.6684229960665,
+      "max": 533.8491349248216
+    },
+    "2000": {
+      "median": 493.07343550026417,
+      "p95": 512.9958339966834,
+      "max": 519.1785569768399
+    }
+  },
+  "stale_at_receipt": 0,
+  "feedback_faults": 0,
+  "event_counts": {
+    "dual_teaching_start": 1,
+    "sdk_startup_stage": 13,
+    "continuous_feedback": 603,
+    "dual_teaching_prediction": 60,
+    "teaching_observer_closed": 1,
+    "sdk_cleanup_confirmed": 1,
+    "continuous_report": 1
+  },
+  "model_placement": {
+    "20000": {
+      "container": "g1-milk-joint-validation",
+      "gpu_devices": [
+        "0"
+      ]
+    },
+    "2000": {
+      "container": "g1-milk-joint-teach-2k",
+      "gpu_devices": [
+        "1"
+      ]
+    }
+  },
+  "display": {
+    "ros_domain": 83,
+    "renderer_gpu": 0,
+    "frame_rate": 10,
+    "raw_points_per_model": 50,
+    "raw_gripper_points_per_model": 50,
+    "visual_mesh_references_replaced": 39,
+    "joint_definitions_unchanged": true,
+    "screenshot_verified": false,
+    "screenshot_limitation": "Desktop locked; no usable screenshot. ROS messages verified."
+  },
+  "models_left_resident": true,
+  "observer_and_viewer_exited": true,
+  "source_sha256": {
+    "g1_policy_control/client.py": "451ba286f56555196d38f907880dd6dc7c62f8ceb2fd5a21b2241307845acac0",
+    "g1_policy_control/run_pc.sh": "166ae9a85751a809f0eadc613e369bf8a475196c3750c8158f9a968657f2e0a7",
+    "g1_milk_joint_deploy/manage.py": "86ac4b2ca15744b72ac3526935b82ffae7baecf294fecc000c29a7e2cae5e77d",
+    "g1_rviz_sim/g1_rviz_sim/action_launcher.py": "8146096fd341bdaecbce61325b2b924c561aaf10646fd89c5f6a653de8173ad9",
+    "g1_rviz_sim/g1_rviz_sim/render_gpu.py": "d0d0c8359a2ee8c18fdb479db2dbba808974d9872593d956f7af250f884a2ae7",
+    "g1_milk_joint_deploy/dual_launcher.py": "8c76f6e6fd8ec8f6709d62c51ada9cde958839b00ba4b30f209cd2d667a5b063",
+    "g1_milk_joint_deploy/dual_teach.py": "acf2a28d7a650064c833235c39eff753cf546b455ae0080361f9e4c9ac9656f1",
+    "g1_milk_joint_deploy/dual_core.py": "7195ed30d1e87bbb8dbb82f3d78f6fa64b611bb48c26d4d47b01c1f5235ab81c",
+    "g1_rviz_sim/g1_rviz_sim/dual_view.py": "b0d182716dd3efc14afec6270f2cc0d2c094e953ea612955466a16fb34824014",
+    "g1_rviz_sim/g1_rviz_sim/dual_gripper.py": "6f4d4b097e34dd128fdbc6d28eb6d78167ca8b27cce9d85e6b8fbc86d7f38c5d",
+    "g1_rviz_sim/g1_rviz_sim/dual_node.py": "60461da0068dca5255e24c4cce9d6d1498d355845c7f4ec640d122fb98a6d69e"
+  }
+}

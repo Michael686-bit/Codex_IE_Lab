@@ -1,0 +1,30 @@
+{
+  "status": "uploaded",
+  "file": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deliverables/CATL_IE_LAB_初赛提交材料_10G以内.zip",
+  "bytes": 9460765360,
+  "sha256": "0ecdcdab03c0cfb2bfaacf213b0bcf1af8f352f4e48b2c505a61638ff5c0b14f",
+  "destination": "oss://tianchi-race-upload/result/race/532514/1865/1385324/1095281211789/1793003006536_CATL_IE_LAB_初赛提交材料_10G以内.zip",
+  "started_at": "2026-10-26T16:28:00.625111+08:00",
+  "last_progress": "4272.557225(s) elapsed",
+  "updated_at": "2026-10-26T17:39:19.938544+08:00",
+  "exit_code": 0,
+  "output_tail": [
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 8,858,370,048, Progress: 93.633%, Speed: 3070.09KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 8,925,478,912, Progress: 94.342%, Speed: 2464.54KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 8,992,587,776, Progress: 95.051%, Speed: 4004.21KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 9,059,696,640, Progress: 95.761%, Speed: 1190.66KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 9,126,805,504, Progress: 96.470%, Speed: 8065.67KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 9,193,914,368, Progress: 97.179%, Speed: 2594.74KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 9,259,438,768, Progress: 97.872%, Speed: 7085.10KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 9,326,547,632, Progress: 98.581%, Speed: 7743.29KB/s",
+    "Total num: 1, size: 9,460,765,360. Dealed num: 0, OK size: 9,460,765,360, Progress: 100.000%, Speed: 18382.74KB/s",
+    "Succeed: Total num: 1, size: 9,460,765,360. OK num: 1(upload 1 files).",
+    "average speed 2214000(byte/s)",
+    "4272.557225(s) elapsed"
+  ],
+  "remote_stat_exit_code": 1,
+  "remote_stat": "Error: oss: service returned error: StatusCode=403, ErrorCode=AccessDenied, ErrorMessage=\"Access denied by authorizer's policy.\", RequestId=6ADF1FC7D8BCF035334969DC, Ec=0003-00000301, Bucket=tianchi-race-upload, Object=result/race/532514/1865/1385324/1095281211789/1793003006536_CATL_IE_LAB_初赛提交材料_10G以内.zip\n",
+  "finished_at": "2026-10-26T17:39:19.938466+08:00",
+  "remote_size_verified": false,
+  "remote_sha256_metadata_verified": false
+}

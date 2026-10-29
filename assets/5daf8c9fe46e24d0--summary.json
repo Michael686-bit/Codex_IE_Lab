@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "overall": {
+    "cases": 100,
+    "episodes": 500,
+    "successes": 70,
+    "success_rate": 0.14
+  },
+  "committed_progress": {
+    "cases": 100,
+    "episodes": 500,
+    "successes": 70,
+    "success_rate": 0.14
+  },
+  "settings": {
+    "clean": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 33,
+      "success_rate": 0.132
+    },
+    "randomized": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 37,
+      "success_rate": 0.148
+    }
+  },
+  "expected_episodes": 500,
+  "error": null,
+  "updated_at": 1792770087.108075
+}

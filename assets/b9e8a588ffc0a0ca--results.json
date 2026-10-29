@@ -1,0 +1,2770 @@
+{
+  "checked_at": "2026-10-28T17:30:21.996797+08:00",
+  "remote_workspace": "/home/catl/vla-g1-migration/capacity_20261028_01",
+  "cases": [
+    {
+      "name": "fullbf16-b2-a8-ckpt",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/fullbf16-b2-a8-ckpt",
+      "result": {
+        "status": "pass",
+        "manifest": {
+          "kind": "full",
+          "base": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023/checkpoints/step_050000",
+          "rank": null,
+          "alpha": null,
+          "micro_batch": 2,
+          "gradient_accumulation": 8,
+          "effective_batch": 16,
+          "trainable_parameters": 6375906359,
+          "groups": {
+            "language": 4022468096,
+            "vision": 415347712,
+            "action_attention": 368438016,
+            "action_projections": 128311,
+            "moe_routed": 1358954496,
+            "moe_shared": 58392576,
+            "router": 884736,
+            "other": 151292416
+          },
+          "optimizer": "bitsandbytes.AdamW8bit; BF16 weights and gradients; FP32 routers; no FP32 master copy",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06,
+            "other": 5e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "steps": [
+          {
+            "step": 1,
+            "loss": 0.6921844035387039,
+            "losses": [
+              0.612389326095581,
+              0.8215185403823853,
+              0.615477979183197,
+              0.37804198265075684,
+              1.0232242345809937,
+              0.595473051071167,
+              0.5657283067703247,
+              0.9256218075752258
+            ],
+            "seconds": 7.050709172002826,
+            "gradient_norm": 3.2768664360046387,
+            "gradient_coverage": {
+              "language": 22319.380828857422,
+              "vision": 14562.416717529297,
+              "action_attention": 15481.996552705765,
+              "action_projections": 51.78515625,
+              "moe_routed": 4054.75,
+              "moe_shared": 1914.5625,
+              "router": 224.27851623296738,
+              "other": 609.22998046875
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 36068.0,
+            "peak_allocated_mib": 35922.31494140625,
+            "peak_reserved_mib": 36068.0,
+            "free_mib": 10039.875
+          },
+          {
+            "step": 2,
+            "loss": 0.8397471234202385,
+            "losses": [
+              0.599841296672821,
+              0.8091998100280762,
+              0.6102989912033081,
+              0.45855289697647095,
+              0.8757662773132324,
+              1.5002715587615967,
+              1.0696088075637817,
+              0.7944373488426208
+            ],
+            "seconds": 3.6808963229996152,
+            "gradient_norm": 3.1646597385406494,
+            "gradient_coverage": {
+              "language": 18338.353691101074,
+              "vision": 13157.052932739258,
+              "action_attention": 13868.886872291565,
+              "action_projections": 52.544921875,
+              "moe_routed": 3750.59375,
+              "moe_shared": 1839.03125,
+              "router": 212.80007934570312,
+              "other": 465.219970703125
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 37954.0,
+            "peak_allocated_mib": 37746.74267578125,
+            "peak_reserved_mib": 37954.0,
+            "free_mib": 8153.875
+          },
+          {
+            "step": 3,
+            "loss": 0.8533749952912331,
+            "losses": [
+              1.3541995286941528,
+              0.8141403198242188,
+              0.46560728549957275,
+              1.668606162071228,
+              0.5674948692321777,
+              0.34954679012298584,
+              0.8225631713867188,
+              0.7848418354988098
+            ],
+            "seconds": 3.5925729679984215,
+            "gradient_norm": 3.4810163974761963,
+            "gradient_coverage": {
+              "language": 18903.076133728027,
+              "vision": 10560.679260253906,
+              "action_attention": 16361.201568484306,
+              "action_projections": 48.20703125,
+              "moe_routed": 3701.4375,
+              "moe_shared": 2165.34375,
+              "router": 265.9798805117607,
+              "other": 693.25390625
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 37954.0,
+            "peak_allocated_mib": 37746.74267578125,
+            "peak_reserved_mib": 37954.0,
+            "free_mib": 8153.875
+          },
+          {
+            "step": 4,
+            "loss": 0.7757429666817188,
+            "losses": [
+              0.35882818698883057,
+              0.7698768377304077,
+              1.1155580282211304,
+              1.8371914625167847,
+              0.33746397495269775,
+              0.3383531868457794,
+              0.7413177490234375,
+              0.7073543071746826
+            ],
+            "seconds": 3.624908071000391,
+            "gradient_norm": 3.7489399909973145,
+            "gradient_coverage": {
+              "language": 17674.791664123535,
+              "vision": 14057.517517089844,
+              "action_attention": 15039.471851676702,
+              "action_projections": 36.55859375,
+              "moe_routed": 3809.140625,
+              "moe_shared": 1753.1875,
+              "router": 291.2686886191368,
+              "other": 468.47802734375
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 37954.0,
+            "peak_allocated_mib": 37746.74267578125,
+            "peak_reserved_mib": 37954.0,
+            "free_mib": 8153.875
+          },
+          {
+            "step": 5,
+            "loss": 0.5703184008598328,
+            "losses": [
+              0.4768441915512085,
+              0.8851081728935242,
+              0.6123174428939819,
+              0.6595316529273987,
+              0.7070680260658264,
+              0.3628137707710266,
+              0.5803922414779663,
+              0.2784717082977295
+            ],
+            "seconds": 3.6082792870001867,
+            "gradient_norm": 2.1499722003936768,
+            "gradient_coverage": {
+              "language": 14577.896583557129,
+              "vision": 9025.901794433594,
+              "action_attention": 10953.376454412937,
+              "action_projections": 32.630859375,
+              "moe_routed": 2759.140625,
+              "moe_shared": 1304.125,
+              "router": 150.03276389837265,
+              "other": 396.9879150390625
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 37954.0,
+            "peak_allocated_mib": 37746.74267578125,
+            "peak_reserved_mib": 37954.0,
+            "free_mib": 8153.875
+          }
+        ],
+        "groups_updated": {
+          "language": true,
+          "vision": true,
+          "action_attention": true,
+          "action_projections": true,
+          "moe_routed": true,
+          "moe_shared": true,
+          "router": true,
+          "other": true
+        },
+        "sampled_weight_change_fraction": {
+          "language": 0.12016952508309098,
+          "vision": 0.01889877416032953,
+          "action_attention": 0.08977357402417116,
+          "action_projections": 0.0064502559068919585,
+          "moe_routed": 0.02650056061921296,
+          "moe_shared": 0.0787624782986111,
+          "router": 0.9876505533854166,
+          "other": 0.026078185444874273
+        },
+        "frozen_weights_unchanged": true,
+        "mean_step_seconds": 3.6266641622496536,
+        "checkpoint_written": true,
+        "allocated_mib": 24152.22265625,
+        "reserved_mib": 37954.0,
+        "peak_allocated_mib": 37746.74267578125,
+        "peak_reserved_mib": 37954.0,
+        "free_mib": 8153.875,
+        "continuation_probe": {
+          "step": 6,
+          "loss": 0.6252463534474373,
+          "losses": [
+            0.330687016248703,
+            0.625627875328064,
+            0.6669272780418396,
+            0.9822270274162292,
+            0.3726334869861603,
+            1.0390506982803345,
+            0.5289565324783325,
+            0.4558609127998352
+          ],
+          "seconds": 3.6295271279996086,
+          "gradient_norm": 3.0792534351348877,
+          "gradient_coverage": {
+            "language": 19276.80877685547,
+            "vision": 12728.752655029297,
+            "action_attention": 14261.089046359062,
+            "action_projections": 56.04296875,
+            "moe_routed": 3509.53125,
+            "moe_shared": 1818.8125,
+            "router": 201.74279803037643,
+            "other": 641.888916015625
+          },
+          "parameters_with_grad": 6170023991,
+          "parameters_without_grad_by_group": {
+            "language": 85201920,
+            "vision": 0,
+            "action_attention": 0,
+            "action_projections": 0,
+            "moe_routed": 0,
+            "moe_shared": 0,
+            "router": 0,
+            "other": 120680448
+          },
+          "allocated_mib": 35922.31494140625,
+          "reserved_mib": 37954.0,
+          "peak_allocated_mib": 37746.74267578125,
+          "peak_reserved_mib": 37954.0,
+          "free_mib": 8153.875
+        }
+      },
+      "manifest": {
+        "kind": "full",
+        "base": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023/checkpoints/step_050000",
+        "rank": null,
+        "alpha": null,
+        "micro_batch": 2,
+        "gradient_accumulation": 8,
+        "effective_batch": 16,
+        "trainable_parameters": 6375906359,
+        "groups": {
+          "language": 4022468096,
+          "vision": 415347712,
+          "action_attention": 368438016,
+          "action_projections": 128311,
+          "moe_routed": 1358954496,
+          "moe_shared": 58392576,
+          "router": 884736,
+          "other": 151292416
+        },
+        "optimizer": "bitsandbytes.AdamW8bit; BF16 weights and gradients; FP32 routers; no FP32 master copy",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06,
+          "other": 5e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "verification.json": {
+        "status": "pass",
+        "optimizer_restored_exactly": true,
+        "reference_actions_match": true,
+        "next_update_exact_match": true,
+        "checkpoint_step": 5,
+        "next_update": {
+          "step": 6,
+          "loss": 0.6252463534474373,
+          "losses": [
+            0.330687016248703,
+            0.625627875328064,
+            0.6669272780418396,
+            0.9822270274162292,
+            0.3726334869861603,
+            1.0390506982803345,
+            0.5289565324783325,
+            0.4558609127998352
+          ],
+          "seconds": 4.4733596709993435,
+          "gradient_norm": 3.0792534351348877,
+          "gradient_coverage": {
+            "language": 19276.80877685547,
+            "vision": 12728.752655029297,
+            "action_attention": 14261.089046359062,
+            "action_projections": 56.04296875,
+            "moe_routed": 3509.53125,
+            "moe_shared": 1818.8125,
+            "router": 201.74279803037643,
+            "other": 641.888916015625
+          },
+          "parameters_with_grad": 6170023991,
+          "parameters_without_grad_by_group": {
+            "language": 85201920,
+            "vision": 0,
+            "action_attention": 0,
+            "action_projections": 0,
+            "moe_routed": 0,
+            "moe_shared": 0,
+            "router": 0,
+            "other": 120680448
+          },
+          "allocated_mib": 35924.21923828125,
+          "reserved_mib": 37936.0,
+          "peak_allocated_mib": 37748.64697265625,
+          "peak_reserved_mib": 37936.0,
+          "free_mib": 8171.875
+        },
+        "allocated_mib": 24154.126953125,
+        "reserved_mib": 37936.0,
+        "peak_allocated_mib": 37748.64697265625,
+        "peak_reserved_mib": 37936.0,
+        "free_mib": 8171.875
+      },
+      "train-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 111.08398914337158
+      },
+      "verify-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 75.70171856880188
+      },
+      "phase.json": {
+        "phase": "pass",
+        "elapsed_seconds": 107.03909468650818,
+        "allocated_mib": 24152.22265625,
+        "reserved_mib": 37954.0,
+        "peak_allocated_mib": 37746.74267578125,
+        "peak_reserved_mib": 37954.0,
+        "free_mib": 8153.875,
+        "mean_step_seconds": 3.6266641622496536
+      },
+      "train_telemetry": {
+        "samples": 215,
+        "peak_device_used_mib": 40242.0,
+        "minimum_device_free_mib": 8154.0
+      },
+      "verify_telemetry": {
+        "samples": 147,
+        "peak_device_used_mib": 40224.0,
+        "minimum_device_free_mib": 8172.0
+      },
+      "checkpoint_bytes": 25292365990
+    },
+    {
+      "name": "fullbf16-b4-a4",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/fullbf16-b4-a4",
+      "result": {
+        "status": "pass",
+        "manifest": {
+          "kind": "full",
+          "base": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023/checkpoints/step_050000",
+          "rank": null,
+          "alpha": null,
+          "micro_batch": 4,
+          "gradient_accumulation": 4,
+          "effective_batch": 16,
+          "trainable_parameters": 6375906359,
+          "groups": {
+            "language": 4022468096,
+            "vision": 415347712,
+            "action_attention": 368438016,
+            "action_projections": 128311,
+            "moe_routed": 1358954496,
+            "moe_shared": 58392576,
+            "router": 884736,
+            "other": 151292416
+          },
+          "optimizer": "bitsandbytes.AdamW8bit; BF16 weights and gradients; FP32 routers; no FP32 master copy",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06,
+            "other": 5e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "steps": [
+          {
+            "step": 1,
+            "loss": 0.5882215723395348,
+            "losses": [
+              0.6619441509246826,
+              0.681670069694519,
+              0.5236027836799622,
+              0.4856692850589752
+            ],
+            "seconds": 3.635443422001117,
+            "gradient_norm": 2.181565999984741,
+            "gradient_coverage": {
+              "language": 14616.017143249512,
+              "vision": 8067.13591003418,
+              "action_attention": 10835.132409334183,
+              "action_projections": 34.923828125,
+              "moe_routed": 2627.484375,
+              "moe_shared": 1445.890625,
+              "router": 150.34125995635986,
+              "other": 477.843994140625
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 36068.0,
+            "peak_allocated_mib": 35922.31494140625,
+            "peak_reserved_mib": 36068.0,
+            "free_mib": 10039.875
+          },
+          {
+            "step": 2,
+            "loss": 0.8498173207044601,
+            "losses": [
+              0.8978835940361023,
+              0.9533116221427917,
+              0.7397853136062622,
+              0.8082887530326843
+            ],
+            "seconds": 2.9338216970027133,
+            "gradient_norm": 3.9178617000579834,
+            "gradient_coverage": {
+              "language": 22864.06809234619,
+              "vision": 17031.511993408203,
+              "action_attention": 17452.884462177753,
+              "action_projections": 55.6875,
+              "moe_routed": 4507.59375,
+              "moe_shared": 2211.375,
+              "router": 302.67235440015793,
+              "other": 609.574951171875
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 39816.0,
+            "peak_allocated_mib": 39532.01416015625,
+            "peak_reserved_mib": 39816.0,
+            "free_mib": 6291.875
+          },
+          {
+            "step": 3,
+            "loss": 0.6231581047177315,
+            "losses": [
+              1.0464855432510376,
+              0.44369810819625854,
+              0.41371867060661316,
+              0.5887300968170166
+            ],
+            "seconds": 2.8570722849981394,
+            "gradient_norm": 2.689653158187866,
+            "gradient_coverage": {
+              "language": 13806.094608306885,
+              "vision": 8420.378494262695,
+              "action_attention": 11990.097741127014,
+              "action_projections": 33.5810546875,
+              "moe_routed": 2687.09375,
+              "moe_shared": 1586.71875,
+              "router": 206.4094899892807,
+              "other": 447.499755859375
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 39816.0,
+            "peak_allocated_mib": 39532.01416015625,
+            "peak_reserved_mib": 39816.0,
+            "free_mib": 6291.875
+          }
+        ],
+        "groups_updated": {
+          "language": true,
+          "vision": true,
+          "action_attention": true,
+          "action_projections": true,
+          "moe_routed": true,
+          "moe_shared": true,
+          "router": true,
+          "other": true
+        },
+        "sampled_weight_change_fraction": {
+          "language": 0.11852231122766929,
+          "vision": 0.01853364622940431,
+          "action_attention": 0.08908840131471502,
+          "action_projections": 0.006590478861389609,
+          "moe_routed": 0.026321976273148147,
+          "moe_shared": 0.0779147677951389,
+          "router": 0.9857923719618056,
+          "other": 0.025987518133462284
+        },
+        "frozen_weights_unchanged": true,
+        "mean_step_seconds": 2.8954469910004264,
+        "checkpoint_written": false,
+        "allocated_mib": 24152.22265625,
+        "reserved_mib": 39816.0,
+        "peak_allocated_mib": 39532.01416015625,
+        "peak_reserved_mib": 39816.0,
+        "free_mib": 6291.875
+      },
+      "manifest": {
+        "kind": "full",
+        "base": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023/checkpoints/step_050000",
+        "rank": null,
+        "alpha": null,
+        "micro_batch": 4,
+        "gradient_accumulation": 4,
+        "effective_batch": 16,
+        "trainable_parameters": 6375906359,
+        "groups": {
+          "language": 4022468096,
+          "vision": 415347712,
+          "action_attention": 368438016,
+          "action_projections": 128311,
+          "moe_routed": 1358954496,
+          "moe_shared": 58392576,
+          "router": 884736,
+          "other": 151292416
+        },
+        "optimizer": "bitsandbytes.AdamW8bit; BF16 weights and gradients; FP32 routers; no FP32 master copy",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06,
+          "other": 5e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "train-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 53.161030292510986
+      },
+      "phase.json": {
+        "phase": "pass",
+        "elapsed_seconds": 49.54100012779236,
+        "allocated_mib": 24152.22265625,
+        "reserved_mib": 39816.0,
+        "peak_allocated_mib": 39532.01416015625,
+        "peak_reserved_mib": 39816.0,
+        "free_mib": 6291.875,
+        "mean_step_seconds": 2.8954469910004264
+      },
+      "train_telemetry": {
+        "samples": 103,
+        "peak_device_used_mib": 42104.0,
+        "minimum_device_free_mib": 6292.0
+      }
+    },
+    {
+      "name": "fullbf16-b8-a2",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/fullbf16-b8-a2",
+      "result": {
+        "status": "oom",
+        "failure_phase": "training",
+        "error": "OutOfMemoryError('CUDA out of memory. Tried to allocate 44.00 MiB. GPU 0 has a total capacity of 47.26 GiB of which 4.41 GiB is free. Including non-PyTorch memory, this process has 41.58 GiB memory in use. 40.64 GiB allowed; Of the allocated memory 40.19 GiB is allocated by PyTorch, and 428.59 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)')",
+        "manifest": {
+          "kind": "full",
+          "base": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023/checkpoints/step_050000",
+          "rank": null,
+          "alpha": null,
+          "micro_batch": 8,
+          "gradient_accumulation": 2,
+          "effective_batch": 16,
+          "trainable_parameters": 6375906359,
+          "groups": {
+            "language": 4022468096,
+            "vision": 415347712,
+            "action_attention": 368438016,
+            "action_projections": 128311,
+            "moe_routed": 1358954496,
+            "moe_shared": 58392576,
+            "router": 884736,
+            "other": 151292416
+          },
+          "optimizer": "bitsandbytes.AdamW8bit; BF16 weights and gradients; FP32 routers; no FP32 master copy",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06,
+            "other": 5e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "completed_steps": [
+          {
+            "step": 1,
+            "loss": 0.7829076647758484,
+            "losses": [
+              0.6859323382377625,
+              0.8798829913139343
+            ],
+            "seconds": 3.461299913997209,
+            "gradient_norm": 3.204807996749878,
+            "gradient_coverage": {
+              "language": 21782.225456237793,
+              "vision": 13648.740905761719,
+              "action_attention": 15853.158815681934,
+              "action_projections": 43.2490234375,
+              "moe_routed": 4165.78125,
+              "moe_shared": 1963.21875,
+              "router": 218.33892858028412,
+              "other": 655.0947265625
+            },
+            "parameters_with_grad": 6170023991,
+            "parameters_without_grad_by_group": {
+              "language": 85201920,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0,
+              "other": 120680448
+            },
+            "allocated_mib": 35922.31494140625,
+            "reserved_mib": 36108.0,
+            "peak_allocated_mib": 35922.31494140625,
+            "peak_reserved_mib": 36108.0,
+            "free_mib": 9997.875
+          }
+        ],
+        "allocated_mib": 41159.4111328125,
+        "reserved_mib": 41588.0,
+        "peak_allocated_mib": 41194.974609375,
+        "peak_reserved_mib": 41600.0,
+        "free_mib": 4517.875
+      },
+      "manifest": {
+        "kind": "full",
+        "base": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023/checkpoints/step_050000",
+        "rank": null,
+        "alpha": null,
+        "micro_batch": 8,
+        "gradient_accumulation": 2,
+        "effective_batch": 16,
+        "trainable_parameters": 6375906359,
+        "groups": {
+          "language": 4022468096,
+          "vision": 415347712,
+          "action_attention": 368438016,
+          "action_projections": 128311,
+          "moe_routed": 1358954496,
+          "moe_shared": 58392576,
+          "router": 884736,
+          "other": 151292416
+        },
+        "optimizer": "bitsandbytes.AdamW8bit; BF16 weights and gradients; FP32 routers; no FP32 master copy",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06,
+          "other": 5e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "train-exit.json": {
+        "code": 1,
+        "elapsed_seconds": 49.15898108482361
+      },
+      "phase.json": {
+        "phase": "training",
+        "elapsed_seconds": 43.388025522232056,
+        "allocated_mib": 24152.22265625,
+        "reserved_mib": 36108.0,
+        "peak_allocated_mib": 35922.31494140625,
+        "peak_reserved_mib": 36108.0,
+        "free_mib": 9997.875,
+        "step": 2
+      },
+      "train_telemetry": {
+        "samples": 96,
+        "peak_device_used_mib": 43878.0,
+        "minimum_device_free_mib": 4518.0
+      }
+    },
+    {
+      "name": "lora-r128-b16-a1",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/lora-r128-b16-a1",
+      "result": {
+        "status": "pass",
+        "manifest": {
+          "kind": "lora",
+          "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+          "rank": 128,
+          "alpha": 256,
+          "micro_batch": 16,
+          "gradient_accumulation": 1,
+          "effective_batch": 16,
+          "trainable_parameters": 973911351,
+          "groups": {
+            "language": 264241152,
+            "vision": 57933824,
+            "action_attention": 61341696,
+            "action_projections": 128311,
+            "moe_routed": 566231040,
+            "moe_shared": 20348928,
+            "router": 3686400
+          },
+          "optimizer": "torch.optim.AdamW FP32 states",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "steps": [
+          {
+            "step": 1,
+            "loss": 0.7092660665512085,
+            "losses": [
+              0.7092660665512085
+            ],
+            "seconds": 6.12612517999878,
+            "gradient_norm": 1.3724466562271118,
+            "gradient_coverage": {
+              "language": 518.3839562684298,
+              "vision": 739.46411216259,
+              "action_attention": 1184.8566248714924,
+              "action_projections": 71.90276658535004,
+              "moe_routed": 1886.575833082199,
+              "moe_shared": 603.245334148407,
+              "router": 87.45753288269043
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 31968.0,
+            "peak_allocated_mib": 31223.63427734375,
+            "peak_reserved_mib": 31968.0,
+            "free_mib": 14147.875
+          },
+          {
+            "step": 2,
+            "loss": 0.6680909991264343,
+            "losses": [
+              0.6680909991264343
+            ],
+            "seconds": 2.818903760999092,
+            "gradient_norm": 1.498023509979248,
+            "gradient_coverage": {
+              "language": 526.6662048381113,
+              "vision": 678.4753169714531,
+              "action_attention": 1515.9035136177042,
+              "action_projections": 76.44440388679504,
+              "moe_routed": 2413.6265166660305,
+              "moe_shared": 772.100218485808,
+              "router": 100.08392042852938
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 38980.0,
+            "peak_allocated_mib": 38619.61376953125,
+            "peak_reserved_mib": 38980.0,
+            "free_mib": 7135.875
+          },
+          {
+            "step": 3,
+            "loss": 1.1959037780761719,
+            "losses": [
+              1.1959037780761719
+            ],
+            "seconds": 2.9823131120028847,
+            "gradient_norm": 2.4483957290649414,
+            "gradient_coverage": {
+              "language": 564.2677290975698,
+              "vision": 708.0960837260936,
+              "action_attention": 1649.6427875015943,
+              "action_projections": 93.5170813202858,
+              "moe_routed": 2298.5788755668327,
+              "moe_shared": 1119.2829801458865,
+              "router": 141.9312566104927
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 38980.0,
+            "peak_allocated_mib": 38619.61376953125,
+            "peak_reserved_mib": 38980.0,
+            "free_mib": 7135.875
+          }
+        ],
+        "groups_updated": {
+          "language": true,
+          "vision": true,
+          "action_attention": true,
+          "action_projections": true,
+          "moe_routed": true,
+          "moe_shared": true,
+          "router": true
+        },
+        "sampled_weight_change_fraction": {
+          "language": 0.9820934477306548,
+          "vision": 0.9858633188100961,
+          "action_attention": 0.9999118381076388,
+          "action_projections": 0.9996494426137559,
+          "moe_routed": 0.9994992856626157,
+          "moe_shared": 0.9999740035445602,
+          "router": 0.99884033203125
+        },
+        "frozen_weights_unchanged": true,
+        "mean_step_seconds": 2.9006084365009883,
+        "checkpoint_written": false,
+        "allocated_mib": 23282.46435546875,
+        "reserved_mib": 38980.0,
+        "peak_allocated_mib": 38619.61376953125,
+        "peak_reserved_mib": 38980.0,
+        "free_mib": 7135.875
+      },
+      "manifest": {
+        "kind": "lora",
+        "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+        "rank": 128,
+        "alpha": 256,
+        "micro_batch": 16,
+        "gradient_accumulation": 1,
+        "effective_batch": 16,
+        "trainable_parameters": 973911351,
+        "groups": {
+          "language": 264241152,
+          "vision": 57933824,
+          "action_attention": 61341696,
+          "action_projections": 128311,
+          "moe_routed": 566231040,
+          "moe_shared": 20348928,
+          "router": 3686400
+        },
+        "optimizer": "torch.optim.AdamW FP32 states",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "train-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 66.08835577964783
+      },
+      "phase.json": {
+        "phase": "pass",
+        "elapsed_seconds": 62.19349217414856,
+        "allocated_mib": 23282.46435546875,
+        "reserved_mib": 38980.0,
+        "peak_allocated_mib": 38619.61376953125,
+        "peak_reserved_mib": 38980.0,
+        "free_mib": 7135.875,
+        "mean_step_seconds": 2.9006084365009883
+      },
+      "train_telemetry": {
+        "samples": 128,
+        "peak_device_used_mib": 41260.0,
+        "minimum_device_free_mib": 7136.0
+      }
+    },
+    {
+      "name": "lora-r128-b8-a4-ckpt",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/lora-r128-b8-a4-ckpt",
+      "result": {
+        "status": "pass",
+        "manifest": {
+          "kind": "lora",
+          "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+          "rank": 128,
+          "alpha": 256,
+          "micro_batch": 8,
+          "gradient_accumulation": 4,
+          "effective_batch": 32,
+          "trainable_parameters": 973911351,
+          "groups": {
+            "language": 264241152,
+            "vision": 57933824,
+            "action_attention": 61341696,
+            "action_projections": 128311,
+            "moe_routed": 566231040,
+            "moe_shared": 20348928,
+            "router": 3686400
+          },
+          "optimizer": "torch.optim.AdamW FP32 states",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "steps": [
+          {
+            "step": 1,
+            "loss": 0.6119486093521118,
+            "losses": [
+              0.5192676782608032,
+              0.618238627910614,
+              0.6616281867027283,
+              0.6486599445343018
+            ],
+            "seconds": 7.1214696539973374,
+            "gradient_norm": 0.9501194953918457,
+            "gradient_coverage": {
+              "language": 272.879124827683,
+              "vision": 369.0121459364891,
+              "action_attention": 738.5070919818245,
+              "action_projections": 48.44958835840225,
+              "moe_routed": 1275.6338577270508,
+              "moe_shared": 420.37738078832626,
+              "router": 53.46809610724449
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 28004.0,
+            "peak_allocated_mib": 27620.90380859375,
+            "peak_reserved_mib": 28004.0,
+            "free_mib": 18111.875
+          },
+          {
+            "step": 2,
+            "loss": 0.9982833713293076,
+            "losses": [
+              1.5157101154327393,
+              0.5289818644523621,
+              1.4172416925430298,
+              0.5311998128890991
+            ],
+            "seconds": 5.3459764210019785,
+            "gradient_norm": 1.4867265224456787,
+            "gradient_coverage": {
+              "language": 343.3838723317749,
+              "vision": 427.458292607007,
+              "action_attention": 1041.7648796348658,
+              "action_projections": 61.8892260491848,
+              "moe_routed": 1622.562111542793,
+              "moe_shared": 627.5080248706508,
+              "router": 87.25850396956957
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 35432.0,
+            "peak_allocated_mib": 35008.75830078125,
+            "peak_reserved_mib": 35432.0,
+            "free_mib": 10683.875
+          },
+          {
+            "step": 3,
+            "loss": 0.5203229263424873,
+            "losses": [
+              0.6947673559188843,
+              0.4684837758541107,
+              0.4238153100013733,
+              0.49422526359558105
+            ],
+            "seconds": 5.477965424001013,
+            "gradient_norm": 0.8402360677719116,
+            "gradient_coverage": {
+              "language": 278.8970377657097,
+              "vision": 428.8450682111579,
+              "action_attention": 687.4915187841034,
+              "action_projections": 37.02197486162186,
+              "moe_routed": 1163.1942439437844,
+              "moe_shared": 345.7121850976255,
+              "router": 50.75407944711333
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 35432.0,
+            "peak_allocated_mib": 35008.75830078125,
+            "peak_reserved_mib": 35432.0,
+            "free_mib": 10683.875
+          },
+          {
+            "step": 4,
+            "loss": 0.5724700763821602,
+            "losses": [
+              0.4501211643218994,
+              0.662224292755127,
+              0.7353392243385315,
+              0.4421956241130829
+            ],
+            "seconds": 5.572518256998592,
+            "gradient_norm": 0.8071751594543457,
+            "gradient_coverage": {
+              "language": 364.4134600169491,
+              "vision": 506.47621426399564,
+              "action_attention": 826.6664069779799,
+              "action_projections": 53.06842762231827,
+              "moe_routed": 1302.2654453422874,
+              "moe_shared": 393.79618893330917,
+              "router": 47.813537748355884
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 35432.0,
+            "peak_allocated_mib": 35008.75830078125,
+            "peak_reserved_mib": 35432.0,
+            "free_mib": 10683.875
+          },
+          {
+            "step": 5,
+            "loss": 0.6969440504908562,
+            "losses": [
+              0.44425925612449646,
+              0.9585952758789062,
+              0.6642524003982544,
+              0.7206692695617676
+            ],
+            "seconds": 5.566438239002309,
+            "gradient_norm": 1.6253653764724731,
+            "gradient_coverage": {
+              "language": 344.09467962471535,
+              "vision": 461.85764551794273,
+              "action_attention": 917.5174037393554,
+              "action_projections": 45.98334327340126,
+              "moe_routed": 1433.32949942071,
+              "moe_shared": 493.7490210891701,
+              "router": 77.95514576957794
+            },
+            "parameters_with_grad": 968340791,
+            "parameters_without_grad_by_group": {
+              "language": 5570560,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 26976.3916015625,
+            "reserved_mib": 35432.0,
+            "peak_allocated_mib": 35008.75830078125,
+            "peak_reserved_mib": 35432.0,
+            "free_mib": 10683.875
+          }
+        ],
+        "groups_updated": {
+          "language": true,
+          "vision": true,
+          "action_attention": true,
+          "action_projections": true,
+          "moe_routed": true,
+          "moe_shared": true,
+          "router": true
+        },
+        "sampled_weight_change_fraction": {
+          "language": 0.9821331690228174,
+          "vision": 0.9901252159705529,
+          "action_attention": 0.9999932183159722,
+          "action_projections": 0.9994391081820094,
+          "moe_routed": 0.9998055917245371,
+          "moe_shared": 0.9999909577546297,
+          "router": 0.9994439019097222
+        },
+        "frozen_weights_unchanged": true,
+        "mean_step_seconds": 5.490724585250973,
+        "checkpoint_written": true,
+        "allocated_mib": 23282.46435546875,
+        "reserved_mib": 35432.0,
+        "peak_allocated_mib": 35008.75830078125,
+        "peak_reserved_mib": 35432.0,
+        "free_mib": 10683.875,
+        "continuation_probe": {
+          "step": 6,
+          "loss": 0.5342630222439766,
+          "losses": [
+            0.49005013704299927,
+            0.8240250945091248,
+            0.40998345613479614,
+            0.4129934012889862
+          ],
+          "seconds": 5.430463271000917,
+          "gradient_norm": 1.0562397241592407,
+          "gradient_coverage": {
+            "language": 288.888909782283,
+            "vision": 354.275766911509,
+            "action_attention": 736.4556593805173,
+            "action_projections": 37.98431581258774,
+            "moe_routed": 1108.532565154601,
+            "moe_shared": 396.6131974430755,
+            "router": 54.513619466313685
+          },
+          "parameters_with_grad": 968340791,
+          "parameters_without_grad_by_group": {
+            "language": 5570560,
+            "vision": 0,
+            "action_attention": 0,
+            "action_projections": 0,
+            "moe_routed": 0,
+            "moe_shared": 0,
+            "router": 0
+          },
+          "allocated_mib": 26976.3916015625,
+          "reserved_mib": 35432.0,
+          "peak_allocated_mib": 35008.75830078125,
+          "peak_reserved_mib": 35432.0,
+          "free_mib": 10683.875
+        }
+      },
+      "manifest": {
+        "kind": "lora",
+        "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+        "rank": 128,
+        "alpha": 256,
+        "micro_batch": 8,
+        "gradient_accumulation": 4,
+        "effective_batch": 32,
+        "trainable_parameters": 973911351,
+        "groups": {
+          "language": 264241152,
+          "vision": 57933824,
+          "action_attention": 61341696,
+          "action_projections": 128311,
+          "moe_routed": 566231040,
+          "moe_shared": 20348928,
+          "router": 3686400
+        },
+        "optimizer": "torch.optim.AdamW FP32 states",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "verification.json": {
+        "status": "pass",
+        "optimizer_restored_exactly": true,
+        "reference_actions_match": true,
+        "next_update_exact_match": true,
+        "checkpoint_step": 5,
+        "next_update": {
+          "step": 6,
+          "loss": 0.5342630222439766,
+          "losses": [
+            0.49005013704299927,
+            0.8240250945091248,
+            0.40998345613479614,
+            0.4129934012889862
+          ],
+          "seconds": 7.173869276000914,
+          "gradient_norm": 1.0562397241592407,
+          "gradient_coverage": {
+            "language": 288.888909782283,
+            "vision": 354.275766911509,
+            "action_attention": 736.4556593805173,
+            "action_projections": 37.98431581258774,
+            "moe_routed": 1108.532565154601,
+            "moe_shared": 396.6131974430755,
+            "router": 54.513619466313685
+          },
+          "parameters_with_grad": 968340791,
+          "parameters_without_grad_by_group": {
+            "language": 5570560,
+            "vision": 0,
+            "action_attention": 0,
+            "action_projections": 0,
+            "moe_routed": 0,
+            "moe_shared": 0,
+            "router": 0
+          },
+          "allocated_mib": 26976.3916015625,
+          "reserved_mib": 35332.0,
+          "peak_allocated_mib": 35008.75830078125,
+          "peak_reserved_mib": 35332.0,
+          "free_mib": 10783.875
+        },
+        "allocated_mib": 23282.46435546875,
+        "reserved_mib": 35332.0,
+        "peak_allocated_mib": 35008.75830078125,
+        "peak_reserved_mib": 35332.0,
+        "free_mib": 10783.875
+      },
+      "train-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 103.54112148284912
+      },
+      "verify-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 65.77538681030273
+      },
+      "phase.json": {
+        "phase": "pass",
+        "elapsed_seconds": 99.90045857429504,
+        "allocated_mib": 23282.46435546875,
+        "reserved_mib": 35432.0,
+        "peak_allocated_mib": 35008.75830078125,
+        "peak_reserved_mib": 35432.0,
+        "free_mib": 10683.875,
+        "mean_step_seconds": 5.490724585250973
+      },
+      "train_telemetry": {
+        "samples": 201,
+        "peak_device_used_mib": 37712.0,
+        "minimum_device_free_mib": 10684.0
+      },
+      "verify_telemetry": {
+        "samples": 128,
+        "peak_device_used_mib": 37612.0,
+        "minimum_device_free_mib": 10784.0
+      },
+      "checkpoint_bytes": 11643970816
+    },
+    {
+      "name": "lora-r192-b4-a4",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/lora-r192-b4-a4",
+      "result": {
+        "status": "pass",
+        "manifest": {
+          "kind": "lora",
+          "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+          "rank": 192,
+          "alpha": 384,
+          "micro_batch": 4,
+          "gradient_accumulation": 4,
+          "effective_batch": 16,
+          "trainable_parameters": 1460802871,
+          "groups": {
+            "language": 396361728,
+            "vision": 86900736,
+            "action_attention": 92012544,
+            "action_projections": 128311,
+            "moe_routed": 849346560,
+            "moe_shared": 30523392,
+            "router": 5529600
+          },
+          "optimizer": "torch.optim.AdamW FP32 states",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "steps": [
+          {
+            "step": 1,
+            "loss": 0.7176766619086266,
+            "losses": [
+              0.4368586838245392,
+              0.5109406113624573,
+              1.4181485176086426,
+              0.5047588348388672
+            ],
+            "seconds": 6.30281234299764,
+            "gradient_norm": 1.9132493734359741,
+            "gradient_coverage": {
+              "language": 533.0854000560939,
+              "vision": 699.3818776607513,
+              "action_attention": 1588.1742116808891,
+              "action_projections": 54.03484857082367,
+              "moe_routed": 2482.348620891571,
+              "moe_shared": 865.0049828290939,
+              "router": 142.8278831243515
+            },
+            "parameters_with_grad": 1452447031,
+            "parameters_without_grad_by_group": {
+              "language": 8355840,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 34373.8916015625,
+            "reserved_mib": 34628.0,
+            "peak_allocated_mib": 34375.0400390625,
+            "peak_reserved_mib": 34628.0,
+            "free_mib": 11487.875
+          },
+          {
+            "step": 2,
+            "loss": 0.7262005358934402,
+            "losses": [
+              0.6114868521690369,
+              0.5736395120620728,
+              0.7901462316513062,
+              0.9295295476913452
+            ],
+            "seconds": 3.0712106969986053,
+            "gradient_norm": 1.5325815677642822,
+            "gradient_coverage": {
+              "language": 551.4846173125552,
+              "vision": 714.7327590529894,
+              "action_attention": 1577.716334343705,
+              "action_projections": 57.1359658241272,
+              "moe_routed": 2536.392692347057,
+              "moe_shared": 884.90225928789,
+              "router": 125.49172163903859
+            },
+            "parameters_with_grad": 1452447031,
+            "parameters_without_grad_by_group": {
+              "language": 8355840,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 34373.8916015625,
+            "reserved_mib": 39400.0,
+            "peak_allocated_mib": 39118.2734375,
+            "peak_reserved_mib": 39400.0,
+            "free_mib": 6715.875
+          },
+          {
+            "step": 3,
+            "loss": 0.904861718416214,
+            "losses": [
+              0.949627697467804,
+              1.0177128314971924,
+              0.36134737730026245,
+              1.2907589673995972
+            ],
+            "seconds": 3.2315412139978434,
+            "gradient_norm": 2.5947072505950928,
+            "gradient_coverage": {
+              "language": 1027.636753511004,
+              "vision": 1262.545270046685,
+              "action_attention": 2803.309157090939,
+              "action_projections": 116.43184161186218,
+              "moe_routed": 4308.605797446333,
+              "moe_shared": 1501.4517911328003,
+              "router": 189.25831075178576
+            },
+            "parameters_with_grad": 1452447031,
+            "parameters_without_grad_by_group": {
+              "language": 8355840,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 34373.8916015625,
+            "reserved_mib": 39400.0,
+            "peak_allocated_mib": 39118.2734375,
+            "peak_reserved_mib": 39400.0,
+            "free_mib": 6715.875
+          }
+        ],
+        "groups_updated": {
+          "language": true,
+          "vision": true,
+          "action_attention": true,
+          "action_projections": true,
+          "moe_routed": true,
+          "moe_shared": true,
+          "router": true
+        },
+        "sampled_weight_change_fraction": {
+          "language": 0.9821041046626984,
+          "vision": 0.9869349553034856,
+          "action_attention": 0.9997957017686632,
+          "action_projections": 0.9995793311365071,
+          "moe_routed": 0.9993975604021991,
+          "moe_shared": 0.9999728732638888,
+          "router": 0.9988878038194444
+        },
+        "frozen_weights_unchanged": true,
+        "mean_step_seconds": 3.1513759554982244,
+        "checkpoint_written": false,
+        "allocated_mib": 28833.24560546875,
+        "reserved_mib": 39400.0,
+        "peak_allocated_mib": 39118.2734375,
+        "peak_reserved_mib": 39400.0,
+        "free_mib": 6715.875
+      },
+      "manifest": {
+        "kind": "lora",
+        "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+        "rank": 192,
+        "alpha": 384,
+        "micro_batch": 4,
+        "gradient_accumulation": 4,
+        "effective_batch": 16,
+        "trainable_parameters": 1460802871,
+        "groups": {
+          "language": 396361728,
+          "vision": 86900736,
+          "action_attention": 92012544,
+          "action_projections": 128311,
+          "moe_routed": 849346560,
+          "moe_shared": 30523392,
+          "router": 5529600
+        },
+        "optimizer": "torch.optim.AdamW FP32 states",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "train-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 67.03042554855347
+      },
+      "phase.json": {
+        "phase": "pass",
+        "elapsed_seconds": 62.81988334655762,
+        "allocated_mib": 28833.24560546875,
+        "reserved_mib": 39400.0,
+        "peak_allocated_mib": 39118.2734375,
+        "peak_reserved_mib": 39400.0,
+        "free_mib": 6715.875,
+        "mean_step_seconds": 3.1513759554982244
+      },
+      "train_telemetry": {
+        "samples": 130,
+        "peak_device_used_mib": 41680.0,
+        "minimum_device_free_mib": 6716.0
+      }
+    },
+    {
+      "name": "lora-r64-b16-a2",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/lora-r64-b16-a2",
+      "result": {
+        "status": "pass",
+        "manifest": {
+          "kind": "lora",
+          "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+          "rank": 64,
+          "alpha": 128,
+          "micro_batch": 16,
+          "gradient_accumulation": 2,
+          "effective_batch": 32,
+          "trainable_parameters": 487019831,
+          "groups": {
+            "language": 132120576,
+            "vision": 28966912,
+            "action_attention": 30670848,
+            "action_projections": 128311,
+            "moe_routed": 283115520,
+            "moe_shared": 10174464,
+            "router": 1843200
+          },
+          "optimizer": "torch.optim.AdamW FP32 states",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "steps": [
+          {
+            "step": 1,
+            "loss": 0.7506312429904938,
+            "losses": [
+              0.6766761541366577,
+              0.8245863318443298
+            ],
+            "seconds": 6.800318057001277,
+            "gradient_norm": 0.9940025806427002,
+            "gradient_coverage": {
+              "language": 227.3942451234907,
+              "vision": 347.1088155210018,
+              "action_attention": 575.9597704764456,
+              "action_projections": 65.67622518539429,
+              "moe_routed": 881.8130556344986,
+              "moe_shared": 309.5842255949974,
+              "router": 40.398498982191086
+            },
+            "parameters_with_grad": 484234551,
+            "parameters_without_grad_by_group": {
+              "language": 2785280,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 19578.8916015625,
+            "reserved_mib": 32224.0,
+            "peak_allocated_mib": 30854.9677734375,
+            "peak_reserved_mib": 32224.0,
+            "free_mib": 13891.875
+          },
+          {
+            "step": 2,
+            "loss": 0.9339620471000671,
+            "losses": [
+              1.0332499742507935,
+              0.8346741199493408
+            ],
+            "seconds": 5.357103726000787,
+            "gradient_norm": 1.075098991394043,
+            "gradient_coverage": {
+              "language": 217.74793505833077,
+              "vision": 271.01361711449135,
+              "action_attention": 599.1688854066588,
+              "action_projections": 66.3171216249466,
+              "moe_routed": 919.5600250489078,
+              "moe_shared": 319.15367588354275,
+              "router": 44.10473666166217
+            },
+            "parameters_with_grad": 484234551,
+            "parameters_without_grad_by_group": {
+              "language": 2785280,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 19578.8916015625,
+            "reserved_mib": 35128.0,
+            "peak_allocated_mib": 34549.384765625,
+            "peak_reserved_mib": 35128.0,
+            "free_mib": 10987.875
+          },
+          {
+            "step": 3,
+            "loss": 0.554449588060379,
+            "losses": [
+              0.5678509473800659,
+              0.5410482287406921
+            ],
+            "seconds": 5.147272996000538,
+            "gradient_norm": 0.7033600807189941,
+            "gradient_coverage": {
+              "language": 211.21977836975566,
+              "vision": 354.52750303853827,
+              "action_attention": 451.7681675858257,
+              "action_projections": 49.83949542045593,
+              "moe_routed": 794.1103337116074,
+              "moe_shared": 211.2851496344665,
+              "router": 26.793869882865692
+            },
+            "parameters_with_grad": 484234551,
+            "parameters_without_grad_by_group": {
+              "language": 2785280,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 19578.8916015625,
+            "reserved_mib": 35128.0,
+            "peak_allocated_mib": 34549.384765625,
+            "peak_reserved_mib": 35128.0,
+            "free_mib": 10987.875
+          }
+        ],
+        "groups_updated": {
+          "language": true,
+          "vision": true,
+          "action_attention": true,
+          "action_projections": true,
+          "moe_routed": true,
+          "moe_shared": true,
+          "router": true
+        },
+        "sampled_weight_change_fraction": {
+          "language": 0.98211669921875,
+          "vision": 0.9894221379206731,
+          "action_attention": 0.9999737209743924,
+          "action_projections": 0.9995793311365071,
+          "moe_routed": 0.9996496129918981,
+          "moe_shared": 0.9999886971932871,
+          "router": 0.9987476490162037
+        },
+        "frozen_weights_unchanged": true,
+        "mean_step_seconds": 5.2521883610006626,
+        "checkpoint_written": false,
+        "allocated_mib": 17731.68310546875,
+        "reserved_mib": 35128.0,
+        "peak_allocated_mib": 34549.384765625,
+        "peak_reserved_mib": 35128.0,
+        "free_mib": 10987.875
+      },
+      "manifest": {
+        "kind": "lora",
+        "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+        "rank": 64,
+        "alpha": 128,
+        "micro_batch": 16,
+        "gradient_accumulation": 2,
+        "effective_batch": 32,
+        "trainable_parameters": 487019831,
+        "groups": {
+          "language": 132120576,
+          "vision": 28966912,
+          "action_attention": 30670848,
+          "action_projections": 128311,
+          "moe_routed": 283115520,
+          "moe_shared": 10174464,
+          "router": 1843200
+        },
+        "optimizer": "torch.optim.AdamW FP32 states",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "train-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 67.06365966796875
+      },
+      "phase.json": {
+        "phase": "pass",
+        "elapsed_seconds": 63.70698046684265,
+        "allocated_mib": 17731.68310546875,
+        "reserved_mib": 35128.0,
+        "peak_allocated_mib": 34549.384765625,
+        "peak_reserved_mib": 35128.0,
+        "free_mib": 10987.875,
+        "mean_step_seconds": 5.2521883610006626
+      },
+      "train_telemetry": {
+        "samples": 130,
+        "peak_device_used_mib": 37408.0,
+        "minimum_device_free_mib": 10988.0
+      }
+    },
+    {
+      "name": "lora-r64-b8-a2",
+      "path": "/home/catl/vla-g1-migration/capacity_20261028_01/results/lora-r64-b8-a2",
+      "result": {
+        "status": "pass",
+        "manifest": {
+          "kind": "lora",
+          "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+          "rank": 64,
+          "alpha": 128,
+          "micro_batch": 8,
+          "gradient_accumulation": 2,
+          "effective_batch": 16,
+          "trainable_parameters": 487019831,
+          "groups": {
+            "language": 132120576,
+            "vision": 28966912,
+            "action_attention": 30670848,
+            "action_projections": 128311,
+            "moe_routed": 283115520,
+            "moe_shared": 10174464,
+            "router": 1843200
+          },
+          "optimizer": "torch.optim.AdamW FP32 states",
+          "learning_rates": {
+            "language": 1e-05,
+            "vision": 2e-06,
+            "action_attention": 1e-05,
+            "action_projections": 5e-06,
+            "moe_routed": 1e-05,
+            "moe_shared": 1e-05,
+            "router": 1e-06
+          },
+          "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+          "resolution": 256,
+          "views": 3,
+          "action_chunk": 50,
+          "allocator_fraction": 0.86,
+          "minimum_free_guard_mib": 4096,
+          "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+          "training_source_sha256": {
+            "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+            "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+            "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+            "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+            "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+            "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+            "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+            "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+            "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+            "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+            "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+            "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+          },
+          "dataset_episode_counts": {
+            "train": 40,
+            "validation": 9,
+            "test": 9,
+            "excluded": 1
+          }
+        },
+        "steps": [
+          {
+            "step": 1,
+            "loss": 0.7319577932357788,
+            "losses": [
+              0.6390911936759949,
+              0.8248243927955627
+            ],
+            "seconds": 7.052033111998753,
+            "gradient_norm": 1.4180140495300293,
+            "gradient_coverage": {
+              "language": 328.2781031038612,
+              "vision": 462.1538774371147,
+              "action_attention": 852.5798310525715,
+              "action_projections": 93.49860036373138,
+              "moe_routed": 1265.043538570404,
+              "moe_shared": 433.85488176345825,
+              "router": 59.5783776640892
+            },
+            "parameters_with_grad": 484234551,
+            "parameters_without_grad_by_group": {
+              "language": 2785280,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 19578.8916015625,
+            "reserved_mib": 24702.0,
+            "peak_allocated_mib": 23551.68505859375,
+            "peak_reserved_mib": 24702.0,
+            "free_mib": 21373.375
+          },
+          {
+            "step": 2,
+            "loss": 0.9134478569030762,
+            "losses": [
+              0.9828993082046509,
+              0.8439964056015015
+            ],
+            "seconds": 2.783428978000302,
+            "gradient_norm": 1.5046234130859375,
+            "gradient_coverage": {
+              "language": 352.1322511101753,
+              "vision": 418.1075745702328,
+              "action_attention": 869.5971510593008,
+              "action_projections": 94.91581976413727,
+              "moe_routed": 1300.93609254295,
+              "moe_shared": 461.94872238417156,
+              "router": 64.44150084200373
+            },
+            "parameters_with_grad": 484234551,
+            "parameters_without_grad_by_group": {
+              "language": 2785280,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 19578.8916015625,
+            "reserved_mib": 27542.0,
+            "peak_allocated_mib": 27246.10205078125,
+            "peak_reserved_mib": 27542.0,
+            "free_mib": 18533.375
+          },
+          {
+            "step": 3,
+            "loss": 0.8763488233089447,
+            "losses": [
+              1.3055987358093262,
+              0.44709891080856323
+            ],
+            "seconds": 2.479529210999317,
+            "gradient_norm": 1.3194859027862549,
+            "gradient_coverage": {
+              "language": 236.2605659605615,
+              "vision": 323.71801084237813,
+              "action_attention": 656.6162258932018,
+              "action_projections": 69.27047434449196,
+              "moe_routed": 947.4481743203942,
+              "moe_shared": 404.476144510787,
+              "router": 45.95585465062322
+            },
+            "parameters_with_grad": 484234551,
+            "parameters_without_grad_by_group": {
+              "language": 2785280,
+              "vision": 0,
+              "action_attention": 0,
+              "action_projections": 0,
+              "moe_routed": 0,
+              "moe_shared": 0,
+              "router": 0
+            },
+            "allocated_mib": 19578.8916015625,
+            "reserved_mib": 27542.0,
+            "peak_allocated_mib": 27246.10205078125,
+            "peak_reserved_mib": 27542.0,
+            "free_mib": 18533.375
+          }
+        ],
+        "groups_updated": {
+          "language": true,
+          "vision": true,
+          "action_attention": true,
+          "action_projections": true,
+          "moe_routed": true,
+          "moe_shared": true,
+          "router": true
+        },
+        "sampled_weight_change_fraction": {
+          "language": 0.9821041046626984,
+          "vision": 0.9877483661358173,
+          "action_attention": 0.9999813503689237,
+          "action_projections": 0.9997195540910047,
+          "moe_routed": 0.9995829264322916,
+          "moe_shared": 0.9999932183159722,
+          "router": 0.9986933955439815
+        },
+        "frozen_weights_unchanged": true,
+        "mean_step_seconds": 2.6314790944998094,
+        "checkpoint_written": false,
+        "allocated_mib": 17731.68310546875,
+        "reserved_mib": 27542.0,
+        "peak_allocated_mib": 27246.10205078125,
+        "peak_reserved_mib": 27542.0,
+        "free_mib": 18533.375
+      },
+      "manifest": {
+        "kind": "lora",
+        "base": "original pretraining revision 11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+        "rank": 64,
+        "alpha": 128,
+        "micro_batch": 8,
+        "gradient_accumulation": 2,
+        "effective_batch": 16,
+        "trainable_parameters": 487019831,
+        "groups": {
+          "language": 132120576,
+          "vision": 28966912,
+          "action_attention": 30670848,
+          "action_projections": 128311,
+          "moe_routed": 283115520,
+          "moe_shared": 10174464,
+          "router": 1843200
+        },
+        "optimizer": "torch.optim.AdamW FP32 states",
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06
+        },
+        "learning_rate_schedule": "constant base rates for short capacity probe, no production warmup",
+        "resolution": 256,
+        "views": 3,
+        "action_chunk": 50,
+        "allocator_fraction": 0.86,
+        "minimum_free_guard_mib": 4096,
+        "loss": "same G1 masked flow-matching loss; auxiliary teacher losses disabled",
+        "training_source_sha256": {
+          "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+          "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+          "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+          "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133",
+          "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+          "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+          "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+          "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+          "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+          "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+          "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+          "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133"
+        },
+        "dataset_episode_counts": {
+          "train": 40,
+          "validation": 9,
+          "test": 9,
+          "excluded": 1
+        }
+      },
+      "train-exit.json": {
+        "code": 0,
+        "elapsed_seconds": 73.84814262390137
+      },
+      "phase.json": {
+        "phase": "pass",
+        "elapsed_seconds": 69.87938380241394,
+        "allocated_mib": 17731.68310546875,
+        "reserved_mib": 27542.0,
+        "peak_allocated_mib": 27246.10205078125,
+        "peak_reserved_mib": 27542.0,
+        "free_mib": 18533.375,
+        "mean_step_seconds": 2.6314790944998094
+      },
+      "train_telemetry": {
+        "samples": 143,
+        "peak_device_used_mib": 29862.0,
+        "minimum_device_free_mib": 18534.0
+      }
+    }
+  ],
+  "probe_sha256": "4f776efbb5ef1b1560ee27504124b26d84f182e34f92db6ebbd2e8a6b0942106",
+  "existing_bf16_weights": {
+    "path": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023/checkpoints/step_050000/trainable.safetensors",
+    "file_bytes": 12753841702,
+    "parameter_dtype_counts": {
+      "F32": 884736,
+      "BF16": 6375021623
+    },
+    "checkpoint_metadata": {
+      "identity": "96d7839a3a428f4e0d258841152f8ab592d7478222b80ddf7830ba7879af3593",
+      "world_size": 1,
+      "micro_batch_size": 1,
+      "gradient_accumulation": 16,
+      "global_batch_size": 16,
+      "clean_only": false,
+      "config": {
+        "schema_version": 1,
+        "model_image": "lingbo-competition-model-train:be969b8",
+        "source_checkpoint": "reports/pro5000-full-joint-capacity-20261020/parent",
+        "source_weight_sha256": "f3a23bef0939242f7a3e11333c5b0451bf2fa5efb094987c6e0e98ce1499cd4d",
+        "norm_sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+        "base_checkpoint": "outputs/pretrained_click_bell_smoke/checkpoints/global_step_0/hf_ckpt",
+        "clean_manifest": "reports/robotwin50-data-manifest.json",
+        "dataset_repo": "TianxingChen/RoboTwin2.0",
+        "dataset_revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+        "sampling": {
+          "clean": 1.0
+        },
+        "micro_batch_size": 1,
+        "gradient_accumulation": 16,
+        "max_steps": 50000,
+        "warmup_steps": 500,
+        "checkpoint_interval": 500,
+        "validation_interval": 500,
+        "preflight_steps": 32,
+        "learning_rates": {
+          "language": 1e-05,
+          "vision": 2e-06,
+          "action_attention": 1e-05,
+          "action_projections": 5e-06,
+          "moe_routed": 1e-05,
+          "moe_shared": 1e-05,
+          "router": 1e-06,
+          "other": 5e-06
+        },
+        "minimum_lr_ratio": 0.1,
+        "weight_decay": 0.01,
+        "gradient_clip": 1,
+        "resolution": 256,
+        "chunk_size": 50,
+        "seed": 42,
+        "precision": "bf16",
+        "gpu_minimum_free_mib": 46000,
+        "gpu_reserve_mib": 6144,
+        "allocator_fraction": 0.86,
+        "disk_reserve_gib": 60,
+        "validation_episodes_per_task": 5,
+        "output_parent": "outputs/pro5000_fullbf16_adam8",
+        "stage_interval": 5000,
+        "keep_latest_checkpoints": 2,
+        "selection_weights": {
+          "clean": 1.0
+        },
+        "experiment": "fullbf16_adam8_parent30k_clean50_continue50k",
+        "data_policy": "uniform_task_clean50",
+        "physical_gpu": 0,
+        "physical_gpu_uuid": "GPU-bf88a688-d563-4e0b-c1d6-283b0592ea4a",
+        "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+        "clean_manifest_sha256": "1a317724e083571ff7e3b9fe9a6f75ec9256e70ab9df7aae9bc0956e7f6005ad",
+        "training_mode": "all_original_weights_unfrozen",
+        "optimizer": "bitsandbytes.AdamW8bit",
+        "optimizer_kwargs": {
+          "betas": [
+            0.9,
+            0.999
+          ],
+          "eps": 1e-08,
+          "weight_decay": 0.01
+        },
+        "fp32_master_weights": false,
+        "gradient_checkpointing": {
+          "use_reentrant": false
+        },
+        "input_image_views": 3,
+        "attention": "flex_cached",
+        "auxiliary_losses": false,
+        "effective_batch": 16,
+        "bitsandbytes_version": "0.50.2",
+        "trainable_dtype": "bfloat16 except FP32 MoE router weights",
+        "parent_lora_frozen": true,
+        "small_update_rounding_requires_quality_validation": true,
+        "continuation": {
+          "source_run": "outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020",
+          "checkpoint": "outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+          "source_step": 30000,
+          "source_identity": "ee5d1d790cf2afe4f94f5b07ed13065c8b2ad3c68b2ca403dd33f45b0f6706d7",
+          "weights_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+          "state_sha256": "7445ee0750c9c74e0dd9d1de5377b3afe7b3a3f451c92b5f7872c9442d230285",
+          "reference_sha256": "c8f2f3e247f94f59e68692ac7eea61706380ed131f2b95737298fd9ee117b3d2",
+          "learning_rate_policy": "hold_source_terminal"
+        }
+      },
+      "source_weight_sha256": "f3a23bef0939242f7a3e11333c5b0451bf2fa5efb094987c6e0e98ce1499cd4d",
+      "step": 50000,
+      "frozen_digest": "673ea76e16312456e105175a4f74d969b412114209917d56a78ba479eede7564",
+      "trainable_digest": "081862f4d9fe47ebe7da2e99a5895fa72eb616f3aa25fd9c53afe194de573334",
+      "weights_sha256": "60506fbfffd5d6b8c71dd25bc88992f258118febc10d4675d088180fb0214071",
+      "state_sha256": "db7720b21f6691883adbab35236214e6b9ef08356ad4e09932fdeca02a67eabf",
+      "reference_sha256": "8fadb622f8a1dadbc3c3b0f85a89cb244d6a22a3a0f6adadb22080141b85ee28",
+      "validation": {
+        "step": 50000,
+        "losses": {
+          "clean": 0.028573588005732745
+        },
+        "episodes": {
+          "clean": 250
+        },
+        "task_losses": {
+          "adjust_bottle": 0.023980870097875594,
+          "beat_block_hammer": 0.008216435275971889,
+          "blocks_ranking_rgb": 0.016513885091990234,
+          "blocks_ranking_size": 0.021626949310302734,
+          "click_alarmclock": 0.006921066017821431,
+          "click_bell": 0.0043900793883949515,
+          "dump_bin_bigbin": 0.037556381151080134,
+          "grab_roller": 0.01883329972624779,
+          "handover_block": 0.013157638814300298,
+          "handover_mic": 0.024438827484846114,
+          "hanging_mug": 0.09865175746381283,
+          "lift_pot": 0.024801844358444215,
+          "move_can_pot": 0.013816176541149616,
+          "move_pillbottle_pad": 0.022436339408159256,
+          "move_playingcard_away": 0.046206435188651085,
+          "move_stapler_pad": 0.026692859642207623,
+          "open_laptop": 0.011259557772427797,
+          "open_microwave": 0.004657960287295282,
+          "pick_diverse_bottles": 0.015763033553957938,
+          "pick_dual_bottles": 0.012404308654367924,
+          "place_a2b_left": 0.04826680663973093,
+          "place_a2b_right": 0.016670379042625427,
+          "place_bread_basket": 0.01835225000977516,
+          "place_bread_skillet": 0.04371655657887459,
+          "place_burger_fries": 0.00921292370185256,
+          "place_can_basket": 0.12968933768570423,
+          "place_cans_plasticbox": 0.01944163693115115,
+          "place_container_plate": 0.014269454590976238,
+          "place_dual_shoes": 0.08130985796451569,
+          "place_empty_cup": 0.00872395783662796,
+          "place_fan": 0.0350252203643322,
+          "place_mouse_pad": 0.01838033990934491,
+          "place_object_basket": 0.015664228424429893,
+          "place_object_scale": 0.02695674691349268,
+          "place_object_stand": 0.01629676269367337,
+          "place_phone_stand": 0.03285350501537323,
+          "place_shoe": 0.03515396676957607,
+          "press_stapler": 0.011064110230654478,
+          "put_bottles_dustbin": 0.038810435496270654,
+          "put_object_cabinet": 0.01619494054466486,
+          "rotate_qrcode": 0.057156608812510966,
+          "scan_object": 0.06401211954653263,
+          "shake_bottle": 0.01768032629042864,
+          "shake_bottle_horizontally": 0.0567684032022953,
+          "stack_blocks_three": 0.029184217751026153,
+          "stack_blocks_two": 0.03383938632905483,
+          "stack_bowls_three": 0.017851717956364154,
+          "stack_bowls_two": 0.04337993636727333,
+          "stamp_seal": 0.012644454557448625,
+          "turn_switch": 0.007783106900751591
+        },
+        "scope": "deterministic held-out middle-frame action windows, not rollout success"
+      },
+      "created_at": 1792901975.9900632,
+      "reference_descriptor": [
+        "adjust_bottle",
+        "clean",
+        5,
+        73
+      ],
+      "format": "all original BF16 weights + FP32 routers, immutable parent30k LoRA; use fullbf16_pro5000.model.load_candidate"
+    }
+  },
+  "historical_fullbf16_config": {
+    "schema_version": 1,
+    "model_image": "lingbo-competition-model-train:be969b8",
+    "source_checkpoint": "reports/pro5000-full-joint-capacity-20261020/parent",
+    "source_weight_sha256": "f3a23bef0939242f7a3e11333c5b0451bf2fa5efb094987c6e0e98ce1499cd4d",
+    "norm_sha256": "3d49bb2687c368f5fba998b908441953ba41f2c6673d1b4a4834877e177d8c06",
+    "base_checkpoint": "outputs/pretrained_click_bell_smoke/checkpoints/global_step_0/hf_ckpt",
+    "clean_manifest": "reports/robotwin50-data-manifest.json",
+    "dataset_repo": "TianxingChen/RoboTwin2.0",
+    "dataset_revision": "3dc3b798668feb99ac61cc9086d84cbcc3d79186",
+    "sampling": {
+      "clean": 1.0
+    },
+    "micro_batch_size": 1,
+    "gradient_accumulation": 16,
+    "max_steps": 50000,
+    "warmup_steps": 500,
+    "checkpoint_interval": 500,
+    "validation_interval": 500,
+    "preflight_steps": 32,
+    "learning_rates": {
+      "language": 1e-05,
+      "vision": 2e-06,
+      "action_attention": 1e-05,
+      "action_projections": 5e-06,
+      "moe_routed": 1e-05,
+      "moe_shared": 1e-05,
+      "router": 1e-06,
+      "other": 5e-06
+    },
+    "minimum_lr_ratio": 0.1,
+    "weight_decay": 0.01,
+    "gradient_clip": 1,
+    "resolution": 256,
+    "chunk_size": 50,
+    "seed": 42,
+    "precision": "bf16",
+    "gpu_minimum_free_mib": 46000,
+    "gpu_reserve_mib": 6144,
+    "allocator_fraction": 0.86,
+    "disk_reserve_gib": 60,
+    "validation_episodes_per_task": 5,
+    "output_parent": "outputs/pro5000_fullbf16_adam8",
+    "stage_interval": 5000,
+    "keep_latest_checkpoints": 2,
+    "selection_weights": {
+      "clean": 1.0
+    },
+    "experiment": "fullbf16_adam8_parent30k_clean50_continue50k",
+    "data_policy": "uniform_task_clean50",
+    "physical_gpu": 0,
+    "physical_gpu_uuid": "GPU-bf88a688-d563-4e0b-c1d6-283b0592ea4a",
+    "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+    "clean_manifest_sha256": "1a317724e083571ff7e3b9fe9a6f75ec9256e70ab9df7aae9bc0956e7f6005ad",
+    "training_mode": "all_original_weights_unfrozen",
+    "optimizer": "bitsandbytes.AdamW8bit",
+    "optimizer_kwargs": {
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "weight_decay": 0.01
+    },
+    "fp32_master_weights": false,
+    "gradient_checkpointing": {
+      "use_reentrant": false
+    },
+    "input_image_views": 3,
+    "attention": "flex_cached",
+    "auxiliary_losses": false,
+    "effective_batch": 16,
+    "bitsandbytes_version": "0.50.2",
+    "trainable_dtype": "bfloat16 except FP32 MoE router weights",
+    "parent_lora_frozen": true,
+    "small_update_rounding_requires_quality_validation": true,
+    "continuation": {
+      "source_run": "outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020",
+      "checkpoint": "outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+      "source_step": 30000,
+      "source_identity": "ee5d1d790cf2afe4f94f5b07ed13065c8b2ad3c68b2ca403dd33f45b0f6706d7",
+      "weights_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+      "state_sha256": "7445ee0750c9c74e0dd9d1de5377b3afe7b3a3f451c92b5f7872c9442d230285",
+      "reference_sha256": "c8f2f3e247f94f59e68692ac7eea61706380ed131f2b95737298fd9ee117b3d2",
+      "learning_rate_policy": "hold_source_terminal"
+    }
+  },
+  "fullbf16_model_source_sha256": "2c644512a54a9d15ddb220c05ba2c8a6ec0c955fb30bc2a3455efd6dd6d31a91",
+  "current_gpu": "NVIDIA RTX PRO 5000 Blackwell, 48935 MiB, 1290 MiB, 47106 MiB, 0 %",
+  "running_containers": "",
+  "local_source_identity_verified": true
+}

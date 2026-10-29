@@ -1,0 +1,53 @@
+{
+  "host": "192.168.1.88",
+  "urdf_sha256": {
+    "galbot_one_golf.urdf": "266673b8add4ef316dadca203898943559751054966d20d760c9bd3db1c087c6",
+    "galbot_one_golf_cali.urdf": "b9c18f055dc9989423734a672a6276dc3545e448429580c128a0bfab07cea504"
+  },
+  "clock_offset_ms": 73.7123,
+  "samples": [
+    {
+      "rtt_ms": 0.3252,
+      "offset_ms": 73.726946
+    },
+    {
+      "rtt_ms": 0.447085,
+      "offset_ms": 73.7123
+    },
+    {
+      "rtt_ms": 0.642218,
+      "offset_ms": 73.825691
+    },
+    {
+      "rtt_ms": 0.399061,
+      "offset_ms": 73.725275
+    },
+    {
+      "rtt_ms": 0.451379,
+      "offset_ms": 73.705764
+    },
+    {
+      "rtt_ms": 0.423196,
+      "offset_ms": 73.701407
+    },
+    {
+      "rtt_ms": 0.781965,
+      "offset_ms": 73.778476
+    },
+    {
+      "rtt_ms": 0.645043,
+      "offset_ms": 73.70546
+    },
+    {
+      "rtt_ms": 0.492221,
+      "offset_ms": 73.740272
+    }
+  ],
+  "receive_network": {
+    "net.ipv4.ipfrag_high_thresh": 134217728,
+    "net.core.rmem_max": 16777216,
+    "net.ipv4.ipfrag_time": 3
+  },
+  "robot_commands_sent": false,
+  "scope": "Fresh host clock estimate; not camera exposure synchronization"
+}

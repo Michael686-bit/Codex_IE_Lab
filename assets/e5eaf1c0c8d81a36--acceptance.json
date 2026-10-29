@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-29",
+  "timezone": "Asia/Shanghai",
+  "change": "Compare measured arm joints with the published reference at each joint source timestamp",
+  "tracking_time_basis": "per_joint_feedback_source_timestamp",
+  "tracking_error_limit_rad": 0.1,
+  "feedback_max_age_ms": 300,
+  "safety_config_unchanged": true,
+  "safety_config_sha256": "ed8ce9f6375092a55f3acd5fb674c4d52a5c625ec8940e0df332aa4b6078970e",
+  "tests": {
+    "modules": [
+      "g1_milk_joint_deploy.test_tracking_alignment",
+      "g1_milk_joint_deploy.test_full_chunk",
+      "g1_milk_joint_deploy.test_shared_io",
+      "g1_milk_joint_deploy.test_shared_execution",
+      "g1_milk_joint_deploy.test_deployment",
+      "g1_policy_control.tests.test_pretrained_motion",
+      "g1_policy_control.tests.test_motion_urdf_range",
+      "g1_policy_control.tests.test_motion_rgb_budget",
+      "g1_policy_control.tests.test_pretrained_chunk"
+    ],
+    "tests_run": 92,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "historical_replay": {
+    "source_log": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261029_095308_3303257/events.jsonl",
+    "mode": "offline_recorded_feedback_replay",
+    "hardware_or_network_connections": 0,
+    "timestamp_assumption": "Legacy log lacks joint timestamps; all seven use the logged aggregate source time. Distinct joint timestamps are covered by synthetic regression tests and logged on new runs.",
+    "samples": 23,
+    "old_current_time_comparison_failures": 1,
+    "aligned_comparison_failures": 0,
+    "old_max_tracking_error_rad": 0.10389485018999634,
+    "aligned_max_tracking_error_rad": 0.03940193807287917,
+    "tracking_limit_rad": 0.1,
+    "feedback_max_age_ms": 300.0,
+    "injected_tracking_error_rejected": "Full-chunk tracking error exceeded0.1rad: joint=left_arm_joint4, error=0.100001rad, feedback_age=76.191ms, reference_time=1.072334s",
+    "injected_301ms_feedback_rejected": "Continuous feedback source is stale/future",
+    "passed": true
+  },
+  "shell_syntax_passed": true,
+  "shell_dry_runs_passed": [
+    "2k",
+    "20k"
+  ],
+  "source_sha256": {
+    "g1_policy_control/pretrained_motion.py": "17ba68c5c34b35d93cba6c4d8475771e4bc896bad5cdfff56a732a3cabfad4ad",
+    "g1_milk_joint_deploy/full_chunk.py": "2a73a346c6f32912a539c09b93de95132d5bc5350fdc215dc6dfdda5620f8e80",
+    "g1_milk_joint_deploy/full_chunk_tracking.py": "7593048e2f9469be8d78c0f36c3fea61c8b78e37efd8dfa7009b673167534221",
+    "g1_milk_joint_deploy/shared_io.py": "13b5b5f2758c0453801f0fa705d362fa4cf6c41e52ccde12211433de803948b0",
+    "g1_milk_joint_deploy/test_tracking_alignment.py": "1f500ad6242d73a1ce0be88ccfcc46e1d1e86fc8f1a7d859993f8e290b213cb3",
+    "g1_milk_joint_deploy/run_full_chunk.sh": "ea671535a5dd137ed102e4c521b309d1a12e957f8f9ea03790c7c989d43f81c8",
+    "g1_milk_joint_deploy/README.md": "8e5289573a70f475951f5afdff7029db5d7fab66171bcb1bdf14632fe68d2a66"
+  },
+  "robot_connected": false,
+  "motion_sent": false,
+  "physical_execution_validated": false,
+  "passed": true
+}

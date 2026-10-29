@@ -1,0 +1,17 @@
+{
+  "status": "running_verified",
+  "observed_at_shanghai": "2026-10-23T15:14:50.979130+08:00",
+  "step": 30012,
+  "target_step": 50000,
+  "full_state_restore": "pass",
+  "source_30k_preserved": true,
+  "finite_metrics": true,
+  "sampler_progress_matches_global_step": true,
+  "tests_passed": 7,
+  "gpu_free_gib": 8.74493408203125,
+  "remote_run_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-to50k-20261023",
+  "continuation_config": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/configs/pro5000-fullbf16-adam8-50k.json",
+  "status_script": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/scripts/pro5000_fullbf16_50k_status.py",
+  "remote_resume_command": "python3 scripts/fullbf16_pro5000_50k/launch.py resume --config configs/pro5000-fullbf16-adam8-50k.json --run-name clean50-parent30k-to50k-20261023",
+  "completion_behavior": "Save and validate at step 50000, then exit with complete status."
+}

@@ -1,0 +1,91 @@
+{
+  "status": "resolved_case_complete_next_case_advancing",
+  "verified_at": "2026-10-23T19:32:34.296315+08:00",
+  "code_identity": "bcf5ab11990ccf5defe557b19ebb3329f723312950a3d789b5aecfd31d1d9ecf",
+  "existing_280_records_unchanged": true,
+  "existing_280_video_sha_verified_before_and_after_migration": true,
+  "old_failure_counts_preserved": {
+    "0:initialization": 2
+  },
+  "repair_epoch": 1,
+  "committed_recovery_episode": {
+    "episode": 0,
+    "seed": 500006,
+    "instruction": "Grab the gray trashbin for tabletop and pour the balls.",
+    "success": false,
+    "action_steps": 600,
+    "step_limit": 600,
+    "video": "dump_bin_bigbin/episode0_failure.mp4",
+    "video_sha256": "e4cd68640b8976f474a5dca7e61575c83402f2ba550a82b3b165d1a186ebc876"
+  },
+  "accepted_policy_calls": 24,
+  "next_episode_last_action": {
+    "episode": 2,
+    "seed": 500011,
+    "execution_horizon": 50,
+    "predicted_actions": 50,
+    "steps_before": 50,
+    "steps_after": 100,
+    "inference_seconds": 0.5108865550137125,
+    "success": false
+  },
+  "total_committed_episodes": 282,
+  "successes": 43,
+  "checkpoint_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+  "scope": "Real first recovered episode and following episode actions verified; remaining case episodes continue normally",
+  "case_completed_verified_at": "2026-10-23T19:36:23.453635+08:00",
+  "case_records": [
+    {
+      "episode": 0,
+      "seed": 500006,
+      "instruction": "Grab the gray trashbin for tabletop and pour the balls.",
+      "success": false,
+      "action_steps": 600,
+      "step_limit": 600,
+      "video": "dump_bin_bigbin/episode0_failure.mp4",
+      "video_sha256": "e4cd68640b8976f474a5dca7e61575c83402f2ba550a82b3b165d1a186ebc876"
+    },
+    {
+      "episode": 1,
+      "seed": 500007,
+      "instruction": "Grab the portable gray speckled tabletrashbin and pour balls.",
+      "success": false,
+      "action_steps": 600,
+      "step_limit": 600,
+      "video": "dump_bin_bigbin/episode1_failure.mp4",
+      "video_sha256": "05b2045282199d4ac506948a0028bbc38aa2aab5607365aa84c0109a6493db2b"
+    },
+    {
+      "episode": 2,
+      "seed": 500011,
+      "instruction": "Grab the tabletrashbin made of plastic and pour balls.",
+      "success": false,
+      "action_steps": 600,
+      "step_limit": 600,
+      "video": "dump_bin_bigbin/episode2_failure.mp4",
+      "video_sha256": "30b0b663f946b5919c3d01f87e122b0b1cc8661d902c058cbb815fc2fe90c299"
+    },
+    {
+      "episode": 3,
+      "seed": 500014,
+      "instruction": "Grab the rectangular plastic bin and pour into big bin",
+      "success": false,
+      "action_steps": 600,
+      "step_limit": 600,
+      "video": "dump_bin_bigbin/episode3_failure.mp4",
+      "video_sha256": "32fc65e96ad8a4908bf326720fb69144867b25d5707805b0f96df211e770cfd0"
+    },
+    {
+      "episode": 4,
+      "seed": 500015,
+      "instruction": "Lift the small smooth gray trashbin and transfer the contents.",
+      "success": false,
+      "action_steps": 600,
+      "step_limit": 600,
+      "video": "dump_bin_bigbin/episode4_failure.mp4",
+      "video_sha256": "9fa134010a4e650d15cd61c2026b5e02abe885a54f75a8e936566b86f1859c62"
+    }
+  ],
+  "case_policy_calls": 60,
+  "next_case": "randomized/grab_roller"
+}

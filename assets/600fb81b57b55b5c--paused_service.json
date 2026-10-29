@@ -1,0 +1,10 @@
+{
+  "container": "g1-milk-joint-teach-2k",
+  "former_id": "bec8ea72700ae7ce7667f7617339dc31ac86e3dd60d650456642bd7bb6ced904",
+  "former_pid": 3259988,
+  "gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+  "purpose": "free GPU1 for user-authorized training",
+  "stopped_at_unix": 1793248698.1959093,
+  "inspect_backup": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/local_gpu1_training_20261029/paused_service_inspect.private.json",
+  "stop_returncode": 0
+}

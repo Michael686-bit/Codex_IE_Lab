@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "zip": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deliverables/CATL_IE_LAB_初赛提交材料_10G以内.zip",
+  "bytes": 9460765360,
+  "decimal_GB": 9.46076536,
+  "decimal_MB": 9460.76536,
+  "conservative_limit_bytes": 10000000000,
+  "remaining_bytes": 539234640,
+  "sha256": "0ecdcdab03c0cfb2bfaacf213b0bcf1af8f352f4e48b2c505a61638ff5c0b14f",
+  "zip_crc_all_entries_verified": true,
+  "archive_entries": 4053,
+  "team_id": "CATL_IE_LAB",
+  "model": "全参数 BF16 30K",
+  "episodes": 500,
+  "successes": 70,
+  "lossless_weight_roundtrip_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+  "public_dependencies_downloaded_on_setup": true
+}

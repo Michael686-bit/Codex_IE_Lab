@@ -1,0 +1,32 @@
+{
+  "status": "complete",
+  "identity": "8fac3bc2dc6571b51dadbf125eb92b784dbf31039fa9a04873c4000e5d2700de",
+  "selected_checkpoint": {
+    "step": 2000,
+    "checkpoint": "checkpoints/step_002000",
+    "score": 0.22650501564270836,
+    "losses": {
+      "validation": 0.22650501564270836
+    },
+    "metric": "All valid held-out G1 validation windows, equal window weight; not rollout success"
+  },
+  "pretrained": {
+    "windows": 1008,
+    "fm_loss": 0.810551262608478,
+    "first_joint_mae_deg": 0.5438276783282322,
+    "first_gripper_mae_mm": 10.202052347399864,
+    "ten_step_joint_mae_deg": 2.362695464361755,
+    "ten_step_gripper_mae_mm": 15.724174264635492
+  },
+  "selected": {
+    "windows": 1008,
+    "fm_loss": 0.3101437015547639,
+    "first_joint_mae_deg": 0.486332048351566,
+    "first_gripper_mae_mm": 11.817328001632584,
+    "ten_step_joint_mae_deg": 1.9267820798688464,
+    "ten_step_gripper_mae_mm": 11.90385321214784
+  },
+  "test_selection_used": false,
+  "physical_grasp_success_evaluated": false,
+  "finished_at": 1792718267.0255165
+}

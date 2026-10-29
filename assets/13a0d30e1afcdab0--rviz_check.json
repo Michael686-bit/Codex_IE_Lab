@@ -1,0 +1,17 @@
+{
+  "status_samples": 121,
+  "fresh_samples": 121,
+  "models": [
+    "lingbot-milk-joint-20000"
+  ],
+  "chunk_points": [
+    50
+  ],
+  "marker_point_counts": [
+    50
+  ],
+  "events": [
+    "/home/lsy03/\u6587\u6863/ChatGPT/VLA G1 \u9879\u76ee/lerobot_runs/model_20261027_155600_3122651/events.jsonl"
+  ],
+  "invalid_records_max": 0
+}

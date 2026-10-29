@@ -1,0 +1,62 @@
+{
+  "verified_at": "2026-10-29T14:42:44.113254+08:00",
+  "formal_training_running": true,
+  "formal_step": 70,
+  "max_steps": 20000,
+  "physical_gpu_index": 1,
+  "physical_gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+  "container": "milk-gpu1-r16-train-milk-pretrained-r16-full50-gpu1-20261029",
+  "container_id": "c4b13c9c4d21d920f654e50eabbc49b7dd2ec8be5ad3e49b52fc269d6a35cd59",
+  "run_directory": "/home/lsy03/文档/ChatGPT/VLA G1 项目/milk_gpu1_trajectory/runs/milk-pretrained-r16-full50-gpu1-20261029",
+  "identity": "4e01175a07f91b84b17f7a3b2ab1d65fe2619c06f1d4d2e1dc734cf3df9f67cc",
+  "base_repo": "robbyant/lingbot-vla-v2-6b",
+  "base_revision": "11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+  "training_mode": "complete_joint_lora",
+  "rank": 16,
+  "global_batch": 16,
+  "validation_interval": 500,
+  "stage_interval": 10000,
+  "stage_ranges": [
+    [
+      1,
+      10000
+    ],
+    [
+      10001,
+      20000
+    ]
+  ],
+  "preflight_steps": 32,
+  "restored_next_update_exact_match": true,
+  "unit_tests_passed": 10,
+  "steady_update_seconds_median": 3.1582714449614286,
+  "steady_update_seconds_min": 2.9768041679635644,
+  "steady_update_seconds_max": 3.2612457160139456,
+  "peak_allocated_gib": 17.35649013519287,
+  "free_gib": 4.9798583984375,
+  "initialization": {
+    "pretrained_zero_adapter_max_error": 0.0,
+    "trainable_parameters": 121851191,
+    "frozen_digest": "869267687980b289adb5b5cb21ce7624c3eddf30c0774b6a42e03d1f952d8863",
+    "groups": {
+      "language": 33030144,
+      "vision": 7241728,
+      "action_attention": 7667712,
+      "action_projections": 128311,
+      "moe_routed": 70778880,
+      "moe_shared": 2543616,
+      "router": 460800
+    }
+  },
+  "performance_issue": {
+    "cause": "GPU1 RViz graphics process competed for 74-99 percent SM compute, despite only ~12 MiB VRAM",
+    "pid": 3303446,
+    "action": "SIGSTOP after user authorized pausing GPU1 programs",
+    "state_at_final_check": "exited",
+    "previous_step_seconds": 14.528755530016497,
+    "resolved": true,
+    "compared_formal_steps": 32,
+    "max_first_steps_loss_difference_vs_preflight": 0.0
+  },
+  "source_snapshot": "/home/lsy03/文档/ChatGPT/VLA G1 项目/milk_gpu1_trajectory/control/snapshots/7094bd32279ef6a4effc90e69a33403b2515cf3a542a31f96b597e86802896a9"
+}

@@ -1,0 +1,17 @@
+{
+  "completed_chunks": 0,
+  "requested_chunks": 3,
+  "error": "ValueError: ValueError: Raw/model chunk action[21] exceeds adjacent-waypoint target lead",
+  "elapsed_s": 2.2082341510104015,
+  "mode": "full-chunk-execute",
+  "checkpoint_step": 20000,
+  "action_steps": 50,
+  "action_dt_s": 0.1,
+  "sdk_points_per_chunk": 51,
+  "gripper_policy": "hold_current_opening",
+  "stationary_verified": true,
+  "commands": 0,
+  "cleanup_confirmed": 2,
+  "cleanup_unconfirmed": 0,
+  "passed": false
+}

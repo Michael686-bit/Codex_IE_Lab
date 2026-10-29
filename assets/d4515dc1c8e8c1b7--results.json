@@ -1,0 +1,264 @@
+{
+  "checked_at": "2026-10-28T16:34:26.218574+08:00",
+  "remote_workspace": "/home/catl/vla-g1-migration/joint_lora_validation_20261028_02",
+  "run_directory": "/home/catl/vla-g1-migration/joint_lora_validation_20261028_02/lingbot_joint_g1_flex/runs/pro5000-micro4-accum4-smoke",
+  "configuration_comparison": {
+    "local_completed_step": 20000,
+    "changes": {
+      "physical_gpu_uuids": {
+        "local": [
+          "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438"
+        ],
+        "pro5000": [
+          "GPU-bf88a688-d563-4e0b-c1d6-283b0592ea4a"
+        ]
+      },
+      "data_root": {
+        "local": "/mnt/data/VLA_data",
+        "pro5000": "/home/catl/vla-g1-migration/datasets"
+      },
+      "run_name": {
+        "local": "milk-joint20k-gpu1-20261022-v2",
+        "pro5000": "pro5000-micro4-accum4-smoke"
+      },
+      "qwen_dir": {
+        "local": "/home/lsy03/Lsy03_document/VLA_G1/lingbot_deploy/models/Qwen3-VL-4B-Instruct",
+        "pro5000": "/home/catl/文档/LSY_ssh/lingbo-competition/models/Qwen3-VL-4B-Instruct"
+      },
+      "config_file": {
+        "local": "lingbot_joint_g1_flex/gpu1.json",
+        "pro5000": "lingbot_joint_g1_flex/pro5000_check.json"
+      }
+    },
+    "training_code_unchanged": true,
+    "scope": "10 optimizer updates and separate-container reload; no formal-training acceptance gate",
+    "validation_override": "Keep original full validation baseline; use existing quick-validation mode only for final smoke evaluation",
+    "training_geometry": {
+      "world_size": 1,
+      "micro_batch_size": 4,
+      "gradient_accumulation": 4,
+      "rank": 16,
+      "moe_rank": 16,
+      "router_rank": 16,
+      "alpha_over_rank": 2,
+      "resolution": 256,
+      "chunk_size": 50,
+      "precision": "bf16",
+      "learning_rates": {
+        "language": 1e-05,
+        "vision": 2e-06,
+        "action_attention": 1e-05,
+        "action_projections": 5e-06,
+        "moe_routed": 1e-05,
+        "moe_shared": 1e-05,
+        "router": 1e-06
+      }
+    },
+    "source_sha256": {
+      "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "common.py": "224465387de5cba909dbd7c455f4584914a2b428adf1d8b350360dd599ade6c2",
+      "control.py": "974b377216e41634ef80828723151fd8c9b952b1dbb893f3196df20aea9245cb",
+      "data.py": "8f0fccbc63631bee89353b6eae028457ced761e66fae947d494114550c2197d3",
+      "docker_launch.py": "75370e61f0f2049a6b7a21f175c18c10acc7ffb6bd1ee2825dd34645a0ba6133",
+      "evaluate.py": "23f486e78adb3c72d4fae13ce5f70206ded0f281c52b2d43d8d884cf909c8aa4",
+      "migrate.py": "efe440135b761b842834e3074ac5b9442a5281a42c641389bd91b125cf17c7f4",
+      "model.py": "17fc1545520e05a621147f9ea15cd64cb48c761bd5618ff027f4335e6a1a0ee5",
+      "moe_weight_lora.py": "30ecc924a341a55087193b6d215b75bf81830737324f8685eeea14d7afb7f717",
+      "sampler.py": "52331d5249230470a05b888d03e15344360868d24f89bde689aa1b7d514cdbcf",
+      "selection.py": "94304b5311760d8f15ca3ff3d029e4cd18e0f480c84762fb6788b08c321875e5",
+      "tests.py": "e951687adfe856a9f89d5ba947b9e2c82eb841ecd0c220491f29fd2021ba08cb",
+      "train.py": "02d331be80ceb4546567aec8bf5a274c7c8edd60fc639d314ba6ba3a315c8133"
+    },
+    "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a"
+  },
+  "initialization": {
+    "pretrained_zero_adapter_max_error": 0.0,
+    "trainable_parameters": 121851191,
+    "frozen_digest": "869267687980b289adb5b5cb21ce7624c3eddf30c0774b6a42e03d1f952d8863",
+    "groups": {
+      "language": 33030144,
+      "vision": 7241728,
+      "action_attention": 7667712,
+      "action_projections": 128311,
+      "moe_routed": 70778880,
+      "moe_shared": 2543616,
+      "router": 460800
+    }
+  },
+  "verification": {
+    "status": "pass",
+    "checkpoint": "/workspace/lingbot_joint_g1_flex/runs/pro5000-micro4-accum4-smoke/checkpoints/step_000010",
+    "step": 10,
+    "optimizer_restored": true,
+    "rng_and_sampler_restored": true,
+    "reference_actions_match": true,
+    "identity": "9ff30143e1f584e5d5a9a1d3f4aa365e00aa21e43dc4ffd112adb6f341a82db5",
+    "launch_id": "1793176336745064480"
+  },
+  "gradient_coverage_000001": {
+    "language": 68.19321821955964,
+    "vision": 110.56576384603977,
+    "action_attention": 161.13931846013293,
+    "action_projections": 74.84670913219452,
+    "moe_routed": 270.29783284664154,
+    "moe_shared": 77.75425633788109,
+    "router": 11.16331386193633
+  },
+  "gradient_coverage_000010": {
+    "language": 40.28636775737232,
+    "vision": 42.77771369920714,
+    "action_attention": 133.7288506747109,
+    "action_projections": 54.81312094628811,
+    "moe_routed": 165.6671643751297,
+    "moe_shared": 67.11736452288733,
+    "router": 13.316017798825783
+  },
+  "status": {
+    "status": "pass",
+    "step": 10,
+    "max_steps": 10,
+    "world_size": 1,
+    "global_batch_size": 16,
+    "identity": "9ff30143e1f584e5d5a9a1d3f4aa365e00aa21e43dc4ffd112adb6f341a82db5",
+    "finished_at": 1793176311.1258268
+  },
+  "baseline": {
+    "step": 0,
+    "windows": 948,
+    "losses": {
+      "validation": 0.6756558895016773
+    }
+  },
+  "final_smoke_validation": {
+    "step": 10,
+    "windows": 2,
+    "losses": {
+      "validation": 0.3855867087841034
+    }
+  },
+  "training_metrics": [
+    {
+      "step": 1,
+      "loss": 0.5833806470036507,
+      "seconds": 5.833607641998242,
+      "free_mib": 28684.375,
+      "peak_allocated_mib": 16848.693359375,
+      "gradient_norm": 0.7437487840652466
+    },
+    {
+      "step": 2,
+      "loss": 0.8286462873220444,
+      "seconds": 2.561959824997757,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 1.0763920545578003
+    },
+    {
+      "step": 3,
+      "loss": 0.881712906062603,
+      "seconds": 2.7976325400013593,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 0.9474611878395081
+    },
+    {
+      "step": 4,
+      "loss": 1.0641463473439217,
+      "seconds": 2.8092446100017696,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 0.8208374977111816
+    },
+    {
+      "step": 5,
+      "loss": 0.5958398729562759,
+      "seconds": 2.8031306640004914,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 0.6537848114967346
+    },
+    {
+      "step": 6,
+      "loss": 0.5463188514113426,
+      "seconds": 2.581024711998907,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 0.7036640644073486
+    },
+    {
+      "step": 7,
+      "loss": 0.5027625635266304,
+      "seconds": 2.8137667209994106,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 0.42027950286865234
+    },
+    {
+      "step": 8,
+      "loss": 0.9240483790636063,
+      "seconds": 2.8680007550028677,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 1.0795782804489136
+    },
+    {
+      "step": 9,
+      "loss": 0.4525472968816757,
+      "seconds": 2.5917132690010476,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 0.48197636008262634
+    },
+    {
+      "step": 10,
+      "loss": 0.7565800845623016,
+      "seconds": 2.880003950001992,
+      "free_mib": 28180.375,
+      "peak_allocated_mib": 17773.03271484375,
+      "gradient_norm": 1.3281916379928589
+    }
+  ],
+  "performance_summary": {
+    "optimizer_updates": 10,
+    "warm_steps_mean_seconds": 2.7451641162228446,
+    "warm_steps_median_seconds": 2.8031306640004914,
+    "torch_peak_allocated_mib": 17773.03271484375
+  },
+  "preflight_gpu_summary": {
+    "samples": 404,
+    "peak_device_used_mib": 20215.0,
+    "minimum_device_free_mib": 28181.0
+  },
+  "preflight_exit": {
+    "exit_code": 0,
+    "started_at": 1793176104.9190924,
+    "finished_at": 1793176313.419141,
+    "mode": "preflight",
+    "run_name": "pro5000-micro4-accum4-smoke"
+  },
+  "verify_gpu_summary": {
+    "samples": 108,
+    "peak_device_used_mib": 16035.0,
+    "minimum_device_free_mib": 32361.0
+  },
+  "verify_exit": {
+    "exit_code": 0,
+    "started_at": 1793176336.7453785,
+    "finished_at": 1793176392.092989,
+    "mode": "verify",
+    "run_name": "pro5000-micro4-accum4-smoke"
+  },
+  "current_gpu": "NVIDIA RTX PRO 5000 Blackwell, 48935 MiB, 1201 MiB, 47195 MiB, 0 %",
+  "current_containers": "",
+  "formal_training_acceptance_gate_created": false,
+  "checkpoint_sizes": {
+    "training_state.pt": 970552297,
+    "metadata.json": 9935,
+    "trainable.safetensors": 487651908,
+    "g1_left7.yaml": 849,
+    "manifest.json": 802277,
+    "norm_stats.json": 57514,
+    "reference_actions.npy": 11128
+  },
+  "local_to_remote_training_code_identical": true
+}

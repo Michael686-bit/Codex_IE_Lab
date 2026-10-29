@@ -1,0 +1,243 @@
+{
+  "runs": [
+    {
+      "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261028_112606_3227382",
+      "report": {
+        "completed_chunks": 6,
+        "requested_chunks": 6,
+        "error": null,
+        "elapsed_s": 36.08843455801252,
+        "mode": "full-chunk-preview",
+        "checkpoint_step": 20000,
+        "action_steps": 50,
+        "action_dt_s": 0.1,
+        "sdk_points_per_chunk": 51,
+        "sdk_clients": 2,
+        "normal_feedback_channels": 1,
+        "feedback_cache_period_s": 0.05,
+        "independent_stop": true,
+        "gripper_policy": "model_sequence_60mm_s",
+        "joint_speed_limit_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "gripper_commands": 0,
+        "acceleration_policy": "capture-style velocity limiting; no extra software acceleration cap",
+        "stationary_verified": false,
+        "commands": 0,
+        "cleanup_confirmed": 2,
+        "cleanup_unconfirmed": 0,
+        "native_feedback_reads": 799,
+        "feedback_cache_hits": 1079,
+        "post_readiness_feedback_faults": 0,
+        "passed": true
+      },
+      "roles": [
+        "feedback",
+        "milk_io_readonly"
+      ],
+      "feedback_after_ready_ms": {
+        "count": 684,
+        "min": 7.337141898460686,
+        "median": 66.23471545754,
+        "p95": 81.5822531003505,
+        "max": 142.00569095555693
+      },
+      "native_read_ms": {
+        "count": 793,
+        "min": 0.09271001908928156,
+        "median": 0.3946499200537801,
+        "p95": 0.6886309711262584,
+        "max": 0.8252790430560708
+      },
+      "inference_ms": {
+        "count": 8,
+        "min": 486.0860239714384,
+        "median": 512.2583864722401,
+        "p95": 523.4407240059227,
+        "max": 528.9405040675774
+      },
+      "roundtrip_ms": {
+        "count": 8,
+        "min": 491.3150999927893,
+        "median": 530.625240993686,
+        "p95": 542.9798610275611,
+        "max": 551.1127570644021
+      },
+      "gripper_preview_steps": 300,
+      "raw_feedback_rejections_before_ready": 6,
+      "raw_feedback_rejections_after_ready": 0,
+      "image_or_prediction_retries": 2,
+      "actual_motion_api_attempts": 0,
+      "readiness": {
+        "event": "shared_readiness_pass",
+        "stable_seconds": 3.006727881031111,
+        "source_advances": 57,
+        "feedback_limit_ms": 300,
+        "wall_ns": 1793157974338737476,
+        "monotonic_ns": 846692442261931
+      }
+    },
+    {
+      "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261028_112956_3227966",
+      "report": {
+        "completed_chunks": 3,
+        "requested_chunks": 10,
+        "error": "InterruptedError: Cancelled during preflight inference",
+        "elapsed_s": 20.183193025994115,
+        "mode": "full-chunk-preview",
+        "checkpoint_step": 20000,
+        "action_steps": 50,
+        "action_dt_s": 0.1,
+        "sdk_points_per_chunk": 51,
+        "sdk_clients": 2,
+        "normal_feedback_channels": 1,
+        "feedback_cache_period_s": 0.05,
+        "independent_stop": true,
+        "gripper_policy": "model_sequence_60mm_s",
+        "joint_speed_limit_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "gripper_commands": 0,
+        "acceleration_policy": "capture-style velocity limiting; no extra software acceleration cap",
+        "stationary_verified": false,
+        "commands": 0,
+        "cleanup_confirmed": 2,
+        "cleanup_unconfirmed": 0,
+        "native_feedback_reads": 488,
+        "feedback_cache_hits": 596,
+        "post_readiness_feedback_faults": 0,
+        "passed": false
+      },
+      "roles": [
+        "feedback",
+        "milk_io_readonly"
+      ],
+      "feedback_after_ready_ms": {
+        "count": 363,
+        "min": 8.755009970627725,
+        "median": 64.81870100833476,
+        "p95": 78.3395409816876,
+        "max": 103.81166497245431
+      },
+      "native_read_ms": {
+        "count": 488,
+        "min": 0.07035001181066036,
+        "median": 0.3583969664759934,
+        "p95": 0.4974380135536194,
+        "max": 0.9624049998819828
+      },
+      "inference_ms": {
+        "count": 7,
+        "min": 469.2126599838957,
+        "median": 498.56321699917316,
+        "p95": 502.10014800541103,
+        "max": 515.48494794406
+      },
+      "roundtrip_ms": {
+        "count": 7,
+        "min": 473.5455149784684,
+        "median": 517.7069589262828,
+        "p95": 519.2831619642675,
+        "max": 531.6640090895817
+      },
+      "gripper_preview_steps": 150,
+      "raw_feedback_rejections_before_ready": 0,
+      "raw_feedback_rejections_after_ready": 0,
+      "image_or_prediction_retries": 3,
+      "actual_motion_api_attempts": 0,
+      "readiness": {
+        "event": "shared_readiness_pass",
+        "stable_seconds": 3.0453503349563107,
+        "source_advances": 59,
+        "feedback_limit_ms": 300,
+        "wall_ns": 1793158205006921725,
+        "monotonic_ns": 846923110446287
+      }
+    },
+    {
+      "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261028_113244_3228370",
+      "report": {
+        "completed_chunks": 10,
+        "requested_chunks": 10,
+        "error": null,
+        "elapsed_s": 58.99380657891743,
+        "mode": "full-chunk-preview",
+        "checkpoint_step": 20000,
+        "action_steps": 50,
+        "action_dt_s": 0.1,
+        "sdk_points_per_chunk": 51,
+        "sdk_clients": 2,
+        "normal_feedback_channels": 1,
+        "feedback_cache_period_s": 0.05,
+        "inference_reserve_s": 0.55,
+        "independent_stop": true,
+        "gripper_policy": "model_sequence_60mm_s",
+        "joint_speed_limit_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "gripper_commands": 0,
+        "acceleration_policy": "capture-style velocity limiting; no extra software acceleration cap",
+        "stationary_verified": false,
+        "commands": 0,
+        "cleanup_confirmed": 2,
+        "cleanup_unconfirmed": 0,
+        "native_feedback_reads": 1258,
+        "feedback_cache_hits": 1797,
+        "post_readiness_feedback_faults": 0,
+        "passed": true
+      },
+      "roles": [
+        "feedback",
+        "milk_io_readonly"
+      ],
+      "feedback_after_ready_ms": {
+        "count": 1146,
+        "min": 4.474852001294494,
+        "median": 64.43494546692818,
+        "p95": 79.40116501413286,
+        "max": 189.63957100640982
+      },
+      "native_read_ms": {
+        "count": 1257,
+        "min": 0.07254700176417828,
+        "median": 0.3626180114224553,
+        "p95": 0.6341030821204185,
+        "max": 0.8052600314840674
+      },
+      "inference_ms": {
+        "count": 10,
+        "min": 490.9874009899795,
+        "median": 499.3422994739376,
+        "p95": 501.79730798117816,
+        "max": 507.5349760008976
+      },
+      "roundtrip_ms": {
+        "count": 10,
+        "min": 506.20198994874954,
+        "median": 517.2082144999877,
+        "p95": 520.4034729395062,
+        "max": 526.9112959504128
+      },
+      "gripper_preview_steps": 500,
+      "raw_feedback_rejections_before_ready": 1,
+      "raw_feedback_rejections_after_ready": 0,
+      "image_or_prediction_retries": 0,
+      "actual_motion_api_attempts": 0,
+      "readiness": {
+        "event": "shared_readiness_pass",
+        "stable_seconds": 3.0058508459478617,
+        "source_advances": 58,
+        "feedback_limit_ms": 300,
+        "wall_ns": 1793158372210731933,
+        "monotonic_ns": 847090314256412
+      },
+      "predict_only_after_previous50_steps_verified": true
+    }
+  ],
+  "final_run_passed": true,
+  "threshold_ms": 300,
+  "sdk_clients": 2,
+  "normal_feedback_channels": 1,
+  "native_feedback_hz": 20,
+  "motion_performed": false,
+  "physical_stop_tested": false,
+  "offline_tests": 79,
+  "timing_tests": 36
+}

@@ -1,0 +1,9 @@
+{
+  "step": 2000,
+  "checkpoint": "checkpoints/step_002000",
+  "score": 0.22650501564270836,
+  "losses": {
+    "validation": 0.22650501564270836
+  },
+  "metric": "All valid held-out G1 validation windows, equal window weight; not rollout success"
+}

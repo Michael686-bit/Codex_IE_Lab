@@ -1,0 +1,18 @@
+{
+  "pid": 1833122,
+  "status": "complete",
+  "resource_mode": "gpu1",
+  "world_size": 1,
+  "config_file": "lingbot_joint_g1_flex/gpu1.json",
+  "run_name": "milk-joint20k-gpu1-20261022-v2",
+  "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1_flex/runs/milk-joint20k-gpu1-20261022-v2",
+  "source": "lingbot_joint_g1_flex/runs/milk-joint20k-gpu1-20261022",
+  "snapshot": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1_flex/control/snapshots/1792651361872528717",
+  "identity": "8fac3bc2dc6571b51dadbf125eb92b784dbf31039fa9a04873c4000e5d2700de",
+  "started_at": 1792651361.873917,
+  "phase": "test",
+  "log": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1_flex/control/1-test-1792716809373028589.log",
+  "docker_client_pid": 1968100,
+  "updated_at": 1792716809.3748055,
+  "finished_at": 1792718268.7973754
+}

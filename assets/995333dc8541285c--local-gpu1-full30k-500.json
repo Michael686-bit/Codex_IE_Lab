@@ -1,0 +1,39 @@
+{
+  "name": "pro5000-verify-local-gpu1-full30k-20261023",
+  "output_dir": "/competition/outputs/evaluation/full30k_gpu1_500",
+  "evaluation": {
+    "tasks": 50,
+    "settings": [
+      "clean",
+      "randomized"
+    ],
+    "episodes": 5,
+    "seed_group": 4,
+    "torch_seed_per_reset": 42,
+    "precision": "BF16 original weights, FP32 routers and immutable parent LoRA",
+    "resolution": [
+      256,
+      256
+    ],
+    "action_chunk": 50,
+    "instruction_type": "unseen",
+    "denoiser": "none",
+    "raytracing_samples_per_pixel": 32,
+    "case_timeout_seconds": 21600,
+    "minimum_gpu_free_mib": 1024,
+    "execution_horizon": 50,
+    "max_failed_attempts_per_episode": 2,
+    "inactivity_timeout_seconds": 300
+  },
+  "model_image": "lingbo-competition-model-train:be969b8",
+  "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+  "sim_image": "lingbo-competition-sim:13c3c47",
+  "sim_image_id": "sha256:adee5219ad5464c2e84d635ccb174151b0dd9e2bc01a05e99d1117dfe3312e4d",
+  "purpose": "Local GPU 1 full parameter 30K verification, 500 episodes; not official 10000-episode result",
+  "purpose_mode": "verification",
+  "kind": "fullbf16",
+  "checkpoint": "/competition/outputs/pro5000_fullbf16_adam8/clean50-parent30k-20261020/checkpoints/step_030000",
+  "checkpoint_step": 30000,
+  "expected_weight_sha256": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+  "stop_at": "2026-10-26T23:00:00+08:00"
+}

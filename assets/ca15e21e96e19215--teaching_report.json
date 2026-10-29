@@ -1,0 +1,10 @@
+{
+  "mode": "teaching-display-only",
+  "checkpoint_step": 20000,
+  "predictions": 8697,
+  "elapsed_s": 4253.746239103959,
+  "error": null,
+  "motion_commands": 0,
+  "cleanup_confirmed": 1,
+  "cleanup_unconfirmed": 0
+}

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-23T14:24:32.304786+08:00",
+  "generated_at": "2026-10-29T15:19:18.660733+08:00",
   "assets": [
     {
       "source": "2026/08/22/01a02731-e698-7092-ae82-d3144a0993e8/s1-urdf-joints.html",
@@ -165,5 +165,5 @@
       "filename": "e3c6928b71c2fc89--fdp-orin-comparison.html"
     }
   ],
-  "unassociated_pasted_attachment_count": 22
+  "unassociated_pasted_attachment_count": 23
 }

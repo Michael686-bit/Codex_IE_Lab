@@ -1,0 +1,23 @@
+{
+  "schema_version": "g1_lerobot_capture/1",
+  "session_id": "1f3e1a9d-0117-4afc-bde2-918d591f0735",
+  "task": "Pick up the white tape from the table and place it into the blue bin.",
+  "created_wall_ns": 1791528111821628709,
+  "training_ready": false,
+  "active_arms": [
+    "left_arm"
+  ],
+  "recorded_sensor_stream_count": 7,
+  "sensor_profile": "left7",
+  "sensor_streams": [
+    "HEAD_LEFT_CAMERA",
+    "LEFT_ARM_CAMERA",
+    "LEFT_ARM_DEPTH_CAMERA",
+    "RIGHT_FRONT_SURROUND_CAMERA",
+    "JOINT_left_arm",
+    "LEFT_GRIPPER",
+    "LEFT_WRIST_FORCE"
+  ],
+  "status": "closed",
+  "updated_wall_ns": 1791528377725792284
+}

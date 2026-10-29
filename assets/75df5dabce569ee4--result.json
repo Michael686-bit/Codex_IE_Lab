@@ -1,0 +1,13 @@
+{
+  "cause": "SharedIOBackend inherited arm and gripper code that both used previous_end; the arm wrote the current chunk end and the first gripper tick treated it as a previous gripper chunk end.",
+  "reproduced_before_fix": true,
+  "fix": "Separate arm_* and gripper_* state; bind gripper timeline to its arm chunk; refuse next arm chunk until prior50 gripper steps are complete.",
+  "regression_tests_passed": 82,
+  "combined_execute_fixture": {
+    "arm_chunks": 3,
+    "gripper_steps": 150,
+    "sdk": "fake, no robot connection"
+  },
+  "motion_commands_sent_by_assistant": 0,
+  "source_sha256": "96384e8190aaba7df16b3e459d210077643735966b6b02b7eb74f5574285e3f7"
+}

@@ -1,0 +1,52 @@
+{
+  "status": "pass",
+  "verified_at": "2026-10-23T23:47:11.152465+08:00",
+  "finished_at": "2026-10-23T23:41:27.103066+08:00",
+  "started_at": "2026-10-23T14:18:12.793912+08:00",
+  "overall": {
+    "cases": 100,
+    "episodes": 500,
+    "successes": 70,
+    "success_rate": 0.14
+  },
+  "settings": {
+    "clean": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 33,
+      "success_rate": 0.132
+    },
+    "randomized": {
+      "cases": 50,
+      "episodes": 250,
+      "successes": 37,
+      "success_rate": 0.148
+    }
+  },
+  "checks": {
+    "cases": 100,
+    "episodes_per_case": 5,
+    "journal_and_video_sha256_verified": 500,
+    "no_pending_episodes": true,
+    "seed_instruction_specs_match": true,
+    "accepted_decisions": 5483,
+    "action_steps": 272566,
+    "csv_summary_result_files_match": true,
+    "all_failure_episodes_reached_original_step_limit": true,
+    "current_weight_sha256_verified": "deb0776094b5db963cd99d89cfdad48d41561572a2b2bef05a6335c52e349174",
+    "current_code_digest_verified": "bcf5ab11990ccf5defe557b19ebb3329f723312950a3d789b5aecfd31d1d9ecf",
+    "service_exit_success": true,
+    "owned_containers_absent": true,
+    "gpu0_pretrain_service_preserved": true
+  },
+  "episode_manifest": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/reports/full30k-eval500-monitor/completion-episode-manifest.json",
+  "episode_manifest_content_sha256": "582ec05b8d4a004173dde7376c25ffe7001bde4e79b60f09173e87dc07ce90b7",
+  "output_directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/outputs/evaluation/full30k_gpu1_500/eval_fullbf16_30000",
+  "repair_audit_directory": "/home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/reports/full30k-eval500-monitor/incident-20261023-191639-randomized-dump-bin-bigbin",
+  "cross_gpu_reference_note": "Recorded raw normalized internal action max difference 0.140625; no cross-GPU tolerance or numerical equivalence claim.",
+  "monitor": {
+    "automation_id": "gpu1-30k",
+    "status": "PAUSED",
+    "verified_at": "2026-10-23T23:47:32.043241+08:00"
+  }
+}

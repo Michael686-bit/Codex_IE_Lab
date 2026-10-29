@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "checkpoint": "/workspace/lingbot_joint_g1_flex/runs/milk-joint20k-gpu1-20261022-v2/checkpoints/step_020000",
+  "step": 20000,
+  "optimizer_restored": true,
+  "rng_and_sampler_restored": true,
+  "reference_actions_match": true,
+  "identity": "8fac3bc2dc6571b51dadbf125eb92b784dbf31039fa9a04873c4000e5d2700de",
+  "launch_id": "1792716743179776720"
+}

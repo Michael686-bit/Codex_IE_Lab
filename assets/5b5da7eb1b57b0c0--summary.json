@@ -1,0 +1,137 @@
+{
+  "status": "pass",
+  "verified_at": "2026-10-27T16:29:51.085348+08:00",
+  "launcher_exit_code": 0,
+  "hardware_after_test": "index, name, uuid, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB]\n0, NVIDIA GeForce RTX 4090, GPU-25d3bc21-79e1-c01d-3906-22a120990f4a, 595.99.02, 24564 MiB, 17578 MiB, 6496 MiB\n1, NVIDIA GeForce RTX 4090, GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438, 595.99.02, 24564 MiB, 62 MiB, 24022 MiB\n",
+  "transport": "NCCL SHM/direct/direct, observed in launcher.log",
+  "world_size": 2,
+  "rank_results": [
+    {
+      "rank": 0,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "torch": "2.8.0+cu128",
+      "cuda_runtime": "12.8",
+      "nccl": [
+        2,
+        27,
+        3
+      ],
+      "p2p_access": false,
+      "nccl_all_reduce_pass": true,
+      "tests": [
+        {
+          "mode": "fp32",
+          "status": "pass",
+          "optimizer_steps": 5,
+          "global_parameter_numel": 2099712,
+          "local_parameter_numel": 1049856,
+          "parameter_shard_fraction": 0.5,
+          "local_adam_moment_numel": 2099712,
+          "all_gradients_finite": true,
+          "parameters_updated": true,
+          "reference_comparison": "single-GPU global-batch AdamW",
+          "max_parameter_abs_error_vs_reference": 5.3513795137405396e-06,
+          "losses": [
+            0.9995527267456055,
+            1.0053778886795044,
+            0.9940335750579834,
+            1.017966628074646,
+            1.0216723680496216
+          ],
+          "elapsed_seconds": 0.2272224819753319,
+          "peak_allocated_mib": 96.3935546875,
+          "peak_reserved_mib": 154.0
+        },
+        {
+          "mode": "bf16",
+          "status": "pass",
+          "optimizer_steps": 5,
+          "global_parameter_numel": 2099712,
+          "local_parameter_numel": 1049856,
+          "parameter_shard_fraction": 0.5,
+          "local_adam_moment_numel": 2099712,
+          "all_gradients_finite": true,
+          "parameters_updated": true,
+          "reference_comparison": "not performed for BF16",
+          "max_parameter_abs_error_vs_reference": null,
+          "losses": [
+            0.999555766582489,
+            1.0053726434707642,
+            0.9940353631973267,
+            1.017970323562622,
+            1.0216422080993652
+          ],
+          "elapsed_seconds": 0.0981314800446853,
+          "peak_allocated_mib": 65.41015625,
+          "peak_reserved_mib": 136.0
+        }
+      ],
+      "status": "pass"
+    },
+    {
+      "rank": 1,
+      "gpu": "NVIDIA GeForce RTX 4090",
+      "torch": "2.8.0+cu128",
+      "cuda_runtime": "12.8",
+      "nccl": [
+        2,
+        27,
+        3
+      ],
+      "p2p_access": false,
+      "nccl_all_reduce_pass": true,
+      "tests": [
+        {
+          "mode": "fp32",
+          "status": "pass",
+          "optimizer_steps": 5,
+          "global_parameter_numel": 2099712,
+          "local_parameter_numel": 1049856,
+          "parameter_shard_fraction": 0.5,
+          "local_adam_moment_numel": 2099712,
+          "all_gradients_finite": true,
+          "parameters_updated": true,
+          "reference_comparison": "single-GPU global-batch AdamW",
+          "max_parameter_abs_error_vs_reference": 5.3513795137405396e-06,
+          "losses": [
+            0.9995527267456055,
+            1.0053778886795044,
+            0.9940335750579834,
+            1.017966628074646,
+            1.0216723680496216
+          ],
+          "elapsed_seconds": 0.22679273306857795,
+          "peak_allocated_mib": 96.3935546875,
+          "peak_reserved_mib": 154.0
+        },
+        {
+          "mode": "bf16",
+          "status": "pass",
+          "optimizer_steps": 5,
+          "global_parameter_numel": 2099712,
+          "local_parameter_numel": 1049856,
+          "parameter_shard_fraction": 0.5,
+          "local_adam_moment_numel": 2099712,
+          "all_gradients_finite": true,
+          "parameters_updated": true,
+          "reference_comparison": "not performed for BF16",
+          "max_parameter_abs_error_vs_reference": null,
+          "losses": [
+            0.999555766582489,
+            1.0053726434707642,
+            0.9940353631973267,
+            1.017970323562622,
+            1.0216422080993652
+          ],
+          "elapsed_seconds": 0.09739476104732603,
+          "peak_allocated_mib": 65.41015625,
+          "peak_reserved_mib": 136.0
+        }
+      ],
+      "status": "pass"
+    }
+  ],
+  "scope": "Small synthetic model; FP32 and BF16 each 5 AdamW optimizer steps. FP32 compared with unsharded global-batch reference. Not a throughput benchmark or full-model long-run validation.",
+  "historical_project_report": "reports/balanced50-fsdp/summary.json",
+  "initial_launch_issue": "Standalone rendezvous could not resolve container hostname with network disabled. Retried successfully with explicit 127.0.0.1 rendezvous."
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "g1_milk_language_sidecar_validation/1",
+  "status": "annotation_structure_and_source_checks_passed",
+  "bank_version": "milk_language_v1",
+  "bank_sha256": "e277cc803e58a2be0459d02eee8e07b2c159e86371cbf0be7c34e40ad9d99a99",
+  "source_manifest": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/prepared/manifest.json",
+  "source_files_sha256": {
+    "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/prepared/manifest.json": "0f3f43cdc2512b3a7540a59d8c3e692f93405e839b95c7d82517757aa16b0cd2",
+    "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/data/chunk-000/file-000.parquet": "b9b3145416e60976090672e69bbe355ea51068fc3222a9bc505a44bcf7d04a04",
+    "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/meta/info.json": "f53175a492f16d9e26e7ef84e40ec4055f4265c4b045cd40b3b7062d014d1374",
+    "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/meta/tasks.parquet": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+    "/mnt/data/VLA_data/milk_left_20260930/alignment/source_nearest_v1/plan.json": "53aeda08d7e02240992afd892db3b618133a8ad3d9f0cc8ad8a3b9adb582cbc7",
+    "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/data/chunk-000/file-000.parquet": "4892ca0ccdff7cecb1524c6924b2557a9bf4e832b8a878432837913bf8cab32b",
+    "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/meta/info.json": "3daafa5176d560358e93357ccf018896ef5f88c6e9d264fe6deafc78baa2a943",
+    "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/meta/tasks.parquet": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+    "/mnt/data/VLA_data/milk_left_20260930_145800/alignment/source_nearest_v1/plan.json": "fdfd870003cfa55b958251909dce2446dc3ef0f2d1f50076d941ea5591581656",
+    "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/data/chunk-000/file-000.parquet": "720ced4173751aeae087df92480482ddf2eef2e8ca4080b49921283d7e1f1337",
+    "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/meta/info.json": "09235a5c423b9fb54b8b9e8f67f74cc834513b8bda25a85bda6a682ac979ed74",
+    "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/meta/tasks.parquet": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+    "/mnt/data/VLA_data/milk_left_20260930_154454/alignment/source_nearest_v1/plan.json": "cc04d9e56b2a364d0b8715edd9b4a929f578b6f09e093ca6b46ae62f7b2abfb2",
+    "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/data/chunk-000/file-000.parquet": "ba527d86f264285e2ae0947b29da986cabe1603576c95eb32bb89494d273f76a",
+    "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/meta/info.json": "3f43787e407fd1999c8fb8ec464e1729786bdb43b202229eb3b4892fadddbdf8",
+    "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/meta/tasks.parquet": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+    "/mnt/data/VLA_data/milk_left_20261009_100031/alignment/source_nearest_v1/plan.json": "de001b92a8f2d7c2657cf85cccb7983a7d8d7e75c79007487dc0f76427e44c34",
+    "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/data/chunk-000/file-000.parquet": "cd00ed1f70bc2ddab5fca66f4c0b7493836aa31d702f84efc167f5845cdfffce",
+    "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/meta/info.json": "3d16bb098e1c4724fd3097f0c75f11aa10e908f97d599917dd441fcf3843f38f",
+    "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/meta/tasks.parquet": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+    "/mnt/data/VLA_data/milk_left_20261009_103445/alignment/source_nearest_v1/plan.json": "3c50e97016ebb5ae8270c844ae38c4df807bd37fa05e96e63975eee110ed0af8"
+  },
+  "episode_counts": {
+    "train": 40,
+    "validation": 9,
+    "excluded": 1,
+    "test": 9
+  },
+  "eligible_window_counts": {
+    "train": 4431,
+    "validation": 948,
+    "test": 1008
+  },
+  "variant_counts": {
+    "train": 8,
+    "validation_only": 2,
+    "test_only": 2
+  },
+  "canonical_in_training_pool": true,
+  "heldout_variants_in_training_pool": 0,
+  "nontraining_episodes_with_training_variants": 0,
+  "original_dataset_files_modified": false,
+  "active_training_loader_modified": false,
+  "training_started": false,
+  "language_sampler_integrated": false,
+  "physical_sync_certified": false,
+  "semantic_review": "Assistant checked text equivalence; lexical checks are guards, not a semantic proof.",
+  "scope": "Language annotations only; no new full-video success audit or training-readiness certification."
+}

@@ -1,0 +1,383 @@
+{
+  "threshold_ms": 300,
+  "robot_motion_commands": 0,
+  "runs": [
+    {
+      "directory": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_four_clients_20261028_101033_3214796",
+      "phases": {
+        "single_observer": {
+          "observer": {
+            "samples": 301,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 196.178164,
+            "median_joint_age_ms": 14.335453,
+            "max_sdk_read_ms": 0.425451,
+            "max_rpc_ms": 1.42033
+          }
+        },
+        "adding_clients": {
+          "observer": {
+            "samples": 110,
+            "stale_joint_samples": 7,
+            "max_joint_age_ms": 409.33885,
+            "median_joint_age_ms": 113.73620700000001,
+            "max_sdk_read_ms": 0.281353,
+            "max_rpc_ms": 1.108463
+          },
+          "arm_reader": {
+            "samples": 82,
+            "stale_joint_samples": 4,
+            "max_joint_age_ms": 412.48185,
+            "median_joint_age_ms": 119.1937215,
+            "max_sdk_read_ms": 0.25339,
+            "max_rpc_ms": 1.095455
+          },
+          "stop_reader": {
+            "samples": 41,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 260.27307,
+            "median_joint_age_ms": 131.746255,
+            "max_sdk_read_ms": 0.27163,
+            "max_rpc_ms": 1.108594
+          }
+        },
+        "four_without_inference": {
+          "gripper_reader": {
+            "samples": 601,
+            "stale_joint_samples": 2,
+            "max_joint_age_ms": 373.401111,
+            "median_joint_age_ms": 15.381418,
+            "max_sdk_read_ms": 0.291895,
+            "max_rpc_ms": 1.306678
+          },
+          "arm_reader": {
+            "samples": 600,
+            "stale_joint_samples": 2,
+            "max_joint_age_ms": 383.300223,
+            "median_joint_age_ms": 15.483944000000001,
+            "max_sdk_read_ms": 0.346064,
+            "max_rpc_ms": 1.409179
+          },
+          "stop_reader": {
+            "samples": 600,
+            "stale_joint_samples": 2,
+            "max_joint_age_ms": 391.69114,
+            "median_joint_age_ms": 15.9525525,
+            "max_sdk_read_ms": 0.362604,
+            "max_rpc_ms": 1.205544
+          },
+          "observer": {
+            "samples": 600,
+            "stale_joint_samples": 2,
+            "max_joint_age_ms": 353.460494,
+            "median_joint_age_ms": 14.8049315,
+            "max_sdk_read_ms": 0.362749,
+            "max_rpc_ms": 1.275129
+          }
+        },
+        "four_with_inference": {
+          "arm_reader": {
+            "samples": 600,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 68.540437,
+            "median_joint_age_ms": 14.237745499999999,
+            "max_sdk_read_ms": 0.167781,
+            "max_rpc_ms": 0.833688
+          },
+          "stop_reader": {
+            "samples": 600,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 67.465407,
+            "median_joint_age_ms": 14.849875,
+            "max_sdk_read_ms": 0.139031,
+            "max_rpc_ms": 0.558189
+          },
+          "observer": {
+            "samples": 600,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 68.650926,
+            "median_joint_age_ms": 14.439266,
+            "max_sdk_read_ms": 0.129783,
+            "max_rpc_ms": 3.895936
+          },
+          "gripper_reader": {
+            "samples": 600,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 72.048338,
+            "median_joint_age_ms": 14.8677385,
+            "max_sdk_read_ms": 0.126778,
+            "max_rpc_ms": 0.71005
+          }
+        }
+      },
+      "shared_stale_frames": [
+        {
+          "joint_source_timestamp_ns": 1793153453361970944,
+          "workers": [
+            "arm_reader",
+            "observer"
+          ],
+          "max_age_ms": 409.33885,
+          "first_pc_time": "2026-10-28T10:10:53.593325+08:00"
+        },
+        {
+          "joint_source_timestamp_ns": 1793153454209326080,
+          "workers": [
+            "arm_reader",
+            "observer"
+          ],
+          "max_age_ms": 361.926034,
+          "first_pc_time": "2026-10-28T10:10:54.442896+08:00"
+        },
+        {
+          "joint_source_timestamp_ns": 1793153457217848320,
+          "workers": [
+            "arm_reader",
+            "gripper_reader",
+            "observer",
+            "stop_reader"
+          ],
+          "max_age_ms": 391.69114,
+          "first_pc_time": "2026-10-28T10:10:57.442884+08:00"
+        }
+      ],
+      "cleanup": {
+        "sampling_finished": true,
+        "errors": [],
+        "clients": [
+          "observer",
+          "arm_reader",
+          "stop_reader",
+          "gripper_reader"
+        ],
+        "samples": 5335,
+        "cleanup_confirmed": 4,
+        "cleanup_unconfirmed": 0,
+        "motion_commands_sent": 0,
+        "threshold_ms": 300
+      },
+      "network_counter_delta": {
+        "Ip:InDiscards": 0,
+        "Ip:ReasmReqds": 593730,
+        "Ip:ReasmOKs": 69497,
+        "Ip:ReasmFails": 0,
+        "Icmp:InErrors": 0,
+        "Udp:InErrors": 11119,
+        "Udp:RcvbufErrors": 11119,
+        "Udp:SndbufErrors": 0,
+        "UdpLite:InErrors": 0,
+        "UdpLite:RcvbufErrors": 0,
+        "UdpLite:SndbufErrors": 0
+      },
+      "sdk_socket_drops_observed": {},
+      "sdk_socket_drops_total": 0,
+      "sdk_socket_drop_increase_after_first_sample": 0
+    },
+    {
+      "directory": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_four_clients_20261028_101438_3219940",
+      "phases": {
+        "single_observer": {
+          "observer": {
+            "samples": 201,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 71.637974,
+            "median_joint_age_ms": 15.833291,
+            "max_sdk_read_ms": 0.276911,
+            "max_rpc_ms": 1.397784
+          }
+        },
+        "adding_clients": {
+          "observer": {
+            "samples": 118,
+            "stale_joint_samples": 18,
+            "max_joint_age_ms": 714.926432,
+            "median_joint_age_ms": 124.8617095,
+            "max_sdk_read_ms": 0.274461,
+            "max_rpc_ms": 1.168122
+          },
+          "arm_reader": {
+            "samples": 86,
+            "stale_joint_samples": 10,
+            "max_joint_age_ms": 729.152108,
+            "median_joint_age_ms": 125.69223,
+            "max_sdk_read_ms": 0.290285,
+            "max_rpc_ms": 1.066181
+          },
+          "stop_reader": {
+            "samples": 44,
+            "stale_joint_samples": 11,
+            "max_joint_age_ms": 733.660678,
+            "median_joint_age_ms": 149.894775,
+            "max_sdk_read_ms": 0.288205,
+            "max_rpc_ms": 1.077849
+          }
+        },
+        "four_without_inference": {
+          "gripper_reader": {
+            "samples": 601,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 241.590892,
+            "median_joint_age_ms": 17.06253,
+            "max_sdk_read_ms": 0.35602,
+            "max_rpc_ms": 1.454819
+          },
+          "observer": {
+            "samples": 600,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 246.575336,
+            "median_joint_age_ms": 16.659501499999998,
+            "max_sdk_read_ms": 0.281735,
+            "max_rpc_ms": 1.4367
+          },
+          "arm_reader": {
+            "samples": 600,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 241.887246,
+            "median_joint_age_ms": 17.461214,
+            "max_sdk_read_ms": 0.416359,
+            "max_rpc_ms": 3.439032
+          },
+          "stop_reader": {
+            "samples": 600,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 228.827125,
+            "median_joint_age_ms": 17.9881625,
+            "max_sdk_read_ms": 0.466565,
+            "max_rpc_ms": 1.5224
+          }
+        },
+        "four_with_inference": {
+          "observer": {
+            "samples": 300,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 112.289478,
+            "median_joint_age_ms": 15.9088115,
+            "max_sdk_read_ms": 0.243966,
+            "max_rpc_ms": 3.19479
+          },
+          "stop_reader": {
+            "samples": 300,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 114.941032,
+            "median_joint_age_ms": 16.765763,
+            "max_sdk_read_ms": 0.15543,
+            "max_rpc_ms": 1.962855
+          },
+          "arm_reader": {
+            "samples": 300,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 110.893159,
+            "median_joint_age_ms": 17.557047,
+            "max_sdk_read_ms": 0.146942,
+            "max_rpc_ms": 2.210113
+          },
+          "gripper_reader": {
+            "samples": 300,
+            "stale_joint_samples": 0,
+            "max_joint_age_ms": 107.082166,
+            "median_joint_age_ms": 17.6958385,
+            "max_sdk_read_ms": 0.138602,
+            "max_rpc_ms": 0.546058
+          }
+        }
+      },
+      "shared_stale_frames": [
+        {
+          "joint_source_timestamp_ns": 1793153694022818304,
+          "workers": [
+            "arm_reader",
+            "observer"
+          ],
+          "max_age_ms": 325.530431,
+          "first_pc_time": "2026-10-28T10:14:54.252674+08:00"
+        },
+        {
+          "joint_source_timestamp_ns": 1793153695350990336,
+          "workers": [
+            "arm_reader",
+            "observer",
+            "stop_reader"
+          ],
+          "max_age_ms": 547.289306,
+          "first_pc_time": "2026-10-28T10:14:55.571433+08:00"
+        },
+        {
+          "joint_source_timestamp_ns": 1793153695369357056,
+          "workers": [
+            "arm_reader",
+            "observer",
+            "stop_reader"
+          ],
+          "max_age_ms": 733.660678,
+          "first_pc_time": "2026-10-28T10:14:55.821411+08:00"
+        }
+      ],
+      "cleanup": {
+        "sampling_finished": true,
+        "errors": [],
+        "clients": [
+          "observer",
+          "arm_reader",
+          "stop_reader",
+          "gripper_reader"
+        ],
+        "samples": 4050,
+        "cleanup_confirmed": 4,
+        "cleanup_unconfirmed": 0,
+        "motion_commands_sent": 0,
+        "threshold_ms": 300
+      },
+      "network_counter_delta": {
+        "Ip:InDiscards": 0,
+        "Ip:ReasmReqds": 448443,
+        "Ip:ReasmOKs": 52465,
+        "Ip:ReasmFails": 2,
+        "Icmp:InErrors": 0,
+        "Udp:InErrors": 9615,
+        "Udp:RcvbufErrors": 9615,
+        "Udp:SndbufErrors": 0,
+        "UdpLite:InErrors": 0,
+        "UdpLite:RcvbufErrors": 0,
+        "UdpLite:SndbufErrors": 0
+      },
+      "sdk_socket_drops_observed": {
+        "observer:633532061": 5049,
+        "observer:633532060": 145,
+        "observer:633532063": 19,
+        "observer:633532062": 0,
+        "observer:633532064": 0,
+        "observer:633532065": 0,
+        "arm_reader:633532146": 127,
+        "arm_reader:633532147": 2386,
+        "arm_reader:633532149": 0,
+        "arm_reader:633532151": 0,
+        "arm_reader:633532152": 0,
+        "arm_reader:633532150": 0,
+        "stop_reader:633539927": 1008,
+        "stop_reader:633539928": 1704,
+        "stop_reader:633539932": 0,
+        "stop_reader:633539931": 0,
+        "stop_reader:633539933": 0,
+        "stop_reader:633539934": 0,
+        "gripper_reader:633539982": 2206,
+        "gripper_reader:633539983": 1852,
+        "gripper_reader:633539989": 0,
+        "gripper_reader:633539987": 134,
+        "gripper_reader:633539988": 0,
+        "gripper_reader:633539990": 0
+      },
+      "sdk_socket_drops_total": 14630,
+      "sdk_socket_drop_increase_after_first_sample": 301
+    }
+  ],
+  "conclusion": {
+    "classification": "shared feedback stream stall during SDK participant startup, not isolated reader blocking",
+    "evidence": [
+      "All four clients observed the same stale joint timestamp in round1",
+      "Round2 own SDK UDP sockets recorded drops; host Udp:RcvbufErrors increased",
+      "Raw SDK getters remained sub-millisecond",
+      "Stable four-client inference phase did not reproduce300ms violation"
+    ],
+    "not_yet_proven": "Whether receive-buffer overflow/reader scheduling alone explains the stall or the robot publisher also pauses; simultaneous robot-side publication timestamps were not captured."
+  }
+}

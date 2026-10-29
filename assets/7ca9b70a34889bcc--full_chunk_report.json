@@ -1,0 +1,21 @@
+{
+  "completed_chunks": 0,
+  "requested_chunks": 3,
+  "error": "RuntimeError: continuous feedback protection: FeedbackUnavailable: G1\u5168\u8eab\u53cd\u9988\u65f6\u95f4\u6233\u8fc7\u671f\uff1a\u8fd4\u56de\u6570\u91cf=21\uff0c\u8865\u507f\u540e\u5e74\u9f84=+314.9ms\uff0c\u672a\u6765=-314.9ms\uff0c\u8f74\u95f4\u8de8\u5ea6=0.0ms\uff0c\u65f6\u949f\u8865\u507f=+73.712ms",
+  "elapsed_s": 3.048133136006072,
+  "mode": "full-chunk-execute",
+  "checkpoint_step": 20000,
+  "action_steps": 50,
+  "action_dt_s": 0.1,
+  "sdk_points_per_chunk": 51,
+  "gripper_policy": "model_sequence_60mm_s",
+  "joint_speed_limit_rad_s": 1.0,
+  "gripper_speed_m_s": 0.06,
+  "gripper_commands": 4,
+  "acceleration_policy": "capture-style velocity limiting; no extra software acceleration cap",
+  "stationary_verified": true,
+  "commands": 1,
+  "cleanup_confirmed": 2,
+  "cleanup_unconfirmed": 0,
+  "passed": false
+}

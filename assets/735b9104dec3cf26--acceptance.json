@@ -1,0 +1,38 @@
+{
+  "feature": "screen-fixed dual gripper chart",
+  "default_corner": "Top right",
+  "panel_pixels": [
+    480,
+    320
+  ],
+  "camera_changes_tested": 7,
+  "camera_independent_geometry": true,
+  "resize_anchor_verified": true,
+  "disable_enable_verified": true,
+  "paired_curve_points_each": 50,
+  "python_regression": {
+    "tests": 47,
+    "passed": true,
+    "failures": 0,
+    "errors": 0
+  },
+  "qt_chart_test_passed": true,
+  "real_rviz_plugin_loaded": true,
+  "robot_connected": false,
+  "source_sha256": {
+    "g1_rviz_sim/hud_plugin/CMakeLists.txt": "d5e0a55feee7377687f361047654511daad23afc0fb1bdc2607ffd934c5c14d5",
+    "g1_rviz_sim/hud_plugin/package.xml": "96e05901265a306ab0701837ecae683aca4533586b4f8016c2ce0358693ecda4",
+    "g1_rviz_sim/hud_plugin/plugin_description.xml": "079ea563b5efadac441714e280a4c0f1a2f6181093449e8285b8434ee44321a0",
+    "g1_rviz_sim/hud_plugin/src/gripper_display.cpp": "f6b0d85ab6c2c22eddca41e8ae77e88a8b9c412e7d8df03943963b3c202e67de",
+    "g1_rviz_sim/hud_plugin/src/chart_widget.cpp": "31d5d80db51cd41f101c63c4a8de6292d342aa69dd635f257352cd8eca2ba00e",
+    "g1_rviz_sim/hud_plugin/include/g1_gripper_hud/chart_widget.hpp": "39ab4d38fb5e1142bb006bf106f7007c986f37828e2bcc5a3ec0ea77a7288442",
+    "g1_rviz_sim/hud_plugin/include/g1_gripper_hud/gripper_display.hpp": "376178074cc02e387a0b60075e88e6774892f2dd83ae984f6effb109e87d389b",
+    "g1_rviz_sim/hud_plugin/test/rviz_hud_test.cpp": "7ac4bb584b6c755ccb0a33c4ed9e47d83423b545daf944b9fd4f0cb8ec2ce548",
+    "g1_rviz_sim/hud_plugin/test/chart_widget_test.cpp": "f4fa1308c2cb4bfc9299810261695331bcfb16a07b39e1bc2a8ff816618bd914",
+    "g1_rviz_sim/g1_rviz_sim/hud_plugin.py": "b9cfd105a03b76c39166d6cd9965acc9ba5a0c51f877f88ff4301c3c25fc489d",
+    "g1_rviz_sim/g1_rviz_sim/dual_node.py": "8c577307e3a2ceeef60b89674c293a90298314cad22a51f5c5fdce8a46434483",
+    "g1_rviz_sim/g1_rviz_sim/action_launcher.py": "10e0059057055157805dbc3e6ad86f24d5479994a983ab34a122beea0e898448",
+    "g1_milk_joint_deploy/dual_launcher.py": "0e2f3d01fe6dae983f523e0cda11e0fd512a51047f07dca106f4a0ed1adaf35a"
+  },
+  "preview_kind": "Chart widget rendered from recorded data during the RViz integration test"
+}

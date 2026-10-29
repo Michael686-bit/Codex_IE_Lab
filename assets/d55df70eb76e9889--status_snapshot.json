@@ -1,0 +1,86 @@
+{
+  "checked_at": "2026-10-29T13:51:32.268627+08:00",
+  "step": 2180,
+  "max_steps": 20000,
+  "percent": 10.9,
+  "training_status": "training",
+  "step_seconds": 2.9041982580019976,
+  "current_training_loss": 0.22369282133877277,
+  "peak_allocated_mib": 39517.40380859375,
+  "free_mib": 6607.8125,
+  "identity_unchanged": true,
+  "archive_root": "/home/catl/vla-g1-migration/milk_full50_20261029/milk_bf16_trajectory/runs/milk-pretrained-bf16-full50-20261029/retained_best_10k",
+  "windows": {
+    "10000": {
+      "state": "tracking",
+      "best_step": 2000,
+      "score": 1.7977184908777157,
+      "eligible": true,
+      "archive": "retained_best_10k/range_000001_010000/step_002000"
+    },
+    "20000": {
+      "state": "pending",
+      "best_step": null,
+      "score": null,
+      "eligible": null,
+      "archive": null
+    }
+  },
+  "worker": {
+    "state": "watching",
+    "pid": 7,
+    "last_success_at": 1793253089.25633,
+    "training_step": 2179,
+    "training_status": "training"
+  },
+  "containers": {
+    "milk-full50-train-milk-pretrained-bf16-full50-20261029": {
+      "status": "running",
+      "running": true,
+      "oom_killed": false
+    },
+    "milk-full50-retain-best10k-20261029": {
+      "status": "running",
+      "running": true,
+      "oom_killed": false
+    }
+  },
+  "archive_integrity": {
+    "trainable.safetensors": {
+      "exists": true,
+      "same_inode": true,
+      "bytes": 12753838934,
+      "links": 2
+    },
+    "training_state.pt": {
+      "exists": true,
+      "same_inode": true,
+      "bytes": 12538512369,
+      "links": 2
+    },
+    "metadata.json": {
+      "exists": true,
+      "same_inode": true,
+      "bytes": 4446069,
+      "links": 2
+    }
+  },
+  "retention_receipt": {
+    "container_name": "milk-full50-retain-best10k-20261029",
+    "container_id": "08e0d49945d869cd3d8a90ecf1c1dc570c225b7068bba4aa803d29ffb5a25694",
+    "script_sha256": "0284facecbf429a371d754feb71dc6978a28e9acc72b2a4bf70484c197ce60c0",
+    "run": "/home/catl/vla-g1-migration/milk_full50_20261029/milk_bf16_trajectory/runs/milk-pretrained-bf16-full50-20261029",
+    "archive_root": "/home/catl/vla-g1-migration/milk_full50_20261029/milk_bf16_trajectory/runs/milk-pretrained-bf16-full50-20261029/retained_best_10k",
+    "intervals": [
+      [
+        1,
+        10000
+      ],
+      [
+        10001,
+        20000
+      ]
+    ],
+    "training_source_or_config_modified": false
+  }
+}

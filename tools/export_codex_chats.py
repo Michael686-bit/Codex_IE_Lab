@@ -22,6 +22,7 @@ import re
 import shutil
 import socket
 import sqlite3
+import subprocess
 import sys
 import tempfile
 import threading
@@ -30,6 +31,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from collections import Counter
+from contextlib import contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Iterable
@@ -1426,12 +1428,40 @@ def write_sync_report(
     path.write_text("\n".join(lines), encoding="utf-8")
 
 
+@contextmanager
+def open_rollout(path: Path, *, header_only: bool = False):
+    """Read an original or zstd-compressed rollout without changing Codex state."""
+    if not path.name.endswith(".jsonl.zst"):
+        with path.open(encoding="utf-8", errors="replace") as stream:
+            yield stream
+        return
+    if shutil.which("zstd") is None:
+        raise RuntimeError("zstd is required to read compressed conversation history")
+    process = subprocess.Popen(
+        ["zstd", "-q", "-d", "-c", "--", str(path)],
+        stdout=subprocess.PIPE, stderr=subprocess.DEVNULL,
+        text=True, encoding="utf-8", errors="replace",
+    )
+    try:
+        yield process.stdout
+        if not header_only and process.wait(timeout=10) != 0:
+            raise RuntimeError(f"Cannot decompress rollout: {path.name}")
+    finally:
+        if process.poll() is None:
+            process.terminate()
+        if process.stdout:
+            process.stdout.close()
+        process.wait(timeout=10)
+
+
 def discover_rollouts(codex_home: Path) -> dict[str, list[Path]]:
     groups: dict[str, list[Path]] = {}
     for directory in ("sessions", "archived_sessions"):
-        for path in sorted((codex_home / directory).rglob("*.jsonl")):
+        for path in sorted((codex_home / directory).rglob("*.jsonl*")):
+            if not path.is_file() or not path.name.endswith((".jsonl", ".jsonl.zst")):
+                continue
             try:
-                with path.open(encoding="utf-8") as stream:
+                with open_rollout(path, header_only=True) as stream:
                     record = json.loads(stream.readline())
                 thread_id = record.get("payload", {}).get("id")
                 if record.get("type") == "session_meta" and thread_id:
@@ -1446,7 +1476,7 @@ def merged_rollout(paths: list[Path], target: Path, cutoff: datetime) -> None:
     # Keep one copy of each response item, ordered by its stored timestamp.
     records: dict[str, dict[str, Any]] = {}
     for path in paths:
-        with path.open(encoding="utf-8", errors="replace") as stream:
+        with open_rollout(path) as stream:
             for line in stream:
                 try:
                     record = json.loads(line)
@@ -1551,7 +1581,7 @@ def main() -> int:
             asset_store=asset_store,
             link_collector=link_collector,
         )
-        if not rollout.is_file():
+        if not segments:
             missing_rollouts += 1
         total_redactions += redaction_count
         parse_error_count += parse_errors
