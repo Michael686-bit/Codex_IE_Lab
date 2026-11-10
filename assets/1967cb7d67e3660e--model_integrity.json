@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "step": 16500,
+      "path": "/home/catl/vla-g1-migration/milk_full50_20261029/milk_bf16_trajectory/runs/milk-pretrained-bf16-full50-20261029/checkpoints/step_016500",
+      "identity": "71a34d5e521fc7fb070e4e69a6f7f7e749e9be28a148b578b727732b1ddcbd83",
+      "weights_sha256_match": true,
+      "optimizer_sha256_match": true,
+      "archive_same_weights_inode": true,
+      "archive_same_optimizer_inode": true,
+      "gripper_raw_prediction": {
+        "min_m": -0.007973914965987206,
+        "max_m": 0.10782181471586227,
+        "out_of_range_fraction_with_1um_tolerance": 0.3080555555555556
+      }
+    },
+    {
+      "step": 20000,
+      "path": "/home/catl/vla-g1-migration/milk_full50_20261029/milk_bf16_trajectory/runs/milk-pretrained-bf16-full50-20261029/checkpoints/step_020000",
+      "identity": "71a34d5e521fc7fb070e4e69a6f7f7e749e9be28a148b578b727732b1ddcbd83",
+      "weights_sha256_match": true,
+      "optimizer_sha256_match": true,
+      "gripper_raw_prediction": {
+        "min_m": -0.007596958428621292,
+        "max_m": 0.10820581018924713,
+        "out_of_range_fraction_with_1um_tolerance": 0.30527777777777776
+      }
+    }
+  ]
+}

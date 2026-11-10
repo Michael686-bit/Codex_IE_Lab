@@ -1,0 +1,37 @@
+{
+  "job": "1793437981625918467",
+  "pid": 3550186,
+  "status": "complete",
+  "phase": "evaluate",
+  "snapshot": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_3d_g1/control/snapshots/1793437981625918467",
+  "run_name": "milk-L2-point-visual-5k-mb2-20261031",
+  "run": "/mnt/data/VLA_data/smolvla_runs/lingbot_point_visual_g1/runs/milk-L2-point-visual-5k-mb2-20261031",
+  "started_at": 1793437981.6266072,
+  "gpu_uuid": "GPU-25d3bc21-79e1-c01d-3906-22a120990f4a",
+  "completed_phases": [
+    "tests",
+    "preflight",
+    "verify-preflight",
+    "train",
+    "verify-final",
+    "test-geometry"
+  ],
+  "log": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_3d_g1/control/recovery-assemble-1793468946140880721.log",
+  "container": "g1-l2-recover-assemble",
+  "updated_at": 1793472489.7393854,
+  "child_pid": 3557621,
+  "error": null,
+  "finished_at": 1793472491.079008,
+  "recovery_job": "1793468946140880721",
+  "recovery_reason": "Release full GPU memory between checkpoints using separate processes",
+  "previous_pipeline": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_3d_g1/control/history/evaluation-oom-1793437981625918467.json",
+  "evaluation_model": "assemble",
+  "recovery_completed": [
+    "l2_point_ablation",
+    "l2_validation_best",
+    "l0_step5000",
+    "l0_step20000",
+    "l1_step5000",
+    "assemble"
+  ]
+}

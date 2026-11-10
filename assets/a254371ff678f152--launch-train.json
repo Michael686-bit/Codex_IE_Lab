@@ -1,0 +1,11 @@
+{
+  "container_name": "milk-gpu1-r16-train-milk-pretrained-r16-full50-gpu1-20261029",
+  "container_id": "c4b13c9c4d21d920f654e50eabbc49b7dd2ec8be5ad3e49b52fc269d6a35cd59",
+  "started_at": 1793255325.4441922,
+  "physical_gpu_index": 1,
+  "physical_gpu_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+  "source_snapshot": "/home/lsy03/文档/ChatGPT/VLA G1 项目/milk_gpu1_trajectory/control/snapshots/7094bd32279ef6a4effc90e69a33403b2515cf3a542a31f96b597e86802896a9",
+  "source_key": "7094bd32279ef6a4effc90e69a33403b2515cf3a542a31f96b597e86802896a9",
+  "command_file": "/home/lsy03/文档/ChatGPT/VLA G1 项目/milk_gpu1_trajectory/control/1793255324878056103-train-command.json",
+  "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/milk_gpu1_trajectory/runs/milk-pretrained-r16-full50-gpu1-20261029"
+}

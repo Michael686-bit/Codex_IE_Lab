@@ -1,0 +1,96 @@
+{
+  "log": "/workspace/lerobot_runs/act_native1_20261106_172505_1289384/events.jsonl",
+  "diagnosis": "infeasible hard endpoint and fitting constraints in native 1s, independently confirmed by HiGHS LP",
+  "planning_start_reconstruction": "nearest logged continuous feedback; exact planner input not separately recorded",
+  "feedback_before_prediction_ms": 8.153316,
+  "nearest_feedback_velocity_rad_s": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "joint_results": [
+    {
+      "joint": 1,
+      "measured_rad": 1.6021475791931152,
+      "filtered_first_rad": 1.364017277956009,
+      "filtered_endpoint_rad": 1.4015581235289574,
+      "endpoint_change_deg": -11.492929224382792,
+      "lp_status": 2,
+      "constraints_feasible": false
+    },
+    {
+      "joint": 2,
+      "measured_rad": -0.9561977982521057,
+      "filtered_first_rad": -0.9959410987794399,
+      "filtered_endpoint_rad": -0.9775806069374084,
+      "endpoint_change_deg": -1.2251446918035271,
+      "lp_status": 0,
+      "constraints_feasible": true
+    },
+    {
+      "joint": 3,
+      "measured_rad": -0.5848318934440613,
+      "filtered_first_rad": -0.5589637793600559,
+      "filtered_endpoint_rad": -0.5404743105173111,
+      "endpoint_change_deg": 2.5415022911043432,
+      "lp_status": 0,
+      "constraints_feasible": true
+    },
+    {
+      "joint": 4,
+      "measured_rad": -1.8606692552566528,
+      "filtered_first_rad": -1.7760629653930664,
+      "filtered_endpoint_rad": -1.7352749556303024,
+      "endpoint_change_deg": 7.184564143588754,
+      "lp_status": 2,
+      "constraints_feasible": false
+    },
+    {
+      "joint": 5,
+      "measured_rad": -0.367100328207016,
+      "filtered_first_rad": -0.4089778456836939,
+      "filtered_endpoint_rad": -0.39834446646273136,
+      "endpoint_change_deg": -1.7901572565757284,
+      "lp_status": 0,
+      "constraints_feasible": true
+    },
+    {
+      "joint": 6,
+      "measured_rad": 0.047026149928569794,
+      "filtered_first_rad": -0.07469410821795464,
+      "filtered_endpoint_rad": -0.11672669090330601,
+      "endpoint_change_deg": -9.38234666294402,
+      "lp_status": 2,
+      "constraints_feasible": false
+    },
+    {
+      "joint": 7,
+      "measured_rad": 0.04551643878221512,
+      "filtered_first_rad": 0.18308871984481812,
+      "filtered_endpoint_rad": 0.25077590998262167,
+      "endpoint_change_deg": 11.760501404870364,
+      "lp_status": 2,
+      "constraints_feasible": false
+    }
+  ],
+  "native_planner_replay": "Fixed5 fit infeasible/nonconverged for left_arm_joint1: Positive directional derivative for linesearch; no retiming",
+  "spline_family_endpoint_reachable_bound_rad": 0.05463313896987347,
+  "spline_family_endpoint_reachable_bound_deg": 3.130248284525456,
+  "rest_to_rest_acceleration_only_endpoint_bound_rad": 0.125,
+  "j1_first_target_min_required_travel_rad": 0.03813030123710631,
+  "first_100ms_travel_upper_bound_from_jerk_rad": 0.00033333333333333343,
+  "inference_ms": 51.51214200304821,
+  "oldest_rgb_after_inference_ms": 534.3069429901734,
+  "raw_gripper_range_mm": [
+    102.85331308841705,
+    104.36397790908813
+  ],
+  "commands_sent": 0,
+  "cleanup_confirmed": 2,
+  "robot_connected_by_this_audit": false,
+  "controller_parameters_changed": false
+}

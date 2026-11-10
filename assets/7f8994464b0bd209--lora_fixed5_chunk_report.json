@@ -1,0 +1,48 @@
+{
+  "completed_chunks": 1,
+  "requested_chunks": 3,
+  "error": "RuntimeError: fresh model command heartbeat expired",
+  "elapsed_s": 7.4443408930674195,
+  "mode": "lora-fixed5-chunk-execute",
+  "checkpoint_step": 18500,
+  "tracking_time_basis": "per_joint_feedback_source_timestamp",
+  "tracking_checks": 123,
+  "max_aligned_tracking_error_rad": 0.015182187471180164,
+  "sdk_clients": 2,
+  "normal_feedback_channels": 1,
+  "independent_stop": true,
+  "action_steps": 50,
+  "nominal_action_dt_s": 0.1,
+  "reference_sample_s": 0.01,
+  "planned_durations_s": [
+    5.0
+  ],
+  "sdk_points_per_chunk": [
+    169
+  ],
+  "dense_points_per_chunk": [
+    501
+  ],
+  "transport_max_error_rad": [
+    4.9894717192966453e-05
+  ],
+  "sdk_packet_size_bound_bytes": [
+    22144
+  ],
+  "joint_speed_limit_rad_s": 0.5,
+  "acceleration_limit_rad_s2": 0.5,
+  "jerk_limit_rad_s3": 2.0,
+  "gripper_policy": "model_sequence_100ms_60mm_s",
+  "gripper_commands": 50,
+  "commands": 1,
+  "stationary_verified": true,
+  "cleanup_confirmed": 1,
+  "cleanup_unconfirmed": 0,
+  "time_scale": 1.0,
+  "fixed_duration_s": 5.0,
+  "fit_max_error_rad": [
+    0.02146811249954217
+  ],
+  "fit_error_limit_rad": 0.2,
+  "passed": false
+}

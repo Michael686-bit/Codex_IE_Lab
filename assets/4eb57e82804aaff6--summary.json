@@ -1,0 +1,1094 @@
+{
+  "target": "catl@10.34.216.18",
+  "cpu": {
+    "cpu_13_mode_2": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    },
+    "cpu_13_mode_1": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    },
+    "cpu_2_mode_3": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    },
+    "cpu_2_mode_2": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    },
+    "cpu_2_mode_1": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    },
+    "cpu_13_mode_3": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    },
+    "cpu_2_mode_0": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    },
+    "cpu_13_mode_0": {
+      "rounds": 8,
+      "errors": 0,
+      "exit": 0
+    }
+  },
+  "gpu_independent": {
+    "gpu_fill_check": {
+      "iterations": 150,
+      "bad_iterations": 0,
+      "bad_words": 0,
+      "source_bad_iterations": 0,
+      "examples": []
+    },
+    "h2d_pageable": {
+      "iterations": 150,
+      "bad_iterations": 1,
+      "bad_words": 1,
+      "source_bad_iterations": 0,
+      "examples": [
+        {
+          "iteration": 73,
+          "errors": 1,
+          "source_errors": 0
+        }
+      ]
+    },
+    "h2d_pinned": {
+      "iterations": 150,
+      "bad_iterations": 0,
+      "bad_words": 0,
+      "source_bad_iterations": 0,
+      "examples": []
+    },
+    "d2h_pageable": {
+      "iterations": 150,
+      "bad_iterations": 0,
+      "bad_words": 0,
+      "source_bad_iterations": 0,
+      "examples": []
+    },
+    "d2h_pinned": {
+      "iterations": 150,
+      "bad_iterations": 0,
+      "bad_words": 0,
+      "source_bad_iterations": 0,
+      "examples": []
+    },
+    "d2d_runtime": {
+      "iterations": 150,
+      "bad_iterations": 0,
+      "bad_words": 0,
+      "source_bad_iterations": 0,
+      "examples": []
+    },
+    "d2d_kernel": {
+      "iterations": 150,
+      "bad_iterations": 0,
+      "bad_words": 0,
+      "source_bad_iterations": 0,
+      "examples": []
+    }
+  },
+  "version_runs": {
+    "run_all_20261106_135938": {
+      "runtime_cu128_round2": {
+        "paths": {
+          "D2H_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "H2D_pageable_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 11,
+            "bad_words": 11
+          },
+          "H2D_pinned_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "D2D_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          }
+        },
+        "initial_failure": false,
+        "exit": 1
+      },
+      "runtime_cu128_round3": {
+        "paths": {
+          "D2H_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "H2D_pageable_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 13,
+            "bad_words": 14
+          },
+          "H2D_pinned_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 6,
+            "bad_words": 6
+          },
+          "D2D_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          }
+        },
+        "initial_failure": false,
+        "exit": 1
+      },
+      "runtime_cu129_round3": {
+        "paths": {
+          "D2H_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "H2D_pageable_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 6,
+            "bad_words": 6
+          },
+          "H2D_pinned_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 1,
+            "bad_words": 1
+          },
+          "D2D_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          }
+        },
+        "initial_failure": false,
+        "exit": 1
+      },
+      "runtime_cu129_round2": {
+        "paths": {
+          "D2H_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "H2D_pageable_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 4,
+            "bad_words": 4
+          },
+          "H2D_pinned_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "D2D_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          }
+        },
+        "initial_failure": false,
+        "exit": 1
+      },
+      "runtime_cu129_round1": {
+        "paths": {},
+        "initial_failure": true,
+        "exit": 1
+      },
+      "native_after": {
+        "paths": {
+          "D2H_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "H2D_pageable_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 6,
+            "bad_words": 6
+          },
+          "H2D_pinned_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "D2D_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 1,
+            "bad_words": 1
+          }
+        },
+        "initial_failure": false,
+        "exit": 1
+      },
+      "runtime_cu128_round1": {
+        "paths": {
+          "D2H_pageable": {
+            "copies": 150,
+            "bad_copies": 1,
+            "bad_words": 1
+          },
+          "H2D_pageable_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 12,
+            "bad_words": 12
+          },
+          "H2D_pinned_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 12,
+            "bad_words": 12
+          },
+          "D2D_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          }
+        },
+        "initial_failure": false,
+        "exit": 1
+      },
+      "native_before": {
+        "paths": {
+          "D2H_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          },
+          "H2D_pageable_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 5,
+            "bad_words": 5
+          },
+          "H2D_pinned_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 3,
+            "bad_words": 4
+          },
+          "D2D_pinned_readback": {
+            "copies": 150,
+            "bad_copies": 0,
+            "bad_words": 0
+          }
+        },
+        "initial_failure": false,
+        "exit": 1
+      },
+      "cu129_round1": {
+        "environment": {
+          "device": "NVIDIA RTX PRO 5000 Blackwell",
+          "torch": "2.8.0+cu129",
+          "cuda": "12.9",
+          "bytes_per_copy": 64000000,
+          "copies_per_path": 150
+        },
+        "status": "mismatch",
+        "tests": {
+          "d2h_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "d2h_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "h2d_pageable": {
+            "copies": 150,
+            "bad_copies": 1,
+            "examples": [
+              {
+                "iteration": 11,
+                "values": [
+                  {
+                    "index": 11469028,
+                    "expected": 1646810117,
+                    "actual": 1646810119,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "h2d_pinned": {
+            "copies": 150,
+            "bad_copies": 1,
+            "examples": [
+              {
+                "iteration": 8,
+                "values": [
+                  {
+                    "index": 2471111,
+                    "expected": 1692166322,
+                    "actual": 1692166320,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "finished_at_unix": 1793944821.6714659
+      },
+      "cu128_round3": {
+        "environment": {
+          "device": "NVIDIA RTX PRO 5000 Blackwell",
+          "torch": "2.8.0+cu128",
+          "cuda": "12.8",
+          "bytes_per_copy": 64000000,
+          "copies_per_path": 150
+        },
+        "status": "mismatch",
+        "tests": {
+          "d2h_pageable": {
+            "copies": 150,
+            "bad_copies": 44,
+            "examples": [
+              {
+                "iteration": 2,
+                "values": [
+                  {
+                    "index": 5802823,
+                    "expected": 1385214680,
+                    "actual": 1385214682,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 11,
+                "values": [
+                  {
+                    "index": 5802823,
+                    "expected": 1385214680,
+                    "actual": 1385214682,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 14,
+                "values": [
+                  {
+                    "index": 5802823,
+                    "expected": 1385214680,
+                    "actual": 1385214682,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 22,
+                "values": [
+                  {
+                    "index": 5802823,
+                    "expected": 1385214680,
+                    "actual": 1385214682,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 25,
+                "values": [
+                  {
+                    "index": 5802823,
+                    "expected": 1385214680,
+                    "actual": 1385214682,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "d2h_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "h2d_pageable": {
+            "copies": 150,
+            "bad_copies": 1,
+            "examples": [
+              {
+                "iteration": 110,
+                "values": [
+                  {
+                    "index": 11712479,
+                    "expected": 1179253872,
+                    "actual": 1179253874,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "h2d_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          }
+        },
+        "finished_at_unix": 1793944880.181889
+      },
+      "cu129_round3": {
+        "environment": {
+          "device": "NVIDIA RTX PRO 5000 Blackwell",
+          "torch": "2.8.0+cu129",
+          "cuda": "12.9",
+          "bytes_per_copy": 64000000,
+          "copies_per_path": 150
+        },
+        "status": "mismatch",
+        "tests": {
+          "d2h_pageable": {
+            "copies": 150,
+            "bad_copies": 24,
+            "examples": [
+              {
+                "iteration": 3,
+                "values": [
+                  {
+                    "index": 14715371,
+                    "expected": 1433284953,
+                    "actual": 1433284955,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 9,
+                "values": [
+                  {
+                    "index": 14715371,
+                    "expected": 1433284953,
+                    "actual": 1433284955,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 12,
+                "values": [
+                  {
+                    "index": 7894600,
+                    "expected": 1059215625,
+                    "actual": 1059215627,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 36,
+                "values": [
+                  {
+                    "index": 14715371,
+                    "expected": 1433284953,
+                    "actual": 1433284955,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 39,
+                "values": [
+                  {
+                    "index": 14715371,
+                    "expected": 1433284953,
+                    "actual": 1433284955,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "d2h_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "h2d_pageable": {
+            "copies": 150,
+            "bad_copies": 4,
+            "examples": [
+              {
+                "iteration": 2,
+                "values": [
+                  {
+                    "index": 78587,
+                    "expected": 332872085,
+                    "actual": 332872087,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 59,
+                "values": [
+                  {
+                    "index": 8789451,
+                    "expected": 1124461067,
+                    "actual": 1124461065,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 76,
+                "values": [
+                  {
+                    "index": 14592623,
+                    "expected": 1927916442,
+                    "actual": 1927916440,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 136,
+                "values": [
+                  {
+                    "index": 14592623,
+                    "expected": 1927916442,
+                    "actual": 1927916440,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "h2d_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          }
+        },
+        "finished_at_unix": 1793944899.658261
+      },
+      "cu129_round2": {
+        "environment": {
+          "device": "NVIDIA RTX PRO 5000 Blackwell",
+          "torch": "2.8.0+cu129",
+          "cuda": "12.9",
+          "bytes_per_copy": 64000000,
+          "copies_per_path": 150
+        },
+        "status": "mismatch",
+        "tests": {
+          "d2h_pageable": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "d2h_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "h2d_pageable": {
+            "copies": 150,
+            "bad_copies": 14,
+            "examples": [
+              {
+                "iteration": 16,
+                "values": [
+                  {
+                    "index": 777555,
+                    "expected": 1584247365,
+                    "actual": 1584247367,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 30,
+                "values": [
+                  {
+                    "index": 13544423,
+                    "expected": 1564796818,
+                    "actual": 1564796816,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 41,
+                "values": [
+                  {
+                    "index": 10331703,
+                    "expected": 500499633,
+                    "actual": 500499635,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 48,
+                "values": [
+                  {
+                    "index": 13544423,
+                    "expected": 1564796818,
+                    "actual": 1564796816,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 56,
+                "values": [
+                  {
+                    "index": 6410863,
+                    "expected": 1916075538,
+                    "actual": 1916075536,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "h2d_pinned": {
+            "copies": 150,
+            "bad_copies": 5,
+            "examples": [
+              {
+                "iteration": 24,
+                "values": [
+                  {
+                    "index": 9479523,
+                    "expected": 486033692,
+                    "actual": 486033694,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 86,
+                "values": [
+                  {
+                    "index": 9479523,
+                    "expected": 486033692,
+                    "actual": 486033694,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 108,
+                "values": [
+                  {
+                    "index": 9479523,
+                    "expected": 486033692,
+                    "actual": 486033694,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 109,
+                "values": [
+                  {
+                    "index": 10872183,
+                    "expected": 1519938443,
+                    "actual": 1519938441,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 129,
+                "values": [
+                  {
+                    "index": 9479523,
+                    "expected": 486033692,
+                    "actual": 486033694,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "finished_at_unix": 1793944860.637753
+      },
+      "cu128_round2": {
+        "environment": {
+          "device": "NVIDIA RTX PRO 5000 Blackwell",
+          "torch": "2.8.0+cu128",
+          "cuda": "12.8",
+          "bytes_per_copy": 64000000,
+          "copies_per_path": 150
+        },
+        "status": "mismatch",
+        "tests": {
+          "d2h_pageable": {
+            "copies": 150,
+            "bad_copies": 12,
+            "examples": [
+              {
+                "iteration": 1,
+                "values": [
+                  {
+                    "index": 3174241,
+                    "expected": 1117388502,
+                    "actual": 1117388500,
+                    "xor": 2
+                  },
+                  {
+                    "index": 11033061,
+                    "expected": 254946451,
+                    "actual": 254946449,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 25,
+                "values": [
+                  {
+                    "index": 3437519,
+                    "expected": 2067685233,
+                    "actual": 2067685235,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 37,
+                "values": [
+                  {
+                    "index": 3437519,
+                    "expected": 2067685233,
+                    "actual": 2067685235,
+                    "xor": 2
+                  },
+                  {
+                    "index": 14715371,
+                    "expected": 1433284953,
+                    "actual": 1433284955,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 46,
+                "values": [
+                  {
+                    "index": 13923791,
+                    "expected": 2039925031,
+                    "actual": 2039925029,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 49,
+                "values": [
+                  {
+                    "index": 4739269,
+                    "expected": 1850402258,
+                    "actual": 1850402256,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "d2h_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "h2d_pageable": {
+            "copies": 150,
+            "bad_copies": 2,
+            "examples": [
+              {
+                "iteration": 6,
+                "values": [
+                  {
+                    "index": 8799591,
+                    "expected": 593505231,
+                    "actual": 593505229,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 32,
+                "values": [
+                  {
+                    "index": 941763,
+                    "expected": 1467863840,
+                    "actual": 1467863842,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "h2d_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          }
+        },
+        "finished_at_unix": 1793944841.1462393
+      },
+      "cu128_round1": {
+        "environment": {
+          "device": "NVIDIA RTX PRO 5000 Blackwell",
+          "torch": "2.8.0+cu128",
+          "cuda": "12.8",
+          "bytes_per_copy": 64000000,
+          "copies_per_path": 150
+        },
+        "status": "mismatch",
+        "tests": {
+          "d2h_pageable": {
+            "copies": 150,
+            "bad_copies": 8,
+            "examples": [
+              {
+                "iteration": 19,
+                "values": [
+                  {
+                    "index": 2398827,
+                    "expected": 846400739,
+                    "actual": 846400737,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 34,
+                "values": [
+                  {
+                    "index": 2398827,
+                    "expected": 846400739,
+                    "actual": 846400737,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 56,
+                "values": [
+                  {
+                    "index": 2398827,
+                    "expected": 846400739,
+                    "actual": 846400737,
+                    "xor": 2
+                  },
+                  {
+                    "index": 14189635,
+                    "expected": 29736104,
+                    "actual": 29736106,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 62,
+                "values": [
+                  {
+                    "index": 2398827,
+                    "expected": 846400739,
+                    "actual": 846400737,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 95,
+                "values": [
+                  {
+                    "index": 2398827,
+                    "expected": 846400739,
+                    "actual": 846400737,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "d2h_pinned": {
+            "copies": 150,
+            "bad_copies": 0,
+            "examples": []
+          },
+          "h2d_pageable": {
+            "copies": 150,
+            "bad_copies": 18,
+            "examples": [
+              {
+                "iteration": 3,
+                "values": [
+                  {
+                    "index": 8789451,
+                    "expected": 1124461067,
+                    "actual": 1124461065,
+                    "xor": 2
+                  },
+                  {
+                    "index": 12547044,
+                    "expected": 1660853751,
+                    "actual": 1660853749,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 6,
+                "values": [
+                  {
+                    "index": 8789451,
+                    "expected": 1124461067,
+                    "actual": 1124461065,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 10,
+                "values": [
+                  {
+                    "index": 2981079,
+                    "expected": 923547511,
+                    "actual": 923547509,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 14,
+                "values": [
+                  {
+                    "index": 8789451,
+                    "expected": 1124461067,
+                    "actual": 1124461065,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 19,
+                "values": [
+                  {
+                    "index": 8789451,
+                    "expected": 1124461067,
+                    "actual": 1124461065,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          },
+          "h2d_pinned": {
+            "copies": 150,
+            "bad_copies": 15,
+            "examples": [
+              {
+                "iteration": 61,
+                "values": [
+                  {
+                    "index": 864993,
+                    "expected": 515269385,
+                    "actual": 515269387,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 71,
+                "values": [
+                  {
+                    "index": 864993,
+                    "expected": 515269385,
+                    "actual": 515269387,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 79,
+                "values": [
+                  {
+                    "index": 864993,
+                    "expected": 515269385,
+                    "actual": 515269387,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 89,
+                "values": [
+                  {
+                    "index": 864993,
+                    "expected": 515269385,
+                    "actual": 515269387,
+                    "xor": 2
+                  }
+                ]
+              },
+              {
+                "iteration": 92,
+                "values": [
+                  {
+                    "index": 864993,
+                    "expected": 515269385,
+                    "actual": 515269387,
+                    "xor": 2
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "finished_at_unix": 1793944805.7090263
+      }
+    }
+  },
+  "initial": {
+    "h2d_probe": {
+      "status": "mismatch",
+      "issue_count": 2,
+      "copies": 150
+    },
+    "frozen_probe": {
+      "status": "unstable_before_update",
+      "issue_count": 7,
+      "copies": null
+    },
+    "h2d_pinned_probe": {
+      "status": "mismatch",
+      "issue_count": 1,
+      "copies": 150
+    },
+    "pinned_probe": {
+      "status": "pass",
+      "issue_count": 0,
+      "copies": 150
+    },
+    "transfer_probe": {
+      "status": "mismatch",
+      "issue_count": 38,
+      "copies": 150
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "checkpoint_integrity": {
+    "step": 10000,
+    "identity": "71a34d5e521fc7fb070e4e69a6f7f7e749e9be28a148b578b727732b1ddcbd83",
+    "weights_sha256_match": true,
+    "optimizer_sha256_match": true,
+    "archive_same_weights_inode": true,
+    "archive_same_optimizer_inode": true
+  },
+  "incomplete_checkpoints": [
+    {
+      "name": ".step_010249-a839afd3b4c64225a0330228dbe79f84.incomplete",
+      "files": []
+    }
+  ],
+  "gripper_numeric_audit": {
+    "baseline": {
+      "prediction": {
+        "samples": 7200,
+        "strict_out_of_range_fraction": 0.030833333333333334,
+        "out_of_range_fraction_with_1um_tolerance": 0.030833333333333334,
+        "min_m": -0.0023195662070065737,
+        "max_m": 0.10217364132404327
+      },
+      "target": {
+        "samples": 7200,
+        "strict_out_of_range_fraction": 0.46305555555555555,
+        "out_of_range_fraction_with_1um_tolerance": 0.0,
+        "min_m": 0.0,
+        "max_m": 0.10000000149011612
+      }
+    },
+    "step_010000": {
+      "prediction": {
+        "samples": 7200,
+        "strict_out_of_range_fraction": 0.31,
+        "out_of_range_fraction_with_1um_tolerance": 0.31,
+        "min_m": -0.008727828040719032,
+        "max_m": 0.10819777101278305
+      },
+      "target": {
+        "samples": 7200,
+        "strict_out_of_range_fraction": 0.46305555555555555,
+        "out_of_range_fraction_with_1um_tolerance": 0.0,
+        "min_m": 0.0,
+        "max_m": 0.10000000149011612
+      }
+    }
+  },
+  "docker_shutdown_log": "Oct 29 20:56:00 catl-System-Product-Name systemd[1]: Stopping docker.service - Docker Application Container Engine...\nOct 29 20:56:00 catl-System-Product-Name dockerd[2520]: time=\"2026-10-29T20:56:00.684543158+08:00\" level=info msg=\"Processing signal 'terminated'\"\nOct 29 20:56:00 catl-System-Product-Name dockerd[2520]: time=\"2026-10-29T20:56:00.722013997+08:00\" level=info msg=\"ignoring event\" container=08e0d49945d869cd3d8a90ecf1c1dc570c225b7068bba4aa803d29ffb5a25694 module=libcontainerd namespace=moby topic=/tasks/delete type=\"*events.TaskDelete\"\nOct 29 20:56:10 catl-System-Product-Name dockerd[2520]: time=\"2026-10-29T20:56:10.690466985+08:00\" level=info msg=\"Container failed to exit within 10s of signal 15 - using the force\" container=c382302b1154acc8660ba9b7e0cef84cc76fde5ac4daae99a1708a70e4462549\nOct 29 20:56:11 catl-System-Product-Name dockerd[2520]: time=\"2026-10-29T20:56:11.321038685+08:00\" level=info msg=\"ignoring event\" container=c382302b1154acc8660ba9b7e0cef84cc76fde5ac4daae99a1708a70e4462549 module=libcontainerd namespace=moby topic=/tasks/delete type=\"*events.TaskDelete\"\nOct 29 20:56:11 catl-System-Product-Name dockerd[2520]: time=\"2026-10-29T20:56:11.442419156+08:00\" level=info msg=\"stopping event stream following graceful shutdown\" error=\"<nil>\" module=libcontainerd namespace=moby\nOct 29 20:56:11 catl-System-Product-Name dockerd[2520]: time=\"2026-10-29T20:56:11.442615946+08:00\" level=info msg=\"Daemon shutdown complete\"\nOct 29 20:56:11 catl-System-Product-Name dockerd[2520]: time=\"2026-10-29T20:56:11.442678974+08:00\" level=info msg=\"stopping event stream following graceful shutdown\" error=\"context canceled\" module=libcontainerd namespace=plugins.moby\nOct 29 20:56:11 catl-System-Product-Name systemd[1]: docker.service: Deactivated successfully.\nOct 29 20:56:11 catl-System-Product-Name systemd[1]: Stopped docker.service - Docker Application Container Engine.\nOct 29 20:56:11 catl-System-Product-Name systemd[1]: docker.service: Consumed 7.348s CPU time.\n",
+  "boot_history": "reboot   system boot  7.0.0-38-generic Fri Oct 30 08:50   still running\nshutdown system down  7.0.0-38-generic Thu Oct 29 20:56 - 08:50  (11:54)\nreboot   system boot  7.0.0-38-generic Thu Oct 29 09:10 - 20:56  (11:45)\nshutdown system down  7.0.0-38-generic Thu Oct 29 09:09 - 09:10  (00:00)\n\nwtmp begins Mon Sep 21 09:23:38 2026\n"
+}

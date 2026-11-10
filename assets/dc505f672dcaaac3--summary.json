@@ -1,0 +1,243 @@
+{
+  "scope": "Saved 18K validation windows, seed 165; six distinct additional demonstrations and one rejected case",
+  "previous_samples_excluded": [
+    [
+      2,
+      773,
+      4,
+      "episode_000006"
+    ],
+    [
+      5,
+      1408,
+      8,
+      "episode_000010"
+    ]
+  ],
+  "selection_note": "Chosen to show diverse cases and extremes; not a random or representative sample.",
+  "planner_start_velocity_assumed_zero": true,
+  "source": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_gpu0_trajectory/runs/bread-lora-r16-fourview-gpu0-20k-20261105/validation/step_018000.json",
+  "source_sha256": "3069055cb540c885dfd7bd99436efb548156152e4208a14bcf5da8593bbc72d9",
+  "planner_audit": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_bread_control_build_20261109/offline_planner_audit.json",
+  "samples": {
+    "C": {
+      "ref": [
+        3,
+        883,
+        5,
+        "episode_000007"
+      ],
+      "bundle": "bread_left8_20261104_201507",
+      "seed": 165,
+      "selection": "已通过离线规划的候选中，关节误差最小",
+      "mean_joint_mae_deg": 2.1047867393945463,
+      "per_joint_mae_deg": [
+        3.238118646252442,
+        1.4831155409054648,
+        2.5212941593870046,
+        1.785468549422795,
+        2.073858533917975,
+        1.8071089307212287,
+        1.8245428151549135
+      ],
+      "gripper_mae_mm": 5.380351643834729,
+      "reference_gripper_range_mm": 100.00000149011612,
+      "prediction_gripper_outside_0_100_ratio": 0.14,
+      "offline_plan_start_velocity_assumed_zero": true,
+      "offline_plan_fit_max_error_rad": 0.0772082904781255,
+      "offline_plan_gripper_first_below_50mm_s": 1.5,
+      "png": "sample_C.png",
+      "csv": "sample_C.csv",
+      "reference_first_below_50mm_s": 0.7000000000000001,
+      "prediction_first_below_50mm_s": 0.9,
+      "title": "闭爪 · 关节误差较小"
+    },
+    "D": {
+      "ref": [
+        1,
+        217,
+        1,
+        "episode_000003"
+      ],
+      "bundle": "bread_left8_20261104_192753",
+      "seed": 165,
+      "selection": "已通过离线规划的候选中，关节误差最大",
+      "mean_joint_mae_deg": 12.35638957957522,
+      "per_joint_mae_deg": [
+        9.142750384478383,
+        10.836742415252873,
+        3.885382069363834,
+        15.273808357841581,
+        11.002866481151596,
+        31.817003610189495,
+        4.536173738748787
+      ],
+      "gripper_mae_mm": 1.1339552700519562,
+      "reference_gripper_range_mm": 0.0,
+      "prediction_gripper_outside_0_100_ratio": 0.46,
+      "offline_plan_start_velocity_assumed_zero": true,
+      "offline_plan_fit_max_error_rad": 0.154952268188288,
+      "offline_plan_gripper_first_below_50mm_s": null,
+      "png": "sample_D.png",
+      "csv": "sample_D.csv",
+      "reference_first_below_50mm_s": null,
+      "prediction_first_below_50mm_s": null,
+      "title": "张爪保持 · 关节误差较大"
+    },
+    "E": {
+      "ref": [
+        5,
+        90,
+        0,
+        "episode_000002"
+      ],
+      "bundle": "bread_left8_20261105_101401",
+      "seed": 165,
+      "selection": "未重复示教中，张爪且七关节变化幅度之和最大",
+      "mean_joint_mae_deg": 5.999844996120587,
+      "per_joint_mae_deg": [
+        6.924103588081513,
+        9.26093191825306,
+        7.704017118781361,
+        9.570075978956458,
+        5.336167383677417,
+        2.3554063422611513,
+        0.8482126428331527
+      ],
+      "gripper_mae_mm": 8.716835139057366,
+      "reference_gripper_range_mm": 100.00000149011612,
+      "prediction_gripper_outside_0_100_ratio": 0.28,
+      "offline_plan_start_velocity_assumed_zero": true,
+      "offline_plan_fit_max_error_rad": 0.09972556413511469,
+      "offline_plan_gripper_first_below_50mm_s": 0.0,
+      "png": "sample_E.png",
+      "csv": "sample_E.csv",
+      "reference_first_below_50mm_s": 0.0,
+      "prediction_first_below_50mm_s": 0.0,
+      "title": "夹爪张开 · 大幅度运动"
+    },
+    "F": {
+      "ref": [
+        0,
+        222,
+        1,
+        "episode_000003"
+      ],
+      "bundle": "bread_left8_20261104_192052",
+      "seed": 165,
+      "selection": "未重复示教中，完整闭爪样本的夹爪误差较大",
+      "mean_joint_mae_deg": 5.491793796239099,
+      "per_joint_mae_deg": [
+        10.094099430193863,
+        4.153173569360091,
+        7.832983024199149,
+        5.468458999715944,
+        2.228973598459636,
+        4.540602167669576,
+        4.124265784075441
+      ],
+      "gripper_mae_mm": 19.845986619620817,
+      "reference_gripper_range_mm": 100.00000149011612,
+      "prediction_gripper_outside_0_100_ratio": 0.12,
+      "offline_plan_start_velocity_assumed_zero": true,
+      "offline_plan_fit_max_error_rad": 0.08719884531198074,
+      "offline_plan_gripper_first_below_50mm_s": 2.8000000000000003,
+      "png": "sample_F.png",
+      "csv": "sample_F.csv",
+      "reference_first_below_50mm_s": 3.2,
+      "prediction_first_below_50mm_s": 2.3000000000000003,
+      "title": "夹爪闭合 · 时序偏差"
+    },
+    "G": {
+      "ref": [
+        1,
+        2059,
+        10,
+        "episode_000012"
+      ],
+      "bundle": "bread_left8_20261104_192753",
+      "seed": 165,
+      "selection": "未重复示教中，持续闭爪且关节变化幅度较大",
+      "mean_joint_mae_deg": 4.935874110344851,
+      "per_joint_mae_deg": [
+        3.3868781173185694,
+        6.215252349224113,
+        5.126596557039001,
+        9.55410658686562,
+        5.992767741551677,
+        2.902892654429703,
+        1.3726247659852735
+      ],
+      "gripper_mae_mm": 4.23967792710755,
+      "reference_gripper_range_mm": 0.0,
+      "prediction_gripper_outside_0_100_ratio": 0.02,
+      "offline_plan_start_velocity_assumed_zero": true,
+      "offline_plan_fit_max_error_rad": 0.11440836882899674,
+      "offline_plan_gripper_first_below_50mm_s": 0.0,
+      "png": "sample_G.png",
+      "csv": "sample_G.csv",
+      "reference_first_below_50mm_s": 0.0,
+      "prediction_first_below_50mm_s": 0.0,
+      "title": "保持闭爪 · 手臂运动"
+    },
+    "H": {
+      "ref": [
+        4,
+        585,
+        3,
+        "episode_000004"
+      ],
+      "bundle": "bread_left8_20261105_095930",
+      "seed": 165,
+      "selection": "未重复示教中，完整张爪样本的夹爪误差较大",
+      "mean_joint_mae_deg": 5.7516316503199505,
+      "per_joint_mae_deg": [
+        2.2450616309363602,
+        6.7498931929225146,
+        5.644892452179147,
+        6.309690369594647,
+        9.600698577147345,
+        7.593622395797612,
+        2.117562933662027
+      ],
+      "gripper_mae_mm": 19.245734242649633,
+      "reference_gripper_range_mm": 100.00000149011612,
+      "prediction_gripper_outside_0_100_ratio": 0.18,
+      "offline_plan_start_velocity_assumed_zero": true,
+      "offline_plan_fit_max_error_rad": 0.07419274775093276,
+      "offline_plan_gripper_first_below_50mm_s": 0.0,
+      "png": "sample_H.png",
+      "csv": "sample_H.csv",
+      "reference_first_below_50mm_s": 0.0,
+      "prediction_first_below_50mm_s": 0.0,
+      "title": "夹爪张开 · 时序偏差"
+    },
+    "I": {
+      "title": "离线平滑规划拒绝",
+      "ref": [
+        1,
+        358,
+        1,
+        "episode_000003"
+      ],
+      "bundle": "bread_left8_20261104_192753",
+      "seed": 165,
+      "mean_joint_mae_deg": 3.992436525496012,
+      "gripper_mae_mm": 12.113004401471699,
+      "per_joint_mae_deg": [
+        5.08625602546118,
+        1.6371896504666696,
+        5.635215690542201,
+        6.804945132349843,
+        2.4882039259067876,
+        4.802092971835752,
+        1.49315228190965
+      ],
+      "offline_planner_passed": false,
+      "offline_planner_reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint4: Positive directional derivative for linesearch; no retiming",
+      "historical_audit_reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint4: Positive directional derivative for linesearch; no retiming",
+      "png": "sample_I_rejected.png",
+      "csv": "sample_I_rejected.csv"
+    }
+  }
+}

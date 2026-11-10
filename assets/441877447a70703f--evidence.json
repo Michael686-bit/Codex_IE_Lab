@@ -1,0 +1,263 @@
+{
+  "prepared_at": "2026-11-03T09:58:39.242092+08:00",
+  "comparison_scope": {
+    "episodes": 9,
+    "windows": 72,
+    "seeds": [
+      165,
+      498
+    ],
+    "predictions": 144,
+    "horizon": 50,
+    "dt_s": 0.1
+  },
+  "equal20k": {
+    "L0": {
+      "joint_mae_deg": 3.674941608727352,
+      "gripper_mae_mm": 8.864689544321102,
+      "front10_joint_mae_deg": 1.3868658050031726,
+      "front10_gripper_mae_mm": 7.274700464184985,
+      "speed_excess_percent": 3.5257936507936507,
+      "acceleration_rms": 6.353189409380645,
+      "jerk_rms": 113.82052543688536,
+      "gripper_outside_percent": 21.069444444444443,
+      "speed_max": 2.840210795402527,
+      "acceleration_max": 49.69235360622406,
+      "jerk_max": 751.1950731277466,
+      "smooth_excess": 1.0704142280605096,
+      "joint_reversal_percent": 48.95327178490444,
+      "first_joint_mae_deg": 0.34091543791621637,
+      "first_gripper_mae_mm": 5.353144503391466,
+      "any_overspeed_chunks": 140,
+      "gripper_min_mm": -4.456226713955402,
+      "gripper_max_mm": 106.52536898851395,
+      "fm_loss": 0.5422235272416083,
+      "comparison_score": 1.4436006615395331
+    },
+    "LoRA": {
+      "joint_mae_deg": 3.591611958976627,
+      "gripper_mae_mm": 9.001566213550076,
+      "front10_joint_mae_deg": 1.4216773084598437,
+      "front10_gripper_mae_mm": 7.368792387897985,
+      "speed_excess_percent": 1.972222222222222,
+      "acceleration_rms": 5.305384854534771,
+      "jerk_rms": 94.88400708570518,
+      "gripper_outside_percent": 18.58333333333334,
+      "speed_max": 2.370506525039673,
+      "acceleration_max": 39.138925075531006,
+      "jerk_max": 587.3662829399109,
+      "smooth_excess": 0.784393938856092,
+      "joint_reversal_percent": 46.28887269193391,
+      "first_joint_mae_deg": 0.34057377389056764,
+      "first_gripper_mae_mm": 5.662529767303365,
+      "any_overspeed_chunks": 140,
+      "gripper_min_mm": -3.827392589300871,
+      "gripper_max_mm": 105.39698600769043,
+      "fm_loss": 0.5510663057162666,
+      "comparison_score": 1.4014871340118724
+    },
+    "BF16": {
+      "joint_mae_deg": 4.244994113087372,
+      "gripper_mae_mm": 9.333739859211189,
+      "front10_joint_mae_deg": 1.5909555362443748,
+      "front10_gripper_mae_mm": 8.19795409175236,
+      "speed_excess_percent": 7.182539682539682,
+      "acceleration_rms": 8.303621448910793,
+      "jerk_rms": 147.80208856574268,
+      "gripper_outside_percent": 30.527777777777775,
+      "speed_max": 3.604423403739929,
+      "acceleration_max": 59.363189339637756,
+      "jerk_max": 851.1043787002563,
+      "smooth_excess": 1.6365767992582438,
+      "joint_reversal_percent": 53.079446064139944,
+      "first_joint_mae_deg": 0.38588631809626955,
+      "first_gripper_mae_mm": 7.238171493028744,
+      "any_overspeed_chunks": 143,
+      "gripper_min_mm": -7.596958428621292,
+      "gripper_max_mm": 108.20581018924713,
+      "fm_loss": 0.283919017589042,
+      "comparison_score": 1.6375625922398425
+    },
+    "L1": {
+      "joint_mae_deg": 3.6694090742563894,
+      "front10_joint_mae_deg": 1.4434299209513752,
+      "gripper_mae_mm": 8.552136580264605,
+      "front10_gripper_mae_mm": 7.512891182076468,
+      "speed_excess_percent": 2.928571428571429,
+      "acceleration_rms": 5.977565002456329,
+      "jerk_rms": 106.94886822677879,
+      "gripper_outside_percent": 21.333333333333336,
+      "speed_max": 2.636372745037079,
+      "acceleration_max": 46.43223285675049,
+      "jerk_max": 672.4419891834259,
+      "any_overspeed_chunks": 138,
+      "events": {
+        "target_close_samples": 56,
+        "missed_close_samples": 4,
+        "matched_close_samples": 52,
+        "mean_abs_timing_error_s_on_detected": 0.43269230769230776,
+        "mean_signed_timing_error_s_on_detected": 0.125,
+        "early_samples": 20,
+        "late_samples": 23,
+        "target_stays_open_samples": 26,
+        "extra_close_samples": 2,
+        "initially_closed_samples": 62
+      },
+      "fm_loss_948_windows": 0.5526339859281223
+    },
+    "L2": {
+      "joint_mae_deg": 3.725454367038152,
+      "front10_joint_mae_deg": 1.4186691835857559,
+      "gripper_mae_mm": 8.865617994548721,
+      "front10_gripper_mae_mm": 7.252253105993923,
+      "speed_excess_percent": 3.371031746031746,
+      "acceleration_rms": 6.253111541432476,
+      "jerk_rms": 112.04551638783677,
+      "gripper_outside_percent": 22.013888888888893,
+      "speed_max": 2.780304253101349,
+      "acceleration_max": 52.1499365568161,
+      "jerk_max": 747.1591830253601,
+      "any_overspeed_chunks": 141,
+      "events": {
+        "target_close_samples": 56,
+        "missed_close_samples": 5,
+        "matched_close_samples": 51,
+        "mean_abs_timing_error_s_on_detected": 0.43725490196078437,
+        "mean_signed_timing_error_s_on_detected": 0.13137254901960788,
+        "early_samples": 20,
+        "late_samples": 22,
+        "target_stays_open_samples": 26,
+        "extra_close_samples": 4,
+        "initially_closed_samples": 62
+      },
+      "fm_loss_948_windows": 0.5489753080759874
+    }
+  },
+  "prior_selected": {
+    "LoRA": {
+      "joint_mae_deg": 3.572236713367917,
+      "gripper_mae_mm": 8.896649382995621,
+      "front10_joint_mae_deg": 1.4180941843598296,
+      "front10_gripper_mae_mm": 7.31737330346631,
+      "speed_excess_percent": 1.9662698412698416,
+      "acceleration_rms": 5.308765190279867,
+      "jerk_rms": 94.91360401064897,
+      "gripper_outside_percent": 19.02777777777778,
+      "speed_max": 2.374749481678009,
+      "acceleration_max": 39.13896679878235,
+      "jerk_max": 590.2661979198456,
+      "smooth_excess": 0.7858017133459845,
+      "joint_reversal_percent": 46.44476838354389,
+      "first_joint_mae_deg": 0.34274714300908904,
+      "first_gripper_mae_mm": 5.70740357054294,
+      "any_overspeed_chunks": 140,
+      "gripper_min_mm": -4.057012498378754,
+      "gripper_max_mm": 105.39698600769043,
+      "fm_loss": 0.539781527208628,
+      "comparison_score": 1.3930295932699737
+    },
+    "BF16": {
+      "joint_mae_deg": 4.242708445619886,
+      "gripper_mae_mm": 9.334747616729922,
+      "front10_joint_mae_deg": 1.5884169134212582,
+      "front10_gripper_mae_mm": 8.230602373507958,
+      "speed_excess_percent": 7.1765873015873005,
+      "acceleration_rms": 8.325926142975028,
+      "jerk_rms": 148.1904027987989,
+      "gripper_outside_percent": 30.805555555555554,
+      "speed_max": 3.547699451446533,
+      "acceleration_max": 58.691900968551636,
+      "jerk_max": 870.5227673053741,
+      "smooth_excess": 1.6431673978184023,
+      "joint_reversal_percent": 53.02680596047943,
+      "first_joint_mae_deg": 0.3857876618794323,
+      "first_gripper_mae_mm": 7.271853710517146,
+      "any_overspeed_chunks": 143,
+      "gripper_min_mm": -7.9739149659872055,
+      "gripper_max_mm": 107.82181471586227,
+      "fm_loss": 0.2834892017523196,
+      "comparison_score": 1.6374442298484828
+    }
+  },
+  "gripper_events_equal20k": {
+    "L0": {
+      "needed": 56,
+      "miss": 4,
+      "open": 26,
+      "extra": 3,
+      "timing_mae_s": 0.4557692307692308
+    },
+    "LoRA": {
+      "needed": 56,
+      "miss": 5,
+      "open": 26,
+      "extra": 2,
+      "timing_mae_s": 0.4431372549019609
+    },
+    "BF16": {
+      "needed": 56,
+      "miss": 7,
+      "open": 26,
+      "extra": 3,
+      "timing_mae_s": 0.42040816326530617
+    },
+    "L1": {
+      "needed": 56,
+      "miss": 4,
+      "open": 26,
+      "extra": 2,
+      "timing_mae_s": 0.43269230769230776
+    },
+    "L2": {
+      "needed": 56,
+      "miss": 5,
+      "open": 26,
+      "extra": 4,
+      "timing_mae_s": 0.43725490196078437
+    }
+  },
+  "sources": {
+    "S1": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/l0_trajectory_comparison_20261102/comparison.json",
+      "sha256": "315814caecbf310d5736d3f910bf8d6dca4b4ac3dcdd77aaefda72ff6e257305"
+    },
+    "S2": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/l1_l2_l0_comparison_20261103/comparison.json",
+      "sha256": "19c03d93d3fff07bf675af3da047e4f927a025c1c7d7cf4c588aee231e8c0120"
+    },
+    "S3": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/l1_l2_training_20261103/validation_curves.json",
+      "sha256": "555383bf3476341618dc6e4cb4d30591c87bc5d48821efd0e0c8077eda3878d8"
+    },
+    "S4": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/milk_bf16_full50_20261031/训练完成报告.md",
+      "sha256": "cbace910ecba48767a9081cec6ae67b88105fe6548381fff06733a2b8bc4f368"
+    },
+    "S5": {
+      "path": "/mnt/data/VLA_data/smolvla_runs/lingbot_aux_g1/runs/milk-L1-aux20k-20261030/status.json",
+      "sha256": "ac148ea80da870d1b7c7a4f7bbfac4e5b191f8eebcd35dc35aef5c8aef473817"
+    },
+    "S6": {
+      "path": "/mnt/data/VLA_data/smolvla_runs/lingbot_point_visual_g1/runs/milk-L2-point-visual-20k-from5k-20261102/status.json",
+      "sha256": "fddda47f9a37ce76748c29715b67eef5e6ae6b73a627986a5c32e713cfee0775"
+    },
+    "S7": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/milk_gpu1_trajectory/README.md",
+      "sha256": "376ccb721508fec45b582c841d0a00d5ee2c731d9e987a0e5daa3dc827550346"
+    },
+    "S8": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_aux_g1/README.md",
+      "sha256": "6019345c8963fc4c3973f35a7ac1c2f735b0eb02905d286e4d7355da4da957e3"
+    },
+    "S9": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_3d_g1/README.md",
+      "sha256": "ae09bc83cd67b8855e880533d65e989b9c0d5212acf1d0f23dbc57b8483d1013"
+    },
+    "S10": {
+      "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/l0_trajectory_comparison_20261102/trajectory_examples/examples.json",
+      "sha256": "5bd6bb3e931027c0c111338c0da9852008c3b47131c18ca67259faf3299301f3"
+    }
+  },
+  "matching": "exact reference keys, targets, initial states verified across five final models",
+  "recommendation": "Prioritize validation of LoRA trajectory 18.5K against historical L0 20K; retain L1 20K as a secondary candidate. Recommendations do not change any training or deployment."
+}

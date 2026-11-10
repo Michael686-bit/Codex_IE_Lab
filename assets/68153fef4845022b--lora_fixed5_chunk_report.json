@@ -1,0 +1,60 @@
+{
+  "completed_chunks": 1,
+  "requested_chunks": 3,
+  "error": "RuntimeError: source feedback heartbeat expired",
+  "elapsed_s": 7.564224378999825,
+  "mode": "lora-fixed5-chunk-execute",
+  "supervision_contract": "chunk_phases/1",
+  "settling_timeout_s": 1.2,
+  "next_prediction_timeout_s": 1.2,
+  "settling_elapsed_s": [
+    0.4032936250000603
+  ],
+  "checkpoint_step": 18500,
+  "tracking_time_basis": "per_joint_feedback_source_timestamp",
+  "tracking_checks": 119,
+  "max_aligned_tracking_error_rad": 0.011842342760765456,
+  "sdk_clients": 2,
+  "normal_feedback_channels": 1,
+  "independent_stop": true,
+  "action_steps": 50,
+  "nominal_action_dt_s": 0.1,
+  "reference_sample_s": 0.01,
+  "planned_durations_s": [
+    5.0,
+    5.0
+  ],
+  "sdk_points_per_chunk": [
+    164,
+    157
+  ],
+  "dense_points_per_chunk": [
+    501,
+    501
+  ],
+  "transport_max_error_rad": [
+    4.991085054228961e-05,
+    4.902105624293718e-05
+  ],
+  "sdk_packet_size_bound_bytes": [
+    21504,
+    20608
+  ],
+  "joint_speed_limit_rad_s": 0.5,
+  "acceleration_limit_rad_s2": 0.5,
+  "jerk_limit_rad_s3": 2.0,
+  "gripper_policy": "model_sequence_100ms_60mm_s",
+  "gripper_commands": 51,
+  "commands": 2,
+  "stationary_verified": true,
+  "cleanup_confirmed": 1,
+  "cleanup_unconfirmed": 0,
+  "time_scale": 1.0,
+  "fixed_duration_s": 5.0,
+  "fit_max_error_rad": [
+    0.023257811976928222,
+    0.03726891617397565
+  ],
+  "fit_error_limit_rad": 0.2,
+  "passed": false
+}

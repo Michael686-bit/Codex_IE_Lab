@@ -1,0 +1,12 @@
+{
+  "status": "completed",
+  "step": 20000,
+  "optimizer_updates": 20000,
+  "best_step": 20000,
+  "best_score": 2.1018393766780923,
+  "baseline_score": 15.13394994211917,
+  "elapsed_s": 15649.343907564005,
+  "peak_allocated_mib": 1832.38671875,
+  "peak_reserved_mib": 2048.0,
+  "real_robot_ready": false
+}

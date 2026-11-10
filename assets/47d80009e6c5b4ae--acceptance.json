@@ -1,0 +1,96 @@
+{
+  "date": "2026-11-02",
+  "timezone": "Asia/Shanghai",
+  "status": "offline_and_remote_inference_passed",
+  "entry": "/home/lsy03/文档/ChatGPT/VLA G1 项目/g1_bf16_teach/run_teach_view.sh",
+  "model_verification": {
+    "checkpoint_step": 16500,
+    "full_parameters": 1672,
+    "reference_max_abs_error": 0.0,
+    "weights_sha256": "3cfcad3181a0eddf69f8dbf54281b01efe9490c7179b4b12f549891c187b1f6f"
+  },
+  "tests": {
+    "new_and_teaching_backend_passed": 17,
+    "rviz_regression_passed": 49,
+    "total_passed": 66
+  },
+  "http_inference": {
+    "checkpoint": "lingbot-milk-bf16-full50-16500",
+    "source_frames": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261015_172543_2412777/preview_frames",
+    "input_kind": "recorded_camera_frames",
+    "predictions": 3,
+    "shape": [
+      50,
+      8
+    ],
+    "repeated_outputs_identical": true,
+    "timings": [
+      {
+        "inference_ms": 412.694257000112,
+        "round_trip_ms": 858.7070039939135
+      },
+      {
+        "inference_ms": 395.6495500024175,
+        "round_trip_ms": 841.8368329294026
+      },
+      {
+        "inference_ms": 381.72145299904514,
+        "round_trip_ms": 797.2048749215901
+      }
+    ],
+    "robot_connected": false,
+    "motion_commands": 0,
+    "smoothing_velocity_assumed_zero": true
+  },
+  "ros_marker_check": {
+    "robot_connected": false,
+    "raw_points": 50,
+    "filtered_points": 50,
+    "fixed5_points": 101,
+    "gripper_points": 50,
+    "model": "lingbot-milk-bf16-full50-16500",
+    "events": "lerobot_runs/bf16_teach_20261102_201329_3719888/events.jsonl",
+    "stale_curves_grey": true,
+    "infeasible_clears_old_curve": true,
+    "passed": true
+  },
+  "sdk_container_import_and_basis": "passed; network none; no SDK initialization",
+  "rviz_render": {
+    "exit_code": 0,
+    "screenshot": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_bf16_teach_20261102/rviz_recorded_preview.png",
+    "log": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_bf16_teach_20261102/rviz_render.log"
+  },
+  "live_robot_teaching_verified": false,
+  "robot_motion_commands_sent": 0,
+  "cleanup": {
+    "remote_session_containers_remaining": 0,
+    "last_run": {
+      "exit_code": 0,
+      "cleanup_error": null,
+      "display_only": true,
+      "model_only_check": true
+    }
+  },
+  "source_sha256": {
+    "g1_bf16_teach/__init__.py": "a462fe9473341d76e65dab8f656cc9b1ecc37e731b4cade2bb43a6320648c745",
+    "g1_bf16_teach/adapter.py": "e06715523b3baf8438d905001a4ff0005193c8479afae431c2a2044a51a72c04",
+    "g1_bf16_teach/launcher.py": "4b5b552bea417c1d778a543045a756408cc79f2464d534fc1795ddfdd0d79942",
+    "g1_bf16_teach/profile.py": "244009deb3c7ad313cdf5fabdc562cf57c4dd62c7b06c81d34b4224bc363b3ec",
+    "g1_bf16_teach/reader.py": "a83a0eeeab29c13a35cb1d7544834d1d14aa39e23d9f7e9304d8d5cfb0055d2b",
+    "g1_bf16_teach/remote.py": "797ae50cf8fced36326bf90c2c994b0226c275e75fc283d1608c4f35bf200fce",
+    "g1_bf16_teach/ros_smoke.py": "acdba071ee4ebc1a5fe60d0091566b2fec3d589592d3f8b1fbe3889e87ca2af3",
+    "g1_bf16_teach/server.py": "a130e44808217311e4923ee9046e44d5e0591b48b18ec41851e50599b5294752",
+    "g1_bf16_teach/smoke.py": "d3924d6e2208a9f219103b2272321edfc1a219a589b7e630ed8bd4e2b53e68a6",
+    "g1_bf16_teach/smoothing.py": "41375281d535359ce42cc750a3c7bee0d5df5b93eb77cbda061a1180406d1645",
+    "g1_bf16_teach/test_teach.py": "aabec15d9bd99339340276286d5c3f3ff6830db2bb65cc10d07e1ab6fc3127e0",
+    "g1_bf16_teach/transport.py": "d3dcfcb7f1882e5d379c6506058525389dbad64821f76c4033aa5983ee4dc59b",
+    "g1_bf16_teach/view_data.py": "9a2083c1a981945185de47ce1023c7c9c7deedf3643882968905caa1bb1ae250",
+    "g1_bf16_teach/run_teach_view.sh": "e56147a395662773c98274e4fb1f5b4691c217396eb52e797b833441faf26e8b",
+    "g1_bf16_teach/README.md": "7de1001a72d2b54f8e93d2b89e94433332fabea28b0f4eab0fdee0f4fff37e27",
+    "g1_milk_joint_deploy/teach_backend.py": "dd1a0a01cb42a9f8e44e64b928e58725f983ccbd45e93e6e251c26e2a80585c3",
+    "g1_rviz_sim/g1_rviz_sim/action_view.py": "ca3bd8f5c9241b7e72de5ed92f3f98e9c7014d6c5e2c07e53a740c7b9623bb69",
+    "g1_rviz_sim/g1_rviz_sim/action_node.py": "60e68887a1c41c6fd64cb8c8ac81d883833879a57173fb138dddbc73157a085f",
+    "g1_rviz_sim/g1_rviz_sim/action_launcher.py": "7e7f1eb9d08289eaee861abb9d0b95391f0677db2c75f58dea376e30cdfb01f0",
+    "g1_rviz_sim/run_action_view.sh": "aa2b7fefee1bcc5a2ec21622aa6d8967d565251c8e487f5bba9b6d1c1a20d9a1"
+  }
+}

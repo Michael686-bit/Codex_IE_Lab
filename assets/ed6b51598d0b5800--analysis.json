@@ -1,0 +1,1265 @@
+{
+  "created_local": "2026-11-09T17:21:53.103718+08:00",
+  "model": "bread ACT 19K, 50 steps / 5 seconds",
+  "training_episodes": 35,
+  "validation_episodes": 8,
+  "selection": "earliest observation in each episode admitting a full valid 50-frame action window",
+  "training_range_method": "per-joint 10th to 90th percentile; descriptive marginal range, not a robot safety envelope",
+  "training_episodes_inside_all_seven_marginal_intervals": 6,
+  "training_manifest_sha256": "1b1c3e09c7a82f98cc8d93cd83777c4feb5ac1fcb90205258d245d8b9bee62ab",
+  "episode_source_plans_and_rows_verified": true,
+  "test_split_used": false,
+  "robot_connected": false,
+  "real_robot_motion_commanded": false,
+  "joint_statistics": [
+    {
+      "joint": 1,
+      "training_min_rad": 0.7254775166511536,
+      "training_p10_rad": 0.8983711838722229,
+      "training_p25_rad": 0.9767621159553528,
+      "training_median_rad": 1.0554755926132202,
+      "training_p75_rad": 1.1747183203697205,
+      "training_p90_rad": 1.232669472694397,
+      "training_max_rad": 1.6451228857040405,
+      "example_rad": 1.0830152034759521,
+      "failed_session_rad": 1.6959835290908813
+    },
+    {
+      "joint": 2,
+      "training_min_rad": -1.2022578716278076,
+      "training_p10_rad": -1.1574324369430542,
+      "training_p25_rad": -1.1264215111732483,
+      "training_median_rad": -1.0523585081100464,
+      "training_p75_rad": -0.9490436613559723,
+      "training_p90_rad": -0.9115969657897949,
+      "training_max_rad": -0.8676345944404602,
+      "example_rad": -0.9946666359901428,
+      "failed_session_rad": -0.9797579646110535
+    },
+    {
+      "joint": 3,
+      "training_min_rad": -0.860660195350647,
+      "training_p10_rad": -0.7533919453620911,
+      "training_p25_rad": -0.6992923021316528,
+      "training_median_rad": -0.6486359238624573,
+      "training_p75_rad": -0.5895163714885712,
+      "training_p90_rad": -0.501242834329605,
+      "training_max_rad": -0.41719651222229004,
+      "example_rad": -0.6939114332199097,
+      "failed_session_rad": -0.5151792764663696
+    },
+    {
+      "joint": 4,
+      "training_min_rad": -1.8963332176208496,
+      "training_p10_rad": -1.746991467475891,
+      "training_p25_rad": -1.6286312341690063,
+      "training_median_rad": -1.556509017944336,
+      "training_p75_rad": -1.4570400714874268,
+      "training_p90_rad": -1.3797947645187378,
+      "training_max_rad": -1.3031151294708252,
+      "example_rad": -1.4985535144805908,
+      "failed_session_rad": -1.5655462741851807
+    },
+    {
+      "joint": 5,
+      "training_min_rad": -0.5830569267272949,
+      "training_p10_rad": -0.5000064730644226,
+      "training_p25_rad": -0.4495880752801895,
+      "training_median_rad": -0.32086655497550964,
+      "training_p75_rad": -0.2215285301208496,
+      "training_p90_rad": -0.19658969938755033,
+      "training_max_rad": -0.1447942554950714,
+      "example_rad": -0.35451823472976685,
+      "failed_session_rad": -0.38649091124534607
+    },
+    {
+      "joint": 6,
+      "training_min_rad": -0.2620472013950348,
+      "training_p10_rad": -0.1913547545671463,
+      "training_p25_rad": -0.10741453990340233,
+      "training_median_rad": -0.028906142339110374,
+      "training_p75_rad": 0.06570902466773987,
+      "training_p90_rad": 0.12299160212278366,
+      "training_max_rad": 0.29047340154647827,
+      "example_rad": -0.16106769442558289,
+      "failed_session_rad": -0.5990667939186096
+    },
+    {
+      "joint": 7,
+      "training_min_rad": -0.16912239789962769,
+      "training_p10_rad": -0.08588939905166626,
+      "training_p25_rad": -0.04006403312087059,
+      "training_median_rad": 0.01895776577293873,
+      "training_p75_rad": 0.05207102373242378,
+      "training_p90_rad": 0.08504919111728669,
+      "training_max_rad": 0.16145168244838715,
+      "example_rad": 0.04611508920788765,
+      "failed_session_rad": 0.03995407372713089
+    }
+  ],
+  "train_gripper_mm_range": [
+    100.0,
+    100.0
+  ],
+  "validation_gripper_mm_range": [
+    100.0,
+    100.0
+  ],
+  "representative_validation_pose": {
+    "split": "validation",
+    "bundle": "bread_left8_20261105_095930",
+    "episode": "episode_000004",
+    "source_frame": 1,
+    "first_eligible_row": 1,
+    "ref": [
+      4,
+      519,
+      3,
+      "episode_000004"
+    ],
+    "state": [
+      1.0830152034759521,
+      -0.9946666359901428,
+      -0.6939114332199097,
+      -1.4985535144805908,
+      -0.35451823472976685,
+      -0.16106769442558289,
+      0.04611508920788765,
+      0.1
+    ],
+    "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000004.jsonl",
+    "rows_sha256": "ba2d566893c5d1841f2c9ac46d75c5b46e22dcf8a5f3e68ba669813923229bbd"
+  },
+  "representative_selection": "validation start with smallest RMS joint angle difference from training medoid",
+  "training_medoid": {
+    "split": "train",
+    "bundle": "bread_left8_20261104_192753",
+    "episode": "episode_000004",
+    "source_frame": 1,
+    "first_eligible_row": 1,
+    "ref": [
+      1,
+      433,
+      2,
+      "episode_000004"
+    ],
+    "state": [
+      1.1302316188812256,
+      -0.9785833954811096,
+      -0.6773500442504883,
+      -1.5836890935897827,
+      -0.43339839577674866,
+      -0.03425034135580063,
+      0.014980160631239414,
+      0.1
+    ],
+    "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000004.jsonl",
+    "rows_sha256": "faf865f9980f3bee3ffc56f41124f2f4c88897dd9d83e3d2286119aa394b440c"
+  },
+  "validation_pose_offline_planner": {
+    "feasible": true,
+    "duration_s": 5.0,
+    "fit_max_error_rad": 0.1054042552348956,
+    "gripper_clipped": 44,
+    "sdk_serialization_passed": true
+  },
+  "failed_session_reference_state": {
+    "time_local": "2026-11-09 15:20",
+    "state": [
+      1.6959835290908813,
+      -0.9797579646110535,
+      -0.5151792764663696,
+      -1.5655462741851807,
+      -0.38649091124534607,
+      -0.5990667939186096,
+      0.03995407372713089,
+      0.066
+    ],
+    "seconds_before_prediction": 0.013643347,
+    "is_live_reading": false
+  },
+  "controller_source_changed_since_offline_check": [],
+  "scope_limitations": [
+    "Training joint percentiles are independent marginals, not a permitted Cartesian combination.",
+    "The demonstration pose is not a collision-free or physical motion certificate.",
+    "Zero velocity assumed for offline planning; sensor sync and online causality remain unverified.",
+    "44 of 50 gripper model outputs required boundary clipping in the selected recorded validation window."
+  ],
+  "records": [
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192052",
+      "episode": "episode_000002",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        0,
+        1,
+        0,
+        "episode_000002"
+      ],
+      "state": [
+        0.9357041716575623,
+        -0.9502288103103638,
+        -0.41719651222229004,
+        -1.4473090171813965,
+        -0.49518829584121704,
+        0.04793721064925194,
+        0.04640306904911995,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000002.jsonl",
+      "rows_sha256": "475b0026312dc2e6dfce475a03d7e04c3a8d0f6abf1b03aac069b8a4513e1d29"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192052",
+      "episode": "episode_000004",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        0,
+        350,
+        2,
+        "episode_000004"
+      ],
+      "state": [
+        0.8920342326164246,
+        -0.9421758651733398,
+        -0.44116339087486267,
+        -1.3642349243164062,
+        -0.4787944257259369,
+        0.029361672699451447,
+        0.01895776577293873,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000004.jsonl",
+      "rows_sha256": "1464daf7586fe96daa6614188179f41399b14cedd5e1b55072dd54b6c888cd54"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000002",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        1,
+        0,
+        "episode_000002"
+      ],
+      "state": [
+        1.112830638885498,
+        -0.9493194222450256,
+        -0.6569768190383911,
+        -1.6146564483642578,
+        -0.5830569267272949,
+        -0.028906142339110374,
+        -0.07583630084991455,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000002.jsonl",
+      "rows_sha256": "18b1d85ee93a313b415d52dafca4c87a3ca3266b9f431e091879b411d7859ef5"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000004",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        433,
+        2,
+        "episode_000004"
+      ],
+      "state": [
+        1.1302316188812256,
+        -0.9785833954811096,
+        -0.6773500442504883,
+        -1.5836890935897827,
+        -0.43339839577674866,
+        -0.03425034135580063,
+        0.014980160631239414,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000004.jsonl",
+      "rows_sha256": "faf865f9980f3bee3ffc56f41124f2f4c88897dd9d83e3d2286119aa394b440c"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000006",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        840,
+        4,
+        "episode_000006"
+      ],
+      "state": [
+        1.1049225330352783,
+        -1.0792033672332764,
+        -0.8419642448425293,
+        -1.6927213668823242,
+        -0.3582078814506531,
+        0.1232219859957695,
+        0.05122017860412598,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000006.jsonl",
+      "rows_sha256": "b7a8f84277548fd54fd2dd92fe672c8bad057184f56cd1878453c95aac011c67"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000007",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        1052,
+        5,
+        "episode_000007"
+      ],
+      "state": [
+        1.1678870916366577,
+        -1.1345232725143433,
+        -0.6863856315612793,
+        -1.5877398252487183,
+        -0.19313813745975494,
+        -0.10903245955705643,
+        -0.02753954939544201,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000007.jsonl",
+      "rows_sha256": "de6c0cb87cb667b124abc0ab50cf4ee4786e7d5e75dca22d7bd49c782ec08e85"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000008",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        1247,
+        6,
+        "episode_000008"
+      ],
+      "state": [
+        1.2156567573547363,
+        -1.1032434701919556,
+        -0.860660195350647,
+        -1.6244127750396729,
+        -0.3389621078968048,
+        -0.19970405101776123,
+        0.16145168244838715,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000008.jsonl",
+      "rows_sha256": "e3a780ba409ec4800119033f2bf35ce2c5cf6fe55d4f65e1976b219a366bec52"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000009",
+      "source_frame": 2,
+      "first_eligible_row": 2,
+      "ref": [
+        1,
+        1446,
+        7,
+        "episode_000009"
+      ],
+      "state": [
+        1.0533183813095093,
+        -1.1256064176559448,
+        -0.5863642692565918,
+        -1.530048131942749,
+        -0.24845632910728455,
+        0.06665586680173874,
+        -0.13813059031963348,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000009.jsonl",
+      "rows_sha256": "205ce922c333ce433ca7ba08842338345a8b154290e6058d060bf729775cd53b"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000010",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        1629,
+        8,
+        "episode_000010"
+      ],
+      "state": [
+        1.0554755926132202,
+        -1.1478017568588257,
+        -0.5975815057754517,
+        -1.5038995742797852,
+        -0.20576907694339752,
+        0.06754423677921295,
+        -0.16912239789962769,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000010.jsonl",
+      "rows_sha256": "30b63ccbc431154a56067540c4411191a7d2563e5dae44c3db27cc588ee2b0c2"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000013",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        2165,
+        11,
+        "episode_000013"
+      ],
+      "state": [
+        1.0209355354309082,
+        -1.1582282781600952,
+        -0.7530903220176697,
+        -1.4503529071807861,
+        -0.2239135205745697,
+        -0.03698352724313736,
+        -0.07530920952558517,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000013.jsonl",
+      "rows_sha256": "63cd4f106b210ea06464bdc73d27d8602b39a78b5e5b3c4311ce6b016dcd82c5"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_195554",
+      "episode": "episode_000003",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        2,
+        188,
+        1,
+        "episode_000003"
+      ],
+      "state": [
+        0.8173236846923828,
+        -0.9908565878868103,
+        -0.46887221932411194,
+        -1.3031151294708252,
+        -0.4339970648288727,
+        -0.07358308136463165,
+        0.006782349199056625,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000003.jsonl",
+      "rows_sha256": "963dc95f39435cb0dcdefec9b9fb32981ddbbe2b881b697a86265619de9b02de"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_195554",
+      "episode": "episode_000004",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        2,
+        379,
+        2,
+        "episode_000004"
+      ],
+      "state": [
+        1.5054110288619995,
+        -1.0270249843597412,
+        -0.7302230596542358,
+        -1.8564752340316772,
+        -0.20176704227924347,
+        0.064762182533741,
+        -0.09259146451950073,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000004.jsonl",
+      "rows_sha256": "d1b87d472ce08f0bff5b62ddebe446faf1d9de3d680190c1444dd0bb58428102"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_195554",
+      "episode": "episode_000005",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        2,
+        561,
+        3,
+        "episode_000005"
+      ],
+      "state": [
+        0.973670244216919,
+        -0.9078766107559204,
+        -0.6260809898376465,
+        -1.4268641471862793,
+        -0.4927203953266144,
+        0.06449864059686661,
+        -0.013733995147049427,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000005.jsonl",
+      "rows_sha256": "56d13bc61ee9c94192693e19ab93a16d21e1dedc58158031c2c0a89e148f74e0"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_195554",
+      "episode": "episode_000008",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        2,
+        1132,
+        6,
+        "episode_000008"
+      ],
+      "state": [
+        0.7254775166511536,
+        -0.894718587398529,
+        -0.58746737241745,
+        -1.506056785583496,
+        -0.43660980463027954,
+        0.29047340154647827,
+        0.08340927958488464,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000008.jsonl",
+      "rows_sha256": "648e0b0b1279593d5a0fbc45132a562e9a5628ee5b66f1b7be2a2d7f5a88dfad"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_195554",
+      "episode": "episode_000009",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        2,
+        1296,
+        7,
+        "episode_000009"
+      ],
+      "state": [
+        1.0936564207077026,
+        -1.0523585081100464,
+        -0.6925936937332153,
+        -1.7639797925949097,
+        -0.23467522859573364,
+        0.1889912188053131,
+        -0.039500292390584946,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000009.jsonl",
+      "rows_sha256": "842dbd37a24810f5132fae2ac504f4d8cc91288e118ec539495732892d603708"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_195554",
+      "episode": "episode_000010",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        2,
+        1476,
+        8,
+        "episode_000010"
+      ],
+      "state": [
+        1.205422043800354,
+        -1.1686776876449585,
+        -0.6486359238624573,
+        -1.6328496932983398,
+        -0.17357996106147766,
+        -0.012726941145956516,
+        -0.016777848824858665,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000010.jsonl",
+      "rows_sha256": "213823856eabac64e80075709b94f522ca447e40b34a4b5fd452ce4be4d0f33e"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_201507",
+      "episode": "episode_000002",
+      "source_frame": 2,
+      "first_eligible_row": 2,
+      "ref": [
+        3,
+        2,
+        0,
+        "episode_000002"
+      ],
+      "state": [
+        1.1815495491027832,
+        -1.0470386743545532,
+        -0.7059909105300903,
+        -1.6076104640960693,
+        -0.35312724113464355,
+        -0.08170758932828903,
+        -0.040627773851156235,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000002.jsonl",
+      "rows_sha256": "869be8b453d3c74c84f301a600e3dc6afa7d2881ea3ceecf30fa6054eef4b81b"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_201507",
+      "episode": "episode_000003",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        3,
+        178,
+        1,
+        "episode_000003"
+      ],
+      "state": [
+        1.03102707862854,
+        -0.8676345944404602,
+        -0.6415166854858398,
+        -1.556509017944336,
+        -0.5032185912132263,
+        0.1226460263133049,
+        0.06329959630966187,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000003.jsonl",
+      "rows_sha256": "c3d0b228c294d78e66cd8b3f322d1d72d8cd1d79d807c340bc2ec642aaba0a3d"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_201507",
+      "episode": "episode_000004",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        3,
+        343,
+        2,
+        "episode_000004"
+      ],
+      "state": [
+        1.0218465328216553,
+        -0.9376466870307922,
+        -0.665029764175415,
+        -1.5076379776000977,
+        -0.45087090134620667,
+        0.08863479644060135,
+        0.038875460624694824,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000004.jsonl",
+      "rows_sha256": "4f72435aacb9274b6963b0b0c3ae6613d91c70f9e872cfcb04d0b7f68ed40ebc"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_201507",
+      "episode": "episode_000005",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        3,
+        522,
+        3,
+        "episode_000005"
+      ],
+      "state": [
+        0.870702862739563,
+        -0.9203400015830994,
+        -0.6435534954071045,
+        -1.3705145120620728,
+        -0.515081524848938,
+        0.09812764078378677,
+        0.02825862541794777,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000005.jsonl",
+      "rows_sha256": "8edf37e70d547648a73c8d93ccc2180637cef076d24b7ccbe1bf60bcc3b500de"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_201507",
+      "episode": "episode_000006",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        3,
+        683,
+        4,
+        "episode_000006"
+      ],
+      "state": [
+        0.9798539876937866,
+        -1.1671209335327148,
+        -0.6663474440574646,
+        -1.4773181676864624,
+        -0.21679432690143585,
+        -0.020565215498209,
+        -0.1297180950641632,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000006.jsonl",
+      "rows_sha256": "9c60dfb1fe2d1c99bd8285d94dd7c4c5c96a619701a41d1966738d9efd3a73a8"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261104_201507",
+      "episode": "episode_000008",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        3,
+        989,
+        6,
+        "episode_000008"
+      ],
+      "state": [
+        0.9206035733222961,
+        -0.948767900466919,
+        -0.48236533999443054,
+        -1.3125346899032593,
+        -0.44830524921417236,
+        -0.14608755707740784,
+        0.049326494336128235,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000008.jsonl",
+      "rows_sha256": "f7c91f6cbf78251d4a8a65bc98a3a2a5135378c04a8053ef464d87f24245daf6"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000001",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        1,
+        0,
+        "episode_000001"
+      ],
+      "state": [
+        0.9624530076980591,
+        -0.9015253782272339,
+        -0.5738048553466797,
+        -1.3937151432037354,
+        -0.5266827344894409,
+        -0.09700015932321548,
+        0.12370020151138306,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000001.jsonl",
+      "rows_sha256": "0508051c334cb0a7fc5843b1084ea410fe46784a428db11cc2c503b81ba0e343"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000002",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        158,
+        1,
+        "episode_000002"
+      ],
+      "state": [
+        1.142216682434082,
+        -0.9171774983406067,
+        -0.6006026864051819,
+        -1.5780812501907349,
+        -0.49082669615745544,
+        -0.10579662024974823,
+        0.09930050373077393,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000002.jsonl",
+      "rows_sha256": "22c3dc9993999dbae123318eb2e60ea4c4aa0dfe1d2b7e0027b100bd6b433472"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000005",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        662,
+        4,
+        "episode_000005"
+      ],
+      "state": [
+        0.9078766107559204,
+        -0.9783443212509155,
+        -0.5295590758323669,
+        -1.4388720989227295,
+        -0.29543536901474,
+        -0.12132830172777176,
+        0.05292186886072159,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000005.jsonl",
+      "rows_sha256": "0aaa3e82e23ac12694468702cf21f0e7f1a9cbdaaa15fdfa9a50b6f89c12932d"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000006",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        807,
+        5,
+        "episode_000006"
+      ],
+      "state": [
+        1.0420278310775757,
+        -1.073187232017517,
+        -0.5672616362571716,
+        -1.4685932397842407,
+        -0.32086655497550964,
+        -0.0159872155636549,
+        0.06351602077484131,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000006.jsonl",
+      "rows_sha256": "18b4195962f4b1c6e922bc6b40b67e1b889042ea799f7a6f2ee9e21b2bdf64e4"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000007",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        947,
+        6,
+        "episode_000007"
+      ],
+      "state": [
+        1.6451228857040405,
+        -1.1358410120010376,
+        -0.7132532000541687,
+        -1.8963332176208496,
+        -0.15248766541481018,
+        -0.1932341307401657,
+        0.0030194194987416267,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000007.jsonl",
+      "rows_sha256": "57092031fda3b5f3c2bb31b3a5411e9f819dbf4b6632814ffd9d35fb8a090d1e"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000009",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        1354,
+        8,
+        "episode_000009"
+      ],
+      "state": [
+        1.2119879722595215,
+        -1.2022578716278076,
+        -0.7129425406455994,
+        -1.5830187797546387,
+        -0.1447942554950714,
+        -0.1885356903076172,
+        -0.05400223284959793,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000009.jsonl",
+      "rows_sha256": "5de376d21c6df5f3dbd764eee46a22efae99c11b54769cccf37a4c56d24f0de0"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000010",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        1505,
+        9,
+        "episode_000010"
+      ],
+      "state": [
+        1.4905023574829102,
+        -1.0416682958602905,
+        -0.7628694176673889,
+        -1.8567858934402466,
+        -0.23143938183784485,
+        -0.09860586374998093,
+        0.03952297940850258,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000010.jsonl",
+      "rows_sha256": "7181186c29432a306a0413350d724b640c884ce9bb376bc24e923a3259863de6"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000003",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        179,
+        1,
+        "episode_000003"
+      ],
+      "state": [
+        1.2440112829208374,
+        -1.0896544456481934,
+        -0.5915653705596924,
+        -1.7024779319763184,
+        -0.2027967870235443,
+        -0.1281595230102539,
+        -0.04582885280251503,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000003.jsonl",
+      "rows_sha256": "602d62c33ddeec0efdd42a875dd629c4140701aa36c7a224f97d40fa942238c1"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000004",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        351,
+        2,
+        "episode_000004"
+      ],
+      "state": [
+        1.1534583568572998,
+        -1.084165334701538,
+        -0.6287164688110352,
+        -1.7126880884170532,
+        -0.27019616961479187,
+        0.031470030546188354,
+        0.012391837313771248,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000004.jsonl",
+      "rows_sha256": "1e2f6f3ff79f29202453da823bdb2e994dffa91efdb56e6e2dd65a18ffd2eeeb"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000005",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        517,
+        3,
+        "episode_000005"
+      ],
+      "state": [
+        1.0303080081939697,
+        -1.122346043586731,
+        -0.5980143547058105,
+        -1.7215089797973633,
+        -0.23668932914733887,
+        0.14134199917316437,
+        0.03468143567442894,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000005.jsonl",
+      "rows_sha256": "238acb6546e82b52f98c8c97ffdffa53ac0e914148f90790b8c47bf99e2a9edd"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000006",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        669,
+        4,
+        "episode_000006"
+      ],
+      "state": [
+        1.1820993423461914,
+        -1.1272366046905518,
+        -0.7535930275917053,
+        -1.5019570589065552,
+        -0.2704125940799713,
+        -0.24522049725055695,
+        0.06001663580536842,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000006.jsonl",
+      "rows_sha256": "02504341ed2bc62b7556122c61868d48902b30b4e4bfdb074e5441d00ae7eb4c"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000007",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        825,
+        5,
+        "episode_000007"
+      ],
+      "state": [
+        1.0298995971679688,
+        -1.1562386751174927,
+        -0.6575754880905151,
+        -1.4637272357940674,
+        -0.21914353966712952,
+        -0.2620472013950348,
+        0.03257307782769203,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000007.jsonl",
+      "rows_sha256": "5c2dbeda1e34c452a87f5c696eccbfa8ff841516bc8204c71e0c613d0cf78e63"
+    },
+    {
+      "split": "train",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000008",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        1005,
+        6,
+        "episode_000008"
+      ],
+      "state": [
+        1.099529504776001,
+        -1.0750808715820312,
+        -0.6587011814117432,
+        -1.5803101062774658,
+        -0.3584958612918854,
+        -0.08149290829896927,
+        0.08614246547222137,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000008.jsonl",
+      "rows_sha256": "1bd555bdbbd49900b234f3a60296f12ea613bd02388d435dc13536b5501b57a5"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261104_192052",
+      "episode": "episode_000003",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        0,
+        168,
+        1,
+        "episode_000003"
+      ],
+      "state": [
+        0.9314141273498535,
+        -0.865669310092926,
+        -0.4279337525367737,
+        -1.4908602237701416,
+        -0.4534347653388977,
+        0.12104032188653946,
+        0.017928021028637886,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000003.jsonl",
+      "rows_sha256": "dd211faee5d663f9ff8828fd2f5fcaa5ebe9579ea4272aabe9f5d7efc5cd222f"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000003",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        1,
+        217,
+        1,
+        "episode_000003"
+      ],
+      "state": [
+        1.096604347229004,
+        -0.8527503609657288,
+        -0.6821916103363037,
+        -1.706024408340454,
+        -0.5578176975250244,
+        0.04369431734085083,
+        -0.06588966399431229,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000003.jsonl",
+      "rows_sha256": "db62989b901db65c0774bc07915efd85efcdb1be5e9ada61641851be1ae41de5"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261104_192753",
+      "episode": "episode_000012",
+      "source_frame": 22,
+      "first_eligible_row": 22,
+      "ref": [
+        1,
+        2019,
+        10,
+        "episode_000012"
+      ],
+      "state": [
+        0.9928689002990723,
+        -1.0783166885375977,
+        -0.38610872626304626,
+        -1.6070833206176758,
+        -0.39998582005500793,
+        0.05579817667603493,
+        0.14829190075397491,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000012.jsonl",
+      "rows_sha256": "07f5549708a2e992f8f2569a803a7bcabc294a6bfb91c4265a1f45e8cb848663"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261104_195554",
+      "episode": "episode_000006",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        2,
+        748,
+        4,
+        "episode_000006"
+      ],
+      "state": [
+        0.9388195276260376,
+        -1.0653263330459595,
+        -0.6931679844856262,
+        -1.6526225805282593,
+        -0.34322768449783325,
+        0.41477400064468384,
+        0.007166321389377117,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000006.jsonl",
+      "rows_sha256": "48551560a1eba604f5efecae6ffabdcd665e0d743661ab73831bf7b7c1258512"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261104_201507",
+      "episode": "episode_000007",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        3,
+        827,
+        5,
+        "episode_000007"
+      ],
+      "state": [
+        1.0820552110671997,
+        -1.0257543325424194,
+        -0.7017968893051147,
+        -1.432663917541504,
+        -0.2738630771636963,
+        -0.17218893766403198,
+        -0.09474693983793259,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000007.jsonl",
+      "rows_sha256": "7c388d77b88e7687e62c40e4b6087e65687ab6024d69a4ee9343f1f4e811e4fa"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261105_095930",
+      "episode": "episode_000004",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        4,
+        519,
+        3,
+        "episode_000004"
+      ],
+      "state": [
+        1.0830152034759521,
+        -0.9946666359901428,
+        -0.6939114332199097,
+        -1.4985535144805908,
+        -0.35451823472976685,
+        -0.16106769442558289,
+        0.04611508920788765,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_095930/alignment/source_nearest_v1/episode_000004.jsonl",
+      "rows_sha256": "ba2d566893c5d1841f2c9ac46d75c5b46e22dcf8a5f3e68ba669813923229bbd"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000002",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        1,
+        0,
+        "episode_000002"
+      ],
+      "state": [
+        1.1983500719070435,
+        -0.9389399886131287,
+        -0.7207563519477844,
+        -1.7284833192825317,
+        -0.39914631843566895,
+        0.17149430513381958,
+        0.046450190246105194,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000002.jsonl",
+      "rows_sha256": "56ead58bed5cb123120687d161f5bb69e6e7d0326124423102a4396a1fbd6454"
+    },
+    {
+      "split": "validation",
+      "bundle": "bread_left8_20261105_101401",
+      "episode": "episode_000010",
+      "source_frame": 1,
+      "first_eligible_row": 1,
+      "ref": [
+        5,
+        1369,
+        8,
+        "episode_000010"
+      ],
+      "state": [
+        1.130041241645813,
+        -1.0002045631408691,
+        -0.5568350553512573,
+        -1.6698803901672363,
+        -0.38181692361831665,
+        -0.06229428946971893,
+        -0.15078596770763397,
+        0.1
+      ],
+      "row_file": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/alignment/source_nearest_v1/episode_000010.jsonl",
+      "rows_sha256": "77e12df336b71ff658f962faa3d74a3d86fc29e52b0b2a59e6ba3d40d8e43400"
+    }
+  ]
+}

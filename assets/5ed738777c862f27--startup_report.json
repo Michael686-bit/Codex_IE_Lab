@@ -1,0 +1,85 @@
+{
+  "status": "pipeline_started",
+  "started_at_shanghai": "2026-10-30T16:31:36.282540+08:00",
+  "run_name": "milk-L1-aux20k-20261030",
+  "source_snapshot": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_aux_g1/control/snapshots/1793349096281330312",
+  "gpu_uuids": [
+    "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438"
+  ],
+  "l0_checkpoint": "lingbot_joint_g1_flex/runs/milk-joint20k-gpu1-20261022-v2/checkpoints/step_020000",
+  "initialization": "same original pretraining as L0; fresh LoRA and optimizer",
+  "max_steps": 20000,
+  "global_batch": 16,
+  "counts": {
+    "train": 4431,
+    "train_current_aux_valid": 4431,
+    "train_future_aux_valid": 3655,
+    "validation": 948,
+    "validation_current_aux_valid": 948,
+    "validation_future_aux_valid": 812
+  },
+  "teacher_probe": {
+    "status": "pass",
+    "depth_shape": [
+      2,
+      256,
+      1024
+    ],
+    "video_shape": [
+      2,
+      256,
+      1024
+    ],
+    "depth_feature_range": [
+      -23.375,
+      23.375
+    ],
+    "current_video_future_perturbation_max_abs": 0.0,
+    "cache_roundtrip_exact": true,
+    "extractor_sha256": "decb14d9ee38b31425dbef5588052308d23f0ff30e084077dc9d8d20360a6467",
+    "future_interval_s": 4.9,
+    "peak_allocated_mib": 1793.69677734375,
+    "time": 1793349138.8192956
+  },
+  "student_probe": {
+    "status": "pass",
+    "loss": 0.7894132733345032,
+    "loss_terms": {
+      "action": 0.7524293661117554,
+      "depth_current": 4.194509983062744,
+      "depth_future": 4.311711311340332,
+      "video_current": 0.32932788133621216,
+      "video_future": 0.4104243814945221,
+      "auxiliary_weighted": 0.03698389604687691,
+      "future_valid_fraction": 1.0
+    },
+    "rgb_preprocessing_exact": true,
+    "auxiliary_gradient_into_student": {
+      "vision": 0.003924092277884483,
+      "language": 0.0001540228840894997
+    },
+    "gradient_coverage": {
+      "language": 160.40876115579158,
+      "vision": 255.33452478051186,
+      "action_attention": 429.8394499020733,
+      "action_projections": 219.83517837524414,
+      "moe_routed": 657.1739855110645,
+      "moe_shared": 221.69048151373863,
+      "router": 24.310824051499367,
+      "auxiliary": 367.5819544546539
+    },
+    "head_gradient_coverage": {
+      "depth_align_head": 91.58337133633904,
+      "future_depth_align_head": 71.16197071154602,
+      "future_video_align_head": 35.006600863533095,
+      "current_video_align_head": 21.708054002723657
+    },
+    "trainable_parameters": 271372599,
+    "gradient_norm": 2.047452926635742,
+    "peak_allocated_mib": 16166.75927734375,
+    "elapsed_s": 105.15590500831604,
+    "time": 1793349030.426168
+  },
+  "current_phase": "build",
+  "pipeline_state_file": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_aux_g1/control/pipeline.json"
+}

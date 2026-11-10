@@ -1,0 +1,269 @@
+LingBot-VLA 训练关键参数详解
+本文档详细解释 LingBot-VLA 后训练（Post-Training）过程中使用的关键配置参数，帮助用户根据硬件条件和任务需求调整训练设置。
+
+一、参数配置体系
+LingBot-VLA 采用 YAML 配置文件 + 命令行覆盖 的参数体系：
+
+bash train.sh tasks/vla/train_lingbotvla.py ./configs/vla/robotwin_load20000h.yaml \
+    --data.train_path /path/to/dataset \
+    --train.micro_batch_size 4 \
+    --train.gradient_accumulation_steps 16
+第一个 CLI 参数必须是 YAML/JSON 配置文件
+后续参数通过 --section.key value 格式覆盖配置值
+参数定义位于 lingbotvla/utils/arguments.py
+二、模型参数（ModelArguments）
+参数	类型	默认值	说明
+model_path	str	None	预训练 VLA 模型路径。支持 HuggingFace Hub ID 或本地路径，如 robbyant/lingbot-vla-4b
+tokenizer_path	str	None	VLM（Qwen2.5-VL）路径。默认从 model_path 推断
+attn_implementation	str	flash_attention_2	Attention 实现。选项：eager、sdpa、flash_attention_2、flash_attention_3
+adanorm_time	bool	true	是否在 action expert 的 ada_norm 中额外注入时间嵌入
+post_training	bool	true	是否启用后训练模式
+vocab_size	int	0	词表大小。0 表示使用模型默认值
+use_lm_head	bool	false	是否使用 LM head
+force_use_huggingface	bool	false	强制从 HuggingFace 加载模型
+深度模型专用参数（仅 LingBot-VLA-Depth）
+参数	类型	默认值	说明
+moge_path	str	None	MoGe 深度估计模型路径
+morgbd_path	str	None	LingBot-Depth 模型路径
+注意：训练深度版本时，moge_path 和 morgbd_path 必须同时提供。
+
+三、数据参数（DataArguments）
+参数	类型	默认值	说明
+train_path	str	必填	训练数据路径（LeRobot v3.0 格式）。支持逗号分隔多数据集
+data_name	str	None	机器人配置名，必须与 configs/robot_configs/<data_name>.yaml 文件名一致
+datasets_type	str	mapping	数据集类型。VLA 训练必须设为 vla
+joints	List[Dict]	None	关节定义及维度，如 [arm.position: 14, effector.position: 2]
+cameras	List[str]	None	摄像头名称列表，如 [camera_top, camera_wrist_left]
+norm_type	str	bounds_99	归一化类型。选项：meanstd、bounds_99、minmax、identity
+norm_stats_file	str	None	预计算的归一化统计文件路径（由 scripts/compute_norm.py 生成）
+num_workers	int	8	数据加载的 worker 数量
+prefetch_factor	int	4	每个 worker 预加载的 batch 数
+img_size	int	224	输入图像尺寸
+robot_config_root	str	configs/robot_configs	机器人配置文件根目录
+drop_last	bool	true	是否丢弃最后一个不完整的 batch
+pin_memory	bool	true	是否将数据固定在锁页内存中加速传输
+重要约束
+data_name、norm_stats_file、机器人配置文件三者必须匹配同一个机器人本体
+datasets_type 必须为 vla，否则训练脚本会断言失败
+四、训练核心参数（TrainingArguments）
+4.1 批次大小与梯度累积
+参数	类型	默认值	说明
+micro_batch_size	int	1	每 GPU 每步的前向样本数
+gradient_accumulation_steps	int	1	梯度累积步数
+global_batch_size	int	None	全局批次大小。为 None 时自动计算，若设置则必须等于推导值
+全局批次大小计算公式：
+
+global_batch_size = micro_batch_size × data_parallel_size(num_gpus) × gradient_accumulation_steps
+示例：4 张 GPU，micro_batch_size=4，gradient_accumulation_steps=16
+
+global_batch_size = 4 × 4 × 16 = 256
+提示：显存不足时，减小 micro_batch_size 并增大 gradient_accumulation_steps，保持全局 batch size 不变。
+
+4.2 训练时长控制
+参数	类型	默认值	说明
+max_steps	int	None	最大训练步数。为 None 时按 epoch 训练
+num_train_epochs	int	None	训练 epoch 数。为 None 时按 step 训练
+控制逻辑：
+
+仅设 max_steps：跨 epoch 无限训练，达到步数后停止
+仅设 num_train_epochs：跑完指定 epoch 后停止
+两者都设：哪个先达到就停止（以 max_steps 为硬限制）
+示例配置：
+
+# 固定步数训练（推荐）
+max_steps: 20000
+num_train_epochs:    # 不设置
+
+# 固定 epoch 训练
+num_train_epochs: 69
+max_steps:          # 不设置
+当 max_steps 达到时，系统会自动保存最后一个 checkpoint。
+
+4.3 学习率与优化器
+参数	类型	默认值	说明
+lr	float	5e-5	最大/初始学习率
+lr_min	float	1e-7	最小学习率
+lr_start	float	0.0	Warmup 起始学习率
+lr_decay_style	str	constant	学习率衰减策略
+lr_decay_ratio	float	1.0	衰减步数比例
+lr_warmup_ratio	float	0	Warmup 步数占总步数的比例
+weight_decay	float	0	L2 正则化强度
+optimizer	str	adamw	优化器。选项：adamw、anyprecision_adamw
+max_grad_norm	float	1.0	梯度裁剪阈值
+4.4 损失函数
+参数	类型	默认值	说明
+loss_type	str	fm	损失函数类型。fm = MSE Flow-Matching，L1_fm = L1 Flow-Matching
+场景建议：
+
+真实世界训练：默认 fm（MSE）
+RoboTwin 仿真训练：L1_fm（L1 更鲁棒）
+五、分布式训练参数
+5.1 数据并行
+参数	类型	默认值	说明
+data_parallel_mode	str	ddp	数据并行策略。选项：ddp、fsdp1、fsdp2、fsdp2-vescale
+enable_full_shard	bool	true	FSDP 是否启用 ZeRO-3 全分片
+module_fsdp_enable	bool	true	是否对模块启用 FSDP
+enable_forward_prefetch	bool	true	FSDP1 是否启用前向预取
+enable_fsdp_offload	bool	false	FSDP 是否将参数卸载到 CPU
+模式选择建议：
+
+模式	适用场景	特点
+ddp	小模型 / 多卡显存充足	每张卡复制完整模型，只分数据
+fsdp1	中等模型	PyTorch 原生 FSDP，参数分片
+fsdp2	大模型（推荐）	新版 FSDP，更高效的参数分片
+5.2 序列并行与其他并行
+参数	类型	默认值	说明
+ulysses_parallel_size	int	1	Ulysses 序列并行大小。>1 时启用序列并行
+tensor_parallel_size	int	1	张量并行大小。当前不支持，必须设为 1
+pipeline_parallel_size	int	1	流水线并行大小。当前不支持，必须设为 1
+context_parallel_size	int	1	Ring Attention 上下文并行大小
+expert_parallel_size	int	1	专家并行大小（MoE 场景）
+注意：tensor_parallel_size 和 pipeline_parallel_size 当前版本必须保持为 1，否则将触发断言错误。
+
+六、内存优化参数
+参数	类型	默认值	说明
+enable_mixed_precision	bool	true	启用混合精度训练（BF16）
+enable_fp32	bool	false	Action Expert 使用 FP32 精度。设为 true 可提升动作预测精度
+enable_gradient_checkpointing	bool	true	启用梯度检查点，以计算换显存
+enable_reentrant	bool	false	使用 reentrant 梯度检查点
+enable_activation_offload	bool	false	将激活值卸载到 CPU
+activation_gpu_limit	float	0.0	激活卸载时允许保留在 GPU 上的显存（GB）
+init_device	str	cuda	模型初始化设备。cpu（仅 rank0）、cuda、meta
+empty_cache_steps	int	500	每隔多少步清空一次 CUDA 缓存
+显存优化组合建议：
+
+显存状况	推荐配置
+显存充裕（48GB+）	enable_mixed_precision: true, enable_fp32: true
+显存紧张（24GB）	加 enable_gradient_checkpointing: true, 减小 micro_batch_size
+极度紧张	加 enable_fsdp_offload: true, enable_activation_offload: true
+注意：enable_fsdp_offload 与 gradient_accumulation_steps > 1 不兼容。
+
+七、模型结构相关参数
+参数	类型	默认值	说明
+chunk_size	int	50	动作预测的时间步长（动作块大小）。推理时对应 --use_length
+max_action_dim	int	32	填充后的最大动作维度
+max_state_dim	int	32	填充后的最大状态维度
+tokenizer_max_length	int	48	语言指令的最大 token 长度
+freeze_vit	bool	false	是否冻结 ViT 视觉编码器
+freeze_vision_encoder	bool	false	是否冻结 VLA 中的视觉编码器
+vit_lr	float	1e-6	ViT 参数的独立学习率（当部分冻结时使用）
+train_expert_only	bool	false	是否仅训练 Action Expert（冻结 VLM）
+train_state_proj	bool	true	是否训练状态投影层
+vlm_causal	bool	false	是否对图像和语言 token 使用因果注意力
+num_steps	int	10	扩散模型训练时的去噪步数
+参数冻结策略
+场景	配置
+全量微调	所有 freeze_* 保持默认 false
+仅训 Action Expert	train_expert_only: true
+冻结视觉编码器	freeze_vision_encoder: true
+冻结 ViT 并单独设学习率	freeze_vit: false, vit_lr: 1e-6
+八、Padding-Free 训练参数
+参数	类型	默认值	说明
+rmpad	bool	true	使用 cu_seqlens 实现无 padding 训练
+rmpad_with_pos_ids	bool	false	使用 position_ids 实现无 padding 训练
+dyn_bsz	bool	true	启用动态 batch size（无 padding 模式下）
+dyn_bsz_margin	int	0	动态 batch 中允许的 padding token 数
+dyn_bsz_buffer_size	int	200	动态 batch 的缓冲区大小
+bsz_warmup_ratio	float	0	Batch size warmup 比例
+bsz_warmup_init_mbtoken	int	200	Batch size warmup 初始 token 数
+约束：rmpad 和 rmpad_with_pos_ids 不能同时设为 true。
+
+九、检查点与日志参数
+参数	类型	默认值	说明
+output_dir	str	必填	输出目录，保存 checkpoints 和日志
+ckpt_manager	str	dcp	检查点后端。dcp（PyTorch Distributed Checkpoint）或 bytecheckpoint
+save_steps	int	0	每隔多少步保存 checkpoint。0 表示不基于步数保存
+save_epochs	int	1	每隔多少 epoch 保存 checkpoint。0 表示禁用
+save_hf_weights	bool	true	是否同时保存 HuggingFace 格式权重（用于推理）
+enable_resume	bool	false	是否自动从 output_dir 中的最新 checkpoint 恢复训练
+load_checkpoint_path	str	None	指定恢复训练的检查点路径（bytecheckpoint 格式）
+resume_dataloader_state	bool	true	恢复训练时是否同时恢复数据加载器状态
+use_wandb	bool	false	是否使用 Weights & Biases 记录日志
+wandb_project	str	LingBotVLA	Wandb 项目名称
+wandb_name	str	None	Wandb 实验名称
+检查点保存策略建议
+# 固定步数保存（推荐用于大数据集）
+save_steps: 10000
+save_epochs: 0
+
+# 固定 epoch 保存
+save_steps: 0
+save_epochs: 1
+恢复训练
+# 在 YAML 中设置
+enable_resume: true
+
+# 或在命令行覆盖
+--train.enable_resume
+训练器会自动扫描 output_dir/checkpoints/global_step_*/ 并加载最新的有效 checkpoint。
+
+十、深度注入参数（align_params，仅深度模型）
+当使用 lingbot-vla-4b-depth 时，需要配置 train.align_params：
+
+参数	类型	默认值	说明
+mode	str	query	对齐模式
+num_task_tokens	int	8	任务 token 数量
+use_image_tokens	bool	true	是否使用图像 token 进行对齐
+use_task_tokens	bool	false	是否使用任务 token
+use_text_tokens	bool	false	是否使用文本 token
+use_contrastive	bool	true	是否启用对比学习
+contrastive_loss_weight	float	0.3	对比损失权重
+depth_loss_weight	float	0.004	深度损失权重
+llm.dim_out	int	2048	LLM 侧输出维度
+llm.image_token_size	int	8	图像 token 大小
+llm.image_input_size	int	224	图像输入尺寸
+depth.model_type	str	MoRGBD	深度模型类型
+depth.moge_path	str	—	MoGe 模型路径
+depth.morgbd_path	str	—	LingBot-Depth 模型路径
+depth.num_layers	int	1	深度编码器层数
+depth.num_heads	int	4	注意力头数
+depth.dim_head	int	32	每头维度
+depth.num_backbone_tokens	int	256	Backbone token 数
+depth.token_size	int	16	Token 大小
+depth.dim_out	int	1024	深度编码器输出维度
+depth.input_size	int	224	深度模型输入尺寸
+十一、性能调优参数
+参数	类型	默认值	说明
+use_compile	bool	false	启用 torch.compile 加速训练。可能与某些特性不兼容
+seed	int	42	随机种子，保证可复现性
+enable_full_determinism	bool	false	启用完全确定性模式（可能降低性能）
+十二、真实世界 vs RoboTwin 配置差异
+由于真实环境和仿真环境的差异，两者在关键参数上有以下区别：
+
+参数	真实世界	RoboTwin 2.0
+norm_type	meanstd	bounds_99
+loss_type	fm（默认 MSE）	L1_fm
+lr	5e-5	1.0e-4
+十三、A6000 训练示例
+以下是在 4 × A6000 (48GB) 上微调 LingBot-VLA-4B 的推荐配置：
+
+bash train.sh tasks/vla/train_lingbotvla.py ./configs/vla/robotwin_load20000h.yaml \
+    --data.train_path /path/to/mixed_robotwin_5tasks \
+    --data.data_name robotwin \
+    --data.norm_stats_file assets/norm_stats/robotwin_50.json \
+    --train.output_dir output/ \
+    --train.micro_batch_size 4 \
+    --train.gradient_accumulation_steps 16
+计算验证：
+
+global_batch_size = 4 × 4 × 16 = 256
+此配置每张 GPU 显存占用约 47GB / 49GB。
+
+十四、参数速查表
+类别	关键参数	常用值
+模型加载	model_path	robbyant/lingbot-vla-4b
+数据	data_name, norm_stats_file	与机器人配置一致
+Batch	micro_batch_size, gradient_accumulation_steps	4, 16
+训练时长	max_steps	20000
+学习率	lr	5e-5 (真实) / 1e-4 (仿真)
+并行	data_parallel_mode	fsdp2
+精度	enable_fp32, enable_mixed_precision	true, true
+检查点	save_steps, enable_resume	10000, true
+动作块	chunk_size	50
+参考文件
+文件	作用
+lingbotvla/utils/arguments.py	所有参数的定义与解析逻辑
+configs/vla/Training_Config.md	官方训练配置参考
+configs/vla/robotwin_load20000h.yaml	RoboTwin 训练配置模板
+configs/vla/real_load20000h.yaml	真实世界训练配置模板
+train.sh	多 GPU 训练启动脚本

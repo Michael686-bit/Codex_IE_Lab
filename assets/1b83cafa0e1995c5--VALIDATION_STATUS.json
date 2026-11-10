@@ -1,0 +1,121 @@
+{
+  "status": "all_in_one_image_exported_target_A800_training_unverified",
+  "revision_date": "2026-11-09",
+  "confirmed_hardware": "single_node_8x_A800_80GB",
+  "recipes": [
+    "fm",
+    "fm_trajectory",
+    "l1_aux",
+    "l2_point"
+  ],
+  "finetuning": "full_student_no_LoRA",
+  "global_batch_size_choices": [
+    256,
+    1024
+  ],
+  "default_global_batch_size": 256,
+  "default_micro_batch_size": 1,
+  "image_export_formats": [
+    "tar",
+    "tar.gz"
+  ],
+  "checks_completed": [
+    "python_and_shell_syntax",
+    "8_CPU_regression_tests",
+    "36_configuration_cases_using_real_task_metadata",
+    "4_missing_bread_auxiliary_cases_rejected",
+    "pinned_upstream_trainer_AST_and_four_flow_forward_variants",
+    "resume_recipe_and_batch_identity_checks",
+    "global_valid_target_gradient_normalization_across_microbatch_partitions",
+    "full_50_step_physical_loss_gradient_and_3_or_4_view_point_injection"
+  ],
+  "cpu_test_torch_version": "2.8.0+cu128 (CPU-only checks)",
+  "not_run": [
+    "target_GPU_preflight",
+    "8GPU_FSDP_forward_backward",
+    "actual_full_model_gradient_update_coverage",
+    "checkpoint_resume_dynamic_test"
+  ],
+  "pending": [
+    "validation_and_best_checkpoint_selection",
+    "A800_per_recipe_acceptance"
+  ],
+  "loss_definitions": {
+    "fm": "FM only",
+    "fm_trajectory": "FM + full50 physical constraints",
+    "l1_aux": "FM + current/future depth/video feature supervision",
+    "l2_point": "FM + L1 supervision; current wrist XYZ/valid fused into visual patches"
+  },
+  "historical_training_note": "Existing L1/L2 LoRA results are not evidence for these new A800 full-parameter recipes",
+  "source_sha256": {
+    "Dockerfile": "fb567edde3d9a415a42d8b7aa007b87891762567f455b2f8f73e08cee57547a7",
+    "build_image.sh": "b59c60dab89b5f276addd4de36f3b9fc920d3f1a34775cc91e54eb679a5ec63e",
+    "company_run.sh": "2e065f0f837aeb6170bbfa9971275c72834ee46467ecd6af6e701b5447558b86",
+    "export_image.sh": "114861f8d5d10063991b17b771a14fc57ba97dfaccb09fbd83bfb3c052c1b921",
+    "pack_auxiliary.py": "4155831eaf84002beda32b0493dd09e27dc9c17d7c37397cf6e4990fa5b309d7",
+    "pack_data.py": "1de5e85a237bd38dd658a6eec55cb1d285aec98cba6abb94f7d928c2afb71eb9",
+    "pack_models.py": "c44a5f8fbbc76f8ef4dfbc173ee16aef1506f5c8027179632bc96c4a91a63aab",
+    "runtime/asset_store.py": "7495c4f1fc333b4c813a3521d744c8878f4714d2246b058ba155ca7aaf61a21c",
+    "runtime/entrypoint.sh": "70a5d9d33bb859c3f7d8fb91f4ab5975e581f06a787a0495792327341f458f68",
+    "runtime/g1_dataset.py": "c27b8abd0315826645005afa4ef17e58d127c5c84ce8f0e858626d43cd3d21b6",
+    "runtime/launch_identity.py": "c36a549c98e534a344b8dc4371d18de7b7db744b068f8fddbc24ff89c403411e",
+    "runtime/make_config.py": "e33ebe0615e6d904503afb192d27f095986f494888d793acd6c7c75fade514bf",
+    "runtime/objectives.py": "94c2549c1d788fabb41ef489ce8ac0e8f0f78c582429e498bf626fcfecb79737",
+    "runtime/physical_terms.py": "8da0dab5c05443c6201c560ce0dce40b97eee1802c7bafe26e6a5179ae41a65b",
+    "runtime/point_visual.py": "883df5d354d53361e6dec4f678a9dd938c76aad8e42528a819c0f743c3de3b66",
+    "runtime/preflight.py": "073be37f2d7c886100f405f752a73ca95a553262dd2844f7e8036ff9ff4a7519",
+    "runtime/recipes.py": "f1ca402dbfc3c76b88933b8614b7050e4159e1c41a0f32bd860655425cf3ebda",
+    "runtime/train_g1.py": "174f69fe6dee610a124e85c600dbf5bb3ba936d5c03adb8896cc9861238f9516",
+    "tests.py": "e757accddb1818fe73d03159e379df7bfa4971767de78da589f02e9afb7fd426"
+  },
+  "all_in_one": {
+    "image_tag": "g1-lingbot-a800:allinone-20261109-v1",
+    "image_id_on_build_engine": "sha256:4e0ec22bc77fff161887d9a59df802b4effc4f312f2a94f388b35305aa331d92",
+    "image_size_bytes": 74958181630,
+    "image_size_gib": 69.81,
+    "bundle_manifest_sha256": "5860a2c53ceca615c615fddcac60f06b723d3252d715a72ef31e02e1c48185c9",
+    "build_checks": "passed",
+    "A800_training": "not_run",
+    "archive_export": "complete",
+    "archive_file": "g1_lingbot_a800_allinone_20261109.tar.gz",
+    "archive_size_bytes": 56663946779,
+    "archive_size_gib": 52.772,
+    "uncompressed_tar_bytes": 75094329344,
+    "uncompressed_tar_gib": 69.937,
+    "archive_sha256": "69ad73ee865b4dca80358de6c063a961af263133c2cfe9af7ffe5ece080aab84",
+    "archive_gzip_CRC": "passed",
+    "completed_at_utc": "2026-11-09T07:51:51.249593+00:00",
+    "tasks": [
+      "milk",
+      "bread"
+    ],
+    "recipes": [
+      "fm",
+      "fm_trajectory",
+      "l1_aux",
+      "l2_point"
+    ],
+    "global_batch_choices": [
+      256,
+      1024
+    ],
+    "embedded_asset_files": 618,
+    "embedded_payload_bytes": 48502793176,
+    "external_data_or_model_mount_required": false,
+    "persistent_output_mount": "/output",
+    "validation": {
+      "CPU_regressions": 8,
+      "configuration_cases": 48,
+      "real_data_cases": 16,
+      "all_embedded_file_SHA256": "passed",
+      "target_A800_training": "not_run"
+    },
+    "note": "Image ID representation can differ across Docker storage backends; verify archive SHA and embedded assets",
+    "delivery_root": "/mnt/data/robot_archives/a800_allinone_20261109/delivery",
+    "embedded_file_SHA256": "passed",
+    "bread_teacher_cache": "generated_and_hash_verified",
+    "bread_point_cache": "generated_and_hash_verified",
+    "test_pointmaps": "not_embedded_for_L2_test_evaluation",
+    "creation_method": "Docker image commit of verified single-container filesystem; Docker save export"
+  }
+}

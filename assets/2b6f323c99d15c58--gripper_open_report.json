@@ -1,0 +1,17 @@
+{
+  "mode": "execute",
+  "target_mm": 100.0,
+  "speed_mm_s": 20.0,
+  "effort_sdk": 5.0,
+  "motion_scope": "left_gripper_only",
+  "arm_commands": 0,
+  "open_command_attempted": true,
+  "target_feedback_confirmed": true,
+  "final_width_mm": 100.0,
+  "hold_acknowledged": null,
+  "sdk_cleanup_confirmed": 2,
+  "sdk_cleanup_unconfirmed": 0,
+  "cleanup_unconfirmed_roles": [],
+  "error": null,
+  "passed": true
+}

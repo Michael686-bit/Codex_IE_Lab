@@ -1,0 +1,31 @@
+{
+  "date_local": "2026-11-06",
+  "timezone": "Asia/Shanghai",
+  "entry": "g1_lora_force_guard/run_force_survey.sh",
+  "purpose": "stationary read-only baseline/contact/release survey",
+  "host_test_count": 50,
+  "host_tests_passed": true,
+  "sdk_network_none_test_count": 50,
+  "sdk_tests_passed": true,
+  "test_sets_overlap": true,
+  "sdk_image": "vla-g1-teleop:lerobot-0.4.4",
+  "sdk_image_id": "sha256:fe3f46c4d664f8cb45b428274a4cbc6945aa498b2681e3b724a056baec107922",
+  "host_demo_samples": 1000,
+  "host_demo": "lerobot_runs/force_survey_DEMO_20261106_151919_1214023",
+  "host_plot_visually_checked": true,
+  "sdk_offline_plot_report_passed": true,
+  "robot_connected": false,
+  "actual_sensor_capture": false,
+  "motion_commands_sent": 0,
+  "thresholds_selected": false,
+  "automatic_recovery_tested": false,
+  "files_sha256": {
+    "g1_lora_force_guard/run_force_survey.sh": "d78f61237d234ce9b0fb1b89357c294001ee259c1c783170d86e8d366f83ff8e",
+    "g1_lora_force_guard/survey_launcher.py": "d3dbbfef70689546c80cdafa80fca7b06afdbc32ee2d911757062eded2dc5722",
+    "g1_lora_force_guard/survey.py": "017b728b9b5725f461434b63d78030e27af35268bd50f92104d51b434d3b6fad",
+    "g1_lora_force_guard/survey_analysis.py": "5f7d5783131793084ffe090c542b925f2b10b880304cb04b5db91cf67184f374",
+    "g1_lora_force_guard/test_survey.py": "39956862b73f1b0f5b2b76961529328d7794568972835eae1f9bd75a04f41f46",
+    "g1_lora_force_guard/test_survey_analysis.py": "cf1a6aef896aad3adb8b15bf68ac2638cafe0d31ce7131357b65f12fd4938a88",
+    "g1_lora_force_guard/FIELD_SURVEY.md": "4bde1d3e1eed5a38fa69fcf65a3eea5471da8b260b179d50bf34a5322092eb94"
+  }
+}

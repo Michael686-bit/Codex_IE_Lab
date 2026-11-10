@@ -1,0 +1,86 @@
+{
+  "2000": {
+    "name": "lingbot-milk-joint-2000",
+    "adapter": "g1_milk_joint_deploy.adapter:JointAdapter",
+    "checkpoint": "/workspace/lingbot_joint_g1_flex/runs/milk-joint20k-gpu1-20261022-v2/checkpoints/step_002000",
+    "device": "cuda",
+    "action_names": [
+      "left_arm_joint1",
+      "left_arm_joint2",
+      "left_arm_joint3",
+      "left_arm_joint4",
+      "left_arm_joint5",
+      "left_arm_joint6",
+      "left_arm_joint7",
+      "left_gripper.width"
+    ],
+    "action_semantics": "absolute_rad_m",
+    "camera_map": {
+      "observation.images.head_left_camera": "head_left_camera",
+      "observation.images.left_arm_camera": "left_arm_camera",
+      "observation.images.right_front_surround_camera": "right_front_surround_camera"
+    },
+    "state_dim": 8,
+    "depth_source": "none",
+    "g1_task_weights": true,
+    "horizon": 50,
+    "step": 2000,
+    "inference_seed": 165,
+    "base_repo": "robbyant/lingbot-vla-v2-6b",
+    "base_revision": "11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+    "experiment_identity": "8fac3bc2dc6571b51dadbf125eb92b784dbf31039fa9a04873c4000e5d2700de",
+    "weights_sha256": "802295a92563c0b6f212e2720fdf3bea1c429e89bb8dec75cfe15e5aec85b762",
+    "artifact_sha256": {
+      "metadata.json": "06f793d80e6dde0b1367348037cf875aa2b9d64a1a4187dbb0f5879d8681533e",
+      "norm_stats.json": "006fccfcb91eca4f6e713fc9fcfa07888c8aa21f5f59ba6df1df3442c4bac62a",
+      "g1_left7.yaml": "0da98ac6df3ca45cae087b3f1f97b3970fb13bc27d8cee3c5d4b33323160957a",
+      "manifest.json": "0f3f43cdc2512b3a7540a59d8c3e692f93405e839b95c7d82517757aa16b0cd2",
+      "reference_actions.npy": "03d82dac686a05b00a4e040b9e894bf0b9e368e7bd19cea83b0e3da7911ff837"
+    },
+    "preflight_inference_reserve_s": 0.45,
+    "preflight_max_inference_attempts": 3,
+    "cpu_threads": 4
+  },
+  "20000": {
+    "name": "lingbot-milk-joint-20000",
+    "adapter": "g1_milk_joint_deploy.adapter:JointAdapter",
+    "checkpoint": "/workspace/lingbot_joint_g1_flex/runs/milk-joint20k-gpu1-20261022-v2/checkpoints/step_020000",
+    "device": "cuda",
+    "action_names": [
+      "left_arm_joint1",
+      "left_arm_joint2",
+      "left_arm_joint3",
+      "left_arm_joint4",
+      "left_arm_joint5",
+      "left_arm_joint6",
+      "left_arm_joint7",
+      "left_gripper.width"
+    ],
+    "action_semantics": "absolute_rad_m",
+    "camera_map": {
+      "observation.images.head_left_camera": "head_left_camera",
+      "observation.images.left_arm_camera": "left_arm_camera",
+      "observation.images.right_front_surround_camera": "right_front_surround_camera"
+    },
+    "state_dim": 8,
+    "depth_source": "none",
+    "g1_task_weights": true,
+    "horizon": 50,
+    "step": 20000,
+    "inference_seed": 165,
+    "base_repo": "robbyant/lingbot-vla-v2-6b",
+    "base_revision": "11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+    "experiment_identity": "8fac3bc2dc6571b51dadbf125eb92b784dbf31039fa9a04873c4000e5d2700de",
+    "weights_sha256": "f79f8004165f9b660edec89c424f4457086dce90127e5afcc6bd18d63c5e5f77",
+    "artifact_sha256": {
+      "metadata.json": "6b853eeefa7843e1a100aa5cd5e9a62e23bea654ac65a843a9860dbc6e280b7c",
+      "norm_stats.json": "006fccfcb91eca4f6e713fc9fcfa07888c8aa21f5f59ba6df1df3442c4bac62a",
+      "g1_left7.yaml": "0da98ac6df3ca45cae087b3f1f97b3970fb13bc27d8cee3c5d4b33323160957a",
+      "manifest.json": "0f3f43cdc2512b3a7540a59d8c3e692f93405e839b95c7d82517757aa16b0cd2",
+      "reference_actions.npy": "5ab49fd30fc59a43e68a756d92f4f323b0f139acaa9879bc94c0383a86af6fa8"
+    },
+    "preflight_inference_reserve_s": 0.45,
+    "preflight_max_inference_attempts": 3,
+    "cpu_threads": 4
+  }
+}

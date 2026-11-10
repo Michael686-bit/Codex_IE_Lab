@@ -1,0 +1,830 @@
+{
+  "scope": "Same validation observations: 9 episodes x 8 windows x 2 seeds; full50 raw actions; current-state boundary included in dynamics; no optimizer updates",
+  "baseline": "L0 20K previously used in deployment; its original FM-selected 2K is shown separately",
+  "windows": 72,
+  "predictions": 144,
+  "episodes": 9,
+  "seeds": [
+    165,
+    498
+  ],
+  "dt_s": 0.1,
+  "rows": {
+    "L0_20K": {
+      "joint_mae_deg": 3.674941608727352,
+      "gripper_mae_mm": 8.864689544321102,
+      "front10_joint_mae_deg": 1.3868658050031726,
+      "front10_gripper_mae_mm": 7.274700464184985,
+      "speed_excess_percent": 3.5257936507936507,
+      "acceleration_rms": 6.353189409380645,
+      "jerk_rms": 113.82052543688536,
+      "gripper_outside_percent": 21.069444444444443,
+      "speed_max": 2.840210795402527,
+      "acceleration_max": 49.69235360622406,
+      "jerk_max": 751.1950731277466,
+      "smooth_excess": 1.0704142280605096,
+      "joint_reversal_percent": 48.95327178490444,
+      "first_joint_mae_deg": 0.34091543791621637,
+      "first_gripper_mae_mm": 5.353144503391466,
+      "any_overspeed_chunks": 140,
+      "gripper_min_mm": -4.456226713955402,
+      "gripper_max_mm": 106.52536898851395,
+      "fm_loss": 0.5422235272416083,
+      "comparison_score": 1.4436006615395331
+    },
+    "LoRA_18.5K": {
+      "joint_mae_deg": 3.572236713367917,
+      "gripper_mae_mm": 8.896649382995621,
+      "front10_joint_mae_deg": 1.4180941843598296,
+      "front10_gripper_mae_mm": 7.31737330346631,
+      "speed_excess_percent": 1.9662698412698416,
+      "acceleration_rms": 5.308765190279867,
+      "jerk_rms": 94.91360401064897,
+      "gripper_outside_percent": 19.02777777777778,
+      "speed_max": 2.374749481678009,
+      "acceleration_max": 39.13896679878235,
+      "jerk_max": 590.2661979198456,
+      "smooth_excess": 0.7858017133459845,
+      "joint_reversal_percent": 46.44476838354389,
+      "first_joint_mae_deg": 0.34274714300908904,
+      "first_gripper_mae_mm": 5.70740357054294,
+      "any_overspeed_chunks": 140,
+      "gripper_min_mm": -4.057012498378754,
+      "gripper_max_mm": 105.39698600769043,
+      "fm_loss": 0.539781527208628,
+      "comparison_score": 1.3930295932699737
+    },
+    "BF16_16.5K": {
+      "joint_mae_deg": 4.242708445619886,
+      "gripper_mae_mm": 9.334747616729922,
+      "front10_joint_mae_deg": 1.5884169134212582,
+      "front10_gripper_mae_mm": 8.230602373507958,
+      "speed_excess_percent": 7.1765873015873005,
+      "acceleration_rms": 8.325926142975028,
+      "jerk_rms": 148.1904027987989,
+      "gripper_outside_percent": 30.805555555555554,
+      "speed_max": 3.547699451446533,
+      "acceleration_max": 58.691900968551636,
+      "jerk_max": 870.5227673053741,
+      "smooth_excess": 1.6431673978184023,
+      "joint_reversal_percent": 53.02680596047943,
+      "first_joint_mae_deg": 0.3857876618794323,
+      "first_gripper_mae_mm": 7.271853710517146,
+      "any_overspeed_chunks": 143,
+      "gripper_min_mm": -7.9739149659872055,
+      "gripper_max_mm": 107.82181471586227,
+      "fm_loss": 0.2834892017523196,
+      "comparison_score": 1.6374442298484828
+    },
+    "L0_2K_FM_best": {
+      "joint_mae_deg": 4.535931526206965,
+      "gripper_mae_mm": 9.858821626937381,
+      "front10_joint_mae_deg": 1.7414305911642487,
+      "front10_gripper_mae_mm": 8.387965145057466,
+      "speed_excess_percent": 7.6567460317460325,
+      "acceleration_rms": 8.641392208980527,
+      "jerk_rms": 153.8998885333423,
+      "gripper_outside_percent": 22.874999999999996,
+      "speed_max": 3.9545950293540955,
+      "acceleration_max": 70.74177265167236,
+      "jerk_max": 932.5728416442871,
+      "smooth_excess": 1.7340188535582435,
+      "joint_reversal_percent": 53.02275672173631,
+      "first_joint_mae_deg": 0.42207030125183675,
+      "first_gripper_mae_mm": 6.866176619505874,
+      "any_overspeed_chunks": 144,
+      "gripper_min_mm": -7.220001891255379,
+      "gripper_max_mm": 106.54990375041962,
+      "fm_loss": 0.22650501564270836,
+      "comparison_score": 1.7310269415891624
+    },
+    "LoRA_20K": {
+      "joint_mae_deg": 3.591611958976627,
+      "gripper_mae_mm": 9.001566213550076,
+      "front10_joint_mae_deg": 1.4216773084598437,
+      "front10_gripper_mae_mm": 7.368792387897985,
+      "speed_excess_percent": 1.972222222222222,
+      "acceleration_rms": 5.305384854534771,
+      "jerk_rms": 94.88400708570518,
+      "gripper_outside_percent": 18.58333333333334,
+      "speed_max": 2.370506525039673,
+      "acceleration_max": 39.138925075531006,
+      "jerk_max": 587.3662829399109,
+      "smooth_excess": 0.784393938856092,
+      "joint_reversal_percent": 46.28887269193391,
+      "first_joint_mae_deg": 0.34057377389056764,
+      "first_gripper_mae_mm": 5.662529767303365,
+      "any_overspeed_chunks": 140,
+      "gripper_min_mm": -3.827392589300871,
+      "gripper_max_mm": 105.39698600769043,
+      "fm_loss": 0.5510663057162666,
+      "comparison_score": 1.4014871340118724
+    },
+    "BF16_20K": {
+      "joint_mae_deg": 4.244994113087372,
+      "gripper_mae_mm": 9.333739859211189,
+      "front10_joint_mae_deg": 1.5909555362443748,
+      "front10_gripper_mae_mm": 8.19795409175236,
+      "speed_excess_percent": 7.182539682539682,
+      "acceleration_rms": 8.303621448910793,
+      "jerk_rms": 147.80208856574268,
+      "gripper_outside_percent": 30.527777777777775,
+      "speed_max": 3.604423403739929,
+      "acceleration_max": 59.363189339637756,
+      "jerk_max": 851.1043787002563,
+      "smooth_excess": 1.6365767992582438,
+      "joint_reversal_percent": 53.079446064139944,
+      "first_joint_mae_deg": 0.38588631809626955,
+      "first_gripper_mae_mm": 7.238171493028744,
+      "any_overspeed_chunks": 143,
+      "gripper_min_mm": -7.596958428621292,
+      "gripper_max_mm": 108.20581018924713,
+      "fm_loss": 0.283919017589042,
+      "comparison_score": 1.6375625922398425
+    }
+  },
+  "differences_vs_L0_20K": {
+    "LoRA_18.5K": {
+      "joint_mae_deg": {
+        "difference": -0.10270489535943478,
+        "relative_change_percent": -2.794735435129869,
+        "episode_bootstrap_95pct": [
+          -0.2133240712479487,
+          0.02425090334493329
+        ],
+        "episodes_lower": 7,
+        "episodes_higher": 2
+      },
+      "gripper_mae_mm": {
+        "difference": 0.031959838674519396,
+        "relative_change_percent": 0.3605297006141983,
+        "episode_bootstrap_95pct": [
+          -0.3616825273158695,
+          0.38690550036869176
+        ],
+        "episodes_lower": 4,
+        "episodes_higher": 5
+      },
+      "front10_joint_mae_deg": {
+        "difference": 0.031228379356657083,
+        "relative_change_percent": 2.2517232196510584,
+        "episode_bootstrap_95pct": [
+          -0.048892801447576434,
+          0.12396602545626799
+        ],
+        "episodes_lower": 6,
+        "episodes_higher": 3
+      },
+      "front10_gripper_mae_mm": {
+        "difference": 0.04267283928132631,
+        "relative_change_percent": 0.5865923894930569,
+        "episode_bootstrap_95pct": [
+          -0.5014172986067125,
+          0.5662148225201551
+        ],
+        "episodes_lower": 4,
+        "episodes_higher": 5
+      },
+      "speed_excess_percent": {
+        "difference": -1.5595238095238093,
+        "relative_change_percent": -44.2318514350028,
+        "episode_bootstrap_95pct": [
+          -1.6964285714285714,
+          -1.4404761904761907
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "acceleration_rms": {
+        "difference": -1.0444242191007789,
+        "relative_change_percent": -16.439368509282282,
+        "episode_bootstrap_95pct": [
+          -1.1087635766281354,
+          -0.9821692388715385
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "jerk_rms": {
+        "difference": -18.906921426236423,
+        "relative_change_percent": -16.61117039625728,
+        "episode_bootstrap_95pct": [
+          -20.079371608965328,
+          -17.742633033586134
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "gripper_outside_percent": {
+        "difference": -2.0416666666666665,
+        "relative_change_percent": -9.690177982860904,
+        "episode_bootstrap_95pct": [
+          -7.541666666666667,
+          3.6527777777777777
+        ],
+        "episodes_lower": 4,
+        "episodes_higher": 5
+      },
+      "speed_max": {
+        "difference": -0.25018101855595076,
+        "relative_change_percent": -16.388266479303716,
+        "episode_bootstrap_95pct": [
+          -0.26626736830803566,
+          -0.23567336805475256
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "acceleration_max": {
+        "difference": -4.273091300597621,
+        "relative_change_percent": -21.237446088928824,
+        "episode_bootstrap_95pct": [
+          -4.539344730243708,
+          -4.016426003913188
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "jerk_max": {
+        "difference": -76.59451115210283,
+        "relative_change_percent": -21.423047216995496,
+        "episode_bootstrap_95pct": [
+          -78.91026047808636,
+          -74.12368944238148
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "smooth_excess": {
+        "difference": -0.28461251471452537,
+        "relative_change_percent": -26.589007064135938,
+        "episode_bootstrap_95pct": [
+          -0.3023341003904136,
+          -0.26761505047730083
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "joint_reversal_percent": {
+        "difference": -2.5085034013605445,
+        "relative_change_percent": -5.1242814012159466,
+        "episode_bootstrap_95pct": [
+          -2.943847181729836,
+          -1.9820517492711378
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      }
+    },
+    "BF16_16.5K": {
+      "joint_mae_deg": {
+        "difference": 0.567766836892535,
+        "relative_change_percent": 15.44968321521587,
+        "episode_bootstrap_95pct": [
+          0.4174801949679875,
+          0.7276531509942582
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "gripper_mae_mm": {
+        "difference": 0.4700580724088215,
+        "relative_change_percent": 5.30258922276583,
+        "episode_bootstrap_95pct": [
+          -0.0891261215115138,
+          1.0215772295882077
+        ],
+        "episodes_lower": 4,
+        "episodes_higher": 5
+      },
+      "front10_joint_mae_deg": {
+        "difference": 0.20155110841808588,
+        "relative_change_percent": 14.532848649882514,
+        "episode_bootstrap_95pct": [
+          0.14153596164329374,
+          0.26949977676280024
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "front10_gripper_mae_mm": {
+        "difference": 0.9559019093229735,
+        "relative_change_percent": 13.140086166146592,
+        "episode_bootstrap_95pct": [
+          -0.10058851792059895,
+          1.9905901089548863
+        ],
+        "episodes_lower": 2,
+        "episodes_higher": 7
+      },
+      "speed_excess_percent": {
+        "difference": 3.650793650793651,
+        "relative_change_percent": 103.54530106921777,
+        "episode_bootstrap_95pct": [
+          3.1944444444444446,
+          4.097271825396826
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "acceleration_rms": {
+        "difference": 1.9727367335943822,
+        "relative_change_percent": 31.051124190970715,
+        "episode_bootstrap_95pct": [
+          1.7267835692680962,
+          2.2134250571046707
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "jerk_rms": {
+        "difference": 34.36987736191356,
+        "relative_change_percent": 30.19655482171535,
+        "episode_bootstrap_95pct": [
+          29.941752511383513,
+          38.66711370384147
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "gripper_outside_percent": {
+        "difference": 9.73611111111111,
+        "relative_change_percent": 46.20962425840476,
+        "episode_bootstrap_95pct": [
+          1.7638888888888888,
+          17.70868055555555
+        ],
+        "episodes_lower": 3,
+        "episodes_higher": 6
+      },
+      "speed_max": {
+        "difference": 0.49979672898997607,
+        "relative_change_percent": 24.909723503242233,
+        "episode_bootstrap_95pct": [
+          0.42800566558051084,
+          0.5711888943812179
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "acceleration_max": {
+        "difference": 8.037814882684163,
+        "relative_change_percent": 18.110527494114038,
+        "episode_bootstrap_95pct": [
+          6.628170966929853,
+          9.427994581508553
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "jerk_max": {
+        "difference": 131.20677074928406,
+        "relative_change_percent": 15.885047499151383,
+        "episode_bootstrap_95pct": [
+          107.97391129502405,
+          154.69371285766505
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "smooth_excess": {
+        "difference": 0.5727531697578924,
+        "relative_change_percent": 53.507619269567066,
+        "episode_bootstrap_95pct": [
+          0.49864317613068543,
+          0.6432042704303338
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "joint_reversal_percent": {
+        "difference": 4.073534175574991,
+        "relative_change_percent": 8.32127052400844,
+        "episode_bootstrap_95pct": [
+          3.5795270489148043,
+          4.638402980239714
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      }
+    },
+    "L0_2K_FM_best": {
+      "joint_mae_deg": {
+        "difference": 0.8609899174796133,
+        "relative_change_percent": 23.428669327287,
+        "episode_bootstrap_95pct": [
+          0.6576818032420454,
+          1.0578862982951402
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "gripper_mae_mm": {
+        "difference": 0.9941320826162799,
+        "relative_change_percent": 11.214516624027059,
+        "episode_bootstrap_95pct": [
+          -0.36333255916555546,
+          2.113031954304992
+        ],
+        "episodes_lower": 2,
+        "episodes_higher": 7
+      },
+      "front10_joint_mae_deg": {
+        "difference": 0.3545647861610762,
+        "relative_change_percent": 25.565904421463827,
+        "episode_bootstrap_95pct": [
+          0.28390297833830846,
+          0.42070209059123337
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "front10_gripper_mae_mm": {
+        "difference": 1.113264680872482,
+        "relative_change_percent": 15.303237382120916,
+        "episode_bootstrap_95pct": [
+          -0.08559942918142752,
+          2.152493734578813
+        ],
+        "episodes_lower": 2,
+        "episodes_higher": 7
+      },
+      "speed_excess_percent": {
+        "difference": 4.1309523809523805,
+        "relative_change_percent": 117.16375914462583,
+        "episode_bootstrap_95pct": [
+          3.706349206349206,
+          4.553621031746031
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "acceleration_rms": {
+        "difference": 2.2882027995998806,
+        "relative_change_percent": 36.01659972896907,
+        "episode_bootstrap_95pct": [
+          2.1127155033356573,
+          2.4675312657761785
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "jerk_rms": {
+        "difference": 40.07936309645693,
+        "relative_change_percent": 35.21277286554203,
+        "episode_bootstrap_95pct": [
+          36.98843221158966,
+          43.2743819070608
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "gripper_outside_percent": {
+        "difference": 1.8055555555555556,
+        "relative_change_percent": 8.569545154910996,
+        "episode_bootstrap_95pct": [
+          -5.097222222222222,
+          8.86111111111111
+        ],
+        "episodes_lower": 4,
+        "episodes_higher": 5
+      },
+      "speed_max": {
+        "difference": 0.6968920967645116,
+        "relative_change_percent": 39.2359692370521,
+        "episode_bootstrap_95pct": [
+          0.6337337961562702,
+          0.7696155060192622
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "acceleration_max": {
+        "difference": 10.994810056298673,
+        "relative_change_percent": 42.35947287232502,
+        "episode_bootstrap_95pct": [
+          9.796863654628396,
+          12.207040024627025
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "jerk_max": {
+        "difference": 177.4222337650523,
+        "relative_change_percent": 24.145228716868306,
+        "episode_bootstrap_95pct": [
+          163.939228280732,
+          191.9513593214409
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "smooth_excess": {
+        "difference": 0.6636046254977337,
+        "relative_change_percent": 61.99512376625669,
+        "episode_bootstrap_95pct": [
+          0.6118056380264296,
+          0.7166144284853432
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "joint_reversal_percent": {
+        "difference": 4.069484936831874,
+        "relative_change_percent": 8.312998883328504,
+        "episode_bootstrap_95pct": [
+          3.5694039520570136,
+          4.652575315840622
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      }
+    },
+    "LoRA_20K": {
+      "joint_mae_deg": {
+        "difference": -0.0833296497507246,
+        "relative_change_percent": -2.2675094905680093,
+        "episode_bootstrap_95pct": [
+          -0.19224305963445565,
+          0.043102287358195865
+        ],
+        "episodes_lower": 6,
+        "episodes_higher": 3
+      },
+      "gripper_mae_mm": {
+        "difference": 0.13687666922897457,
+        "relative_change_percent": 1.5440661350251128,
+        "episode_bootstrap_95pct": [
+          -0.32644347612413166,
+          0.6059456723740125
+        ],
+        "episodes_lower": 5,
+        "episodes_higher": 4
+      },
+      "front10_joint_mae_deg": {
+        "difference": 0.03481150345667129,
+        "relative_change_percent": 2.510084489147202,
+        "episode_bootstrap_95pct": [
+          -0.04205399942428821,
+          0.12751061475157696
+        ],
+        "episodes_lower": 6,
+        "episodes_higher": 3
+      },
+      "front10_gripper_mae_mm": {
+        "difference": 0.094091923713001,
+        "relative_change_percent": 1.2934130302166613,
+        "episode_bootstrap_95pct": [
+          -0.484742079440201,
+          0.6655559335048227
+        ],
+        "episodes_lower": 4,
+        "episodes_higher": 5
+      },
+      "speed_excess_percent": {
+        "difference": -1.5535714285714286,
+        "relative_change_percent": -44.063027574563876,
+        "episode_bootstrap_95pct": [
+          -1.6984126984126984,
+          -1.426537698412699
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "acceleration_rms": {
+        "difference": -1.0478045548458743,
+        "relative_change_percent": -16.492575418871724,
+        "episode_bootstrap_95pct": [
+          -1.108708347014424,
+          -0.9840445219038634
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "jerk_rms": {
+        "difference": -18.936518351180197,
+        "relative_change_percent": -16.637173548878646,
+        "episode_bootstrap_95pct": [
+          -20.041383644358355,
+          -17.74980355084672
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "gripper_outside_percent": {
+        "difference": -2.486111111111111,
+        "relative_change_percent": -11.79960448253128,
+        "episode_bootstrap_95pct": [
+          -8.278125000000001,
+          3.4722222222222223
+        ],
+        "episodes_lower": 5,
+        "episodes_higher": 4
+      },
+      "speed_max": {
+        "difference": -0.2474266756972712,
+        "relative_change_percent": -16.537655272741315,
+        "episode_bootstrap_95pct": [
+          -0.26054694899357855,
+          -0.23541235850037387
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "acceleration_max": {
+        "difference": -4.3132337786826405,
+        "relative_change_percent": -21.237530052050534,
+        "episode_bootstrap_95pct": [
+          -4.4956860512643795,
+          -4.126887290298732
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "jerk_max": {
+        "difference": -75.8080010111573,
+        "relative_change_percent": -21.809087419290798,
+        "episode_bootstrap_95pct": [
+          -78.68028515719439,
+          -73.19779715099786
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "smooth_excess": {
+        "difference": -0.2860202892044177,
+        "relative_change_percent": -26.720523859502464,
+        "episode_bootstrap_95pct": [
+          -0.30295320764202954,
+          -0.2684336707002919
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      },
+      "joint_reversal_percent": {
+        "difference": -2.6643990929705215,
+        "relative_change_percent": -5.442739567393207,
+        "episode_bootstrap_95pct": [
+          -3.194849368318756,
+          -2.040816326530612
+        ],
+        "episodes_lower": 9,
+        "episodes_higher": 0
+      }
+    },
+    "BF16_20K": {
+      "joint_mae_deg": {
+        "difference": 0.5700525043600204,
+        "relative_change_percent": 15.511879236563741,
+        "episode_bootstrap_95pct": [
+          0.40846838018009224,
+          0.7402321407994139
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "gripper_mae_mm": {
+        "difference": 0.4690503148900878,
+        "relative_change_percent": 5.291221001536028,
+        "episode_bootstrap_95pct": [
+          -0.06665226317205167,
+          1.0122151611445374
+        ],
+        "episodes_lower": 4,
+        "episodes_higher": 5
+      },
+      "front10_joint_mae_deg": {
+        "difference": 0.20408973124120197,
+        "relative_change_percent": 14.715896123831197,
+        "episode_bootstrap_95pct": [
+          0.14549492472025286,
+          0.27081830956658204
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "front10_gripper_mae_mm": {
+        "difference": 0.9232536275673751,
+        "relative_change_percent": 12.69129405551148,
+        "episode_bootstrap_95pct": [
+          -0.14008103698913427,
+          1.9548624685626983
+        ],
+        "episodes_lower": 3,
+        "episodes_higher": 6
+      },
+      "speed_excess_percent": {
+        "difference": 3.6567460317460316,
+        "relative_change_percent": 103.7141249296567,
+        "episode_bootstrap_95pct": [
+          3.2103174603174605,
+          4.103174603174603
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "acceleration_rms": {
+        "difference": 1.9504320395301475,
+        "relative_change_percent": 30.700045502346974,
+        "episode_bootstrap_95pct": [
+          1.7021708236144724,
+          2.1913550024538924
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "jerk_rms": {
+        "difference": 33.981563128857296,
+        "relative_change_percent": 29.855391194534974,
+        "episode_bootstrap_95pct": [
+          29.493059075542938,
+          38.289524087183636
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "gripper_outside_percent": {
+        "difference": 9.458333333333334,
+        "relative_change_percent": 44.89123269611075,
+        "episode_bootstrap_95pct": [
+          1.2079861111111114,
+          17.84756944444444
+        ],
+        "episodes_lower": 3,
+        "episodes_higher": 6
+      },
+      "speed_max": {
+        "difference": 0.4904903865665094,
+        "relative_change_percent": 26.906897529381958,
+        "episode_bootstrap_95pct": [
+          0.42106980388376136,
+          0.5606693367400213
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "acceleration_max": {
+        "difference": 7.957455086782122,
+        "relative_change_percent": 19.461416156795618,
+        "episode_bootstrap_95pct": [
+          6.5723560287986205,
+          9.333422326227366
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "jerk_max": {
+        "difference": 128.96353248086396,
+        "relative_change_percent": 13.300048036326695,
+        "episode_bootstrap_95pct": [
+          105.49249301968504,
+          152.50573210040682
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "smooth_excess": {
+        "difference": 0.5661625711977342,
+        "relative_change_percent": 52.89191383634426,
+        "episode_bootstrap_95pct": [
+          0.49226201189835617,
+          0.6366868893360961
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      },
+      "joint_reversal_percent": {
+        "difference": 4.126174279235503,
+        "relative_change_percent": 8.428801852847512,
+        "episode_bootstrap_95pct": [
+          3.56130547457078,
+          4.77405247813411
+        ],
+        "episodes_lower": 0,
+        "episodes_higher": 9
+      }
+    }
+  },
+  "matching": {
+    "reference_keys_exact": true,
+    "target_and_state_exact": true,
+    "norm_and_manifest_hashes_match": true,
+    "l0_reloaded_reference_errors": {
+      "L0_20K": 0.0,
+      "L0_2K_FM_best": 0.0
+    }
+  },
+  "source_sha256": {
+    "reports/l0_trajectory_comparison_20261102/bf16_saved_validation.json": "051af6c30682cdc8819dc8236e7f102d52ae8b3d0c98cd044c0564aa6cd93c40",
+    "reports/l0_trajectory_comparison_20261102/l0_step_020000_matched144.json": "dc54bd43b8902cf159b7f0d03facbbf92f019c71a252b1e01b4fe144f4d0f7d8",
+    "reports/l0_trajectory_comparison_20261102/l0_step_002000_matched144.json": "f34bf033dd303e76aec1a42b615b5e841a682e9f7819351e5162bab27b22624a",
+    "milk_gpu1_trajectory/runs/milk-pretrained-r16-full50-gpu1-20261029/validation/step_018500.json": "382813d46251332b836c55181d38987fe1685fe613cf5494d8f743af05208f1d",
+    "milk_gpu1_trajectory/runs/milk-pretrained-r16-full50-gpu1-20261029/validation/step_020000.json": "ca41afba6b357e3e9ba9708b7fe6f3a81f919f3772c1a68b034883659d330c7c"
+  },
+  "limitations": [
+    "Validation comparison, not new held-out test or robot success assessment.",
+    "9 episodes; overlapping windows are correlated. Bootstrap resamples episodes and does not cover training-seed variability.",
+    "Models use their previously selected checkpoints; L0 20K is the deployed reference. Equal-20K and original L0 FM-best 2K are also reported.",
+    "BF16 full SFT differs in trainable parameters, optimizer, parameter precision and device. L0 had an early dual-to-single migration; these are not strictly single-variable ablations."
+  ]
+}

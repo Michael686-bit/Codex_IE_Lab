@@ -1,0 +1,287 @@
+{
+  "description": "same source JPEG vs existing H.264 CRF30, both resized with the training torchvision resize",
+  "source_dataset": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3",
+  "training_manifest": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/prepared/manifest.json",
+  "source_sidecar_sha256": "af15c1b46b961bebd1cf9de5ce289308c04fa573122b85599eb5c960ecf3632e",
+  "h264_settings": {
+    "crf": 30,
+    "gop_frames": 2,
+    "pixel_format": "yuv420p",
+    "source": "LeRobot 0.4.4 official encode_video_frames defaults"
+  },
+  "resize": "torchvision.transforms.functional.resize(input.float()/255, [256,256], antialias=True)",
+  "png_pixel_conversion": "round to uint8, matching the training FeatureTransform before Qwen image processor",
+  "direct_path": "G1 stored JPEG bytes -> Pillow RGB -> 256x256 -> lossless PNG",
+  "h264_path": "existing LeRobot H.264 MP4 -> official LeRobotDataset torchcodec -> 256x256 -> lossless PNG",
+  "scope": "3 selected training frames from 3 episodes, 3 cameras; 9 same-frame comparisons",
+  "cases": [
+    {
+      "source_episode_id": "episode_000002",
+      "episode_local_frame": 27,
+      "global_index": 27,
+      "dataset_episode_index": 0,
+      "timestamp_s_in_episode": 2.7,
+      "temporal_match_valid": true,
+      "training_split": "train",
+      "sheet": "01_episode_000002_frame_0027.png",
+      "cameras": [
+        {
+          "stream": "HEAD_LEFT_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            960
+          ],
+          "raw_payload_sha256": "717d6764c0ed2e1450bd43c3493a6bfc0953d4adf796e2321ef7631c401506f0",
+          "same_raw_sequence": 43,
+          "roi_xyxy_256": [
+            64,
+            128,
+            192,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.3933359781901042,
+            "psnr_db": 42.44282394764021,
+            "max_abs_channel_difference": 20,
+            "different_channel_values_percent": 71.81447347005209
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000002_f0027_head_left_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000002_f0027_head_left_camera_h264_existing.png"
+          }
+        },
+        {
+          "stream": "LEFT_ARM_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            720
+          ],
+          "raw_payload_sha256": "b8b42a29f483107cdaa33341e5310ce38f3421a4c4a2bcb936adb9b7546623c7",
+          "same_raw_sequence": 42,
+          "roi_xyxy_256": [
+            64,
+            128,
+            192,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.644439697265625,
+            "psnr_db": 41.315890335158734,
+            "max_abs_channel_difference": 22,
+            "different_channel_values_percent": 81.22711181640625
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000002_f0027_left_arm_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000002_f0027_left_arm_camera_h264_existing.png"
+          }
+        },
+        {
+          "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            960
+          ],
+          "raw_payload_sha256": "8ca8f9fb1d5c55d0ce58217f158db72e751a0aaa3630d5f7f23631e809f04431",
+          "same_raw_sequence": 32,
+          "roi_xyxy_256": [
+            0,
+            128,
+            128,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.48004150390625,
+            "psnr_db": 42.43931380362155,
+            "max_abs_channel_difference": 15,
+            "different_channel_values_percent": 79.38741048177084
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000002_f0027_right_front_surround_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000002_f0027_right_front_surround_camera_h264_existing.png"
+          }
+        }
+      ]
+    },
+    {
+      "source_episode_id": "episode_000007",
+      "episode_local_frame": 62,
+      "global_index": 926,
+      "dataset_episode_index": 5,
+      "timestamp_s_in_episode": 6.2,
+      "temporal_match_valid": true,
+      "training_split": "train",
+      "sheet": "02_episode_000007_frame_0062.png",
+      "cameras": [
+        {
+          "stream": "HEAD_LEFT_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            960
+          ],
+          "raw_payload_sha256": "a55fa5962ad0708cadeb031b8e5f6d37bbf811b9341f4cd178f2560641e23456",
+          "same_raw_sequence": 95,
+          "roi_xyxy_256": [
+            64,
+            128,
+            192,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.3106435139973958,
+            "psnr_db": 43.09490896855984,
+            "max_abs_channel_difference": 18,
+            "different_channel_values_percent": 71.4752197265625
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000007_f0062_head_left_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000007_f0062_head_left_camera_h264_existing.png"
+          }
+        },
+        {
+          "stream": "LEFT_ARM_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            720
+          ],
+          "raw_payload_sha256": "86c960987120b20007b03e4101eb0a1f176ba550ceb848042058bf39777ac13a",
+          "same_raw_sequence": 94,
+          "roi_xyxy_256": [
+            64,
+            128,
+            192,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.4459482828776042,
+            "psnr_db": 42.96289726488463,
+            "max_abs_channel_difference": 12,
+            "different_channel_values_percent": 81.60502115885416
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000007_f0062_left_arm_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000007_f0062_left_arm_camera_h264_existing.png"
+          }
+        },
+        {
+          "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            960
+          ],
+          "raw_payload_sha256": "bf9387ffd504831a895779d36830ef14cc6b5fe524de9d057612247a4e4f68d4",
+          "same_raw_sequence": 66,
+          "roi_xyxy_256": [
+            0,
+            128,
+            128,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.3296101888020833,
+            "psnr_db": 43.558693286605,
+            "max_abs_channel_difference": 13,
+            "different_channel_values_percent": 79.09138997395834
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000007_f0062_right_front_surround_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000007_f0062_right_front_surround_camera_h264_existing.png"
+          }
+        }
+      ]
+    },
+    {
+      "source_episode_id": "episode_000012",
+      "episode_local_frame": 97,
+      "global_index": 1861,
+      "dataset_episode_index": 10,
+      "timestamp_s_in_episode": 9.7,
+      "temporal_match_valid": true,
+      "training_split": "train",
+      "sheet": "03_episode_000012_frame_0097.png",
+      "cameras": [
+        {
+          "stream": "HEAD_LEFT_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            960
+          ],
+          "raw_payload_sha256": "201d12c7c593969595cecb2804308ffcca9fc539a503de3dac390335391b2cc1",
+          "same_raw_sequence": 147,
+          "roi_xyxy_256": [
+            64,
+            128,
+            192,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.3517405192057292,
+            "psnr_db": 42.63157882017527,
+            "max_abs_channel_difference": 20,
+            "different_channel_values_percent": 70.947265625
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000012_f0097_head_left_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000012_f0097_head_left_camera_h264_existing.png"
+          }
+        },
+        {
+          "stream": "LEFT_ARM_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            720
+          ],
+          "raw_payload_sha256": "1d081a66fabbd8fc988e14383bc1cb881251a0e941ac3e6c6b241373652e7151",
+          "same_raw_sequence": 147,
+          "roi_xyxy_256": [
+            64,
+            128,
+            192,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.56829833984375,
+            "psnr_db": 42.111683934727026,
+            "max_abs_channel_difference": 16,
+            "different_channel_values_percent": 81.5399169921875
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000012_f0097_left_arm_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000012_f0097_left_arm_camera_h264_existing.png"
+          }
+        },
+        {
+          "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+          "source_resolution_wh": [
+            1280,
+            960
+          ],
+          "raw_payload_sha256": "04c3938d9dae2b8f1b2c85257461125f1ac37b29e6ba35011bf68a321de87dd2",
+          "same_raw_sequence": 102,
+          "roi_xyxy_256": [
+            0,
+            128,
+            128,
+            256
+          ],
+          "metrics": {
+            "mae_per_channel_0_255": 1.4153086344401042,
+            "psnr_db": 42.79002819360648,
+            "max_abs_channel_difference": 13,
+            "different_channel_values_percent": 78.62345377604166
+          },
+          "png_files": {
+            "jpeg_direct": "individual_256_png/episode_000012_f0097_right_front_surround_camera_jpeg_direct.png",
+            "h264_existing": "individual_256_png/episode_000012_f0097_right_front_surround_camera_h264_existing.png"
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "sample_pairs": 9,
+    "mean_mae_per_channel_0_255": 1.437707406503183,
+    "min_psnr_db": 41.315890335158734,
+    "median_psnr_db": 42.63157882017527,
+    "max_psnr_db": 43.558693286605
+  }
+}

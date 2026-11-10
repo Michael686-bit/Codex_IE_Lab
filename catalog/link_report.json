@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-10-29T15:19:18.660733+08:00",
+  "generated_at": "2026-11-10T10:10:24.626578+08:00",
   "links": [
     {
       "url": "http://10.34.216.11:7861",
@@ -631,6 +631,44 @@
       "detail": ""
     },
     {
+      "url": "http://127.0.0.1:8098",
+      "references": [
+        {
+          "thread_id": "01a1af70-9eb4-7e40-af6b-e2a5c9ca8742",
+          "turn_id": "01a1b00c-e829-7d00-badf-f57ea0313965",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "http://127.0.0.1:8127",
+      "references": [
+        {
+          "thread_id": "01a1af70-9eb4-7e40-af6b-e2a5c9ca8742",
+          "turn_id": "01a1b00c-e829-7d00-badf-f57ea0313965",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1af70-9eb4-7e40-af6b-e2a5c9ca8742",
+          "turn_id": "asset:e5d910561af6b0b2",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1afaf-429d-7db3-b315-15bb4246bee4",
+          "turn_id": "01a1b018-61f2-7363-9add-d071786b77f9",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "http://127.0.0.1:8765",
       "references": [
         {
@@ -647,6 +685,21 @@
           "thread_id": "01a0c70a-a632-7513-a567-e1d9b4e14570",
           "turn_id": "01a0e7f9-4f87-7373-82a0-37b184edd619",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a5cb-a4ed-7420-bc8d-50b949934e0a",
+          "turn_id": "asset:f49ee60af7890bfa",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1a5d5-f970-7ec1-ab3a-02b6406fcbe0",
+          "turn_id": "01a1a5d6-9420-78d0-b73c-0c303c8fb135",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a5d5-f970-7ec1-ab3a-02b6406fcbe0",
+          "turn_id": "asset:f49ee60af7890bfa",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -675,6 +728,11 @@
         {
           "thread_id": "01a11b2f-db52-7d80-8cfa-5b113d0cfd57",
           "turn_id": "01a11e5c-366f-7b02-9e16-2fba2a2cf18b",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1a5cb-a4ed-7420-bc8d-50b949934e0a",
+          "turn_id": "01a1a629-aa1b-7431-86af-ef2c787ece87",
           "role": "user"
         }
       ],
@@ -795,6 +853,55 @@
       "detail": ""
     },
     {
+      "url": "http://127.0.0.1:9095/?url=rerun%2Bhttp%3A%2F%2F127.0.0.1%3A9895%2Fproxy",
+      "references": [
+        {
+          "thread_id": "01a1a5a6-b21b-7c93-8926-d4c4ea39ddc5",
+          "turn_id": "01a1a5a7-5ec8-7252-90bb-af09dca3e861",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a5a6-b21b-7c93-8926-d4c4ea39ddc5",
+          "turn_id": "01a1a5b2-9f1c-7460-afd8-79819ac3a494",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1a5a6-b21b-7c93-8926-d4c4ea39ddc5",
+          "turn_id": "01a1a5b7-1612-7070-94a4-598a68ce7f0b",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1a5a6-b21b-7c93-8926-d4c4ea39ddc5",
+          "turn_id": "01a1a5b7-9da6-7f00-879c-e541933394fe",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1a5a6-b21b-7c93-8926-d4c4ea39ddc5",
+          "turn_id": "01a1a5cb-5aed-7053-8dc5-095250c5140c",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1a5cb-a4ed-7420-bc8d-50b949934e0a",
+          "turn_id": "01a1a5cc-0d4c-7dc1-aca9-f15dffedd180",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1a5cb-a4ed-7420-bc8d-50b949934e0a",
+          "turn_id": "01a1a5e4-4de2-7783-8dd7-09468e42064f",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1a672-c72d-7a91-bea1-bc9a1e5dad82",
+          "turn_id": "01a1a674-8832-7732-8157-ff568a0a61c9",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "http://127.0.0.1:9096/?url=rerun%2Bhttp%3A%2F%2F127.0.0.1%3A9882%2Fproxy",
       "references": [
         {
@@ -806,6 +913,30 @@
           "thread_id": "01a0e801-69cd-7c30-9130-9ff3b3ac2bf5",
           "turn_id": "01a0eacc-9ca1-7a02-8901-e1de828ff02c",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "http://127.0.0.1:9096/?url=rerun%2Bhttp%3A%2F%2F127.0.0.1%3A9896%2Fproxy",
+      "references": [
+        {
+          "thread_id": "01a1a672-c72d-7a91-bea1-bc9a1e5dad82",
+          "turn_id": "01a1a674-8832-7732-8157-ff568a0a61c9",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a672-c72d-7a91-bea1-bc9a1e5dad82",
+          "turn_id": "01a1a950-1182-79a0-a119-dccbb2e44048",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a672-c72d-7a91-bea1-bc9a1e5dad82",
+          "turn_id": "01a1a950-1182-79a0-a119-dccbb2e44048",
+          "role": "user"
         }
       ],
       "status": "not_checked",
@@ -1468,6 +1599,20 @@
       "detail": ""
     },
     {
+      "url": "https://aomedia.org/specifications/av1/",
+      "references": [
+        {
+          "thread_id": "01a1a0b2-0a81-7ba0-94d7-1e265fa2ffe5",
+          "turn_id": "01a1a0b3-3c57-7580-a255-491b3e2d0d31",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://aosudh.github.io/posts/rtx-6000d-vs-pro-6000.html",
       "references": [
         {
@@ -1548,11 +1693,44 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/abs/2107.11918",
+      "references": [
+        {
+          "thread_id": "01a1a978-c470-7220-9692-a685dc236e8e",
+          "turn_id": "01a1a9ab-1335-77e1-821e-4d30afb70a55",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.02747",
+      "references": [
+        {
+          "thread_id": "01a19f11-7485-75a1-8eaf-68af1929c615",
+          "turn_id": "01a19f13-b51c-7371-8b1d-79a6e6bdd099",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/abs/2304.13705",
       "references": [
         {
           "thread_id": "01a17c8d-a7b4-7f80-92a5-a2966baf4322",
           "turn_id": "01a17c9e-3748-7231-9865-d478792ebcde",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a19f3a-831f-7871-abea-bb496b6f405e",
+          "turn_id": "01a19f3b-c10d-7541-953f-0c4408c4356e",
           "role": "assistant"
         }
       ],
@@ -1595,6 +1773,20 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/abs/2409.09491",
+      "references": [
+        {
+          "thread_id": "01a1a079-783b-7560-9578-652a77ff1458",
+          "turn_id": "01a1a079-7c16-79b3-be63-95d7acac8cf8",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/abs/2410.21845",
       "references": [
         {
@@ -1609,11 +1801,100 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/abs/2501.15830",
+      "references": [
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "01a18c1a-b36e-7d01-8a95-54edf5a51120",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.07511",
+      "references": [
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "01a18c16-5866-7382-893d-69e7269ac15c",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "01a18c1a-b36e-7d01-8a95-54edf5a51120",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.22159",
+      "references": [
+        {
+          "thread_id": "01a1a163-c3c9-7812-8bd7-7cb744bc29d9",
+          "turn_id": "01a1a163-cc8a-7840-a9ef-0a4066570c85",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/abs/2506.07339",
       "references": [
         {
           "thread_id": "01a17c8d-a7b4-7f80-92a5-a2966baf4322",
           "turn_id": "01a17c9e-3748-7231-9865-d478792ebcde",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2509.23224",
+      "references": [
+        {
+          "thread_id": "01a1c31f-6bc1-7603-9783-c4e21068cfd9",
+          "turn_id": "01a1c31f-75bc-7462-9635-a66c2b78ff2b",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.06403",
+      "references": [
+        {
+          "thread_id": "01a1aa99-6973-7cb1-ab2e-07669b84e6a8",
+          "turn_id": "01a1aa99-d5cb-7d21-aed2-30d55b18f9a1",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.18231",
+      "references": [
+        {
+          "thread_id": "01a1a163-c3c9-7812-8bd7-7cb744bc29d9",
+          "turn_id": "01a1a163-cc8a-7840-a9ef-0a4066570c85",
           "role": "assistant"
         }
       ],
@@ -1651,11 +1932,53 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/html/2402.10329",
+      "references": [
+        {
+          "thread_id": "01a1aa9b-22ab-7160-b58c-f045c0324fa9",
+          "turn_id": "01a1aa9b-94e1-7940-bb27-feec0ae9a3dd",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2406.09246",
+      "references": [
+        {
+          "thread_id": "01a1a48a-2227-71b2-9a83-5a47ecdd2e02",
+          "turn_id": "01a1a48a-2515-7c03-85fe-31e658fdfbfa",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/html/2406.09246v1",
       "references": [
         {
           "thread_id": "01a11b95-883d-7b02-baa3-1451c029dbfb",
           "turn_id": "01a11b95-8c73-7910-8c50-3ab1a89004b5",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2504.16054",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1becd-16a5-7ec1-ba7a-9c7ffd222df9",
           "role": "assistant"
         }
       ],
@@ -1698,6 +2021,20 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/html/2509.09674v1",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/html/2510.10274v1",
       "references": [
         {
@@ -1717,6 +2054,20 @@
         {
           "thread_id": "01a16263-fbb3-7ec0-874b-bc1c38b2dd34",
           "turn_id": "01a16263-fffb-74c0-95b0-bd7b8c66295d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2601.18692",
+      "references": [
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aac5-0b09-75c1-9c83-ed482124be20",
           "role": "assistant"
         }
       ],
@@ -1764,6 +2115,11 @@
         {
           "thread_id": "01a12f39-9b78-7d52-b841-83cc19db6f83",
           "turn_id": "01a12f3b-5d3a-7141-a76d-8afd0b916c8c",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa99-6973-7cb1-ab2e-07669b84e6a8",
+          "turn_id": "01a1aa99-d5cb-7d21-aed2-30d55b18f9a1",
           "role": "assistant"
         }
       ],
@@ -1937,6 +2293,20 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/html/2610.37170",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be92-416d-79b1-baec-7d32f6479733",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://ati-ia.com/products/ft/sensors.aspx",
       "references": [
         {
@@ -1956,6 +2326,20 @@
         {
           "thread_id": "01a11f6b-8664-70a2-85d2-765dfdc8236f",
           "turn_id": "01a11f6f-e4f9-7491-9bd3-aec4a046138d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://cad.onshape.com/help/Content/Document/importing_files.htm?tocpath=Importing+%26+Exporting+Files%7CImporting+Files%7C_____0",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
           "role": "assistant"
         }
       ],
@@ -2220,6 +2604,20 @@
       "detail": ""
     },
     {
+      "url": "https://control.ros.org/jazzy/doc/ros2_controllers/admittance_controller/doc/userdoc.html",
+      "references": [
+        {
+          "thread_id": "01a1a163-c3c9-7812-8bd7-7cb744bc29d9",
+          "turn_id": "01a1a163-cc8a-7840-a9ef-0a4066570c85",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://deepseek.com/en/news/",
       "references": [
         {
@@ -2296,6 +2694,54 @@
           "thread_id": "01a01e3e-cdfe-78f3-a3e1-15e3a83e6eb6",
           "turn_id": "01a01e6e-8ef0-7d92-9210-28c6a54d605f",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://developer.galbot.com/docs/SDK/1.8.0/g1/en/api_python_reference/",
+      "references": [
+        {
+          "thread_id": "01a1a17b-d513-7c42-b22d-3373bfcb7807",
+          "turn_id": "asset:779d70974b2cf69a",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1afac-eed4-7b23-9830-70ad6adead0d",
+          "turn_id": "asset:779d70974b2cf69a",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1c31f-6bc1-7603-9783-c4e21068cfd9",
+          "turn_id": "asset:779d70974b2cf69a",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://developer.galbot.com/docs/SDK/1.8.0/g1/en/api_python_reference/#get_force_sensor_data",
+      "references": [
+        {
+          "thread_id": "01a1a15f-0e8d-7950-b089-825519f92e89",
+          "turn_id": "asset:c1ed680a95907842",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1a17b-d513-7c42-b22d-3373bfcb7807",
+          "turn_id": "01a1a180-1441-7701-a421-4da62ee13a1e",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1afac-eed4-7b23-9830-70ad6adead0d",
+          "turn_id": "asset:3d7115d4997eb6a2",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -4021,6 +4467,16 @@
           "thread_id": "01a08e41-15ac-76d3-8dcf-53662ef71607",
           "turn_id": "01a08e41-cb34-71d2-a204-ca6e0d453684",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a15f-0e8d-7950-b089-825519f92e89",
+          "turn_id": "01a1a161-07db-7a03-8b66-529bd16e8cd8",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a15f-0e8d-7950-b089-825519f92e89",
+          "turn_id": "asset:c1ed680a95907842",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -4492,6 +4948,20 @@
       "detail": ""
     },
     {
+      "url": "https://developers.openai.com/api/docs/guides/model-selection",
+      "references": [
+        {
+          "thread_id": "01a1816b-22ff-7a53-84bd-e70d7c15583e",
+          "turn_id": "01a19a1d-8622-7283-a33a-6b76b4f0858d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://developers.openai.com/api/docs/guides/reasoning",
       "references": [
         {
@@ -4586,11 +5056,39 @@
       "detail": ""
     },
     {
+      "url": "https://developers.openai.com/api/reference/python/resources/responses/methods/create",
+      "references": [
+        {
+          "thread_id": "01a1816b-22ff-7a53-84bd-e70d7c15583e",
+          "turn_id": "01a19c36-553a-7e82-b1ef-9a03d015bf9d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://developers.openai.com/api/reference/typescript/resources/admin/subresources/organization/subresources/projects",
       "references": [
         {
           "thread_id": "01a01d9c-2aac-75e1-8001-86f4cdea4906",
           "turn_id": "01a01ddb-d8a7-7a21-bd9d-baac6adeedb8",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://developers.openai.com/codex/mcp",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
           "role": "assistant"
         }
       ],
@@ -4661,6 +5159,20 @@
         {
           "thread_id": "01a041e0-a6bc-7fc3-9f55-075e9a1ad893",
           "turn_id": "01a04216-41a5-7ae1-825e-b5a2ab508ef9",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/ProArt_X870E-CREATOR_WIFI/C23930_ProArt_X870E-CREATOR_WIFI_EM_WEB.pdf",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1be44-e599-7bc3-bc0b-ad2d9b3cb90d",
           "role": "assistant"
         }
       ],
@@ -4816,6 +5328,25 @@
       "detail": ""
     },
     {
+      "url": "https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/",
+      "references": [
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "01a1aa7d-ac74-7cf0-8020-fa4ce9e2db5b",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "asset:f4324a42d28ed58e",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://docs.galbot.com/s1/",
       "references": [
         {
@@ -4933,12 +5464,55 @@
       "detail": ""
     },
     {
+      "url": "https://docs.nvidia.com/cuda/archive/12.8.1/cuda-runtime-api/group__CUDART__MEMORY.html",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "asset:ec0858c9f344e472",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1af67-2fb1-7db1-aa14-2767e5360cce",
+          "turn_id": "asset:ec0858c9f344e472",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/",
       "references": [
         {
           "thread_id": "01a09489-66ea-77e1-93ed-daabbba07f5f",
           "turn_id": "01a0948c-28c2-7362-af3f-62601d8fcca1",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-driver-api/cuda_driver_api/group__CUDA__MEM.html",
+      "references": [
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "asset:bf1aa275119226b5",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1aa7c-5be8-7d70-9e63-12585dccf6dc",
+          "turn_id": "asset:bf1aa275119226b5",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1af67-2fb1-7db1-aa14-2767e5360cce",
+          "turn_id": "asset:876a683e51d52897",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -4967,6 +5541,25 @@
           "thread_id": "01a0a7c7-74f0-7522-8a94-d63852c98f9b",
           "turn_id": "01a0a804-28d1-79c2-a7c1-31e2d88c43d9",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-runtime-api/api-sync-behavior.html",
+      "references": [
+        {
+          "thread_id": "01a1af67-2fb1-7db1-aa14-2767e5360cce",
+          "turn_id": "01a1af6d-37cc-7293-aacf-04ff203f4d2e",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1af67-2fb1-7db1-aa14-2767e5360cce",
+          "turn_id": "asset:876a683e51d52897",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -5028,6 +5621,20 @@
       "detail": ""
     },
     {
+      "url": "https://docs.nvidia.com/datacenter/tesla/drivers/cuda-toolkit-driver-and-architecture-matrix.html",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1af5f-debd-7ca2-8d02-5faff650a09e",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://docs.nvidia.com/datacenter/tesla/drivers/latest/cuda-toolkit-driver-and-architecture-matrix.html",
       "references": [
         {
@@ -5047,6 +5654,20 @@
         {
           "thread_id": "01a13e59-1106-7740-87a7-dea589c1dc9f",
           "turn_id": "01a13e5b-695e-7d01-97ba-e56840b44afb",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.nvidia.com/deploy/nvidia-smi/index.html",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1be44-e599-7bc3-bc0b-ad2d9b3cb90d",
           "role": "assistant"
         }
       ],
@@ -5147,6 +5768,20 @@
         {
           "thread_id": "01a0a7c7-74f0-7522-8a94-d63852c98f9b",
           "turn_id": "01a0a804-28d1-79c2-a7c1-31e2d88c43d9",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.opencv.org/4.x/db/d58/group__calib3d__fisheye.html",
+      "references": [
+        {
+          "thread_id": "01a1aa9b-22ab-7160-b58c-f045c0324fa9",
+          "turn_id": "01a1aa9b-94e1-7940-bb27-feec0ae9a3dd",
           "role": "assistant"
         }
       ],
@@ -5259,6 +5894,20 @@
       "detail": ""
     },
     {
+      "url": "https://docs.pytorch.org/docs/stable/data.html",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1be20-e7b4-7881-bb29-ad74fd333406",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.parallel.DistributedDataParallel.html",
       "references": [
         {
@@ -5327,6 +5976,49 @@
           "thread_id": "01a17c77-6b35-7e30-8b26-36a48d4079c6",
           "turn_id": "01a17c87-5d3b-7702-bbb9-d3eb65040325",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.pytorch.org/tutorials/intermediate/ddp_tutorial.html",
+      "references": [
+        {
+          "thread_id": "01a1a65f-f81b-7be1-8753-ee144e5a973b",
+          "turn_id": "01a1a662-9de9-7383-986b-2fab50d5fdf6",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a9a4-e448-72c2-99de-67d347233b05",
+          "turn_id": "01a1a9a7-c06b-74f3-9d27-81b1510ab651",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.pytorch.org/tutorials/intermediate/pinmem_nonblock.html",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1be44-e599-7bc3-bc0b-ad2d9b3cb90d",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1af67-2fb1-7db1-aa14-2767e5360cce",
+          "turn_id": "01a1af6d-37cc-7293-aacf-04ff203f4d2e",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1af67-2fb1-7db1-aa14-2767e5360cce",
+          "turn_id": "asset:876a683e51d52897",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -5462,6 +6154,20 @@
         {
           "thread_id": "01a09489-66ea-77e1-93ed-daabbba07f5f",
           "turn_id": "01a0948c-28c2-7362-af3f-62601d8fcca1",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.signal.sosfiltfilt.html",
+      "references": [
+        {
+          "thread_id": "01a19f3a-831f-7871-abea-bb496b6f405e",
+          "turn_id": "01a19f3b-c10d-7541-953f-0c4408c4356e",
           "role": "assistant"
         }
       ],
@@ -5627,6 +6333,185 @@
       "detail": ""
     },
     {
+      "url": "https://download.pytorch.org/whl/cu129/torch/",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "asset:c3a789c065e62bf7",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://dream-machines.eu/blog/pi05-fine-tuning",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be8e-f62c-7493-9e07-276994a51bec",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be8e-f62c-7493-9e07-276994a51bec",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be92-416d-79b1-baec-7d32f6479733",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1beca-eead-7392-ad9d-1cf594876ad9",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1becd-16a5-7ec1-ba7a-9c7ffd222df9",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf2a-5de7-7041-a0de-e419c0d70792",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://dream-machines.eu/blog/pi05-fine-tuning#appendix",
+      "references": [
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf13-d216-7c81-ac25-284e4a0b3041",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf2a-5de7-7041-a0de-e419c0d70792",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://dream-machines.eu/blog/pi05-fine-tuning#e1",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1bece-5190-7e11-8bfd-474af612e4f8",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://dream-machines.eu/blog/pi05-fine-tuning#fig-10",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1bece-5190-7e11-8bfd-474af612e4f8",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1beda-8da6-7113-8ebc-99741c2f7edf",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1bef0-fecd-7841-aff5-49136febc590",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://dream-machines.eu/blog/pi05-fine-tuning#fig-7",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1bece-5190-7e11-8bfd-474af612e4f8",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1beda-8da6-7113-8ebc-99741c2f7edf",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1beda-8da6-7113-8ebc-99741c2f7edf",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1bef0-fecd-7841-aff5-49136febc590",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1bef0-fecd-7841-aff5-49136febc590",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1beef-3999-7813-b18d-8d8f0ef85b4f",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf11-ae24-7f31-948e-a0990f8a0818",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf13-d216-7c81-ac25-284e4a0b3041",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf23-e8e3-7f21-bbc5-2da0c109afc2",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf2a-5de7-7041-a0de-e419c0d70792",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://eit-hai.github.io/thea/index.html",
       "references": [
         {
@@ -5774,6 +6659,34 @@
         {
           "thread_id": "01a0f01a-d3dd-7813-8238-63009fc43111",
           "turn_id": "01a0f0c1-aa52-7ad0-9d6e-336688c802d5",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://ffmpeg.org/doxygen/5.0/pixfmt_8h.html",
+      "references": [
+        {
+          "thread_id": "01a1a0b2-0a81-7ba0-94d7-1e265fa2ffe5",
+          "turn_id": "01a1a0b3-3c57-7580-a255-491b3e2d0d31",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://ffmpeg.org/doxygen/trunk/pixfmt_8h.html",
+      "references": [
+        {
+          "thread_id": "01a1a07d-c20a-7681-8614-0d4a357a996e",
+          "turn_id": "01a1a07f-7795-7570-b25c-8a2ddf2fca88",
           "role": "assistant"
         }
       ],
@@ -6147,6 +7060,34 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/Awomo-WestlakeDI/Awomo-0.5",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/CadQuery/cadquery-contrib/blob/master/mcp-server/README.md",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/CloudCompare/CloudCompare",
       "references": [
         {
@@ -6167,6 +7108,62 @@
           "thread_id": "01a139af-0dbf-73d1-b696-fa0dc6eb2099",
           "turn_id": "asset:a149e9f046b673d3",
           "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Installing_on_Linux.md",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a957-e5d5-7a12-93b5-a7c97a248994",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Manual_Import_and_export_to_other_filetypes.md",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a957-e5d5-7a12-93b5-a7c97a248994",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Mouse_navigation.md",
+      "references": [
+        {
+          "thread_id": "01a1ae8b-1fd6-7162-ab91-da32edc4cdec",
+          "turn_id": "01a1ae8d-5ebf-7ae3-9cd5-aa2ce36a63c0",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/FreeCAD/FreeCAD-documentation/blob/main/wiki/Std_ViewFitAll.md",
+      "references": [
+        {
+          "thread_id": "01a1ae8b-1fd6-7162-ab91-da32edc4cdec",
+          "turn_id": "01a1ae8d-5ebf-7ae3-9cd5-aa2ce36a63c0",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -6426,6 +7423,16 @@
           "role": "asset"
         },
         {
+          "thread_id": "01a19c3b-644b-7fa3-b08f-75183bf2ee9f",
+          "turn_id": "01a1a025-974f-7333-878d-1fd5089e415d",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a1af70-9eb4-7e40-af6b-e2a5c9ca8742",
+          "turn_id": "01a1b02d-8c93-76c1-a7e9-4833effa6df3",
+          "role": "user"
+        },
+        {
           "thread_id": "unknown-attachment",
           "turn_id": "asset:0fc04430abbd3875",
           "role": "asset"
@@ -6543,171 +7550,185 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/HarrierPigeon/Solidworks-MCP-Server",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/IRMV-Manipulation-Group/UTTG",
       "references": [
         {
           "thread_id": "01a01dc8-3a51-72c0-a96b-3494051c29b8",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a01dd3-3906-7231-8037-b04b64ef4db6",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a01e27-a3b7-7591-aac0-e82946e85504",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a01e3e-cdfe-78f3-a3e1-15e3a83e6eb6",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a026d5-2ac1-7690-9869-f652b33ee55a",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a040bd-f20b-7d00-b35a-beb9c7bb2d12",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04115-4425-7671-aeee-ac88e18292d4",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04627-06e4-70a1-bb16-558f610aedc5",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a046e3-7379-7483-b146-cbf162e34840",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04718-2294-75f0-8eb9-1f7a475d6f8e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04734-ee72-7bb2-a7bb-695c09b928bb",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04764-c67a-7b31-9649-2ce50e93e2e2",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05557-6580-7141-8efa-c913a10fb643",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a0555e-268e-7a53-a29f-56ab9dface05",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05769-2fc5-7201-ba8a-22ffd597ad37",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05769-6c27-7231-89ce-f68800c131cd",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05bc5-ad71-7c72-9742-fd2d4f0e2578",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a060cb-ba03-7842-b505-80c0c7b8ff53",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06108-ec88-7d61-82ea-9aa519ec0744",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a065fa-b05d-78c3-ba64-416652f60649",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06681-7edd-7b72-a2a2-2f3a9c992d1d",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a066f8-8b17-7851-a5b7-d87301508295",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06a1a-6375-7013-b78d-2c64d17861ca",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06fc9-65d2-7c01-b8e4-3d26b3aa4f09",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07984-d67d-7b11-956f-9a304cca746c",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07a64-4465-7a30-b23b-8006cf8e6ffd",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07a67-a824-78c3-ac14-2ac2c473a3a8",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07a68-f5e7-7703-93af-9eb2265ced75",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07eff-cdf9-7100-9368-1f8cdcfa1e7a",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a09ecf-8d6c-7a60-9242-c266bb266af6",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a0acd7-5038-76a0-ae7c-d0bb8f59c863",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a0c2cf-2f6a-7bf3-94ef-9ceefecd3b3e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a15d44-2d72-7693-b554-0e1ed002430e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
@@ -6717,8 +7738,46 @@
         },
         {
           "thread_id": "01a17b3f-a565-7af3-b4b9-a91068fc290e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a186b5-a18e-7d71-80d5-83465f9d7565",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a19c4a-ed87-7b71-95c8-77b96af10676",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/InternRobotics/InternW0-Delta",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/InternRobotics/InternW0-Delta/blob/main/docs/models.md",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7011,6 +8070,34 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/OpenHelix-Team/Spatial-Forcing",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/OpenWAM-Official/OpenWAM",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/Physical-Intelligence/openpi",
       "references": [
         {
@@ -7067,6 +8154,11 @@
           "thread_id": "01a15c45-941f-77b0-89b9-70fc6b0cb7b3",
           "turn_id": "01a15c45-eafc-75d0-bbce-a7e63a3bd46b",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7080,6 +8172,20 @@
         {
           "thread_id": "01a11b2f-db52-7d80-8cfa-5b113d0cfd57",
           "turn_id": "01a11b30-f0b0-72f2-8380-8b783673bc24",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Physical-Intelligence/openpi#precision-settings",
+      "references": [
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf13-d216-7c81-ac25-284e4a0b3041",
           "role": "assistant"
         }
       ],
@@ -7189,6 +8295,20 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/Physical-Intelligence/openpi/blob/main/src/openpi/models/pi0.py",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1becd-16a5-7ec1-ba7a-9c7ffd222df9",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/Physical-Intelligence/openpi/blob/main/src/openpi/training/config.py",
       "references": [
         {
@@ -7239,6 +8359,11 @@
           "thread_id": "01a1390e-7450-77d0-a5aa-e09d3b8ffb78",
           "turn_id": "asset:df2e46596d0c6997",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "01a18c16-5866-7382-893d-69e7269ac15c",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7252,6 +8377,20 @@
         {
           "thread_id": "01a15743-d57b-7972-9966-900535d0a5d0",
           "turn_id": "01a15746-1434-7bf2-92bb-03293940ef85",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla",
+      "references": [
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aac5-0b09-75c1-9c83-ed482124be20",
           "role": "assistant"
         }
       ],
@@ -7345,6 +8484,21 @@
         {
           "thread_id": "01a15c45-941f-77b0-89b9-70fc6b0cb7b3",
           "turn_id": "01a15c45-eafc-75d0-bbce-a7e63a3bd46b",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bdb-42b4-7f53-952a-a4802d7f5ed8",
+          "turn_id": "01a18bdb-b82b-71d0-8b65-c8ce120dd520",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
           "role": "assistant"
         }
       ],
@@ -7509,6 +8663,26 @@
           "thread_id": "01a17be3-715f-79c0-908f-d56e9f766aa2",
           "turn_id": "01a17beb-5819-78e3-8838-780c7b399d54",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "user"
         }
       ],
       "status": "not_checked",
@@ -7626,6 +8800,20 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/README.md",
+      "references": [
+        {
+          "thread_id": "01a19f58-f7e0-73a0-bea4-37683609b1e1",
+          "turn_id": "01a19f5d-e278-76e3-a79d-cec4461a420f",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/assets/lingbot_vla2_framework.png",
       "references": [
         {
@@ -7686,6 +8874,26 @@
           "thread_id": "01a176f1-6220-7770-8e7e-997b94e875bd",
           "turn_id": "01a176f1-6648-7600-8063-570b16a2a895",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bf2-e706-7681-955f-c2b4934425d5",
+          "turn_id": "01a18bf3-da01-7d62-9da9-032218ce3c58",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a033-c8b4-7362-952c-14c29e235547",
+          "turn_id": "01a1a035-2f3f-7de2-9f43-21b167e9a752",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1af9f-fff9-7b83-8cd4-8e4b0dd7bd1d",
+          "turn_id": "01a1afa2-f8c8-72d3-8fa8-6560c2704d5f",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7709,6 +8917,16 @@
         {
           "thread_id": "01a15c45-941f-77b0-89b9-70fc6b0cb7b3",
           "turn_id": "01a15d41-74f9-7161-ac8d-82d0af65d4fa",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a033-c8b4-7362-952c-14c29e235547",
+          "turn_id": "01a1a035-2f3f-7de2-9f43-21b167e9a752",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
           "role": "assistant"
         }
       ],
@@ -7779,6 +8997,46 @@
           "thread_id": "01a17be3-715f-79c0-908f-d56e9f766aa2",
           "turn_id": "01a17be5-2b74-7f40-a51e-2c10e73a1341",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a18775-6a2d-7a50-9d67-107c17f3e868",
+          "turn_id": "01a18776-5613-7083-b8ba-8ea6a7e2cf6f",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a18bd8-e549-78c1-955c-2142a8af28ed",
+          "turn_id": "01a18bda-160c-7b31-bd26-af22521cf60b",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bd8-e549-78c1-955c-2142a8af28ed",
+          "turn_id": "asset:96b23282cc311c56",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7816,6 +9074,11 @@
         {
           "thread_id": "01a13861-1fb6-7da1-a965-78f8f46818cf",
           "turn_id": "01a13965-8566-7531-840c-d7b6e646d571",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a48a-2227-71b2-9a83-5a47ecdd2e02",
+          "turn_id": "01a1a48a-2515-7c03-85fe-31e658fdfbfa",
           "role": "assistant"
         }
       ],
@@ -7855,6 +9118,11 @@
           "thread_id": "01a13d07-14dc-78f3-9a0a-c77877150687",
           "turn_id": "01a13d14-18c4-7a70-8d2e-1d768e892376",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a48a-2227-71b2-9a83-5a47ecdd2e02",
+          "turn_id": "01a1a48a-2515-7c03-85fe-31e658fdfbfa",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7889,6 +9157,16 @@
           "thread_id": "01a16785-2b5d-7c83-a8a7-5a698ab65c94",
           "turn_id": "asset:442327404a3b0d8e",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a1a033-c8b4-7362-952c-14c29e235547",
+          "turn_id": "01a1a035-2f3f-7de2-9f43-21b167e9a752",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7913,6 +9191,16 @@
           "thread_id": "01a11fd7-938b-74e0-9590-f1e9c849b66f",
           "turn_id": "01a11fd8-8ec1-7be1-b376-77eabcf5805c",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a199f4-daa6-7950-9673-9122a40daa9f",
+          "turn_id": "01a19a3a-0311-70e3-9623-f44981179f7a",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a19c4a-ed87-7b71-95c8-77b96af10676",
+          "turn_id": "01a19c4b-14cc-7741-9cdc-0cabbb63697e",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -7926,6 +9214,20 @@
         {
           "thread_id": "01a1386e-c1bc-7a20-bfcf-be18823fd812",
           "turn_id": "01a13870-3052-72f3-abe7-30cc9a9ac3d4",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla.py#L1537-L1570",
+      "references": [
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
           "role": "assistant"
         }
       ],
@@ -7955,6 +9257,40 @@
           "thread_id": "01a11b95-883d-7b02-baa3-1451c029dbfb",
           "turn_id": "01a11b95-8c73-7910-8c50-3ab1a89004b5",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "01a18c16-5866-7382-893d-69e7269ac15c",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "01a18c1a-b36e-7d01-8a95-54edf5a51120",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py#L184-L192",
+      "references": [
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "user"
         }
       ],
       "status": "not_checked",
@@ -7969,6 +9305,25 @@
           "thread_id": "01a1386e-c1bc-7a20-bfcf-be18823fd812",
           "turn_id": "01a13870-3052-72f3-abe7-30cc9a9ac3d4",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py#L843-L859",
+      "references": [
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "user"
         }
       ],
       "status": "not_checked",
@@ -7996,6 +9351,30 @@
         {
           "thread_id": "01a1386e-c1bc-7a20-bfcf-be18823fd812",
           "turn_id": "01a13870-3052-72f3-abe7-30cc9a9ac3d4",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/lingbotvla/models/vla/vision_models/module_utils.py",
+      "references": [
+        {
+          "thread_id": "01a18bd8-e549-78c1-955c-2142a8af28ed",
+          "turn_id": "01a18bda-160c-7b31-bd26-af22521cf60b",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a18bd8-e549-78c1-955c-2142a8af28ed",
+          "turn_id": "asset:96b23282cc311c56",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "01a18c16-5866-7382-893d-69e7269ac15c",
           "role": "assistant"
         }
       ],
@@ -8033,12 +9412,50 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/tasks/vla/train_lingbotvla.py#L109-L129",
+      "references": [
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/tasks/vla/train_lingbotvla.py#L120",
       "references": [
         {
           "thread_id": "01a1386e-c1bc-7a20-bfcf-be18823fd812",
           "turn_id": "01a13870-3052-72f3-abe7-30cc9a9ac3d4",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla-v2/blob/main/tasks/vla/train_lingbotvla.py#L727-L765",
+      "references": [
+        {
+          "thread_id": "01a18694-1b10-76b2-955c-acbae3343f81",
+          "turn_id": "01a18694-dc8b-7f43-b63f-497fcc23fc6a",
+          "role": "user"
+        },
+        {
+          "thread_id": "01a18bce-c85b-77b0-abb6-cb1b7792ae4e",
+          "turn_id": "01a18bce-d91d-7280-ac76-05cbba98d487",
+          "role": "user"
         }
       ],
       "status": "not_checked",
@@ -8113,6 +9530,62 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/Robbyant/lingbot-vla/blob/main/configs/robot_configs/robotwin.yaml",
+      "references": [
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aac5-0b09-75c1-9c83-ed482124be20",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla/blob/main/configs/vla/robotwin_load20000h.yaml",
+      "references": [
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aac5-0b09-75c1-9c83-ed482124be20",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Robbyant/lingbot-vla/blob/main/experiment/robotwin/README.md",
+      "references": [
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aac5-0b09-75c1-9c83-ed482124be20",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/RobertCoop/openscad-mcp",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/RoboTwin-Platform/RoboTwin",
       "references": [
         {
@@ -8146,6 +9619,20 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/RoboTwin-Platform/RoboTwin-Platform.github.io/blob/main/data/robotwin_leaderboard.json",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/RoboTwin-Platform/RoboTwin.git",
       "references": [
         {
@@ -8165,6 +9652,76 @@
         {
           "thread_id": "01a18540-8c14-7e63-bc5d-a684e3934f62",
           "turn_id": "01a18548-a999-7f92-8818-3bc281870464",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/THUSI-Lab/PrismWAM",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/XPolicyLab/XPolicyLab/tree/main/policy/GO_3_Nano_preview",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-1/blob/main/xr1/README.md",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/YudeZou/PICA-WAM-release",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
           "role": "assistant"
         }
       ],
@@ -8240,6 +9797,48 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/dexmal/opendm",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/djeada/blender-mcp-server",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/dreamzero0/dreamzero",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/facebookresearch/sam3",
       "references": [
         {
@@ -8287,6 +9886,39 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/gpambrozio/onshape-mcp",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot/blob/main/docs/source/lingbot_vla_v2.mdx",
+      "references": [
+        {
+          "thread_id": "01a1a978-c470-7220-9692-a685dc236e8e",
+          "turn_id": "01a1a9ab-1335-77e1-821e-4d30afb70a55",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa99-6973-7cb1-ab2e-07669b84e6a8",
+          "turn_id": "01a1aa99-d5cb-7d21-aed2-30d55b18f9a1",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/huggingface/lerobot/blob/main/docs/source/rtc.mdx",
       "references": [
         {
@@ -8320,11 +9952,30 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/policies/act/configuration_act.py",
+      "references": [
+        {
+          "thread_id": "01a1be27-b568-7b70-9725-049c690f51af",
+          "turn_id": "01a1be28-900f-79a3-aac4-331a02aeaf15",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/policies/act/modeling_act.py",
       "references": [
         {
           "thread_id": "01a152ed-2738-70d3-b669-278c11ccbb73",
           "turn_id": "01a152ed-4b15-70c1-9522-33c2b99c94ea",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be27-b568-7b70-9725-049c690f51af",
+          "turn_id": "01a1be28-900f-79a3-aac4-331a02aeaf15",
           "role": "assistant"
         }
       ],
@@ -8339,6 +9990,48 @@
         {
           "thread_id": "01a16263-fbb3-7ec0-874b-bc1c38b2dd34",
           "turn_id": "01a16263-fffb-74c0-95b0-bd7b8c66295d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/policies/lingbot_vla_v2/modeling_lingbot_vla_v2.py",
+      "references": [
+        {
+          "thread_id": "01a1a48a-2227-71b2-9a83-5a47ecdd2e02",
+          "turn_id": "01a1a48a-2515-7c03-85fe-31e658fdfbfa",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/policies/lingbot_vla_v2/processor_lingbot_vla_v2.py",
+      "references": [
+        {
+          "thread_id": "01a1a48a-2227-71b2-9a83-5a47ecdd2e02",
+          "turn_id": "01a1a48a-2515-7c03-85fe-31e658fdfbfa",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/huggingface/lerobot/blob/main/src/lerobot/policies/pi05/configuration_pi05.py",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be8e-f62c-7493-9e07-276994a51bec",
           "role": "assistant"
         }
       ],
@@ -8535,6 +10228,20 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/loop-wam/LoopWAM",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/moojink/openvla-oft/blob/main/LIBERO.md",
       "references": [
         {
@@ -8554,6 +10261,34 @@
         {
           "thread_id": "01a152db-b5e6-7623-b200-814d44ed1726",
           "turn_id": "01a152dc-665f-77b1-9edf-28af6d0a142c",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/neka-nat/freecad-mcp",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/neka-nat/freecad-mcp/blob/main/docs/installation.md",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
           "role": "assistant"
         }
       ],
@@ -8601,6 +10336,20 @@
         {
           "thread_id": "01a1854e-b9fe-7c63-9253-10642b43eb6d",
           "turn_id": "01a1854f-c5d3-7b92-ab07-9c850a61d4d2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/openvla/openvla#vla-performance-troubleshooting",
+      "references": [
+        {
+          "thread_id": "01a1c31f-6bc1-7603-9783-c4e21068cfd9",
+          "turn_id": "01a1c31f-75bc-7462-9635-a66c2b78ff2b",
           "role": "assistant"
         }
       ],
@@ -8686,6 +10435,20 @@
           "thread_id": "01a09437-3a87-7912-814a-5cd30e754bc2",
           "turn_id": "01a0943c-74af-75b0-9e9a-21ba79a4db00",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/pytorch/torchcodec",
+      "references": [
+        {
+          "thread_id": "01a1a516-c872-7532-8f56-45256437d4c6",
+          "turn_id": "01a1a53e-f577-7ba2-9a06-afeb700848dd",
+          "role": "user"
         }
       ],
       "status": "not_checked",
@@ -9001,6 +10764,20 @@
       "detail": ""
     },
     {
+      "url": "https://help.autodesk.com/view/fusion360/ENU/?guid=FMCP-OVERVIEW",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://help.openai.com/en/articles/10169521-using-projects-in-chatgpt",
       "references": [
         {
@@ -9249,12 +11026,82 @@
       "detail": ""
     },
     {
+      "url": "https://huggingface.co/Auwomo/Awomo-0.5I-RoboCasa365",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/Dexmal/DM05",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/GEAR-Dreams/DreamZero-DROID",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
       "references": [
         {
           "thread_id": "01a0c17b-036c-7113-8f5e-a0374a7f78c0",
           "turn_id": "asset:3cbe34de68616d66",
           "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/InternRobotics/InternW0-Delta-Base",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/OpenWAM/OpenWAM-Alpha-Pretrain-Foundation-Model",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -9291,6 +11138,34 @@
       "detail": ""
     },
     {
+      "url": "https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/blob/main/preprocessor_config.json",
+      "references": [
+        {
+          "thread_id": "01a1a48a-2227-71b2-9a83-5a47ecdd2e02",
+          "turn_id": "01a1a48a-2515-7c03-85fe-31e658fdfbfa",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/XiaomiRobotics/Xiaomi-Robotics-1-5B",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://huggingface.co/api/models/robbyant/lingbot-vla-v2-6b",
       "references": [
         {
@@ -9315,6 +11190,110 @@
         {
           "thread_id": "01a11b95-883d-7b02-baa3-1451c029dbfb",
           "turn_id": "01a11b95-8c73-7910-8c50-3ab1a89004b5",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/DreamMachines/actuator_unboxing_1h_HQ",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be8e-f62c-7493-9e07-276994a51bec",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/DreamMachines/actuator_unboxing_1h_HQ_dagger_intv",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be8e-f62c-7493-9e07-276994a51bec",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/DreamMachines/actuator_unboxing_20h_345_v2",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be8e-f62c-7493-9e07-276994a51bec",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1beca-eead-7392-ad9d-1cf594876ad9",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/DreamMachines/actuator_unboxing_20h_345_v2/blob/main/meta/info.json",
+      "references": [
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/DreamMachines/actuator_unboxing_4h_diverse",
+      "references": [
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/datasets/DreamMachines/actuator_unboxing_4h_lightbox",
+      "references": [
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
           "role": "assistant"
         }
       ],
@@ -9481,6 +11460,20 @@
       "detail": ""
     },
     {
+      "url": "https://huggingface.co/docs/huggingface_hub/guides/cli",
+      "references": [
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://huggingface.co/docs/huggingface_hub/guides/cli#standalone-installer-recommended",
       "references": [
         {
@@ -9555,6 +11548,11 @@
           "thread_id": "01a11ea9-1a88-7a41-b177-45fad5a84852",
           "turn_id": "01a11ea9-a873-76b3-9974-62f36000ad3e",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a1be27-b568-7b70-9725-049c690f51af",
+          "turn_id": "01a1be28-900f-79a3-aac4-331a02aeaf15",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -9596,6 +11594,20 @@
         {
           "thread_id": "01a07b13-a8a5-7cf2-b564-90d9f5ef599c",
           "turn_id": "01a07e99-6bca-7990-8123-e9704b7eb36f",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/docs/lerobot/en/using_dataset_tools",
+      "references": [
+        {
+          "thread_id": "01a18aab-203b-7ed3-96c0-7db0a1bc13df",
+          "turn_id": "01a18aab-e167-7100-a1e0-a2752059b8f1",
           "role": "assistant"
         }
       ],
@@ -9677,6 +11689,26 @@
           "thread_id": "01a0ae97-6c9e-7bf3-b7c0-fe2f0cca5621",
           "turn_id": "01a0ae98-2ef2-70f2-ad6e-b151b0fb0e51",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a186b5-a18e-7d71-80d5-83465f9d7565",
+          "turn_id": "01a186b7-a187-7971-8ba8-9adeffa4e418",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a199f4-daa6-7950-9673-9122a40daa9f",
+          "turn_id": "01a19a3a-0311-70e3-9623-f44981179f7a",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a0b2-0a81-7ba0-94d7-1e265fa2ffe5",
+          "turn_id": "01a1a0b3-3c57-7580-a255-491b3e2d0d31",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
+          "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -9690,6 +11722,40 @@
         {
           "thread_id": "01a08a39-0e0e-72a2-8c11-0f26ea893183",
           "turn_id": "01a08a3b-9e98-78a0-b9c1-044e65acf820",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/docs/lerobot/main/en/lingbot_vla_v2",
+      "references": [
+        {
+          "thread_id": "01a18775-6a2d-7a50-9d67-107c17f3e868",
+          "turn_id": "01a18776-5613-7083-b8ba-8ea6a7e2cf6f",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a033-c8b4-7362-952c-14c29e235547",
+          "turn_id": "01a1a035-2f3f-7de2-9f43-21b167e9a752",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a48a-2227-71b2-9a83-5a47ecdd2e02",
+          "turn_id": "01a1a48a-2515-7c03-85fe-31e658fdfbfa",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "01a1a98c-2411-76f1-85b0-79dec2e3f528",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
           "role": "assistant"
         }
       ],
@@ -9838,6 +11904,25 @@
           "thread_id": "01a0f168-756e-7703-af28-e1ee1ee9a728",
           "turn_id": "asset:20e70a15a8a48207",
           "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/docs/lerobot/main/video_encoding_parameters",
+      "references": [
+        {
+          "thread_id": "01a199f4-daa6-7950-9673-9122a40daa9f",
+          "turn_id": "01a19a3a-0311-70e3-9623-f44981179f7a",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a0b2-0a81-7ba0-94d7-1e265fa2ffe5",
+          "turn_id": "01a1a0b3-3c57-7580-a255-491b3e2d0d31",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -10040,6 +12125,11 @@
           "thread_id": "01a0c70a-a632-7513-a567-e1d9b4e14570",
           "turn_id": "asset:aacdea1e014e4c94",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a1a163-c3c9-7812-8bd7-7cb744bc29d9",
+          "turn_id": "asset:aacdea1e014e4c94",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -10204,6 +12294,39 @@
           "thread_id": "01a11a43-205c-7cf1-804c-b84ffe6022af",
           "turn_id": "asset:7ea7e80209c11093",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/lerobot/pi05_base/blob/main/model.safetensors",
+      "references": [
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf13-d216-7c81-ac25-284e4a0b3041",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/lerobot/pi05_base/commit/655b525c70a00ae3f1b84d5e96457b12b706235b",
+      "references": [
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf13-d216-7c81-ac25-284e4a0b3041",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -10250,6 +12373,20 @@
       "detail": ""
     },
     {
+      "url": "https://huggingface.co/robbyant/lingbot-vla-4b",
+      "references": [
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aac5-0b09-75c1-9c83-ed482124be20",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://huggingface.co/robbyant/lingbot-vla-v2-6b",
       "references": [
         {
@@ -10260,6 +12397,26 @@
         {
           "thread_id": "01a176f1-6220-7770-8e7e-997b94e875bd",
           "turn_id": "01a176f1-6648-7600-8063-570b16a2a895",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a9a4-e448-72c2-99de-67d347233b05",
+          "turn_id": "01a1a9a7-c06b-74f3-9d27-81b1510ab651",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1beee-46fb-7d23-90f0-1ffd3f7c6a94",
+          "turn_id": "01a1bf13-d216-7c81-ac25-284e4a0b3041",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
           "role": "assistant"
         }
       ],
@@ -10274,6 +12431,11 @@
         {
           "thread_id": "01a0947a-003f-7140-97c1-79d100f5cd1f",
           "turn_id": "01a0a92d-99e4-7031-abb0-3fcf5c08d551",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a19f58-f7e0-73a0-bea4-37683609b1e1",
+          "turn_id": "01a19f5d-e278-76e3-a79d-cec4461a420f",
           "role": "assistant"
         }
       ],
@@ -10521,6 +12683,20 @@
       "detail": ""
     },
     {
+      "url": "https://ldgl0ghbka.feishu.cn/wiki/MZNSwUT88i8ijokrEMPcgYF5nIb",
+      "references": [
+        {
+          "thread_id": "01a1aa4c-ad2f-7680-a6db-97fc89926bcd",
+          "turn_id": "01a1aa4e-8ead-7390-bec4-16a994d2e936",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://learn.chatgpt.com/codex/projects",
       "references": [
         {
@@ -10540,6 +12716,20 @@
         {
           "thread_id": "01a05769-2fc5-7201-ba8a-22ffd597ad37",
           "turn_id": "01a05769-51d4-7390-a777-6bdc6a4bfaee",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/agent-configuration/speed?site_variant=chatgpt&translationFallback=fr-FR",
+      "references": [
+        {
+          "thread_id": "01a1816b-22ff-7a53-84bd-e70d7c15583e",
+          "turn_id": "01a19c36-553a-7e82-b1ef-9a03d015bf9d",
           "role": "assistant"
         }
       ],
@@ -10649,6 +12839,20 @@
         {
           "thread_id": "01a11907-33c5-7150-852b-0f87e6dc2d80",
           "turn_id": "01a11907-963a-72c2-9ec5-71ea700ec116",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/non-interactive-mode",
+      "references": [
+        {
+          "thread_id": "01a199f8-e90e-79c1-8bb7-8a1c73958b33",
+          "turn_id": "01a199f9-6f09-71f1-b3a7-edf9f9966182",
           "role": "assistant"
         }
       ],
@@ -10838,6 +13042,20 @@
         {
           "thread_id": "01a06f17-863a-7300-bb82-78e5ac992f1b",
           "turn_id": "01a079e3-bb03-71e0-af8e-bb2469ec0e64",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://mcap.dev/spec",
+      "references": [
+        {
+          "thread_id": "01a186b5-a18e-7d71-80d5-83465f9d7565",
+          "turn_id": "01a186b7-a187-7971-8ba8-9adeffa4e418",
           "role": "assistant"
         }
       ],
@@ -11319,167 +13537,167 @@
       "references": [
         {
           "thread_id": "01a01dc8-3a51-72c0-a96b-3494051c29b8",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a01dd3-3906-7231-8037-b04b64ef4db6",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a01e27-a3b7-7591-aac0-e82946e85504",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a01e3e-cdfe-78f3-a3e1-15e3a83e6eb6",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a026d5-2ac1-7690-9869-f652b33ee55a",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a040bd-f20b-7d00-b35a-beb9c7bb2d12",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04115-4425-7671-aeee-ac88e18292d4",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04627-06e4-70a1-bb16-558f610aedc5",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a046e3-7379-7483-b146-cbf162e34840",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04718-2294-75f0-8eb9-1f7a475d6f8e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04734-ee72-7bb2-a7bb-695c09b928bb",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a04764-c67a-7b31-9649-2ce50e93e2e2",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05557-6580-7141-8efa-c913a10fb643",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a0555e-268e-7a53-a29f-56ab9dface05",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05769-2fc5-7201-ba8a-22ffd597ad37",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05769-6c27-7231-89ce-f68800c131cd",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a05bc5-ad71-7c72-9742-fd2d4f0e2578",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a060cb-ba03-7842-b505-80c0c7b8ff53",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06108-ec88-7d61-82ea-9aa519ec0744",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a065fa-b05d-78c3-ba64-416652f60649",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06681-7edd-7b72-a2a2-2f3a9c992d1d",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a066f8-8b17-7851-a5b7-d87301508295",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06a1a-6375-7013-b78d-2c64d17861ca",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a06fc9-65d2-7c01-b8e4-3d26b3aa4f09",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07984-d67d-7b11-956f-9a304cca746c",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07a64-4465-7a30-b23b-8006cf8e6ffd",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07a67-a824-78c3-ac14-2ac2c473a3a8",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07a68-f5e7-7703-93af-9eb2265ced75",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a07eff-cdf9-7100-9368-1f8cdcfa1e7a",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a09ecf-8d6c-7a60-9242-c266bb266af6",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a0acd7-5038-76a0-ae7c-d0bb8f59c863",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a0c2cf-2f6a-7bf3-94ef-9ceefecd3b3e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
           "thread_id": "01a15d44-2d72-7693-b554-0e1ed002430e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         },
         {
@@ -11489,7 +13707,17 @@
         },
         {
           "thread_id": "01a17b3f-a565-7af3-b4b9-a91068fc290e",
-          "turn_id": "asset:591ba4ad26e794c3",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a186b5-a18e-7d71-80d5-83465f9d7565",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a19c4a-ed87-7b71-95c8-77b96af10676",
+          "turn_id": "asset:85ab6f27fd7e9fb0",
           "role": "asset"
         }
       ],
@@ -11595,6 +13823,20 @@
         {
           "thread_id": "01a041e0-a6bc-7fc3-9f55-075e9a1ad893",
           "turn_id": "01a041e1-0f74-77b2-a8dc-46107fbbb723",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://pan.quark.cn/",
+      "references": [
+        {
+          "thread_id": "01a1afb5-8744-7723-a115-121eed7e3935",
+          "turn_id": "01a1afb5-bb8b-7281-9d10-3f271e361802",
           "role": "assistant"
         }
       ],
@@ -11773,6 +14015,34 @@
       "detail": ""
     },
     {
+      "url": "https://prismax.ai/blog/article.html?slug=openpi-pi05-fine-tuning",
+      "references": [
+        {
+          "thread_id": "01a1be8e-bdcc-7d21-9838-4afd6e71004d",
+          "turn_id": "01a1be92-416d-79b1-baec-7d32f6479733",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://proceedings.mlr.press/v15/ross11a.html",
+      "references": [
+        {
+          "thread_id": "01a1a978-c470-7220-9692-a685dc236e8e",
+          "turn_id": "01a1a9ab-1335-77e1-821e-4d30afb70a55",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://publications.ri.cmu.edu/storage/publications/2020/06/msr_thesis_adityaa2.pdf",
       "references": [
         {
@@ -11865,6 +14135,16 @@
           "thread_id": "01a12569-9fbc-78a2-8bc2-766d4e0d1aec",
           "turn_id": "01a12f3e-4b97-7643-819d-9551e9ad9ce6",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1af5f-debd-7ca2-8d02-5faff650a09e",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "asset:c3a789c065e62bf7",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -11883,6 +14163,20 @@
         {
           "thread_id": "01a08e0c-eda8-79d3-8b02-b11244304c95",
           "turn_id": "01a08e1f-6d62-7ab1-800b-783655272f16",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Robbyant/lingbot-vla-v2/main/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py",
+      "references": [
+        {
+          "thread_id": "01a1aa99-6973-7cb1-ab2e-07669b84e6a8",
+          "turn_id": "01a1aaf0-3518-7de1-ab52-a9ec9f7ec273",
           "role": "assistant"
         }
       ],
@@ -11912,6 +14206,20 @@
           "thread_id": "01a07ec9-1f73-7f01-a60c-3fdc2dc1279a",
           "turn_id": "01a07fbb-f747-7f03-a694-df10f6242d11",
           "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://raw.githubusercontent.com/openssh/openssh-portable/V_8_9_P1/packet.c",
+      "references": [
+        {
+          "thread_id": "01a1aeb8-13b2-7e63-b0b9-1c95f2767aef",
+          "turn_id": "asset:df47f96af21bed01",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -11981,11 +14289,81 @@
       "detail": ""
     },
     {
+      "url": "https://robo-arena.github.io/leaderboard",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://robocasa.ai/docs/build/html/tasks/composite_tasks.html",
       "references": [
         {
           "thread_id": "01a11f6b-8664-70a2-85d2-765dfdc8236f",
           "turn_id": "01a11f6f-e4f9-7491-9bd3-aec4a046138d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://robocasa.ai/leaderboard",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://robochallenge.ai/challenges",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://robochallenge.ai/home",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://robodojo-benchmark.com/leaderboard?bench=realworld",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
           "role": "assistant"
         }
       ],
@@ -12071,6 +14449,20 @@
           "thread_id": "01a139af-0dbf-73d1-b696-fa0dc6eb2099",
           "turn_id": "asset:a149e9f046b673d3",
           "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://robotwin-platform.github.io/leaderboard.html",
+      "references": [
+        {
+          "thread_id": "01a1c31f-a7a3-7c03-964c-654540c69af3",
+          "turn_id": "01a1c31f-e9d4-7932-98ce-6e466e5089c3",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -12681,6 +15073,16 @@
           "thread_id": "01a124e6-24ff-7b90-8ca1-7504b9d57a04",
           "turn_id": "01a12554-5c67-7bd3-bd2f-31f8cc78765f",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa99-6973-7cb1-ab2e-07669b84e6a8",
+          "turn_id": "01a1aa99-d5cb-7d21-aed2-30d55b18f9a1",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1aa99-6973-7cb1-ab2e-07669b84e6a8",
+          "turn_id": "01a1aaf0-3518-7de1-ab52-a9ec9f7ec273",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -12981,6 +15383,67 @@
       "detail": ""
     },
     {
+      "url": "https://www.asus.com/me-en/support/faq/1042256/",
+      "references": [
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "asset:bf1aa275119226b5",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1aa7c-5be8-7d70-9e63-12585dccf6dc",
+          "turn_id": "asset:bf1aa275119226b5",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.asus.com/us/support/faq/1049387/",
+      "references": [
+        {
+          "thread_id": "01a1af67-2fb1-7db1-aa14-2767e5360cce",
+          "turn_id": "01a1b02f-88e1-7641-8332-df4d56ac7cce",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.asus.com/us/supportonly/proart%20x870e-creator%20wifi/helpdesk_qvl_cpu/",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1be44-e599-7bc3-bc0b-ad2d9b3cb90d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.autodesk.com/products/fusion-360/blog/fusion-compute-mcp/",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a959-a41a-7861-98c8-48a3d7e7c7da",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.baslerweb.com/en-us/cameras/",
       "references": [
         {
@@ -13263,6 +15726,34 @@
       "detail": ""
     },
     {
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm",
+      "references": [
+        {
+          "thread_id": "01a1a079-783b-7560-9578-652a77ff1458",
+          "turn_id": "01a1a079-7c16-79b3-be63-95d7acac8cf8",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri332.htm",
+      "references": [
+        {
+          "thread_id": "01a1a079-783b-7560-9578-652a77ff1458",
+          "turn_id": "01a1a079-7c16-79b3-be63-95d7acac8cf8",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.kernel.org/doc/html/latest/userspace-api/media/v4l/ext-ctrls-camera.html",
       "references": [
         {
@@ -13404,6 +15895,35 @@
       "detail": ""
     },
     {
+      "url": "https://www.memtest86.com/troubleshooting.htm",
+      "references": [
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "01a1aa52-1570-7d12-8d4f-9b2016d804ad",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "01a1aa74-b7d5-70d1-bb3c-ef44fb11cd52",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a1a98a-ea52-72a2-8d63-d06a2f493e6b",
+          "turn_id": "asset:bf1aa275119226b5",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a1aa7c-5be8-7d70-9e63-12585dccf6dc",
+          "turn_id": "asset:bf1aa275119226b5",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.moonshot.ai/en",
       "references": [
         {
@@ -13423,6 +15943,20 @@
         {
           "thread_id": "01a175cd-1395-7482-9f0d-a6eab9b751ae",
           "turn_id": "01a175ce-66f1-7023-9335-a81400d1e21a",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.nvidia.com/en-au/products/workstations/professional-desktop-gpus/rtx-pro-5000/",
+      "references": [
+        {
+          "thread_id": "01a1af5c-24a0-72a2-ace1-7d7cfdc93d26",
+          "turn_id": "01a1be44-e599-7bc3-bc0b-ad2d9b3cb90d",
           "role": "assistant"
         }
       ],
@@ -13682,6 +16216,20 @@
       "detail": ""
     },
     {
+      "url": "https://www.puzzleprime.com/puzzles/brain-teasers/insight/the-rotating-square/",
+      "references": [
+        {
+          "thread_id": "01a18a99-5703-79a1-b878-a9296b23cefd",
+          "turn_id": "01a18a9b-d5e3-75b2-8697-dd64a9bfe465",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.realsenseai.com/compare-all-cameras/",
       "references": [
         {
@@ -13720,6 +16268,11 @@
         {
           "thread_id": "01a11941-f7ab-75f2-b3de-43d29ee29060",
           "turn_id": "asset:ebd73e2855583c9a",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a18c14-eec2-7e11-a5b7-39a596b46512",
+          "turn_id": "asset:15f5e5b6876c7e00",
           "role": "asset"
         }
       ],
@@ -13842,6 +16395,34 @@
       "detail": ""
     },
     {
+      "url": "https://www.solidworks.com/product/solidworks-xdesign",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a957-e5d5-7a12-93b5-a7c97a248994",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.solidworks.com/support/system-requirements",
+      "references": [
+        {
+          "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
+          "turn_id": "01a1a957-e5d5-7a12-93b5-a7c97a248994",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.teledynevisionsolutions.com/categories/cameras/modelselector/?f4872=Line+Scan",
       "references": [
         {
@@ -13875,6 +16456,20 @@
         {
           "thread_id": "01a175cd-1395-7482-9f0d-a6eab9b751ae",
           "turn_id": "01a175ce-66f1-7023-9335-a81400d1e21a",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://x265.readthedocs.io/en/2.7/introduction.html",
+      "references": [
+        {
+          "thread_id": "01a1a0b2-0a81-7ba0-94d7-1e265fa2ffe5",
+          "turn_id": "01a1a0b3-3c57-7580-a255-491b3e2d0d31",
           "role": "assistant"
         }
       ],
@@ -13996,10 +16591,10 @@
     }
   ],
   "summary": {
-    "total": 678,
+    "total": 818,
     "checked": 0,
     "status_counts": {
-      "not_checked": 678
+      "not_checked": 818
     }
   }
 }

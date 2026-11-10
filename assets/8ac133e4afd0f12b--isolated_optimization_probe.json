@@ -1,0 +1,151 @@
+{
+  "checkpoint_step": 18500,
+  "gpu": "physical GPU0 (isolated process)",
+  "frames": [
+    "/workspace/lerobot_runs/model_20261015_172543_2412777/preview_frames",
+    "/workspace/lerobot_runs/model_20261013_104015_1993755/preview_frames",
+    "/workspace/lerobot_runs/model_20261009_154632_619297/preview_frames"
+  ],
+  "robot_connected": false,
+  "motion_commands": 0,
+  "original_reference_vs_saved": {
+    "shape": [
+      1,
+      50,
+      55
+    ],
+    "exact": true,
+    "max_abs_error": 0.0,
+    "different_values": 0
+  },
+  "cached_reference_vs_original": {
+    "shape": [
+      1,
+      50,
+      55
+    ],
+    "exact": true,
+    "max_abs_error": 0.0,
+    "different_values": 0
+  },
+  "cached_and_cast_reference_vs_original": {
+    "shape": [
+      1,
+      50,
+      55
+    ],
+    "exact": true,
+    "max_abs_error": 0.0,
+    "different_values": 0
+  },
+  "cached_outputs_vs_original": [
+    {
+      "shape": [
+        50,
+        8
+      ],
+      "exact": true,
+      "max_abs_error": 0.0,
+      "different_values": 0
+    },
+    {
+      "shape": [
+        50,
+        8
+      ],
+      "exact": true,
+      "max_abs_error": 0.0,
+      "different_values": 0
+    },
+    {
+      "shape": [
+        50,
+        8
+      ],
+      "exact": true,
+      "max_abs_error": 0.0,
+      "different_values": 0
+    }
+  ],
+  "cached_and_cast_outputs_vs_original": [
+    {
+      "shape": [
+        50,
+        8
+      ],
+      "exact": true,
+      "max_abs_error": 0.0,
+      "different_values": 0
+    },
+    {
+      "shape": [
+        50,
+        8
+      ],
+      "exact": true,
+      "max_abs_error": 0.0,
+      "different_values": 0
+    },
+    {
+      "shape": [
+        50,
+        8
+      ],
+      "exact": true,
+      "max_abs_error": 0.0,
+      "different_values": 0
+    }
+  ],
+  "materialized_moe_tensors": 252,
+  "cast_lora_layers": 500,
+  "baseline": {
+    "n": 8,
+    "min_ms": 615.8944249618798,
+    "median_ms": 620.6592085072771,
+    "max_ms": 632.5687149073929,
+    "samples_ms": [
+      618.5450369957834,
+      615.8944249618798,
+      621.0411819629371,
+      632.5687149073929,
+      632.2779029142112,
+      624.1016348358244,
+      620.277235051617,
+      619.1267638932914
+    ]
+  },
+  "cached_moe": {
+    "n": 8,
+    "min_ms": 539.1675061546266,
+    "median_ms": 542.7901339717209,
+    "max_ms": 545.7530729472637,
+    "samples_ms": [
+      545.7530729472637,
+      542.48695098795,
+      543.7838460784405,
+      539.1675061546266,
+      543.0933169554919,
+      545.4749481286854,
+      540.0138599798083,
+      541.2564328871667
+    ]
+  },
+  "cached_moe_and_bf16_lora": {
+    "n": 8,
+    "min_ms": 513.7691129930317,
+    "median_ms": 519.6655739564449,
+    "max_ms": 539.0655340161175,
+    "samples_ms": [
+      515.8653210382909,
+      516.8009779881686,
+      539.0655340161175,
+      513.7691129930317,
+      518.5712459497154,
+      522.9010360781103,
+      520.7599019631743,
+      524.3212929926813
+    ]
+  },
+  "physical_action_units": "joint radians and gripper metres",
+  "scope": "Experimental in-memory inference optimization; not installed in the resident or control service."
+}

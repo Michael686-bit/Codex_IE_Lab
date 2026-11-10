@@ -1,0 +1,78 @@
+{
+  "created_at": "2026-11-03T21:21:48.822074+08:00",
+  "entrypoint": "/home/lsy03/文档/ChatGPT/VLA G1 项目/g1_l1_control/run_control.sh",
+  "default_step": 20000,
+  "supported_steps": [
+    1500,
+    20000
+  ],
+  "training_source_identity_unchanged": true,
+  "host_regression": {
+    "tests_run": 82,
+    "passed": 81,
+    "skipped": 1,
+    "skipped_reason": "Torch is absent on host; that input-whitelist test passed in both Docker images",
+    "log": "regression_tests.log"
+  },
+  "sdk_container_regression": {
+    "tests_run": 43,
+    "passed": 43,
+    "network": "none",
+    "gpu": false,
+    "log": "sdk_validation.log"
+  },
+  "model_container_cpu_input_test": {
+    "tests_run": 1,
+    "passed": 1,
+    "network": "none",
+    "gpu": false,
+    "log": "inference_cpu_test.log"
+  },
+  "syntax_and_six_dry_run_combinations_passed": true,
+  "historical_prediction_checks": {
+    "1500": {
+      "artifacts_verified": true,
+      "predictions": 144,
+      "feasible_plans": 61,
+      "rejected_plans": 83,
+      "sdk_targets_constructed": 61,
+      "robot_initialized": false,
+      "motion_commands_sent": 0
+    },
+    "20000": {
+      "artifacts_verified": true,
+      "predictions": 144,
+      "feasible_plans": 59,
+      "rejected_plans": 85,
+      "sdk_targets_constructed": 59,
+      "robot_initialized": false,
+      "motion_commands_sent": 0
+    }
+  },
+  "gpu_at_completion": "0, GPU-25d3bc21-79e1-c01d-3906-22a120990f4a, 8878, 24564\n1, GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438, 10121, 24564",
+  "running_containers_at_completion": "g1-bf16-full50-16500-gpu0-resident\tlingbo-competition-model-train:be969b8\tUp About an hour\ng1-lora-full50-18500-resident\tlingbo-competition-model-train:be969b8\tUp 7 hours",
+  "gpu_inference_tested_this_run": false,
+  "robot_connected": false,
+  "motion_commands_sent": 0,
+  "limitations": [
+    "GPU1 resident service occupies memory; L1 GPU startup and HTTP timing not tested",
+    "No live robot preview, actuation, collision/contact or physical stop validation",
+    "Recorded planning assumes stationary start and preserves strict range rejection"
+  ],
+  "source_sha256": {
+    "g1_l1_control/README.md": "e1b5b84bc09ecec06b0a6e0215d4d5a9b3d6d95bf2e019d3d09003c121ca1c4a",
+    "g1_l1_control/__init__.py": "561c5c2725bc67fd64e5b0a6c7f344cc05ae22cc503ba741b7148c1b659d5d10",
+    "g1_l1_control/adapter.py": "6497eb3e4b30a17c856cf2d1072e13fc688831111a9777ea609b375843648a46",
+    "g1_l1_control/backend.py": "4c5522c8244b496325ae6f4b72b14af735380ae283100f80a05d3e240ca47ba1",
+    "g1_l1_control/control.py": "247fc1499c7d3a0dcd802ad99b8b3a9cad821bf766853e1e1d3850e14b4cdba2",
+    "g1_l1_control/launcher.py": "46fac8a19d81050ee59590e2674fcc4f44aaa286c4363fe3c311291c628c6c91",
+    "g1_l1_control/model_check.py": "ed40f0a0ce42720c1eac51c5c61fcc47a496ba275d50f8a2c41e374adb2e2e49",
+    "g1_l1_control/offline.py": "f927ba8eafc7f50d5c831fe8107f8cc2628f8ef696a2670a46c7beeab22a35e4",
+    "g1_l1_control/profile.py": "a7caaec975a6f9af34b73d9f4579e603d36d265978f9733e7693e947b42744fa",
+    "g1_l1_control/run_control.sh": "4104b1f9c1160e96085c33fc287a88645f2881a19f7a1d497c2f1805649728da",
+    "g1_l1_control/safety.py": "c8e18d2e7db10cd1c08aafaf3259edacfbac02237570c1a60028fed58dbfb828",
+    "g1_l1_control/server.py": "f07dff707517fa475664e3390dd8c4f51c132d189617bdf3c2d2f3f15308f85d",
+    "g1_l1_control/session.py": "9f0304a75e613b45393231be175cc711ad2322b8c28acc30004f60abe053fb6f",
+    "g1_l1_control/test_control.py": "2b27cef323bb22363d11b0668ac58d6f3636c5dd9c2743d9293f2b6c6ddbec0f"
+  }
+}

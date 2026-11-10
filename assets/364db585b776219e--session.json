@@ -1,0 +1,24 @@
+{
+  "schema_version": "g1_lerobot_capture/1",
+  "session_id": "65f92fcf-9529-4978-ac2d-875440404ad8",
+  "task": "Pick up the bread from the table and place it into the blue bin.",
+  "created_wall_ns": 1793793354930890850,
+  "training_ready": false,
+  "active_arms": [
+    "left_arm"
+  ],
+  "recorded_sensor_stream_count": 8,
+  "sensor_profile": "left8",
+  "sensor_streams": [
+    "HEAD_LEFT_CAMERA",
+    "LEFT_ARM_CAMERA",
+    "LEFT_ARM_DEPTH_CAMERA",
+    "RIGHT_FRONT_SURROUND_CAMERA",
+    "LEFT_FRONT_SURROUND_CAMERA",
+    "JOINT_left_arm",
+    "LEFT_GRIPPER",
+    "LEFT_WRIST_FORCE"
+  ],
+  "status": "closed",
+  "updated_wall_ns": 1793793811506987264
+}

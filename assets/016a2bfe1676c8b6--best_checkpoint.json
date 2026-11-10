@@ -1,0 +1,7 @@
+{
+  "step": 19000,
+  "score": 5.494209777645483,
+  "path": "/experiment/train/checkpoints/step_019000/pretrained_model",
+  "selection_scope": "uniform validation",
+  "improved_over_untrained": true
+}

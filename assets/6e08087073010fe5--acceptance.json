@@ -1,0 +1,215 @@
+{
+  "date": "2026-10-29",
+  "timezone": "Asia/Shanghai",
+  "entry": "g1_milk_joint_deploy/run_smooth_chunk.sh",
+  "algorithm": "7-point symmetric weighted filter; convex-hull-certified degree-5 B-spline; uniform time scaling; 10ms linear SDK transport",
+  "limits": {
+    "speed_rad_s": 0.5,
+    "acceleration_rad_s2": 0.5,
+    "reference_jerk_rad_s3": 2.0,
+    "tracking_error_rad": 0.1,
+    "feedback_max_age_ms": 300,
+    "max_chunk_duration_s": 30
+  },
+  "old_full_chunk_script_unchanged": true,
+  "old_full_chunk_safety_unchanged": true,
+  "tests": {
+    "modules": [
+      "g1_milk_joint_deploy.test_smooth_chunk",
+      "g1_milk_joint_deploy.test_tracking_alignment",
+      "g1_milk_joint_deploy.test_full_chunk",
+      "g1_milk_joint_deploy.test_shared_io",
+      "g1_milk_joint_deploy.test_shared_execution",
+      "g1_milk_joint_deploy.test_deployment",
+      "g1_policy_control.tests.test_pretrained_motion",
+      "g1_policy_control.tests.test_motion_urdf_range",
+      "g1_policy_control.tests.test_motion_rgb_budget",
+      "g1_policy_control.tests.test_pretrained_chunk",
+      "g1_policy_control.tests.test_smooth_capture_alignment",
+      "g1_rviz_sim/test/test_action_view.py",
+      "g1_rviz_sim/test/test_smooth_chunk_view.py"
+    ],
+    "tests_run": 132,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "recorded_planning": {
+    "urdf_sha256": {
+      "galbot_one_golf.urdf": "266673b8add4ef316dadca203898943559751054966d20d760c9bd3db1c087c6",
+      "galbot_one_golf_cali.urdf": "b9c18f055dc9989423734a672a6276dc3545e448429580c128a0bfab07cea504"
+    },
+    "limits": {
+      "lower": [
+        -2.9519663124401703,
+        -1.5557029114401701,
+        -2.8646123444401703,
+        -2.515634000431665,
+        -2.8646123444401703,
+        -0.770304748437335,
+        -0.7853981633974483
+      ],
+      "upper": [
+        2.9519663124401703,
+        1.5557029114401701,
+        2.8646123444401703,
+        1.81750229944017,
+        2.8646123444401703,
+        0.6830382858376185,
+        0.7853981633974483
+      ]
+    },
+    "cases": [
+      {
+        "duration_s": 28.4,
+        "certified_peak_speed_rad_s": 0.12394517633906556,
+        "certified_peak_acceleration_rad_s2": 0.3751585550583096,
+        "certified_peak_jerk_rad_s3": 1.9814712415051563,
+        "sampled_max_discrete_acceleration_rad_s2": 0.1870943064541386,
+        "raw_joint_total_variation_rad": 8.868774384260178,
+        "filtered_joint_total_variation_rad": 3.677808230742812,
+        "reference_joint_total_variation_rad": 3.7087660608197592,
+        "run": "model_20261029_095308_3303257",
+        "planning_ms": 32.12309000082314,
+        "sdk_points": 2841,
+        "old_discrete_acceleration_rad_s2": 19.52676773071289,
+        "total_variation_reduction_percent": 58.181752064841376
+      },
+      {
+        "duration_s": 25.8,
+        "certified_peak_speed_rad_s": 0.08781473044046136,
+        "certified_peak_acceleration_rad_s2": 0.34036717224985025,
+        "certified_peak_jerk_rad_s3": 1.9788789084293614,
+        "sampled_max_discrete_acceleration_rad_s2": 0.16991355201168012,
+        "raw_joint_total_variation_rad": 6.644960751757026,
+        "filtered_joint_total_variation_rad": 2.562238316750154,
+        "reference_joint_total_variation_rad": 2.6215069895317353,
+        "run": "model_20261029_135639_3338257",
+        "planning_ms": 28.788950061425567,
+        "sdk_points": 2581,
+        "old_discrete_acceleration_rad_s2": 16.230666637420654,
+        "total_variation_reduction_percent": 60.54894697702209
+      },
+      {
+        "duration_s": 25.5,
+        "certified_peak_speed_rad_s": 0.08599716999561959,
+        "certified_peak_acceleration_rad_s2": 0.3372438039043905,
+        "certified_peak_jerk_rad_s3": 1.9837870817905325,
+        "sampled_max_discrete_acceleration_rad_s2": 0.16876199306903317,
+        "raw_joint_total_variation_rad": 6.916007027029991,
+        "filtered_joint_total_variation_rad": 2.6625157445378136,
+        "reference_joint_total_variation_rad": 2.7173024249228765,
+        "run": "model_20261029_135752_3338624",
+        "planning_ms": 28.650208027102053,
+        "sdk_points": 2551,
+        "old_discrete_acceleration_rad_s2": 16.45299315452575,
+        "total_variation_reduction_percent": 60.70995280509721
+      },
+      {
+        "duration_s": 23.8,
+        "certified_peak_speed_rad_s": 0.07485443806400945,
+        "certified_peak_acceleration_rad_s2": 0.3145144456470985,
+        "certified_peak_jerk_rad_s3": 1.9822339011371755,
+        "sampled_max_discrete_acceleration_rad_s2": 0.15717516311644641,
+        "raw_joint_total_variation_rad": 7.601041175425053,
+        "filtered_joint_total_variation_rad": 1.8305599058512598,
+        "reference_joint_total_variation_rad": 1.803785545885566,
+        "run": "model_20261029_143607_3344124",
+        "planning_ms": 26.273478055372834,
+        "sdk_points": 2381,
+        "old_discrete_acceleration_rad_s2": 19.587854146957394,
+        "total_variation_reduction_percent": 76.26923069806028
+      }
+    ],
+    "passed": true,
+    "robot_connected": false
+  },
+  "real_sdk_network_disabled": {
+    "sdk_object_checks": [
+      {
+        "points": 2841,
+        "duration_s": 28.4,
+        "build_ms": 16.8793520424515,
+        "passed": true
+      },
+      {
+        "points": 2581,
+        "duration_s": 25.8,
+        "build_ms": 14.583908952772617,
+        "passed": true
+      },
+      {
+        "points": 2551,
+        "duration_s": 25.5,
+        "build_ms": 14.540262054651976,
+        "passed": true
+      },
+      {
+        "points": 2381,
+        "duration_s": 23.8,
+        "build_ms": 13.334932969883084,
+        "passed": true
+      }
+    ],
+    "network": "none",
+    "robot_initialized": false,
+    "motion_sent": false,
+    "passed": true
+  },
+  "shell_checks": [
+    {
+      "model": "2k",
+      "mode": "preview",
+      "exit_code": 0
+    },
+    {
+      "model": "2k",
+      "mode": "execute",
+      "exit_code": 0
+    },
+    {
+      "model": "20k",
+      "mode": "preview",
+      "exit_code": 0
+    },
+    {
+      "model": "20k",
+      "mode": "execute",
+      "exit_code": 0
+    }
+  ],
+  "readonly_preview": {
+    "report": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261029_153253_3367012/smooth_chunk_report.json",
+    "passed": true,
+    "completed_chunks": 1,
+    "durations_s": [
+      25.1
+    ],
+    "gripper_preview_steps": 50,
+    "arm_commands_sent": 0,
+    "gripper_commands_sent": 0,
+    "cleanup_confirmed": 2
+  },
+  "physical_execution_validated": false,
+  "scope": "Offline reference bounds, SDK construction and sensor-connected read-only preview; does not certify physical C2/C4, physical jerk, collision/contact handling or grasp success.",
+  "source_sha256": {
+    "g1_milk_joint_deploy/run_smooth_chunk.sh": "3461567fd6cd018d00560305f4221339a540ab8e73be40f4eb08f48d08f6a39a",
+    "g1_milk_joint_deploy/smooth_chunk.py": "b193e22bf26249e5119c3206bbdaefd4710034cd063f7cd18982c06002ca7277",
+    "g1_milk_joint_deploy/smooth_chunk_plan.py": "ce78a01da11443ab2434c6babe8b3076e9a3a32f2ab9d69a76b6bf72f5ce3b73",
+    "g1_milk_joint_deploy/smooth_chunk_backend.py": "3e2a1fb0cda25d1ac195e323aeddae2b27e440100e932d04718e209f516cf287",
+    "g1_milk_joint_deploy/smooth_chunk_config.py": "27b2f407744648c934027bd53c46e9b5c6dc287811b844da420b1ea65cb5d417",
+    "g1_milk_joint_deploy/smooth_chunk_safety.json": "d139fc820469d2223e85729adbbb6fc8625cf28a5230feb741f07affa88fddb1",
+    "g1_milk_joint_deploy/test_smooth_chunk.py": "9064307ffa07bcf259a86c190970e1573cacc55f9c04fa4be9dd336e45f1d5c4",
+    "g1_milk_joint_deploy/full_chunk.py": "6ba5a6e6a089e05793024311d9e37c56259711e5b97f26a8d220ec5b149f47ad",
+    "g1_milk_joint_deploy/full_chunk_tracking.py": "23880f0515be695fe8e6b85e77f6fbe051f8a5bab0833e62671b7e154f90bfc6",
+    "g1_policy_control/process_robot.py": "9af139a4fc43a64883b8e027627cddf316018ae076e1df743bedcf6a7663cb67",
+    "g1_policy_control/smooth_config.py": "4091abef03bd44aad6b3fc8c8df8f11dc0093ebaa2627bb3322ff78c0ed65435",
+    "g1_policy_control/run_pc.sh": "66b0c49c9af11ed72f374a99ae5dfcfbd9896b3c00aed7525776109ab3cec3e8",
+    "g1_rviz_sim/g1_rviz_sim/action_view.py": "bc60850284ea4dfb05dae80f4e9dff0b7b26bbde9d9b87883df427933968659d",
+    "g1_rviz_sim/g1_rviz_sim/action_node.py": "26fa9309466e9ed4a81a48b373fe471726c3b74fc6c04eac2af7e2fa722169ff",
+    "g1_rviz_sim/test/test_smooth_chunk_view.py": "5308d64afa03b10deb99c16b8817fba55c7480e93eff194f2aaefdf2e61821ec",
+    "g1_milk_joint_deploy/README.md": "63c584fb51a08613a132d353ce47c666488e2028041c4d3088b1826c9477f642"
+  },
+  "passed": true
+}

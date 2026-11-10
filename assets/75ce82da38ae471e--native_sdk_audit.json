@@ -1,0 +1,1824 @@
+{
+  "scope": "CPU audit of real recorded inputs; no robot object, network or actions",
+  "checkpoint_step": 20000,
+  "artifact_hashes_verified": {
+    "metadata.json": "c5612d778423b1a2bcad5e1a686c9d96223617a3c26db53149bc784f84688184",
+    "trainable.safetensors": "f9988ed83392de1815abee0e8ec849fb742e91be974128509d5eb6d5e732208f",
+    "reference_actions.npy": "1342f716b208d95856a4f471f095dbcf3b5a39db52f78ad1636824ecbcdda130",
+    "manifest.json": "0f3f43cdc2512b3a7540a59d8c3e692f93405e839b95c7d82517757aa16b0cd2",
+    "norm_stats.json": "006fccfcb91eca4f6e713fc9fcfa07888c8aa21f5f59ba6df1df3442c4bac62a",
+    "g1_left7.yaml": "0da98ac6df3ca45cae087b3f1f97b3970fb13bc27d8cee3c5d4b33323160957a"
+  },
+  "training_snapshot_identity": "2356d43a541f5941eae78ac946fbdc89e8d619ed5a9724e0d0f250eafe2a78d3",
+  "raw_depth_samples_checked": 64,
+  "live_pointmaps_exactly_equal_training": true,
+  "sample_valid_fraction_min": 0.06591796875,
+  "recorded_predictions": 144,
+  "feasible_plans": 119,
+  "rejected_plans": 25,
+  "native_sdk_messages": 119,
+  "feasible": [
+    {
+      "ref": [
+        0,
+        488,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.15359730400230265,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 243
+    },
+    {
+      "ref": [
+        0,
+        488,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.14082054415686218,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 252
+    },
+    {
+      "ref": [
+        0,
+        502,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.15764391536117128,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 228
+    },
+    {
+      "ref": [
+        0,
+        502,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.19393059943035174,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 212
+    },
+    {
+      "ref": [
+        0,
+        516,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.19908568499729395,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 200
+    },
+    {
+      "ref": [
+        0,
+        530,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.13859021184500198,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 224
+    },
+    {
+      "ref": [
+        0,
+        530,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.14666820016715865,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 215
+    },
+    {
+      "ref": [
+        0,
+        546,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.05806817708238032,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 177
+    },
+    {
+      "ref": [
+        0,
+        546,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.08003060134157969,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 187
+    },
+    {
+      "ref": [
+        0,
+        561,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1835337060784883,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 186
+    },
+    {
+      "ref": [
+        0,
+        561,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.16351080842253707,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 180
+    },
+    {
+      "ref": [
+        0,
+        577,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.0991179508466915,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 163
+    },
+    {
+      "ref": [
+        0,
+        577,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10023424896918987,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 161
+    },
+    {
+      "ref": [
+        0,
+        602,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.09097771950610256,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 182
+    },
+    {
+      "ref": [
+        0,
+        602,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.09398325602866442,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 206
+    },
+    {
+      "ref": [
+        0,
+        1252,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06830255621716974,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 266
+    },
+    {
+      "ref": [
+        0,
+        1252,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10280547881688662,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 286
+    },
+    {
+      "ref": [
+        0,
+        1270,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.12406522152115662,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 219
+    },
+    {
+      "ref": [
+        0,
+        1270,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.15203089677870896,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 199
+    },
+    {
+      "ref": [
+        0,
+        1305,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1590305196542734,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 239
+    },
+    {
+      "ref": [
+        0,
+        1305,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.12537416324033068,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 243
+    },
+    {
+      "ref": [
+        0,
+        1340,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.13285009662524572,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 175
+    },
+    {
+      "ref": [
+        0,
+        1340,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.14320812123167426,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 182
+    },
+    {
+      "ref": [
+        0,
+        1373,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.10748209805235809,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 258
+    },
+    {
+      "ref": [
+        0,
+        1373,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10691168394048711,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 271
+    },
+    {
+      "ref": [
+        1,
+        205,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1373679837137176,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 239
+    },
+    {
+      "ref": [
+        1,
+        205,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.0988227013208327,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 233
+    },
+    {
+      "ref": [
+        1,
+        225,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.08344797889662203,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 201
+    },
+    {
+      "ref": [
+        1,
+        225,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.07967946620259325,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 204
+    },
+    {
+      "ref": [
+        1,
+        245,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.08349403585849435,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 184
+    },
+    {
+      "ref": [
+        1,
+        245,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.09460892987696234,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 189
+    },
+    {
+      "ref": [
+        1,
+        265,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.12249050578829146,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 206
+    },
+    {
+      "ref": [
+        1,
+        265,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10858499458630133,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 199
+    },
+    {
+      "ref": [
+        1,
+        284,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.049023226099143,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 206
+    },
+    {
+      "ref": [
+        1,
+        284,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.053406550254275875,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 214
+    },
+    {
+      "ref": [
+        1,
+        303,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06449566881821256,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 160
+    },
+    {
+      "ref": [
+        1,
+        303,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.056687921491154314,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 154
+    },
+    {
+      "ref": [
+        1,
+        339,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06775268296116657,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 206
+    },
+    {
+      "ref": [
+        1,
+        339,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.056404763992993434,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 226
+    },
+    {
+      "ref": [
+        1,
+        1876,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.05885963462507893,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 205
+    },
+    {
+      "ref": [
+        1,
+        1876,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.06162767915864298,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 213
+    },
+    {
+      "ref": [
+        1,
+        1895,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.10983243158412592,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 213
+    },
+    {
+      "ref": [
+        1,
+        1895,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.14281137233075958,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 234
+    },
+    {
+      "ref": [
+        1,
+        1917,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.09954425059956762,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 179
+    },
+    {
+      "ref": [
+        1,
+        1917,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.11341988502297995,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 173
+    },
+    {
+      "ref": [
+        1,
+        1936,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.07685935615880535,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 202
+    },
+    {
+      "ref": [
+        1,
+        1936,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.08760355028236,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 212
+    },
+    {
+      "ref": [
+        1,
+        1955,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1336677589722891,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 184
+    },
+    {
+      "ref": [
+        1,
+        1955,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.1148171672969609,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 175
+    },
+    {
+      "ref": [
+        1,
+        1974,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.13020774479140967,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 189
+    },
+    {
+      "ref": [
+        1,
+        1974,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.14394150641840264,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 190
+    },
+    {
+      "ref": [
+        1,
+        2015,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06756122884004201,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 238
+    },
+    {
+      "ref": [
+        1,
+        2015,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.047043555871156384,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 242
+    },
+    {
+      "ref": [
+        2,
+        880,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1514248143222814,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 212
+    },
+    {
+      "ref": [
+        2,
+        880,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.14689605272007444,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 208
+    },
+    {
+      "ref": [
+        2,
+        906,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.03657871587932743,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 198
+    },
+    {
+      "ref": [
+        2,
+        906,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.04980619853518675,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 193
+    },
+    {
+      "ref": [
+        2,
+        921,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06890290797709131,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 164
+    },
+    {
+      "ref": [
+        2,
+        921,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.08729176061996724,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 175
+    },
+    {
+      "ref": [
+        2,
+        941,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.10838888292746618,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 221
+    },
+    {
+      "ref": [
+        2,
+        941,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10150744717589011,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 220
+    },
+    {
+      "ref": [
+        2,
+        955,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.05615823988772117,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 215
+    },
+    {
+      "ref": [
+        2,
+        955,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.061164750448254424,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 221
+    },
+    {
+      "ref": [
+        2,
+        972,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1672087231568693,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 199
+    },
+    {
+      "ref": [
+        2,
+        972,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.1999989999999996,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 205
+    },
+    {
+      "ref": [
+        2,
+        1007,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.09600015326416034,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 208
+    },
+    {
+      "ref": [
+        2,
+        1007,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.07931387763012432,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 197
+    },
+    {
+      "ref": [
+        2,
+        1634,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.04379188300142256,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 194
+    },
+    {
+      "ref": [
+        2,
+        1634,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.052692992955564955,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 205
+    },
+    {
+      "ref": [
+        2,
+        1648,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1386921981436064,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 215
+    },
+    {
+      "ref": [
+        2,
+        1648,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.15094134544279136,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 234
+    },
+    {
+      "ref": [
+        2,
+        1665,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.11824048952552593,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 203
+    },
+    {
+      "ref": [
+        2,
+        1665,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.11011824792388097,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 189
+    },
+    {
+      "ref": [
+        2,
+        1679,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.10470234475534346,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 235
+    },
+    {
+      "ref": [
+        2,
+        1679,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10163004085248195,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 229
+    },
+    {
+      "ref": [
+        2,
+        1693,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.04967559234634811,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 186
+    },
+    {
+      "ref": [
+        2,
+        1693,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.0521239223890555,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 220
+    },
+    {
+      "ref": [
+        2,
+        1708,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.061803528625617776,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 170
+    },
+    {
+      "ref": [
+        2,
+        1708,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.05642338118022372,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 159
+    },
+    {
+      "ref": [
+        2,
+        1738,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.12074232111167982,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 184
+    },
+    {
+      "ref": [
+        2,
+        1738,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10366231690209471,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 189
+    },
+    {
+      "ref": [
+        2,
+        2808,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.05934679417205979,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 186
+    },
+    {
+      "ref": [
+        2,
+        2808,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.09564130751019517,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 176
+    },
+    {
+      "ref": [
+        2,
+        2823,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.03125324479879257,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 165
+    },
+    {
+      "ref": [
+        2,
+        2823,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.07012634464711776,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 177
+    },
+    {
+      "ref": [
+        2,
+        2857,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.05695142524749697,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 192
+    },
+    {
+      "ref": [
+        2,
+        2857,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.11204966617887334,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 193
+    },
+    {
+      "ref": [
+        2,
+        2878,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.0696275285463197,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 195
+    },
+    {
+      "ref": [
+        2,
+        2878,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.08230319257510099,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 229
+    },
+    {
+      "ref": [
+        2,
+        2890,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06662380077243257,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 207
+    },
+    {
+      "ref": [
+        2,
+        2890,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.06928953632693105,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 208
+    },
+    {
+      "ref": [
+        2,
+        2903,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.14274182989781048,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 186
+    },
+    {
+      "ref": [
+        2,
+        2903,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.16488033160206617,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 197
+    },
+    {
+      "ref": [
+        2,
+        2918,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.1770835467571314,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 225
+    },
+    {
+      "ref": [
+        2,
+        2918,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.1638108062996907,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 220
+    },
+    {
+      "ref": [
+        3,
+        198,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.09551628520315325,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 196
+    },
+    {
+      "ref": [
+        3,
+        198,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.11215604604348328,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 202
+    },
+    {
+      "ref": [
+        3,
+        218,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.03250243708027645,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 168
+    },
+    {
+      "ref": [
+        3,
+        218,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.059799478054724964,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 171
+    },
+    {
+      "ref": [
+        3,
+        239,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.18641478707612957,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 208
+    },
+    {
+      "ref": [
+        3,
+        259,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.11043448505978792,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 191
+    },
+    {
+      "ref": [
+        3,
+        259,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.10241434195348209,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 186
+    },
+    {
+      "ref": [
+        3,
+        279,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.05524919096472036,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 190
+    },
+    {
+      "ref": [
+        3,
+        279,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.05613020061985885,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 182
+    },
+    {
+      "ref": [
+        3,
+        296,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.09194419945179089,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 170
+    },
+    {
+      "ref": [
+        3,
+        296,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.09490028915090054,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 167
+    },
+    {
+      "ref": [
+        3,
+        563,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06511213081918066,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 207
+    },
+    {
+      "ref": [
+        3,
+        563,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.09505502614814765,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 216
+    },
+    {
+      "ref": [
+        3,
+        581,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.06344650576610844,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 201
+    },
+    {
+      "ref": [
+        3,
+        581,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.06879317622460812,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 201
+    },
+    {
+      "ref": [
+        3,
+        597,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.11235271997398266,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 193
+    },
+    {
+      "ref": [
+        3,
+        597,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.13508608706176184,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 182
+    },
+    {
+      "ref": [
+        3,
+        613,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.19324420365908013,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": -1.4901161138336505e-09,
+      "sdk_points": 209
+    },
+    {
+      "ref": [
+        3,
+        633,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.05411505548709061,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 215
+    },
+    {
+      "ref": [
+        3,
+        633,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.06235387324321118,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 223
+    },
+    {
+      "ref": [
+        3,
+        668,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.09224125307772169,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 198
+    },
+    {
+      "ref": [
+        3,
+        668,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.07565856549660332,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 191
+    },
+    {
+      "ref": [
+        3,
+        687,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "fit_max_error_rad": 0.055694504016894686,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 194
+    },
+    {
+      "ref": [
+        3,
+        687,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "fit_max_error_rad": 0.06392350931481927,
+      "duration_s": 5.0,
+      "gripper_start_roundoff_m": 0.0,
+      "sdk_points": 193
+    }
+  ],
+  "rejected": [
+    {
+      "ref": [
+        0,
+        516,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint1: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        0,
+        1289,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint1: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        0,
+        1289,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint1: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        0,
+        1324,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint1: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        0,
+        1324,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint1: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        0,
+        1356,
+        7,
+        "episode_000009"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint3: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        0,
+        1356,
+        7,
+        "episode_000009"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint3: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        1,
+        321,
+        1,
+        "episode_000002"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint3: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        1,
+        321,
+        1,
+        "episode_000002"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint3: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        1,
+        1994,
+        9,
+        "episode_000010"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        1,
+        1994,
+        9,
+        "episode_000010"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        2,
+        988,
+        5,
+        "episode_000008"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        2,
+        988,
+        5,
+        "episode_000008"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        2,
+        1722,
+        9,
+        "episode_000012"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        2,
+        1722,
+        9,
+        "episode_000012"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        2,
+        2931,
+        16,
+        "episode_000020"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        2,
+        2931,
+        16,
+        "episode_000020"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        3,
+        239,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint4: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        3,
+        313,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        3,
+        313,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        3,
+        333,
+        1,
+        "episode_000003"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        3,
+        333,
+        1,
+        "episode_000003"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 start outside conservative limits"
+    },
+    {
+      "ref": [
+        3,
+        613,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint4: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        3,
+        650,
+        3,
+        "episode_000005"
+      ],
+      "seed": 165,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint4: Positive directional derivative for linesearch; no retiming"
+    },
+    {
+      "ref": [
+        3,
+        650,
+        3,
+        "episode_000005"
+      ],
+      "seed": 498,
+      "reason": "Fixed5 fit infeasible/nonconverged for left_arm_joint2: Positive directional derivative for linesearch; no retiming"
+    }
+  ],
+  "robot_connected": false,
+  "motion_commands": 0,
+  "passed": true
+}

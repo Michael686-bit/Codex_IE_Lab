@@ -1,0 +1,54 @@
+{
+  "completed_chunks": 1,
+  "requested_chunks": 1,
+  "error": null,
+  "elapsed_s": 3.0543858250021003,
+  "mode": "act-native1-preview",
+  "checkpoint_step": 17500,
+  "model_sha256": "06009777a976dc5d9c85a2d625e718a0717be895e1c317d239f2267bd9358bce",
+  "control_contract": "g1_act_native10_smooth/2",
+  "supervision_contract": "chunk_phases/1",
+  "action_steps": 10,
+  "fixed_duration_s": 1.0,
+  "action_dt_s": 0.1,
+  "time_scale": 1.0,
+  "sdk_clients": 2,
+  "normal_feedback_channels": 1,
+  "independent_stop": false,
+  "settling_timeout_s": 1.2,
+  "next_prediction_timeout_s": 1.2,
+  "settling_elapsed_s": [
+    0.15234808600507677
+  ],
+  "tracking_time_basis": "per_joint_feedback_source_timestamp",
+  "tracking_checks": 0,
+  "max_aligned_tracking_error_rad": null,
+  "planned_durations_s": [
+    1.0
+  ],
+  "sdk_points_per_chunk": [
+    126
+  ],
+  "sdk_packet_size_bound_bytes": [
+    16640
+  ],
+  "fit_max_error_rad": [
+    0.059440142476386626
+  ],
+  "fit_error_limit_rad": 0.25,
+  "transport_max_error_rad": [
+    2.3334249819179087e-05
+  ],
+  "joint_speed_limit_rad_s": 1.0,
+  "acceleration_limit_rad_s2": 1.25,
+  "jerk_limit_rad_s3": 12.0,
+  "reference_sample_s": 0.005,
+  "gripper_policy": "model_sequence_100ms_60mm_s_with_logged_boundary_clipping",
+  "gripper_commands": 0,
+  "gripper_previews": 10,
+  "commands": 0,
+  "stationary_verified": false,
+  "cleanup_confirmed": 2,
+  "cleanup_unconfirmed": 0,
+  "passed": true
+}

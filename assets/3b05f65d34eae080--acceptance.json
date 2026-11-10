@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-02",
+  "timezone": "Asia/Shanghai",
+  "status": "offline_and_sdk_serialization_passed",
+  "entry": "/home/lsy03/文档/ChatGPT/VLA G1 项目/g1_bf16_control/run_control.sh",
+  "checkpoint_step": 16500,
+  "model_host": "Pro 5000 / 10.34.216.18",
+  "robot_host": "192.168.1.88",
+  "default_mode": "preview",
+  "default_chunks": 1,
+  "offline_tests_passed": 77,
+  "recorded_bf16_predictions_planned": 31,
+  "real_sdk_serialization_passed": true,
+  "max_recorded_fit_error_rad": 0.09978005560616576,
+  "robot_motion_executed_this_change": false,
+  "live_control_preview_tested": false,
+  "live_preview_note": "The existing user teaching observer was active; it was left running.",
+  "source_sha256": {
+    "g1_bf16_control/README.md": "fecdc1a5349256433a01e4651c734294681d89d131aa6dda61593aab6a4c722e",
+    "g1_bf16_control/__init__.py": "9b7f10bc8ae925115b377378224c578516e0d1956c51f994f32a90df1bd29205",
+    "g1_bf16_control/backend.py": "49154654044fd00c5a705ef4ab306aec25ab018a7ae78e5133d88559a5281366",
+    "g1_bf16_control/check_sdk_offline.py": "ff6854257db1c59b2aecae71da4a7df686c03e0b670ba7e5f253f2a705dc8dbd",
+    "g1_bf16_control/config.py": "e09c919ed114ab07ca4be28df876ba9410845d9a12cb461ee5ba5272ac960d73",
+    "g1_bf16_control/controller.py": "a462b92e2657f6683f39a8fabdb819c09ef689fcc6cc8c1c98243999cce34526",
+    "g1_bf16_control/launcher.py": "fab630c3f2c3d7f8d0cd001bbb1e5ea90ae191f9101772173d31ad17fa094ae1",
+    "g1_bf16_control/run_control.sh": "2ce49dd8f117707f636551c81a2f9f1521a7b709a78ca6dea386abe16c140f92",
+    "g1_bf16_control/test_control.py": "d0df58bc2e89dbaf9d62b7300385c5e877019361dbdad415fe22efc00140d356",
+    "g1_policy_control/smooth_config.py": "5413c8111d527910470bc69867b64b236bc367e5b23d08aa0419ab9260696105",
+    "g1_policy_control/process_robot.py": "b8fa228363c1e559f3ed72db2f21b6df0442f22ecd2b4448f8bf891836b6f2b7",
+    "g1_milk_joint_deploy/smooth_chunk_backend.py": "721da471443b4c39aa39e8cc73fd1a40180a19be36d2d9f1e1897396b0162858"
+  }
+}

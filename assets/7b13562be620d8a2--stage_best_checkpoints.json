@@ -1,0 +1,25 @@
+{
+  "range_size": 10000,
+  "selection_rule": "minimum uniform validation joint_mae_deg/2 + gripper_mae_mm/5",
+  "validation_interval": 500,
+  "ranges": {
+    "range_000001_010000": {
+      "range": "range_000001_010000",
+      "first_step": 1,
+      "last_step": 10000,
+      "step": 8000,
+      "score": 2.466902651006618,
+      "path": "/experiment/train/checkpoints/step_008000/pretrained_model",
+      "selection_scope": "uniform validation"
+    },
+    "range_010001_020000": {
+      "range": "range_010001_020000",
+      "first_step": 10001,
+      "last_step": 20000,
+      "step": 17500,
+      "score": 2.4166817006013837,
+      "path": "/experiment/train/checkpoints/step_017500/pretrained_model",
+      "selection_scope": "uniform validation"
+    }
+  }
+}

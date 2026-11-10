@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "checked_at": "2026-11-02T12:38:01+08:00",
+  "run": "/mnt/data/VLA_data/smolvla_runs/lingbot_point_visual_g1/runs/milk-L2-point-visual-20k-from5k-20261102",
+  "step": 5011,
+  "target_steps": 20000,
+  "resume_step": 5000,
+  "training_state": "training",
+  "container_name": "g1-l2-continue-train",
+  "container_running": true,
+  "physical_gpu_uuids": [
+    "GPU-25d3bc21-79e1-c01d-3906-22a120990f4a"
+  ],
+  "model_optimizer_rng_sampler_reloaded": true,
+  "reference_actions_match": true,
+  "all_nine_groups_have_finite_positive_gradients": true,
+  "original_5k_run_preserved": true,
+  "recent_step_seconds_median": 5.3205227045109496,
+  "recent_samples": 10,
+  "peak_allocated_mib": 18365.12646484375,
+  "free_mib": 3086.9375,
+  "remaining_training_hours_excluding_validation": 22.15258744942073,
+  "l1": {
+    "status": "training",
+    "step": 17499,
+    "max_steps": 20000,
+    "updated_at": 1793594220.1361086
+  },
+  "completed_startup_phases": [
+    "cpu_tests",
+    "full_input_audit",
+    "state_migration",
+    "independent_gpu_reload",
+    "actual_optimizer_updates"
+  ]
+}

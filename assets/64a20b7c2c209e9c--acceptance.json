@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-30",
+  "cause": "Planner required30.6s but operational per-chunk budget was30s; rejected before SDK publication",
+  "old_chunk_budget_s": 30,
+  "new_chunk_budget_s": 35,
+  "session_budget_s": 120,
+  "motion_safety_json_unchanged": true,
+  "motion_safety_sha256": "d139fc820469d2223e85729adbbb6fc8625cf28a5230feb741f07affa88fddb1",
+  "limits": {
+    "speed_rad_s": 0.5,
+    "acceleration_rad_s2": 0.5,
+    "reference_jerk_rad_s3": 2.0,
+    "tracking_error_rad": 0.1,
+    "feedback_max_age_ms": 300
+  },
+  "tests": {
+    "modules": [
+      "g1_milk_joint_deploy.test_smooth_chunk",
+      "g1_milk_joint_deploy.test_tracking_alignment",
+      "g1_milk_joint_deploy.test_full_chunk",
+      "g1_milk_joint_deploy.test_shared_io",
+      "g1_milk_joint_deploy.test_shared_execution",
+      "g1_milk_joint_deploy.test_deployment",
+      "g1_policy_control.tests.test_pretrained_motion",
+      "g1_policy_control.tests.test_motion_urdf_range",
+      "g1_policy_control.tests.test_motion_rgb_budget",
+      "g1_policy_control.tests.test_pretrained_chunk",
+      "g1_policy_control.tests.test_smooth_capture_alignment"
+    ],
+    "tests_run": 139,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "historical_replay": {
+    "duration_s": 30.6,
+    "dense_reference_count": 3061,
+    "transport_reference_count": 301,
+    "sdk_packet_size_bound_bytes": 39040,
+    "transport_max_error_rad": 4.9820671724543075e-05,
+    "certified_peak_speed_rad_s": 0.12393294141702911,
+    "certified_peak_acceleration_rad_s2": 0.40500961247395095,
+    "certified_peak_jerk_rad_s3": 1.9853412376174047,
+    "source_run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261030_103243_3407549",
+    "source_state": "last logged continuous feedback before prediction publication",
+    "max_duration_s": 35.0,
+    "passed": true,
+    "motion_sent": false
+  },
+  "native_sdk_object_check": {
+    "passed": true,
+    "sdk_points": 301,
+    "duration_s": 30.6,
+    "network": "none",
+    "robot_initialized": false,
+    "motion_sent": false
+  },
+  "shell_dry_runs_passed": true,
+  "motion_sent": false,
+  "physical_execution_retested": false,
+  "passed_offline": true,
+  "source_sha256": {
+    "g1_milk_joint_deploy/smooth_chunk_config.py": "f54f000bc102876c68ce2e4d5e32992ed0e7316dab0654162bd722d4893d0766",
+    "g1_milk_joint_deploy/smooth_chunk.py": "fe3774d09b89280fb627007cb34dd784cf263a24246439beac4ba94258fce5b6",
+    "g1_milk_joint_deploy/run_smooth_chunk.sh": "edc260f5b850a1d69b75a28c3b85c0ccad123dbf3687cd08889c40e028047f68",
+    "g1_milk_joint_deploy/test_smooth_chunk.py": "64a7ef75077cedc6bb85b771f81dba6d1c208139d6ed864f3a06b8a48d97f42e",
+    "g1_milk_joint_deploy/README.md": "046ed00437b6fc07870322f6f3393b6dead4c581c017ef2909ae72e6622d011c"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "container_name": "bread-act-bread-act-left8-h50-20261109-DQCRBP",
+  "started_local": "2026-11-09T10:43:25.200621+08:00",
+  "preflight": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_act/runs/preflight-h50-20261109-HsprYK/check/status.json",
+  "data_source": "six verified left8 bread batches",
+  "episode_split": {
+    "train": 35,
+    "validation": 8,
+    "test": 8
+  },
+  "window_counts": {
+    "train": 3398,
+    "validation": 826,
+    "test": 745
+  },
+  "fps": 10,
+  "horizon_frames": 50,
+  "horizon_seconds": 5,
+  "output_shape": [
+    50,
+    8
+  ],
+  "batch_size": 4,
+  "steps": 20000,
+  "gpu_uuid": "GPU-25d3bc21-79e1-c01d-3906-22a120990f4a",
+  "image": "lerobot-act-smolvla:0.4.4-cu128",
+  "code_sha256": {
+    "bread_manifest.json": "557f5641054774708858bb8ac2775748d6ded38324a57693173696366c4254e2",
+    "data.py": "3f446fa9e81f1d16aa50b26d72e122e59b3d2327ed25f27946df38598c268486",
+    "orchestrate.py": "a7aee98a12fb08a39f92e97e100728cf58c2a6c8cf17a7419b7d09163a7a0299",
+    "runtime.py": "142e5cf064343925e21b9b29c3022d281b3cfb4689289df145b0aef0dd41bb43",
+    "train.py": "b316ad21c89b99961260259e7db7222dbcf040f4ef7bcbdb73e54b2b5ebe0214"
+  },
+  "robot_control": false
+}

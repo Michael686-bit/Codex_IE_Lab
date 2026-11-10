@@ -1,0 +1,211 @@
+{
+  "training_status": {
+    "status": "completed",
+    "step": 20000,
+    "optimizer_updates": 20000,
+    "best_step": 17500,
+    "best_score": 2.4166817006013837,
+    "baseline_score": 15.133900682648523,
+    "elapsed_s": 5322.887092428005,
+    "peak_allocated_mib": 964.04150390625,
+    "real_robot_ready": false
+  },
+  "stage_candidates": [
+    {
+      "range": "range_000001_010000",
+      "step": 8000,
+      "anchor_validation_score": 2.466902651006618,
+      "checkpoint": "/experiment/train/checkpoints/step_008000/pretrained_model",
+      "host_checkpoint": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-20k-20261105_150121-fw0n7b2e/train/checkpoints/step_008000/pretrained_model",
+      "validation": {
+        "checkpoint": "/experiment/train/checkpoints/step_008000/pretrained_model",
+        "split": "validation",
+        "all_windows": {
+          "joint_mae_deg": 1.8812402837570814,
+          "gripper_mae_mm": 8.269702084362507,
+          "first_joint_mae_deg": 1.201003921790646,
+          "first_gripper_mae_mm": 7.126304320991039,
+          "hold_state_joint_mae_deg": 2.4698422942100966,
+          "hold_state_gripper_mae_mm": 21.969115361571312,
+          "gripper_out_of_range_fraction": 0.55274897813797,
+          "gripper_min_mm": -13.544373214244843,
+          "gripper_max_mm": 114.6351769566536,
+          "val_l1_normalized": 0.14551351964473724,
+          "score": 2.5945605587510423,
+          "samples": 1255,
+          "scope": "full_validation",
+          "step": 8000
+        },
+        "transitions": {
+          "joint_mae_deg": 1.152456537995782,
+          "gripper_mae_mm": 28.831034898757935,
+          "first_joint_mae_deg": 1.0650355594266137,
+          "first_gripper_mae_mm": 21.823083981871605,
+          "hold_state_joint_mae_deg": 0.7284328981535427,
+          "hold_state_gripper_mae_mm": 39.78938236832619,
+          "gripper_out_of_range_fraction": 0.21510416269302368,
+          "gripper_min_mm": -13.544373214244843,
+          "gripper_max_mm": 114.58729952573776,
+          "val_l1_normalized": 0.15203361213207245,
+          "score": 6.342435248749478,
+          "samples": 192,
+          "scope": "validation_transitions",
+          "step": 8000
+        },
+        "optimizer_updates": 0
+      }
+    },
+    {
+      "range": "range_010001_020000",
+      "step": 17500,
+      "anchor_validation_score": 2.4166817006013837,
+      "checkpoint": "/experiment/train/checkpoints/step_017500/pretrained_model",
+      "host_checkpoint": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-20k-20261105_150121-fw0n7b2e/train/checkpoints/step_017500/pretrained_model",
+      "validation": {
+        "checkpoint": "/experiment/train/checkpoints/step_017500/pretrained_model",
+        "split": "validation",
+        "all_windows": {
+          "joint_mae_deg": 1.923117027332076,
+          "gripper_mae_mm": 7.665392942726612,
+          "first_joint_mae_deg": 1.2094536128458921,
+          "first_gripper_mae_mm": 5.814679432660341,
+          "hold_state_joint_mae_deg": 2.4698422942100966,
+          "hold_state_gripper_mae_mm": 21.969115361571312,
+          "gripper_out_of_range_fraction": 0.7931473851203918,
+          "gripper_min_mm": -13.807334005832672,
+          "gripper_max_mm": 111.70864850282669,
+          "val_l1_normalized": 0.14625515043735504,
+          "score": 2.4946371022113603,
+          "samples": 1255,
+          "scope": "full_validation",
+          "step": 17500
+        },
+        "transitions": {
+          "joint_mae_deg": 1.2700622569413524,
+          "gripper_mae_mm": 26.633484289050102,
+          "first_joint_mae_deg": 1.1530310209380037,
+          "first_gripper_mae_mm": 17.30210892856121,
+          "hold_state_joint_mae_deg": 0.7284328981535427,
+          "hold_state_gripper_mae_mm": 39.78938236832619,
+          "gripper_out_of_range_fraction": 0.38229167461395264,
+          "gripper_min_mm": -13.807334005832672,
+          "gripper_max_mm": 111.70864850282669,
+          "val_l1_normalized": 0.1546916365623474,
+          "score": 5.961727986280697,
+          "samples": 192,
+          "scope": "validation_transitions",
+          "step": 17500
+        },
+        "optimizer_updates": 0
+      }
+    }
+  ],
+  "selected_range": "range_010001_020000",
+  "selected_step": 17500,
+  "selection_rule": "minimum full validation score across the two validation-selected stage checkpoints",
+  "selected_host_checkpoint": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-20k-20261105_150121-fw0n7b2e/train/checkpoints/step_017500/pretrained_model",
+  "held_out_test": {
+    "checkpoint": "/experiment/train/checkpoints/step_017500/pretrained_model",
+    "split": "test",
+    "all_windows": {
+      "joint_mae_deg": 2.514082069794504,
+      "gripper_mae_mm": 9.8179392516613,
+      "first_joint_mae_deg": 1.440422542767103,
+      "first_gripper_mae_mm": 8.491440676152706,
+      "hold_state_joint_mae_deg": 2.497899217216628,
+      "hold_state_gripper_mae_mm": 21.247083321213722,
+      "gripper_out_of_range_fraction": 0.7237698435783386,
+      "gripper_min_mm": -14.815904200077057,
+      "gripper_max_mm": 111.01000010967255,
+      "val_l1_normalized": 0.20655232667922974,
+      "score": 3.2206288852295124,
+      "samples": 1321,
+      "scope": "full_test",
+      "step": 17500
+    },
+    "transitions": {
+      "joint_mae_deg": 1.8429602751103333,
+      "gripper_mae_mm": 30.24476394057274,
+      "first_joint_mae_deg": 1.3070731310629475,
+      "first_gripper_mae_mm": 24.173209443688393,
+      "hold_state_joint_mae_deg": 1.0552107591923736,
+      "hold_state_gripper_mae_mm": 40.66409915685654,
+      "gripper_out_of_range_fraction": 0.4284263849258423,
+      "gripper_min_mm": -10.418049991130829,
+      "gripper_max_mm": 110.76296865940094,
+      "val_l1_normalized": 0.2178424447774887,
+      "score": 6.970432925669714,
+      "samples": 197,
+      "scope": "test_transitions",
+      "step": 17500
+    },
+    "optimizer_updates": 0
+  },
+  "historical_baseline": {
+    "step": 1500,
+    "split": "validation",
+    "windows": 1255,
+    "episodes": 9,
+    "all_validation": {
+      "windows": 1255,
+      "joint_mae_deg": 2.7009389400482178,
+      "first_joint_mae_deg": 2.427732229232788,
+      "gripper_mae_mm": 9.99502944946289,
+      "first_gripper_mae_mm": 9.15290641784668,
+      "per_joint_mae_deg": [
+        3.182410955429077,
+        2.373758316040039,
+        4.82411003112793,
+        3.494974374771118,
+        1.9254071712493896,
+        1.3998825550079346,
+        1.7060192823410034
+      ],
+      "gripper_error_p95_mm": 41.367210388183594,
+      "gripper_error_max_mm": 97.96969604492188,
+      "hold_joint_mae_deg": 2.4698410034179688,
+      "hold_gripper_mae_mm": 21.9691162109375,
+      "gripper_min_mm": -18.42535972595215,
+      "gripper_max_mm": 116.60945129394531,
+      "gripper_violation_fraction": 0.532988047808765,
+      "gripper_violation_over_1mm_fraction": 0.4681274900398406,
+      "gripper_violation_over_5mm_fraction": 0.20270916334661354,
+      "gripper_max_violation_mm": 18.42535972595215,
+      "endpoint_wrong_side_fraction": 0.03502758735997325
+    },
+    "gripper_transitions": {
+      "windows": 192,
+      "joint_mae_deg": 1.8563151359558105,
+      "first_joint_mae_deg": 1.7833187580108643,
+      "gripper_mae_mm": 31.62583351135254,
+      "first_gripper_mae_mm": 26.831289291381836,
+      "per_joint_mae_deg": [
+        2.088704824447632,
+        1.5873990058898926,
+        4.233922958374023,
+        1.9513980150222778,
+        1.0485217571258545,
+        1.0478150844573975,
+        1.0364480018615723
+      ],
+      "gripper_error_p95_mm": 81.4347152709961,
+      "gripper_error_max_mm": 97.96969604492188,
+      "hold_joint_mae_deg": 0.7284321188926697,
+      "hold_gripper_mae_mm": 39.78937911987305,
+      "gripper_min_mm": -14.35855770111084,
+      "gripper_max_mm": 111.148681640625,
+      "gripper_violation_fraction": 0.05625,
+      "gripper_violation_over_1mm_fraction": 0.0484375,
+      "gripper_violation_over_5mm_fraction": 0.03333333333333333,
+      "gripper_max_violation_mm": 14.35855770111084,
+      "endpoint_wrong_side_fraction": 0.2798199549887472
+    },
+    "source": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/act_milk_training_review_20261009/diagnostics.json",
+    "test_images_read": false
+  },
+  "limitations": [
+    "offline metrics only; no real robot task success measurement",
+    "physical camera exposure synchronization and online causality not certified"
+  ],
+  "real_robot_ready": false
+}

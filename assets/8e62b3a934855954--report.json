@@ -1,0 +1,113 @@
+{
+  "device_uuid": "GPU-9adb97dd-1c95-4957-aa93-4d8b55a0d438",
+  "device_name": "NVIDIA GeForce RTX 4090",
+  "model": "milk ACT 17.5K",
+  "precision": "FP32",
+  "views": 3,
+  "image_size": 224,
+  "horizon": 10,
+  "action_dimensions": 8,
+  "data": "synthetic fixed-shape input",
+  "parameter_count": 51555208,
+  "parameter_weights_mib": 196.66751098632812,
+  "process_attribution": "new compute PID relative to GPU1 baseline",
+  "baseline_processes_mib": {
+    "1041032": 13938
+  },
+  "owned_gpu_pid": 1051489,
+  "samples": [
+    {
+      "stage": "cuda_context",
+      "allocated_mib": 0.0,
+      "reserved_mib": 2.0,
+      "peak_allocated_mib": 0.00048828125,
+      "peak_reserved_mib": 2.0,
+      "free_gpu_mib": 9728.4375,
+      "total_gpu_mib": 24082.875,
+      "driver_process_mib": 388,
+      "compute_processes_mib": {
+        "1041032": 13938,
+        "1051489": 388
+      }
+    },
+    {
+      "stage": "model_loaded",
+      "allocated_mib": 196.89501953125,
+      "reserved_mib": 216.0,
+      "peak_allocated_mib": 196.89501953125,
+      "peak_reserved_mib": 216.0,
+      "free_gpu_mib": 9514.4375,
+      "total_gpu_mib": 24082.875,
+      "driver_process_mib": 602,
+      "compute_processes_mib": {
+        "1041032": 13938,
+        "1051489": 602
+      }
+    },
+    {
+      "stage": "inference_batch_1",
+      "allocated_mib": 205.02978515625,
+      "reserved_mib": 244.0,
+      "peak_allocated_mib": 216.83984375,
+      "peak_reserved_mib": 244.0,
+      "free_gpu_mib": 9412.4375,
+      "total_gpu_mib": 24082.875,
+      "driver_process_mib": 704,
+      "compute_processes_mib": {
+        "1041032": 13938,
+        "1051489": 704
+      },
+      "batch_size": 1,
+      "output_shape": [
+        1,
+        10,
+        8
+      ],
+      "warm_mean_ms": 5.890570301562548
+    },
+    {
+      "stage": "inference_batch_4",
+      "allocated_mib": 205.02978515625,
+      "reserved_mib": 284.0,
+      "peak_allocated_mib": 250.03564453125,
+      "peak_reserved_mib": 284.0,
+      "free_gpu_mib": 9372.4375,
+      "total_gpu_mib": 24082.875,
+      "driver_process_mib": 744,
+      "compute_processes_mib": {
+        "1041032": 13938,
+        "1051489": 744
+      },
+      "batch_size": 4,
+      "output_shape": [
+        4,
+        10,
+        8
+      ],
+      "warm_mean_ms": 9.017740398121532
+    },
+    {
+      "stage": "training_batch_4",
+      "allocated_mib": 810.1396484375,
+      "reserved_mib": 1050.0,
+      "peak_allocated_mib": 964.33447265625,
+      "peak_reserved_mib": 1050.0,
+      "free_gpu_mib": 8592.4375,
+      "total_gpu_mib": 24082.875,
+      "driver_process_mib": 1524,
+      "compute_processes_mib": {
+        "1041032": 13938,
+        "1051489": 1524
+      },
+      "batch_size": 4,
+      "synthetic_steps": 3,
+      "loss": 0.1050536036491394,
+      "loss_parts": {
+        "l1_loss": 0.057981062680482864,
+        "kld_loss": 0.004707254469394684
+      }
+    }
+  ],
+  "model_checkpoint_mutated": false,
+  "robot_commands": 0
+}

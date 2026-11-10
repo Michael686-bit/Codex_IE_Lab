@@ -1,0 +1,5 @@
+{
+  "preflight_inference_reserve_s": 0.55,
+  "source_input_max_age_s": 1.3,
+  "next_prediction_timeout_s": 1.8
+}

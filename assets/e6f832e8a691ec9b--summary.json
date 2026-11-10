@@ -1,0 +1,100 @@
+{
+  "training_status": {
+    "status": "completed",
+    "step": 20000,
+    "optimizer_updates": 20000,
+    "best_step": 19000,
+    "best_score": 5.494209777645483,
+    "baseline_score": 16.860953162900596,
+    "elapsed_s": 7905.336803266953,
+    "peak_allocated_mib": 1075.17236328125,
+    "real_robot_ready": false
+  },
+  "selected_step": 19000,
+  "selection_rule": "lowest uniform validation anchor score during training",
+  "selected_host_checkpoint": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_act/runs/bread-act-left8-h50-20261109-DQCRBP/train/checkpoints/step_019000/pretrained_model",
+  "validation": {
+    "checkpoint": "/experiment/train/checkpoints/step_019000/pretrained_model",
+    "split": "validation",
+    "all_windows": {
+      "joint_mae_deg": 5.744228365568451,
+      "gripper_mae_mm": 13.962159864604473,
+      "first_joint_mae_deg": 2.2233002128161394,
+      "first_gripper_mae_mm": 6.22982531785965,
+      "hold_state_joint_mae_deg": 9.513765372268884,
+      "hold_state_gripper_mae_mm": 40.05931317806244,
+      "gripper_out_of_range_fraction": 0.8252784609794617,
+      "gripper_min_mm": -15.955619513988495,
+      "gripper_max_mm": 126.70513987541199,
+      "val_l1_normalized": 0.39903995394706726,
+      "score": 5.6645461557051195,
+      "samples": 826,
+      "scope": "full_validation",
+      "step": 19000
+    },
+    "transitions": {
+      "joint_mae_deg": 5.4376655699561836,
+      "gripper_mae_mm": 16.075866296887398,
+      "first_joint_mae_deg": 2.2242916574628495,
+      "first_gripper_mae_mm": 5.579422693699598,
+      "hold_state_joint_mae_deg": 9.438956017837025,
+      "hold_state_gripper_mae_mm": 48.97166043519974,
+      "gripper_out_of_range_fraction": 0.8083775043487549,
+      "gripper_min_mm": -15.955619513988495,
+      "gripper_max_mm": 126.70513987541199,
+      "val_l1_normalized": 0.3872353434562683,
+      "score": 5.934006044355572,
+      "samples": 604,
+      "scope": "validation_transitions",
+      "step": 19000
+    },
+    "optimizer_updates": 0
+  },
+  "held_out_test": {
+    "checkpoint": "/experiment/train/checkpoints/step_019000/pretrained_model",
+    "split": "test",
+    "all_windows": {
+      "joint_mae_deg": 5.874221806512603,
+      "gripper_mae_mm": 15.304343774914742,
+      "first_joint_mae_deg": 2.3530535299222834,
+      "first_gripper_mae_mm": 10.30800025910139,
+      "hold_state_joint_mae_deg": 10.107547867763941,
+      "hold_state_gripper_mae_mm": 41.779082268476486,
+      "gripper_out_of_range_fraction": 0.8350335359573364,
+      "gripper_min_mm": -16.058385372161865,
+      "gripper_max_mm": 128.7628561258316,
+      "val_l1_normalized": 0.41231903433799744,
+      "score": 5.99797965823925,
+      "samples": 745,
+      "scope": "full_test",
+      "step": 19000
+    },
+    "transitions": {
+      "joint_mae_deg": 5.778659776061309,
+      "gripper_mae_mm": 17.576459795236588,
+      "first_joint_mae_deg": 2.3233776386390472,
+      "first_gripper_mae_mm": 9.746444411575794,
+      "hold_state_joint_mae_deg": 9.653301014370367,
+      "hold_state_gripper_mae_mm": 47.61964827775955,
+      "gripper_out_of_range_fraction": 0.8233663439750671,
+      "gripper_min_mm": -16.058385372161865,
+      "gripper_max_mm": 128.7628561258316,
+      "val_l1_normalized": 0.41181784868240356,
+      "score": 6.404621847077972,
+      "samples": 606,
+      "scope": "test_transitions",
+      "step": 19000
+    },
+    "optimizer_updates": 0
+  },
+  "input_scope": "four RGB views plus 7 measured arm joints and gripper width; depth and wrist force not model inputs",
+  "horizon_frames": 50,
+  "fps": 10,
+  "horizon_seconds": 5.0,
+  "action_semantics": "absolute SDK-accepted joint and gripper targets",
+  "limitations": [
+    "offline metrics only; no real robot task success measurement",
+    "physical exposure synchronization and online causality not certified"
+  ],
+  "real_robot_ready": false
+}

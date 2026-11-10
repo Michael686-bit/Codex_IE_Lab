@@ -1,0 +1,723 @@
+{
+  "robotwin": {
+    "scope": "10 selected clean RoboTwin tasks, 2 episodes/task, 2 unpadded windows/episode, 2 fixed noises/window; 40 windows, 80 predictions; 12 arm joints, native 50 Hz",
+    "records": {
+      "demonstration": {
+        "joint_mae_deg": 0.0,
+        "acceleration_rms": 6.486281367661388,
+        "jerk_rms": 182.35478968756894,
+        "fast_reversal_pct": 0.16493055555555555,
+        "bend_p95_deg": 0.21052384720217648,
+        "p95_abs_step_deg": 3.0538217606988938
+      },
+      "official_fp32": {
+        "joint_mae_deg": 0.6749615568472866,
+        "acceleration_rms": 8.244555543213943,
+        "jerk_rms": 501.900781110925,
+        "fast_reversal_pct": 8.057725694444445,
+        "bend_p95_deg": 0.22535692633401075,
+        "p95_abs_step_deg": 3.052166058811059,
+        "noise_sensitivity": {
+          "mean_deg": 0.22836585349165875,
+          "median_deg": 0.06617506150603546,
+          "p95_deg": 1.1058154813426095
+        },
+        "normalized_second_diff_rms": 0.002709572436287999
+      },
+      "official_mixed": {
+        "joint_mae_deg": 0.6961877879121735,
+        "acceleration_rms": 16.082092295717153,
+        "jerk_rms": 1350.3896071244326,
+        "fast_reversal_pct": 29.53559027777778,
+        "bend_p95_deg": 0.3877566693707939,
+        "p95_abs_step_deg": 3.0798006840278145,
+        "noise_sensitivity": {
+          "mean_deg": 0.29855395723940475,
+          "median_deg": 0.14564367216889912,
+          "p95_deg": 1.1419905537532065
+        },
+        "normalized_second_diff_rms": 0.005082431714981794
+      },
+      "official_bf16": {
+        "joint_mae_deg": 0.8660104571866445,
+        "acceleration_rms": 42.48768978127435,
+        "jerk_rms": 3847.3125684696533,
+        "fast_reversal_pct": 39.446614583333336,
+        "bend_p95_deg": 1.0204154280163067,
+        "p95_abs_step_deg": 3.204161267963457,
+        "noise_sensitivity": {
+          "mean_deg": 0.5161889066693218,
+          "median_deg": 0.3285116085101033,
+          "p95_deg": 1.5404675465357942
+        },
+        "normalized_second_diff_rms": 0.012927807867527008
+      },
+      "base_fp32": {
+        "joint_mae_deg": 36.56611892787934,
+        "acceleration_rms": 1343.2534376254982,
+        "jerk_rms": 121147.80736148013,
+        "fast_reversal_pct": 64.72005208333333,
+        "bend_p95_deg": 31.88600440713292,
+        "p95_abs_step_deg": 38.635978384117855,
+        "noise_sensitivity": {
+          "mean_deg": 17.428009333482297,
+          "median_deg": 12.711645000630043,
+          "p95_deg": 50.062259284254246
+        },
+        "normalized_second_diff_rms": 0.42639821767807007
+      },
+      "contest_bf16": {
+        "joint_mae_deg": 10.14119635402702,
+        "acceleration_rms": 758.2282618585775,
+        "jerk_rms": 68876.55310296974,
+        "fast_reversal_pct": 62.41319444444444,
+        "bend_p95_deg": 18.0481837022056,
+        "p95_abs_step_deg": 21.424389991522695,
+        "noise_sensitivity": {
+          "mean_deg": 11.948667367388532,
+          "median_deg": 8.843702950597152,
+          "p95_deg": 33.89826458120037
+        },
+        "normalized_second_diff_rms": 0.24537716805934906
+      },
+      "contest_fp32": {
+        "joint_mae_deg": 10.408110032762062,
+        "acceleration_rms": 801.833551559606,
+        "jerk_rms": 72706.24359866043,
+        "fast_reversal_pct": 63.13151041666667,
+        "bend_p95_deg": 18.915322966781915,
+        "p95_abs_step_deg": 22.57043793377499,
+        "noise_sensitivity": {
+          "mean_deg": 12.409479512153998,
+          "median_deg": 9.159939135023581,
+          "p95_deg": 34.97981577282783
+        },
+        "normalized_second_diff_rms": 0.2610478103160858
+      },
+      "fp32_final_output_bf16_round": {
+        "joint_mae_deg": 0.6760850826823991,
+        "acceleration_rms": 9.81288403360721,
+        "jerk_rms": 691.9941307988635,
+        "fast_reversal_pct": 7.701822916666666,
+        "bend_p95_deg": 0.27476826502585794,
+        "p95_abs_step_deg": 3.0224338398115123,
+        "scope": "FP32 output normalized coordinates rounded to BF16 only after model inference, then unnormalized in FP32"
+      }
+    },
+    "precision_ablation": {
+      "mean_abs_deg": 0.3871584366219022,
+      "median_abs_deg": 0.2888169669676358,
+      "p95_abs_deg": 1.088951396102282,
+      "fp32_to_bf16_acceleration_ratio": 5.153423924258206,
+      "fp32_to_bf16_reversal_ratio": 4.895502289253972,
+      "fp32_output_quant_only_acceleration": 9.81288403360721,
+      "bf16_model_fp32_sampling_state_acceleration": 16.082092295717153,
+      "bf16_normalized_outputs_are_bf16_fraction": 1.0,
+      "contest_same_stored_weights_fp32_to_bf16_acceleration_ratio": 0.9456180280605444
+    },
+    "tasks": {
+      "adjust_bottle": {
+        "official_fp32": {
+          "joint_mae_deg": 1.6772502775236395,
+          "acceleration_rms": 9.775566635148891,
+          "jerk_rms": 580.2523128719051,
+          "fast_reversal_pct": 7.313368055555555,
+          "bend_p95_deg": 0.26081521307989736,
+          "p95_abs_step_deg": 4.120494153615758
+        },
+        "official_mixed": {
+          "joint_mae_deg": 1.7027032089716627,
+          "acceleration_rms": 16.927991444417238,
+          "jerk_rms": 1383.7757223014023,
+          "fast_reversal_pct": 25.41232638888889,
+          "bend_p95_deg": 0.4004706754757725,
+          "p95_abs_step_deg": 4.161763351864077
+        },
+        "official_bf16": {
+          "joint_mae_deg": 1.8470357572638658,
+          "acceleration_rms": 42.27540245434864,
+          "jerk_rms": 3815.668674885668,
+          "fast_reversal_pct": 33.74565972222222,
+          "bend_p95_deg": 1.0186651116667063,
+          "p95_abs_step_deg": 4.2587527210971805
+        },
+        "base_fp32": {
+          "joint_mae_deg": 36.8109067551991,
+          "acceleration_rms": 1310.758585687403,
+          "jerk_rms": 118169.30663563318,
+          "fast_reversal_pct": 64.80034722222221,
+          "bend_p95_deg": 30.934845230004214,
+          "p95_abs_step_deg": 37.97839167649105
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 13.527791793907367,
+          "acceleration_rms": 738.8482604017597,
+          "jerk_rms": 67077.41414299636,
+          "fast_reversal_pct": 62.239583333333336,
+          "bend_p95_deg": 17.52331529146761,
+          "p95_abs_step_deg": 20.90710393386491
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 13.558206466588802,
+          "acceleration_rms": 774.1776472232216,
+          "jerk_rms": 70159.12829506156,
+          "fast_reversal_pct": 62.912326388888886,
+          "bend_p95_deg": 18.24231896406158,
+          "p95_abs_step_deg": 21.988304331245434
+        }
+      },
+      "click_bell": {
+        "official_fp32": {
+          "joint_mae_deg": 0.2622442193842414,
+          "acceleration_rms": 7.318070453778215,
+          "jerk_rms": 437.8071917314317,
+          "fast_reversal_pct": 8.22482638888889,
+          "bend_p95_deg": 0.18552108597169836,
+          "p95_abs_step_deg": 2.0744706255893086
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.285402043742637,
+          "acceleration_rms": 14.726345751869745,
+          "jerk_rms": 1241.4638825198085,
+          "fast_reversal_pct": 30.23003472222222,
+          "bend_p95_deg": 0.3572349025145447,
+          "p95_abs_step_deg": 2.1959105459306576
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.48190011031828295,
+          "acceleration_rms": 42.39512060509651,
+          "jerk_rms": 3854.426465435451,
+          "fast_reversal_pct": 43.46788194444444,
+          "bend_p95_deg": 1.0189911303028598,
+          "p95_abs_step_deg": 2.3138297385426183
+        },
+        "base_fp32": {
+          "joint_mae_deg": 34.10435815425739,
+          "acceleration_rms": 1350.8397147673777,
+          "jerk_rms": 121837.98249503553,
+          "fast_reversal_pct": 65.29947916666666,
+          "bend_p95_deg": 31.37787521590548,
+          "p95_abs_step_deg": 38.51664845862136
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 8.057145908566314,
+          "acceleration_rms": 792.6294560961609,
+          "jerk_rms": 72253.60009755284,
+          "fast_reversal_pct": 62.868923611111114,
+          "bend_p95_deg": 19.031442836770506,
+          "p95_abs_step_deg": 22.38249916360831
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 8.265498982151206,
+          "acceleration_rms": 839.9484981364399,
+          "jerk_rms": 76183.12677204917,
+          "fast_reversal_pct": 63.32465277777778,
+          "bend_p95_deg": 19.98392306319816,
+          "p95_abs_step_deg": 23.854464704573473
+        }
+      },
+      "press_stapler": {
+        "official_fp32": {
+          "joint_mae_deg": 0.21116689936243505,
+          "acceleration_rms": 7.074432889658346,
+          "jerk_rms": 417.3056578210818,
+          "fast_reversal_pct": 5.750868055555555,
+          "bend_p95_deg": 0.18040715258538062,
+          "p95_abs_step_deg": 2.8706750619260806
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.24825830880058783,
+          "acceleration_rms": 15.184995732726616,
+          "jerk_rms": 1291.4361648508893,
+          "fast_reversal_pct": 31.901041666666668,
+          "bend_p95_deg": 0.36678115842968473,
+          "p95_abs_step_deg": 2.8098058674581377
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.41316086127157237,
+          "acceleration_rms": 41.200274674358525,
+          "jerk_rms": 3740.0883240775693,
+          "fast_reversal_pct": 42.88194444444444,
+          "bend_p95_deg": 1.0186650759816358,
+          "p95_abs_step_deg": 2.9342356070591378
+        },
+        "base_fp32": {
+          "joint_mae_deg": 37.93212978695228,
+          "acceleration_rms": 1394.439021914167,
+          "jerk_rms": 125572.32102750658,
+          "fast_reversal_pct": 64.69184027777779,
+          "bend_p95_deg": 33.23183508378731,
+          "p95_abs_step_deg": 40.09322387490977
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 9.006061825251342,
+          "acceleration_rms": 736.1160969463867,
+          "jerk_rms": 66709.99573666976,
+          "fast_reversal_pct": 61.783854166666664,
+          "bend_p95_deg": 16.99046417317642,
+          "p95_abs_step_deg": 20.701957094389893
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 9.265959566370894,
+          "acceleration_rms": 784.5145731914758,
+          "jerk_rms": 71054.93253438413,
+          "fast_reversal_pct": 62.41319444444444,
+          "bend_p95_deg": 18.113986667812238,
+          "p95_abs_step_deg": 22.213968461345626
+        }
+      },
+      "open_microwave": {
+        "official_fp32": {
+          "joint_mae_deg": 0.415228926969359,
+          "acceleration_rms": 7.315476620390003,
+          "jerk_rms": 512.2221260294725,
+          "fast_reversal_pct": 8.832465277777777,
+          "bend_p95_deg": 0.19668443252853204,
+          "p95_abs_step_deg": 2.4182304393223975
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.42810917354883143,
+          "acceleration_rms": 14.695292681981961,
+          "jerk_rms": 1262.9233631956527,
+          "fast_reversal_pct": 29.07986111111111,
+          "bend_p95_deg": 0.3543748028212729,
+          "p95_abs_step_deg": 2.381888198031868
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.5917707677588643,
+          "acceleration_rms": 41.86739065897309,
+          "jerk_rms": 3806.613963643973,
+          "fast_reversal_pct": 41.49305555555556,
+          "bend_p95_deg": 0.9932189164126204,
+          "p95_abs_step_deg": 2.570965251240195
+        },
+        "base_fp32": {
+          "joint_mae_deg": 33.175524098726484,
+          "acceleration_rms": 1305.1329308191973,
+          "jerk_rms": 118379.24782187142,
+          "fast_reversal_pct": 65.49479166666666,
+          "bend_p95_deg": 30.606098545592786,
+          "p95_abs_step_deg": 37.042154210870855
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 11.252804609922242,
+          "acceleration_rms": 806.7679539721496,
+          "jerk_rms": 73387.237527072,
+          "fast_reversal_pct": 63.19444444444444,
+          "bend_p95_deg": 19.30347315643452,
+          "p95_abs_step_deg": 23.06981478125727
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 10.885515562481906,
+          "acceleration_rms": 841.4080605655952,
+          "jerk_rms": 76386.22283840517,
+          "fast_reversal_pct": 64.21440972222221,
+          "bend_p95_deg": 19.466721337032286,
+          "p95_abs_step_deg": 23.445925413072604
+        }
+      },
+      "place_object_basket": {
+        "official_fp32": {
+          "joint_mae_deg": 0.37983861711289735,
+          "acceleration_rms": 7.9407051858783255,
+          "jerk_rms": 510.72716567063924,
+          "fast_reversal_pct": 9.54861111111111,
+          "bend_p95_deg": 0.20872255556331462,
+          "p95_abs_step_deg": 3.021045433107978
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.4108263755818671,
+          "acceleration_rms": 17.360907788411037,
+          "jerk_rms": 1506.0361921312024,
+          "fast_reversal_pct": 33.63715277777778,
+          "bend_p95_deg": 0.4137842577975496,
+          "p95_abs_step_deg": 3.0405257729510877
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.5820987392416637,
+          "acceleration_rms": 44.07450347461477,
+          "jerk_rms": 3997.896480130276,
+          "fast_reversal_pct": 41.40625,
+          "bend_p95_deg": 1.094407355880364,
+          "p95_abs_step_deg": 3.060576860476717
+        },
+        "base_fp32": {
+          "joint_mae_deg": 39.84273924295219,
+          "acceleration_rms": 1395.9630760110822,
+          "jerk_rms": 125971.53834283983,
+          "fast_reversal_pct": 64.73524305555556,
+          "bend_p95_deg": 32.8069939876953,
+          "p95_abs_step_deg": 39.95688753610418
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 9.154854169036058,
+          "acceleration_rms": 781.2923501846508,
+          "jerk_rms": 70911.36094172447,
+          "fast_reversal_pct": 62.21788194444444,
+          "bend_p95_deg": 18.405589660271207,
+          "p95_abs_step_deg": 22.492375040076325
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 10.36942349514232,
+          "acceleration_rms": 834.677112232209,
+          "jerk_rms": 75579.62550341655,
+          "fast_reversal_pct": 62.99913194444444,
+          "bend_p95_deg": 19.701057838362907,
+          "p95_abs_step_deg": 23.68302601725516
+        }
+      },
+      "handover_block": {
+        "official_fp32": {
+          "joint_mae_deg": 0.5741515471937862,
+          "acceleration_rms": 8.516120759249802,
+          "jerk_rms": 554.5178165007419,
+          "fast_reversal_pct": 9.526909722222223,
+          "bend_p95_deg": 0.21115588516032585,
+          "p95_abs_step_deg": 2.929126881692059
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.5975143174785925,
+          "acceleration_rms": 17.105213517488007,
+          "jerk_rms": 1460.3241674076003,
+          "fast_reversal_pct": 30.88107638888889,
+          "bend_p95_deg": 0.4035258686170608,
+          "p95_abs_step_deg": 2.969201245066786
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.7900106414556998,
+          "acceleration_rms": 42.27669198517623,
+          "jerk_rms": 3827.051014882207,
+          "fast_reversal_pct": 37.76041666666667,
+          "bend_p95_deg": 0.9855416557194798,
+          "p95_abs_step_deg": 3.0223416322577172
+        },
+        "base_fp32": {
+          "joint_mae_deg": 42.54749532428566,
+          "acceleration_rms": 1404.8994623595045,
+          "jerk_rms": 126448.68981974755,
+          "fast_reversal_pct": 64.58333333333334,
+          "bend_p95_deg": 33.602242090826586,
+          "p95_abs_step_deg": 40.23621260452349
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 11.90563732081909,
+          "acceleration_rms": 739.5988481890302,
+          "jerk_rms": 67292.53479910661,
+          "fast_reversal_pct": 62.97743055555556,
+          "bend_p95_deg": 17.628797392619862,
+          "p95_abs_step_deg": 20.954549752220938
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 12.479153271424972,
+          "acceleration_rms": 786.8770997118793,
+          "jerk_rms": 71266.0616763798,
+          "fast_reversal_pct": 63.845486111111114,
+          "bend_p95_deg": 18.607382551362544,
+          "p95_abs_step_deg": 22.12721026725804
+        }
+      },
+      "stack_blocks_two": {
+        "official_fp32": {
+          "joint_mae_deg": 0.3851672045119546,
+          "acceleration_rms": 7.878055571578891,
+          "jerk_rms": 431.75104498426424,
+          "fast_reversal_pct": 7.139756944444445,
+          "bend_p95_deg": 0.22526390769525137,
+          "p95_abs_step_deg": 2.65268507090916
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.4050726536642272,
+          "acceleration_rms": 15.437793028432065,
+          "jerk_rms": 1278.679060977016,
+          "fast_reversal_pct": 31.358506944444443,
+          "bend_p95_deg": 0.3692062484439988,
+          "p95_abs_step_deg": 2.6840690857821117
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.5676062083599868,
+          "acceleration_rms": 42.65299720080145,
+          "jerk_rms": 3861.07592538907,
+          "fast_reversal_pct": 41.36284722222222,
+          "bend_p95_deg": 1.026980242659218,
+          "p95_abs_step_deg": 2.9387981734247064
+        },
+        "base_fp32": {
+          "joint_mae_deg": 35.80538575243335,
+          "acceleration_rms": 1310.3545957068432,
+          "jerk_rms": 118100.52306589758,
+          "fast_reversal_pct": 64.62673611111111,
+          "bend_p95_deg": 31.195098628008328,
+          "p95_abs_step_deg": 37.79387061559127
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 8.498944195144288,
+          "acceleration_rms": 788.5473554467912,
+          "jerk_rms": 71695.01775772616,
+          "fast_reversal_pct": 62.3046875,
+          "bend_p95_deg": 18.824339852461534,
+          "p95_abs_step_deg": 22.44167317449341
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 8.654208997991828,
+          "acceleration_rms": 834.1008693070858,
+          "jerk_rms": 75682.99672422667,
+          "fast_reversal_pct": 63.19444444444444,
+          "bend_p95_deg": 19.99586632130867,
+          "p95_abs_step_deg": 23.332014442269895
+        }
+      },
+      "rotate_qrcode": {
+        "official_fp32": {
+          "joint_mae_deg": 0.40020900504626944,
+          "acceleration_rms": 8.312998811746898,
+          "jerk_rms": 509.844495024028,
+          "fast_reversal_pct": 9.223090277777777,
+          "bend_p95_deg": 0.2230376075352861,
+          "p95_abs_step_deg": 2.6126265877242476
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.42495035771609424,
+          "acceleration_rms": 15.955303851475428,
+          "jerk_rms": 1337.1358965346842,
+          "fast_reversal_pct": 31.42361111111111,
+          "bend_p95_deg": 0.3859686381540042,
+          "p95_abs_step_deg": 2.643987347937508
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.5484841041113822,
+          "acceleration_rms": 42.64817774417817,
+          "jerk_rms": 3859.6646595046373,
+          "fast_reversal_pct": 41.34114583333333,
+          "bend_p95_deg": 1.0269806300256594,
+          "p95_abs_step_deg": 2.62809773459061
+        },
+        "base_fp32": {
+          "joint_mae_deg": 36.57736905566441,
+          "acceleration_rms": 1285.5017505200935,
+          "jerk_rms": 115997.77328935824,
+          "fast_reversal_pct": 64.453125,
+          "bend_p95_deg": 30.120328618943606,
+          "p95_abs_step_deg": 36.106931892788204
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 10.472430641927385,
+          "acceleration_rms": 749.5275372692129,
+          "jerk_rms": 68085.16771322404,
+          "fast_reversal_pct": 62.58680555555556,
+          "bend_p95_deg": 17.58712327087552,
+          "p95_abs_step_deg": 20.962682159644874
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 10.861094484154316,
+          "acceleration_rms": 789.4008653821176,
+          "jerk_rms": 71666.98001826546,
+          "fast_reversal_pct": 63.62847222222222,
+          "bend_p95_deg": 18.352218207247034,
+          "p95_abs_step_deg": 22.24668493940396
+        }
+      },
+      "pick_diverse_bottles": {
+        "official_fp32": {
+          "joint_mae_deg": 2.192183117592383,
+          "acceleration_rms": 11.123426590127416,
+          "jerk_rms": 622.5586257661952,
+          "fast_reversal_pct": 6.401909722222222,
+          "bend_p95_deg": 0.2813281494594672,
+          "p95_abs_step_deg": 3.9390736570896427
+        },
+        "official_mixed": {
+          "joint_mae_deg": 2.1804503935657986,
+          "acceleration_rms": 17.91968031984314,
+          "jerk_rms": 1424.325497994282,
+          "fast_reversal_pct": 18.1640625,
+          "bend_p95_deg": 0.4289115473278826,
+          "p95_abs_step_deg": 3.9311969975614165
+        },
+        "official_bf16": {
+          "joint_mae_deg": 2.344500712140278,
+          "acceleration_rms": 42.41456912341365,
+          "jerk_rms": 3792.912098147942,
+          "fast_reversal_pct": 28.841145833333332,
+          "bend_p95_deg": 0.9855382406248948,
+          "p95_abs_step_deg": 3.961209190283915
+        },
+        "base_fp32": {
+          "joint_mae_deg": 31.93354361814511,
+          "acceleration_rms": 1319.8307682554828,
+          "jerk_rms": 119197.69790702083,
+          "fast_reversal_pct": 64.30121527777779,
+          "bend_p95_deg": 31.231511177558662,
+          "p95_abs_step_deg": 37.72969640464175
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 11.569513146465257,
+          "acceleration_rms": 729.8431612450388,
+          "jerk_rms": 66243.32823005343,
+          "fast_reversal_pct": 62.174479166666664,
+          "bend_p95_deg": 17.424942392712953,
+          "p95_abs_step_deg": 20.7200188359589
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 11.520907803513941,
+          "acceleration_rms": 766.7822374463758,
+          "jerk_rms": 69586.96703551686,
+          "fast_reversal_pct": 63.23784722222222,
+          "bend_p95_deg": 17.985664488780632,
+          "p95_abs_step_deg": 21.859651266901164
+        }
+      },
+      "place_shoe": {
+        "official_fp32": {
+          "joint_mae_deg": 0.2521757537759009,
+          "acceleration_rms": 7.190701914582631,
+          "jerk_rms": 442.0213747094899,
+          "fast_reversal_pct": 8.61545138888889,
+          "bend_p95_deg": 0.1980932444222118,
+          "p95_abs_step_deg": 2.778744984565959
+        },
+        "official_mixed": {
+          "joint_mae_deg": 0.27859104605143614,
+          "acceleration_rms": 15.507398840526289,
+          "jerk_rms": 1317.7961233317874,
+          "fast_reversal_pct": 33.26822916666667,
+          "bend_p95_deg": 0.37778236970253637,
+          "p95_abs_step_deg": 2.745921144471627
+        },
+        "official_bf16": {
+          "joint_mae_deg": 0.49353666994484835,
+          "acceleration_rms": 43.07176989178245,
+          "jerk_rms": 3917.728078599737,
+          "fast_reversal_pct": 42.16579861111111,
+          "bend_p95_deg": 1.039687081067632,
+          "p95_abs_step_deg": 2.817839194450458
+        },
+        "base_fp32": {
+          "joint_mae_deg": 36.93173749017734,
+          "acceleration_rms": 1354.81447021383,
+          "jerk_rms": 121802.99320989044,
+          "fast_reversal_pct": 64.21440972222221,
+          "bend_p95_deg": 31.8138749627993,
+          "p95_abs_step_deg": 39.334690834675996
+        },
+        "contest_bf16": {
+          "joint_mae_deg": 7.96677992923084,
+          "acceleration_rms": 719.111598834596,
+          "jerk_rms": 65109.87408357172,
+          "fast_reversal_pct": 61.783854166666664,
+          "bend_p95_deg": 16.204149246446153,
+          "p95_abs_step_deg": 19.80813428175828
+        },
+        "contest_fp32": {
+          "joint_mae_deg": 8.221131697800443,
+          "acceleration_rms": 766.4485523996602,
+          "jerk_rms": 69496.3945888991,
+          "fast_reversal_pct": 61.545138888888886,
+          "bend_p95_deg": 17.81675324893165,
+          "p95_abs_step_deg": 21.222461425126777
+        }
+      }
+    },
+    "normalization": "official q01/q99 bounds without clipping; contest checkpoint uses its own train45 statistics",
+    "fps": 50
+  },
+  "g1": {
+    "scope": "same BF16-trained 16.5K full-SFT checkpoint: 9 validation episodes × 3 windows × 2 noises = 54; 7 joints, 10 Hz",
+    "records": {
+      "demonstration": {
+        "joint_mae_deg": 0.0,
+        "acceleration_rms": 0.860424319185591,
+        "jerk_rms": 14.34006960332235,
+        "fast_reversal_pct": 0.3306878306878307,
+        "bend_p95_deg": 0.5096682036021623,
+        "p95_abs_step_deg": 1.8879325884832245,
+        "normalized_second_diff_rms": 0.09963042088322789
+      },
+      "bf16": {
+        "joint_mae_deg": 4.259645058460343,
+        "acceleration_rms": 9.17073440983615,
+        "jerk_rms": 163.17640772162775,
+        "fast_reversal_pct": 46.32936507936508,
+        "bend_p95_deg": 5.994980703632843,
+        "p95_abs_step_deg": 7.362431490331267,
+        "noise_sensitivity": {
+          "mean_deg": 2.979869841725324,
+          "median_deg": 1.837541160334163,
+          "p95_deg": 10.042799168536098
+        },
+        "normalized_second_diff_rms": 0.42298967701315315
+      },
+      "mixed": {
+        "joint_mae_deg": 4.2195415278203106,
+        "acceleration_rms": 8.394641939761824,
+        "jerk_rms": 149.25999640529878,
+        "fast_reversal_pct": 44.394841269841265,
+        "bend_p95_deg": 5.5127443753507865,
+        "p95_abs_step_deg": 6.813771615059521,
+        "noise_sensitivity": {
+          "mean_deg": 2.856911947246014,
+          "median_deg": 1.8247507773396678,
+          "p95_deg": 9.439841295730824
+        },
+        "normalized_second_diff_rms": 0.38613601728782565
+      },
+      "fp32": {
+        "joint_mae_deg": 4.224694104044899,
+        "acceleration_rms": 8.412781509935542,
+        "jerk_rms": 149.60063383580749,
+        "fast_reversal_pct": 44.44444444444444,
+        "bend_p95_deg": 5.5242831688685685,
+        "p95_abs_step_deg": 6.815934394460205,
+        "noise_sensitivity": {
+          "mean_deg": 2.856755855508473,
+          "median_deg": 1.8217190271218284,
+          "p95_deg": 9.428071001488865
+        },
+        "normalized_second_diff_rms": 0.38679601795458657
+      },
+      "fp32_final_output_bf16_round": {
+        "joint_mae_deg": 4.224686793811348,
+        "acceleration_rms": 8.413809348496791,
+        "jerk_rms": 149.61925303592182,
+        "fast_reversal_pct": 44.47200176366843,
+        "bend_p95_deg": 5.5175031188819466,
+        "p95_abs_step_deg": 6.803623366488035,
+        "scope": "FP32 normalized output rounded only at final step"
+      }
+    },
+    "normalization_analysis": {
+      "front_mean_std_rad": 0.0543508038800174,
+      "back_mean_std_rad": 0.2707892333114692,
+      "front_norm_curvature_rms": 0.4329156225464721,
+      "back_norm_curvature_rms": 0.4277682648022971,
+      "front_physical_acc_rms_global": 2.8930077604778828,
+      "back_physical_acc_rms_global": 13.145316879320031,
+      "total_second_difference_rms_rad": 0.09291623775562707,
+      "normalized_curvature_times_std_rms_rad": 0.09289100424112921,
+      "time_varying_std_correction_rms_rad": 0.001958695622402937,
+      "mean_correction_rms_rad": 0.00012666665883956214
+    },
+    "checkpoint_sha256": "3cfcad3181a0eddf69f8dbf54281b01efe9490c7179b4b12f549891c187b1f6f",
+    "bf16_saved_max_abs_diff": 0.0,
+    "precision_ablation": "same stored BF16 weights (FP32 routers), same inputs after BF16 quantization and same BF16-generated noise. FP32 expands identical weights/inputs; mixed retains BF16 weights/autocast while expanding state, noise/integration state and time to FP32; one intermediate cast variant changes more than one internal precision path."
+  },
+  "fast_reversal_definition": "Adjacent target velocity intervals have opposite signs and both magnitudes >0.05 rad/s. Velocity/acceleration/jerk computed within chunk; no measured-state-to-first-target interval included.",
+  "limitations": [
+    "RoboTwin samples are from historical clean demonstrations and may have been seen by the official model; not a new closed-loop success evaluation.",
+    "RoboTwin and G1 have different 50/10Hz rates, robots, tasks, horizons, normalization and sample counts; numerical rates across domains are not directly comparable.",
+    "G1 FP32 expands BF16-trained stored weights, not an independently FP32-trained checkpoint.",
+    "Same initial noise is rounded to BF16 values for the paired RoboTwin precision test; each condition starts from identical numeric noise.",
+    "The original pre-trained model is a general foundation checkpoint without RoboTwin adaptation in this test.",
+    "Both mixed variants change sampling state/time and state tensor dtype while retaining BF16 weight values and autocast, so they do not isolate a single operator."
+  ],
+  "source_sha256": {
+    "official_fp32": "a97e36912faeba588e27513502ab612523e32b274e1d6cc4f1317f0da7d4ed9f",
+    "official_mixed": "9d42100d5f6e73c56f09dcc6cc18bc00a8482284f6d4f09ece4690f242ec3059",
+    "official_bf16": "918ff44f8516513f32aad18758a98c0861da18251510d6b39908b2378e84bd96",
+    "base_fp32": "f9f96cfd4306710f72f0f64cd41393a561d4c03d66db5e5d360607d0f392b35a",
+    "contest_bf16": "bfdcfd6efc5e45050b8d5f80eb1f26777d69355e43164971cb3cc540f8f86569",
+    "contest_fp32": "e05a80e308815d75a417e9acf01537013f18e9e46bec64ba2efcffe1b81b9bf1",
+    "g1_bf16": "27a40ef624cfc642d95f063df7be394d2bd7e3f2910d6edb5882d5bd98307844",
+    "g1_mixed": "0fe794e442b620470ae72f92f57f47a5586a3b579aa0cf0e4ab0b798250ee635",
+    "g1_fp32": "af33620e499f60626d17b636f4faecb643ee44b9b23bca548acbdb0739856368"
+  }
+}

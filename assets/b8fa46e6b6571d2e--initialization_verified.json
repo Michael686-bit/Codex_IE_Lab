@@ -1,0 +1,9 @@
+{
+  "same_initial_model_as_previous_batch4": true,
+  "old_initial_weight_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-20k-20261105_150121-fw0n7b2e/preflight/checkpoints/step_000000/pretrained_model/model.safetensors",
+  "new_initial_weight_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_deploy/runtime/outputs/milk_act_runs/act-milk-b16-20k-20261106_140037-j4tje904/preflight_check/checkpoints/step_000000/pretrained_model/model.safetensors",
+  "sha256": "d7ea069bbe551bc6ea23942c6e287ca50eefb24fff98cf62ddf8f67a729dc7f9",
+  "data_manifest_sha256": "543f091a8e3e06d50ed2a5fff4953ca0b625a745fbd0ab1cf7180129d01fc1a8",
+  "checkpoint_continuation": false,
+  "formal_seed": 42
+}

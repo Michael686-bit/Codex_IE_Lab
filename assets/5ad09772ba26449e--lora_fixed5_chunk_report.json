@@ -1,0 +1,48 @@
+{
+  "completed_chunks": 0,
+  "requested_chunks": 1,
+  "error": "RuntimeError: continuous feedback protection: Full-chunk tracking error exceeded0.1rad: joint=left_arm_joint4, error=0.101871rad, feedback_age=59.568ms, reference_time=4.030952s",
+  "elapsed_s": 9.054659080924466,
+  "mode": "lora-fixed5-chunk-execute",
+  "checkpoint_step": 18500,
+  "tracking_time_basis": "per_joint_feedback_source_timestamp",
+  "tracking_checks": 82,
+  "max_aligned_tracking_error_rad": 0.1018714679424384,
+  "sdk_clients": 2,
+  "normal_feedback_channels": 1,
+  "independent_stop": true,
+  "action_steps": 50,
+  "nominal_action_dt_s": 0.1,
+  "reference_sample_s": 0.01,
+  "planned_durations_s": [
+    5.0
+  ],
+  "sdk_points_per_chunk": [
+    176
+  ],
+  "dense_points_per_chunk": [
+    501
+  ],
+  "transport_max_error_rad": [
+    4.893205411138357e-05
+  ],
+  "sdk_packet_size_bound_bytes": [
+    23040
+  ],
+  "joint_speed_limit_rad_s": 0.5,
+  "acceleration_limit_rad_s2": 0.5,
+  "jerk_limit_rad_s3": 2.0,
+  "gripper_policy": "model_sequence_100ms_60mm_s",
+  "gripper_commands": 41,
+  "commands": 1,
+  "stationary_verified": false,
+  "cleanup_confirmed": 1,
+  "cleanup_unconfirmed": 0,
+  "time_scale": 1.0,
+  "fixed_duration_s": 5.0,
+  "fit_max_error_rad": [
+    0.028530113644988697
+  ],
+  "fit_error_limit_rad": 0.2,
+  "passed": false
+}

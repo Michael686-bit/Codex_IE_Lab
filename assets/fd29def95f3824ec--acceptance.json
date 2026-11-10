@@ -1,0 +1,97 @@
+{
+  "date": "2026-10-29",
+  "root_cause": "SDK writer rejects singorix/wbcs/target payloads above 64KiB; failed 2581-point message was 246219 bytes",
+  "fix": "Error-bounded adaptive sampling, maximum 400 points, conservative fixed-schema byte budget; source-time tracking uses actual transmitted polyline",
+  "failed_case_replay": {
+    "dense_reference_count": 2581,
+    "transport_reference_count": 299,
+    "transport_error_limit_rad": 5e-05,
+    "transport_max_error_rad": 4.92162560788989e-05,
+    "transport_max_speed_jump_rad_s": 0.006775341930263669,
+    "transport_max_discrete_acceleration_rad_s2": 0.18166083688426526,
+    "sdk_packet_size_bound_bytes": 38784,
+    "sdk_dds_limit_bytes": 65536,
+    "sdk_transport": "error_bounded_compressed_linear",
+    "source_run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/model_20261029_155756_3375882",
+    "original_serialized_bytes": 246219,
+    "original_writer_error": "[2026-10-29 07:58:05.178 thread:11 error dds_node_factory.hpp:307]:DDSNodeFactory: write len out of 64k bound, len: 246219, topic: singorix/wbcs/target",
+    "duration_s": 25.8,
+    "first_and_last_points_preserved": true,
+    "dds_publication_to_robot_retested": false,
+    "passed": true
+  },
+  "tests": {
+    "modules": [
+      "g1_milk_joint_deploy.test_smooth_chunk",
+      "g1_milk_joint_deploy.test_tracking_alignment",
+      "g1_milk_joint_deploy.test_full_chunk",
+      "g1_milk_joint_deploy.test_shared_io",
+      "g1_milk_joint_deploy.test_shared_execution",
+      "g1_milk_joint_deploy.test_deployment",
+      "g1_policy_control.tests.test_pretrained_motion",
+      "g1_policy_control.tests.test_motion_urdf_range",
+      "g1_policy_control.tests.test_motion_rgb_budget",
+      "g1_policy_control.tests.test_pretrained_chunk",
+      "g1_policy_control.tests.test_smooth_capture_alignment"
+    ],
+    "tests_run": 136,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": true
+  },
+  "sdk_object_construction": {
+    "sdk_object_checks": [
+      {
+        "points": 320,
+        "duration_s": 28.4,
+        "build_ms": 2.3584059672430158,
+        "passed": true
+      },
+      {
+        "points": 248,
+        "duration_s": 25.8,
+        "build_ms": 1.5299109509214759,
+        "passed": true
+      },
+      {
+        "points": 273,
+        "duration_s": 25.5,
+        "build_ms": 1.6596389468759298,
+        "passed": true
+      },
+      {
+        "points": 257,
+        "duration_s": 23.8,
+        "build_ms": 1.490990980528295,
+        "passed": true
+      }
+    ],
+    "network": "none",
+    "robot_initialized": false,
+    "motion_sent": false,
+    "passed": true
+  },
+  "safety_configuration_unchanged": true,
+  "safety_limits": {
+    "tracking_error_rad": 0.1,
+    "feedback_max_age_ms": 300,
+    "speed_rad_s": 0.5,
+    "acceleration_rad_s2": 0.5,
+    "reference_jerk_rad_s3": 2
+  },
+  "isolated_writer_test_completed": false,
+  "isolated_writer_test_note": "Full SDK init did not finish in the network-isolated container within 40s; no successful DDS writer comparison is claimed. The bounded packet schema and native SDK object construction were verified offline.",
+  "motion_sent": false,
+  "physical_publication_retested": false,
+  "passed_offline": true,
+  "source_sha256": {
+    "g1_milk_joint_deploy/smooth_chunk_transport.py": "8727ab173cd3adcaab93fa976b64b97ca9283f22b9e9fd9cc379d41acc944ce8",
+    "g1_milk_joint_deploy/smooth_chunk_plan.py": "f312d9f093b90852d6c5a89832595c73f5d1a631645ce944dda2add42deb5e2c",
+    "g1_milk_joint_deploy/smooth_chunk_backend.py": "6153f31542fc129eea886d79739652a4710a29e962cefaa496e9de93c6e9252d",
+    "g1_milk_joint_deploy/smooth_chunk.py": "596687d8df1be72b85fb88af4f580d8b3f4e41100ca46c0ae74337b1341c6e76",
+    "g1_milk_joint_deploy/run_smooth_chunk.sh": "0808de6112100882e501f91cae9a479cd4778999511e5570673fafe0060e7c26",
+    "g1_milk_joint_deploy/test_smooth_chunk.py": "f3774be67407eedeaadcb07aca0e84409257aa5a04859562d8df14e240feabd1",
+    "g1_milk_joint_deploy/README.md": "6d465b17c7347f3c6c263117eb76531c8b344a9ff05f57ad529725a54b23cdb9"
+  }
+}

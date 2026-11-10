@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "reference": [
+    0,
+    1,
+    0,
+    "episode_000002"
+  ],
+  "camera_order": [
+    "head_left_camera",
+    "left_arm_camera",
+    "right_front_surround_camera",
+    "left_front_surround_camera"
+  ],
+  "image_masks": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "left_front_ablation_max_prediction_difference": 0.4541015625,
+  "comparison": "fixed-noise normalized action predictions before/after zeroing processed left-front image",
+  "test": "read-only LingBot-VLA 2.0 pretrained model inference on Pro 5000; no weight updates",
+  "checked_date": "2026-11-05"
+}

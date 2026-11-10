@@ -1,0 +1,24 @@
+{
+  "job": "1793349096281330312",
+  "pid": 3470628,
+  "status": "complete",
+  "phase": "train",
+  "snapshot": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_aux_g1/control/snapshots/1793349096281330312",
+  "run_name": "milk-L1-aux20k-20261030",
+  "run": "/mnt/data/VLA_data/smolvla_runs/lingbot_aux_g1/runs/milk-L1-aux20k-20261030",
+  "started_at": 1793349096.2825396,
+  "log": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_aux_g1/control/train-1793349096281330312.log",
+  "container": "g1-l1-train",
+  "updated_at": 1793353536.8241847,
+  "docker_client_pid": 3494355,
+  "completed_phases": [
+    "tests",
+    "plan",
+    "probe",
+    "build",
+    "preflight",
+    "verify",
+    "train"
+  ],
+  "finished_at": 1793603099.3535492
+}

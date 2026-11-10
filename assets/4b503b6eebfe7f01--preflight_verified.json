@@ -1,0 +1,191 @@
+{
+  "verified_at": "2026-10-29T14:32:10.104553+08:00",
+  "unit_tests_passed": 10,
+  "identity": "4e01175a07f91b84b17f7a3b2ab1d65fe2619c06f1d4d2e1dc734cf3df9f67cc",
+  "preflight_steps": 32,
+  "validation_fm_windows": 948,
+  "validation_predictions": 144,
+  "changed_groups": {
+    "language": true,
+    "vision": true,
+    "action_attention": true,
+    "action_projections": true,
+    "moe_routed": true,
+    "moe_shared": true,
+    "router": true
+  },
+  "original_zero_adapter_prediction_max_error": 0.0,
+  "gradient_audit": {
+    "native_fm_loss_matches": true,
+    "terms": {
+      "velocity_fit": {
+        "loss": 0.045260488986968994,
+        "gradient_l1_to_flow_output": 0.6579792499542236
+      },
+      "speed_limit": {
+        "loss": 0.000776001950725913,
+        "gradient_l1_to_flow_output": 0.01737689971923828
+      },
+      "acceleration_fit": {
+        "loss": 0.11686189472675323,
+        "gradient_l1_to_flow_output": 5.280004024505615
+      },
+      "jerk_fit": {
+        "loss": 0.12531693279743195,
+        "gradient_l1_to_flow_output": 6.782808303833008
+      },
+      "smooth_excess": {
+        "loss": 0.0008909868192858994,
+        "gradient_l1_to_flow_output": 0.21451950073242188
+      }
+    },
+    "shape": [
+      4,
+      50,
+      8
+    ],
+    "dt_seconds": 0.1,
+    "valid_slots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      28
+    ],
+    "all_50_actions_included": true,
+    "reconstruction": "target_physical + t*(noise-actions-v_pred)[valid]*(std+1e-6)"
+  },
+  "restoration": {
+    "status": "pass",
+    "checkpoint": "/workspace/milk_gpu1_trajectory/runs/preflight-r16-gpu1-20261029-v1/checkpoints/step_000032",
+    "step": 32,
+    "optimizer_restored": true,
+    "rng_and_sampler_restored": true,
+    "reference_actions_match": true,
+    "next_update_exact_match": true,
+    "identity": "4e01175a07f91b84b17f7a3b2ab1d65fe2619c06f1d4d2e1dc734cf3df9f67cc",
+    "launch_id": "1793255143187928015"
+  },
+  "steady_step_seconds_median": 14.528755530016497,
+  "peak_allocated_gib": 17.35649013519287,
+  "timing_comparison": {
+    "checkpoint": "/workspace/milk_gpu1_trajectory/runs/preflight-r16-gpu1-20261029-v1/checkpoints/step_000032",
+    "optimizer_updates": 0,
+    "input_geometry": {
+      "images": [
+        4,
+        3,
+        256,
+        1536
+      ],
+      "img_masks": [
+        4,
+        3
+      ],
+      "state": [
+        4,
+        55
+      ],
+      "lang_tokens": [
+        4,
+        72
+      ],
+      "lang_masks": [
+        4,
+        72
+      ],
+      "actions": [
+        4,
+        50,
+        55
+      ],
+      "joint_mask": [
+        4,
+        50,
+        55
+      ],
+      "image_grid_thw": [
+        4,
+        3,
+        3
+      ],
+      "action_is_pad": [
+        4,
+        50
+      ],
+      "_raw_actions": [
+        4,
+        50,
+        8
+      ],
+      "_raw_state": [
+        4,
+        8
+      ]
+    },
+    "legacy_inputs_equal": {
+      "images": true,
+      "img_masks": true,
+      "state": true,
+      "lang_tokens": true,
+      "lang_masks": true,
+      "actions": true,
+      "joint_mask": true,
+      "image_grid_thw": true,
+      "action_is_pad": true
+    },
+    "records": [
+      {
+        "variant": "native",
+        "batch": 4,
+        "data_seconds": 0.2518287990242243,
+        "forward_seconds": 4.300873585045338,
+        "backward_seconds": 1.7776844259351492,
+        "microbatch_seconds": 6.330386810004711,
+        "loss": 0.5713164806365967
+      },
+      {
+        "variant": "trajectory",
+        "batch": 4,
+        "data_seconds": 0.2429747689748183,
+        "forward_seconds": 1.7999736930942163,
+        "backward_seconds": 1.5437060409458354,
+        "microbatch_seconds": 3.58665450301487,
+        "loss": 0.5790170431137085
+      },
+      {
+        "variant": "native",
+        "batch": 4,
+        "data_seconds": 0.2464970489963889,
+        "forward_seconds": 1.7365768749732524,
+        "backward_seconds": 1.5510405680397525,
+        "microbatch_seconds": 3.534114492009394,
+        "loss": 0.5713164806365967
+      },
+      {
+        "variant": "trajectory",
+        "batch": 4,
+        "data_seconds": 0.44497223501093686,
+        "forward_seconds": 1.7948193869087845,
+        "backward_seconds": 1.5368859490845352,
+        "microbatch_seconds": 3.7766775710042566,
+        "loss": 0.5790170431137085
+      }
+    ]
+  },
+  "historical_speed_difference_resolved": true,
+  "performance_resolution": {
+    "cause": "GPU1 RViz graphics process competed for 74-99 percent SM compute, despite only ~12 MiB VRAM",
+    "pid": 3303446,
+    "action": "SIGSTOP after user authorized pausing GPU1 programs",
+    "state_at_final_check": "exited",
+    "previous_step_seconds": 14.528755530016497,
+    "resolved": true,
+    "compared_formal_steps": 32,
+    "max_first_steps_loss_difference_vs_preflight": 0.0
+  },
+  "formal_steady_step_seconds": 3.1582714449614286
+}

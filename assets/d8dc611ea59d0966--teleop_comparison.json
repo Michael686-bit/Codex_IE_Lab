@@ -1,0 +1,429 @@
+{
+  "scope": "Read-only historical comparison of the five milk capture sessions used by ACT. No services or robot connections.",
+  "sessions": [
+    {
+      "dataset_bundle": "milk_left_20260930",
+      "metadata_path": "/mnt/data/VLA_data/milk_left_20260930/source/dual_arm_capture_20260930_142120_823456/control.metadata.json",
+      "source_session_id": "5049a94b-6eff-4f90-b235-d5464242e487",
+      "args": {
+        "speed_rad_s": 1.0,
+        "align_speed_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "active_arm": "left",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "one_press": true
+      },
+      "resolved_left_arm_speed_limits_rad_s": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sources": {
+        "teleoperation/dual_arm_direct.py": {
+          "recorded_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/left8_capture_20261104/source_before/teleoperation/dual_arm_direct.py",
+          "inspected_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "matches_recorded_source": true
+        },
+        "teleoperation/arm7_follow_collision.py": {
+          "recorded_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/arm7_follow_collision.py",
+          "inspected_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "matches_recorded_source": true
+        },
+        "teleoperation/left_trigger_gripper.py": {
+          "recorded_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/left_trigger_gripper.py",
+          "inspected_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_direct_profile.json": {
+          "recorded_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_direct_profile.json",
+          "inspected_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_one_press.py": {
+          "recorded_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_one_press.py",
+          "inspected_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_capture.py": {
+          "recorded_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_capture.py",
+          "inspected_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "matches_recorded_source": true
+        }
+      }
+    },
+    {
+      "dataset_bundle": "milk_left_20260930_145800",
+      "metadata_path": "/mnt/data/VLA_data/milk_left_20260930_145800/source/dual_arm_capture_20260930_145800_830945/control.metadata.json",
+      "source_session_id": "fedfbb79-ab9e-466a-8e27-4b60e76c692f",
+      "args": {
+        "speed_rad_s": 1.0,
+        "align_speed_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "active_arm": "left",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "one_press": true
+      },
+      "resolved_left_arm_speed_limits_rad_s": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sources": {
+        "teleoperation/dual_arm_direct.py": {
+          "recorded_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/left8_capture_20261104/source_before/teleoperation/dual_arm_direct.py",
+          "inspected_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "matches_recorded_source": true
+        },
+        "teleoperation/arm7_follow_collision.py": {
+          "recorded_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/arm7_follow_collision.py",
+          "inspected_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "matches_recorded_source": true
+        },
+        "teleoperation/left_trigger_gripper.py": {
+          "recorded_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/left_trigger_gripper.py",
+          "inspected_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_direct_profile.json": {
+          "recorded_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_direct_profile.json",
+          "inspected_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_one_press.py": {
+          "recorded_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_one_press.py",
+          "inspected_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_capture.py": {
+          "recorded_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_capture.py",
+          "inspected_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "matches_recorded_source": true
+        }
+      }
+    },
+    {
+      "dataset_bundle": "milk_left_20260930_154454",
+      "metadata_path": "/mnt/data/VLA_data/milk_left_20260930_154454/source/dual_arm_capture_20260930_154454_1035267/control.metadata.json",
+      "source_session_id": "c4b7ebf7-d7a5-468c-9c4f-e996620e7981",
+      "args": {
+        "speed_rad_s": 1.0,
+        "align_speed_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "active_arm": "left",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "one_press": true
+      },
+      "resolved_left_arm_speed_limits_rad_s": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sources": {
+        "teleoperation/dual_arm_direct.py": {
+          "recorded_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/left8_capture_20261104/source_before/teleoperation/dual_arm_direct.py",
+          "inspected_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "matches_recorded_source": true
+        },
+        "teleoperation/arm7_follow_collision.py": {
+          "recorded_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/arm7_follow_collision.py",
+          "inspected_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "matches_recorded_source": true
+        },
+        "teleoperation/left_trigger_gripper.py": {
+          "recorded_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/left_trigger_gripper.py",
+          "inspected_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_direct_profile.json": {
+          "recorded_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_direct_profile.json",
+          "inspected_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_one_press.py": {
+          "recorded_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_one_press.py",
+          "inspected_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_capture.py": {
+          "recorded_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_capture.py",
+          "inspected_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "matches_recorded_source": true
+        }
+      }
+    },
+    {
+      "dataset_bundle": "milk_left_20261009_100031",
+      "metadata_path": "/mnt/data/VLA_data/milk_left_20261009_100031/source/dual_arm_capture_20261009_100031_383368/control.metadata.json",
+      "source_session_id": "c6ecfe92-aa5d-4731-b325-04388e225284",
+      "args": {
+        "speed_rad_s": 1.0,
+        "align_speed_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "active_arm": "left",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "one_press": true
+      },
+      "resolved_left_arm_speed_limits_rad_s": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sources": {
+        "teleoperation/dual_arm_direct.py": {
+          "recorded_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/left8_capture_20261104/source_before/teleoperation/dual_arm_direct.py",
+          "inspected_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "matches_recorded_source": true
+        },
+        "teleoperation/arm7_follow_collision.py": {
+          "recorded_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/arm7_follow_collision.py",
+          "inspected_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "matches_recorded_source": true
+        },
+        "teleoperation/left_trigger_gripper.py": {
+          "recorded_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/left_trigger_gripper.py",
+          "inspected_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_direct_profile.json": {
+          "recorded_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_direct_profile.json",
+          "inspected_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_one_press.py": {
+          "recorded_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_one_press.py",
+          "inspected_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_capture.py": {
+          "recorded_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_capture.py",
+          "inspected_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "matches_recorded_source": true
+        }
+      }
+    },
+    {
+      "dataset_bundle": "milk_left_20261009_103445",
+      "metadata_path": "/mnt/data/VLA_data/milk_left_20261009_103445/source/dual_arm_capture_20261009_103445_482236/control.metadata.json",
+      "source_session_id": "c02ac1d2-3264-4df0-b2c8-38f7b728477f",
+      "args": {
+        "speed_rad_s": 1.0,
+        "align_speed_rad_s": 1.0,
+        "gripper_speed_m_s": 0.06,
+        "active_arm": "left",
+        "profile": "teleoperation/dual_arm_direct_profile.json",
+        "one_press": true
+      },
+      "resolved_left_arm_speed_limits_rad_s": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "sources": {
+        "teleoperation/dual_arm_direct.py": {
+          "recorded_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/left8_capture_20261104/source_before/teleoperation/dual_arm_direct.py",
+          "inspected_sha256": "51810ea3639f3262afb68e0e8300a8e97859db6910223274dc3756fb61642655",
+          "matches_recorded_source": true
+        },
+        "teleoperation/arm7_follow_collision.py": {
+          "recorded_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/arm7_follow_collision.py",
+          "inspected_sha256": "c261b739701624c85fd446e14959c1e48bf22b3d9142f852b915bd2755e909d1",
+          "matches_recorded_source": true
+        },
+        "teleoperation/left_trigger_gripper.py": {
+          "recorded_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/left_trigger_gripper.py",
+          "inspected_sha256": "9a495b97af449f0a7eeaf9b4549d274611f07000bb5030ae79dbbc7092088cfc",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_direct_profile.json": {
+          "recorded_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_direct_profile.json",
+          "inspected_sha256": "7c24e9920004f63309de9fe159602e51b79f79e5fc4681de8d7099a7a9ba6a20",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_one_press.py": {
+          "recorded_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_one_press.py",
+          "inspected_sha256": "5bb661046725415d1af7d86570d88024655a0455250be5aeda8ef9e8113df290",
+          "matches_recorded_source": true
+        },
+        "teleoperation/dual_arm_capture.py": {
+          "recorded_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "inspected_source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/teleoperation/dual_arm_capture.py",
+          "inspected_sha256": "1191008b31b70b50d681db82193dee3e2365ab707f731708d4eeee0021a949ac",
+          "matches_recorded_source": true
+        }
+      }
+    }
+  ],
+  "historical_teleoperation": {
+    "joint_command_speed_limits_rad_s": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "joint_target_period_s": 0.1,
+    "joint_target_increment_max_rad": 0.1,
+    "joint_target_increment_basis": "previous commanded goal; 100 ms two-point linear SDK trajectory",
+    "explicit_application_acceleration_limit_rad_s2": null,
+    "explicit_application_jerk_limit_rad_s3": null,
+    "explicit_rest_to_rest_one_second_constraint": false,
+    "hard_one_second_endpoint_constraint": false,
+    "whole_chunk_fit_error_constraint_rad": null,
+    "startup_alignment_max_deg": 15,
+    "startup_stationary_s": 0.5,
+    "one_press": true,
+    "feedback_window_enabled": false,
+    "command_to_feedback_hard_lead_deg": 15,
+    "urdf_limits": "intersection of deployed and calibrated joint limits, inset 3 degrees; J7 additionally +/-45 degrees",
+    "urdf_margin_deg": 3,
+    "j7_absolute_range_deg": [
+      -45,
+      45
+    ],
+    "immediate_measured_speed_multiplier": 1.2,
+    "sustained_measured_speed_multiplier": 1.1,
+    "sustained_speed_timeout_s": 0.15,
+    "feedback_max_age_s": 0.3,
+    "feedback_future_tolerance_s": 0.1,
+    "joint_timestamp_span_max_ms": 20,
+    "feedback_frozen_timeout_s": 0.3,
+    "target_update_max_gap_s": 0.3,
+    "master_frame_max_age_s": 0.3,
+    "gripper_command_speed_m_s": 0.06,
+    "gripper_command_range_m": [
+      0,
+      0.1
+    ],
+    "gripper_sdk_effort_parameter": 5,
+    "gripper_min_command_period_s": 0.05,
+    "gripper_target_deadband_m": 0.0002,
+    "gripper_discrete_target_step_limit_m": null,
+    "gripper_target_policy": "direct trigger-mapped final opening; SDK speed parameter limits commanded motion",
+    "gripper_feedback_max_age_s": 0.3,
+    "gripper_command_max_gap_s": 0.3,
+    "camera_age_as_automatic_policy_input_limit": null,
+    "collision_check": false
+  },
+  "act_previous": {
+    "joint_speed_limit_rad_s": 0.5,
+    "acceleration_limit_rad_s2": 0.5,
+    "jerk_limit_rad_s3": 2.0,
+    "fit_error_limit_rad": 0.2,
+    "reference_sample_s": 0.01,
+    "action_steps": 10,
+    "duration_s": 1.0
+  },
+  "act_parent_proposed": {
+    "joint_speed_limit_rad_s": 1.0,
+    "acceleration_limit_rad_s2": 1.25,
+    "jerk_limit_rad_s3": 12.0,
+    "fit_error_limit_rad": 0.25,
+    "reference_sample_s": 0.005,
+    "action_steps": 10,
+    "duration_s": 1.0,
+    "selection_basis": "Parent-selected bounded planning settings from an offline sweep; this report does not independently validate that sweep.",
+    "joint_speed_provenance": "1.0 rad/s matches the five historical capture configurations.",
+    "acceleration_jerk_fit_provenance": "New bounded planning choices, NOT historical telemetry-validated or hardware-certified limits.",
+    "reference_sampling_provenance": "New 5 ms mathematical reference sampling; historical teleop sent 100 ms two-point segments."
+  },
+  "preserved_constraints": {
+    "urdf_margin_deg": 3,
+    "j7_absolute_range_deg": [
+      -45,
+      45
+    ],
+    "source_feedback_max_age_s": 0.3,
+    "act_gripper_range_m": [
+      0,
+      0.1
+    ],
+    "act_gripper_speed_m_s": 0.06,
+    "act_gripper_target_max_delta_per_100ms_m": 0.006,
+    "act_gripper_sdk_effort_parameter": 5,
+    "independent_stop_and_model_identity_checks": "preserve existing ACT controls",
+    "note": "ACT discrete 6 mm/100 ms gripper target limiting is stricter than historical direct-final-target teleoperation; speed and opening range match."
+  },
+  "observed_safety_event": {
+    "path": "/mnt/data/VLA_data/milk_left_20260930/source/dual_arm_capture_20260930_142120_823456/control.jsonl",
+    "line": 12710,
+    "event": "control_loop_error",
+    "joint": "left_arm_joint3",
+    "measured_velocity_rad_s": -1.21056,
+    "configured_command_speed_rad_s": 1.0,
+    "immediate_measured_speed_threshold_rad_s": 1.2,
+    "consequence": "episode_000013 interrupted and excluded from successful exported training episodes",
+    "interpretation": "A rejected measured excursion, not an authorized operating limit."
+  },
+  "caveats": [
+    "Absence of an application-layer acceleration or jerk cap in teleoperation does not certify any particular larger acceleration/jerk value.",
+    "SDK command speed settings and planner derivative bounds are not measurements or certification of physical motion.",
+    "Historical metadata directly hashes dual_arm_direct.py, arm7_follow_collision.py and gripper/profile dependencies; it does not separately hash the indirectly imported arm7_direct.py and j7_follow.py.",
+    "The inspected arm7_direct.py and j7_follow.py have modification dates before all five capture sessions; the 15-degree hard-lead and detailed Freshness interpretation rely on these indirect dependencies. Startup alignment 15 degrees is also directly recorded in historical control logs.",
+    "Human teleoperation did not use camera images as an automatic policy motion input; lack of an equivalent camera-age gate does not justify removing ACT visual freshness checks.",
+    "Current data provenance reports unverified physical exposure synchronization and online causality; this comparison does not certify those properties.",
+    "The five capture sessions used continuous target updates without each-second rest-to-rest constraints, unlike the current ACT whole-chunk planner."
+  ],
+  "source_locations": {
+    "historical_arm_session": "reports/left8_capture_20261104/source_before/teleoperation/dual_arm_direct.py:223",
+    "arm_gate_constants": "teleoperation/arm7_follow_collision.py:30",
+    "arm_gate_update": "teleoperation/arm7_follow_collision.py:201",
+    "linear_trajectory_builder": "teleoperation/arm7_follow_collision.py:240",
+    "direct_hard_lead_and_clamp": "teleoperation/arm7_direct.py:21",
+    "gripper_direct_final_target": "teleoperation/left_trigger_gripper.py:115",
+    "feedback_freshness": "teleoperation/j7_follow.py:187"
+  },
+  "robot_connected": false,
+  "robot_commands_sent": 0,
+  "production_files_changed": false
+}

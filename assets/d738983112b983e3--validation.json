@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-06 Asia/Shanghai",
+  "tests": {
+    "count": 44,
+    "passed": true,
+    "log": "reports/tests.log"
+  },
+  "demo": {
+    "mode": "demo",
+    "hardware_commands": 0,
+    "plant": "ideal one-tick numerical follower, no physical simulation",
+    "samples": 900,
+    "preview_commands": 672,
+    "states": [
+      "PAUSED",
+      "FOLLOWING",
+      "BRAKING",
+      "PAUSED",
+      "FOLLOWING",
+      "BRAKING",
+      "PAUSED"
+    ],
+    "final_state": "PAUSED",
+    "reason": "operator pause; reference settled",
+    "peaks": {
+      "reference_velocity_rad_s": 0.06925970115488889,
+      "reference_acceleration_rad_s2": 0.12748584632109183,
+      "sampled_jerk_rad_s3": 1.0503836107716424
+    },
+    "output": "/home/lsy03/文档/ChatGPT/S1  VLA 控制/reports/demo.jsonl"
+  },
+  "historical_gp001": {
+    "total_lines": 61754,
+    "non_sample_rows": 54,
+    "sample_frames": 61700,
+    "accepted_frames": 61567,
+    "ignored_duplicate_frames": 133,
+    "stop_samples": 0,
+    "accepted_clicks": 2,
+    "exceptions": 0,
+    "raw_stop_frames": 0,
+    "adjacent_source_regressions": 0,
+    "adjacent_duplicate_stamps": 133,
+    "duplicate_stamps_changed_payload": 20
+  },
+  "python38_syntax": "passed (AST parse; runtime tested with 3.10.12)",
+  "shell_syntax": "passed",
+  "real_sdk_initialized": false,
+  "robot_motion_commands": 0,
+  "source_sha256": {
+    "s1_teleop/__init__.py": "d87a9e1c93da879c9d9c2f719d761c775eb2f16c9a1a4ef7edf28df8dd267207",
+    "s1_teleop/__main__.py": "99735c017f4f994412a108e8610c3a6922f1dfa3b1254510536d428820de138e",
+    "s1_teleop/config.py": "e84c8f2c52dba3c94eb89b4dc305e8d510878287bd8ce38b1a29f81effdc5e65",
+    "s1_teleop/controller.py": "300e30c4260e35468416534ccc944e74e793cf9b7ad085e786e148de3e13ec76",
+    "s1_teleop/input.py": "afd42b2b44c1b8f9f59d84c05f60fe425a916040563d8f76f836b366f519875b",
+    "s1_teleop/sdk_adapter.py": "af9e15169c5b3194ec4feea14d11ee84e7631cb880ebe22cbb84817032d590c1",
+    "s1_teleop/smoothing.py": "ff56e5428f19df29df09d75116664dcc16bf2c933702f7be1716ebfcda7786e4",
+    "tests/test_cli.py": "9b4b305c4fd191ede28918214cc422de7beab893b01bded9592e52787731a9d2",
+    "tests/test_controller.py": "6f3bc1949746fd5fbebff05c073d439c2f9b8716bc34052cdc75ce0b36463a6c",
+    "tests/test_sdk_adapter.py": "12abc92e241580a5e8368239108bc833814cf4b28203f36127672ec2509e89ff",
+    "tests/test_smoothing.py": "2de4a6a696e0e979a8c7d24ac4e85cd686077bd3c8ac1e9bfa7529cf16be2603",
+    "configs/left_arm_preview.json": "4c144057536d87f007dbfad1b5210387ffadea45c260edf2b1dab525d217fae3"
+  }
+}

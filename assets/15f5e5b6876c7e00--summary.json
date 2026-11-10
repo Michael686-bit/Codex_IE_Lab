@@ -1,0 +1,321 @@
+{
+  "status": "completed",
+  "scope": "Three milk-task batches; all 44 raw attempts audited, 39 included in existing RGB training export.",
+  "raw_integrity": {
+    "episodes_passed": 44,
+    "chunks_verified": 233,
+    "bytes_verified": 28196565470,
+    "records_verified": 266006,
+    "checks": [
+      "chunk SHA256 and byte size",
+      "record payload SHA256",
+      "session and episode identity",
+      "per-stream sequence continuity and increasing source timestamp",
+      "exact chunk and stream record counts",
+      "required streams",
+      "depth payload length/format/scale/shape/byteorder"
+    ]
+  },
+  "all_raw_depth": {
+    "episodes": 44,
+    "depth_frames": 12108,
+    "all_invalid_frames": 0,
+    "adjacent_identical_depth_pairs": 1,
+    "valid_code_fraction_per_frame_percentiles": {
+      "min": 0.4649479166666667,
+      "p05": 0.5710789930555555,
+      "median": 0.694951171875,
+      "p95": 0.7828674045138888,
+      "max": 0.861875
+    },
+    "valid_code_fraction_all_pixels": 0.6889636009565531,
+    "zero_pixel_fraction": 0.31103639904344693,
+    "saturated_pixel_count": 0,
+    "raw_valid_value_range": [
+      937,
+      64888
+    ],
+    "meters_range_from_metadata": [
+      0.0937,
+      6.4888
+    ],
+    "nonzero_value_bin_fractions": {
+      "0.07_to_0.5_m": 0.17817264470387775,
+      "0.5_to_1_m": 0.09273780666339647,
+      "over_1_m": 0.7290895486327258
+    },
+    "depth_rgb_exact_timestamp_pairs": 12106,
+    "depth_rgb_unmatched_exact_timestamps": 2,
+    "max_nearest_rgb_delta_ms": 66.731264,
+    "max_source_gap_ms": 133.479936,
+    "source_hz_min_max": [
+      14.886677021138915,
+      15.007756217216622
+    ]
+  },
+  "exported_episodes_depth": {
+    "episodes": 39,
+    "depth_frames": 11111,
+    "all_invalid_frames": 0,
+    "adjacent_identical_depth_pairs": 0,
+    "valid_code_fraction_per_frame_percentiles": {
+      "min": 0.4649479166666667,
+      "p05": 0.5678407118055555,
+      "median": 0.6948719618055555,
+      "p95": 0.7841080729166666,
+      "max": 0.861875
+    },
+    "valid_code_fraction_all_pixels": 0.6886467268969565,
+    "zero_pixel_fraction": 0.3113532731030435,
+    "saturated_pixel_count": 0,
+    "raw_valid_value_range": [
+      937,
+      64888
+    ],
+    "meters_range_from_metadata": [
+      0.0937,
+      6.4888
+    ],
+    "nonzero_value_bin_fractions": {
+      "0.07_to_0.5_m": 0.17678406596487448,
+      "0.5_to_1_m": 0.09303936359537686,
+      "over_1_m": 0.7301765704397487
+    },
+    "depth_rgb_exact_timestamp_pairs": 11109,
+    "depth_rgb_unmatched_exact_timestamps": 2,
+    "max_nearest_rgb_delta_ms": 66.731264,
+    "max_source_gap_ms": 133.479936,
+    "source_hz_min_max": [
+      14.886677021138915,
+      15.007756217216622
+    ]
+  },
+  "batches": {
+    "milk_left_20260930": {
+      "episodes": 13,
+      "depth_frames": 3617,
+      "all_invalid_frames": 0,
+      "adjacent_identical_depth_pairs": 0,
+      "valid_code_fraction_per_frame_percentiles": {
+        "min": 0.49440972222222224,
+        "p05": 0.5634839409722222,
+        "median": 0.6903732638888889,
+        "p95": 0.7823802083333333,
+        "max": 0.84455078125
+      },
+      "valid_code_fraction_all_pixels": 0.6854968886076168,
+      "zero_pixel_fraction": 0.3145031113923832,
+      "saturated_pixel_count": 0,
+      "raw_valid_value_range": [
+        937,
+        64888
+      ],
+      "meters_range_from_metadata": [
+        0.0937,
+        6.4888
+      ],
+      "nonzero_value_bin_fractions": {
+        "0.07_to_0.5_m": 0.1900883046712664,
+        "0.5_to_1_m": 0.10241138487873634,
+        "over_1_m": 0.7075003104499973
+      },
+      "depth_rgb_exact_timestamp_pairs": 3616,
+      "depth_rgb_unmatched_exact_timestamps": 1,
+      "max_nearest_rgb_delta_ms": 66.731264,
+      "max_source_gap_ms": 133.402112,
+      "source_hz_min_max": [
+        14.886677021138915,
+        15.006790730019333
+      ]
+    },
+    "milk_left_20260930_145800": {
+      "episodes": 11,
+      "depth_frames": 3483,
+      "all_invalid_frames": 0,
+      "adjacent_identical_depth_pairs": 0,
+      "valid_code_fraction_per_frame_percentiles": {
+        "min": 0.4649479166666667,
+        "p05": 0.5619908854166666,
+        "median": 0.6846202256944445,
+        "p95": 0.7728489583333332,
+        "max": 0.861875
+      },
+      "valid_code_fraction_all_pixels": 0.6780485267479743,
+      "zero_pixel_fraction": 0.3219514732520257,
+      "saturated_pixel_count": 0,
+      "raw_valid_value_range": [
+        937,
+        64888
+      ],
+      "meters_range_from_metadata": [
+        0.0937,
+        6.4888
+      ],
+      "nonzero_value_bin_fractions": {
+        "0.07_to_0.5_m": 0.17045946311967922,
+        "0.5_to_1_m": 0.09177472953903106,
+        "over_1_m": 0.7377658073412897
+      },
+      "depth_rgb_exact_timestamp_pairs": 3483,
+      "depth_rgb_unmatched_exact_timestamps": 0,
+      "max_nearest_rgb_delta_ms": 0.0,
+      "max_source_gap_ms": 133.465344,
+      "source_hz_min_max": [
+        14.910604714070502,
+        15.007656186614021
+      ]
+    },
+    "milk_left_20260930_154454": {
+      "episodes": 20,
+      "depth_frames": 5008,
+      "all_invalid_frames": 0,
+      "adjacent_identical_depth_pairs": 1,
+      "valid_code_fraction_per_frame_percentiles": {
+        "min": 0.4697048611111111,
+        "p05": 0.5802013888888888,
+        "median": 0.7065245225694444,
+        "p95": 0.7859181857638888,
+        "max": 0.8497243923611111
+      },
+      "valid_code_fraction_all_pixels": 0.6990587091902956,
+      "zero_pixel_fraction": 0.3009412908097045,
+      "saturated_pixel_count": 0,
+      "raw_valid_value_range": [
+        937,
+        64888
+      ],
+      "meters_range_from_metadata": [
+        0.0937,
+        6.4888
+      ],
+      "nonzero_value_bin_fractions": {
+        "0.07_to_0.5_m": 0.17493677549172207,
+        "0.5_to_1_m": 0.08653633822543072,
+        "over_1_m": 0.7385268862828472
+      },
+      "depth_rgb_exact_timestamp_pairs": 5007,
+      "depth_rgb_unmatched_exact_timestamps": 1,
+      "max_nearest_rgb_delta_ms": 66.700032,
+      "max_source_gap_ms": 133.479936,
+      "source_hz_min_max": [
+        14.915118835294415,
+        15.007756217216622
+      ]
+    }
+  },
+  "current_smolvla_depth_input": false,
+  "current_smolvla_depth_pixel_mask_used": false,
+  "current_smolvla_depth_quality_flag_in_sample_filter": false,
+  "training_export_checks": {
+    "batches": [
+      {
+        "batch": "milk_left_20260930",
+        "status": "passed",
+        "errors": [],
+        "hashed_files": 10,
+        "frames": 1941,
+        "episodes": 11,
+        "state_dim": 8,
+        "action_dim": 8,
+        "nominal_clock_frames": 59,
+        "core_temporal_valid_frames": 1627,
+        "depth_temporal_valid_frames": 1875,
+        "rgb_inputs": [
+          "observation.images.head_left_camera",
+          "observation.images.left_arm_camera",
+          "observation.images.right_front_surround_camera"
+        ],
+        "depth_pixel_inputs": []
+      },
+      {
+        "batch": "milk_left_20260930_145800",
+        "status": "passed",
+        "errors": [],
+        "hashed_files": 10,
+        "frames": 2262,
+        "episodes": 11,
+        "state_dim": 8,
+        "action_dim": 8,
+        "nominal_clock_frames": 140,
+        "core_temporal_valid_frames": 1857,
+        "depth_temporal_valid_frames": 2103,
+        "rgb_inputs": [
+          "observation.images.head_left_camera",
+          "observation.images.left_arm_camera",
+          "observation.images.right_front_surround_camera"
+        ],
+        "depth_pixel_inputs": []
+      },
+      {
+        "batch": "milk_left_20260930_154454",
+        "status": "passed",
+        "errors": [],
+        "hashed_files": 10,
+        "frames": 2981,
+        "episodes": 17,
+        "state_dim": 8,
+        "action_dim": 8,
+        "nominal_clock_frames": 216,
+        "core_temporal_valid_frames": 2316,
+        "depth_temporal_valid_frames": 2744,
+        "rgb_inputs": [
+          "observation.images.head_left_camera",
+          "observation.images.left_arm_camera",
+          "observation.images.right_front_surround_camera"
+        ],
+        "depth_pixel_inputs": []
+      }
+    ],
+    "depth_used_as_model_input": false,
+    "depth_quality_mask_part_of_current_training_filter": false,
+    "scope": "All delivered file hashes and numeric frame/source provenance; RGB videos were hash checked, not fully re-decoded in this pass."
+  },
+  "depth_encoding": {
+    "format": "16UC1",
+    "width": 1280,
+    "height": 720,
+    "byteorder": "little",
+    "depth_scale_divisor": 10000,
+    "meters_formula": "uint16_raw / 10000",
+    "invalid_codes": [
+      0,
+      65535
+    ]
+  },
+  "depth_pairing": "12106 of 12108 depth frames have an exact LEFT_ARM_CAMERA source-timestamp counterpart. Shared timestamp/frame_id/intrinsics are metadata consistency evidence, not physical exposure or registration calibration.",
+  "quality_flag_semantics": "quality.sensor_valid_LEFT_ARM_DEPTH_CAMERA describes time matching, not pixel completeness or distance accuracy.",
+  "visual_review": {
+    "reviewed_episode_contacts": [
+      "milk_left_20260930/episode_000002",
+      "milk_left_20260930/episode_000007",
+      "milk_left_20260930_145800/episode_000006",
+      "milk_left_20260930_154454/episode_000003",
+      "milk_left_20260930_154454/episode_000016",
+      "milk_left_20260930_154454/episode_000020"
+    ],
+    "selection": "Representative included episodes from all batches, global lowest valid-fraction example, later-batch low-valid-fraction example. First/middle/worst frames per contact; not all images visually reviewed.",
+    "observations": [
+      "Nearby gripper and bottle silhouettes are visible in depth.",
+      "Zeros/holes and scattered distant depth values are visible on background and near object edges.",
+      "Fixed color scale maps values over 1m to the blue endpoint; this is display clipping, not raw-depth clipping.",
+      "No obvious whole-image spatial inversion in reviewed examples; precise RGB-depth registration remains uncalibrated."
+    ],
+    "causality_limit": "Possible causes include stereo-matching failures on texture-poor/sunlit/distant regions and occlusions; current archives do not uniquely establish a physical cause."
+  },
+  "sensor_reference": {
+    "camera": "D405",
+    "official_ideal_range_m": [
+      0.07,
+      0.5
+    ],
+    "source": "https://www.realsenseai.com/products/stereo-depth-camera-d405/",
+    "interpretation": "Nonzero values outside ideal range are not automatically corrupt, but nonzero does not certify accuracy."
+  },
+  "conclusions": [
+    "No raw storage corruption or depth encoding inconsistency found in audited records.",
+    "Depth has substantial invalid-pixel holes and distant values; retain invalid mask and restrict future metric use to reviewed task ROI with calibration.",
+    "Depth is not consumed by the current SmolVLA RGB training, so depth holes cannot directly alter its inputs.",
+    "Original temporal mapping and surround-camera latency/semantics limitations still apply to RGB training.",
+    "No changes to source data, data selection, weights, thresholds or robot state were made."
+  ]
+}

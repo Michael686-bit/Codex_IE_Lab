@@ -1,0 +1,11 @@
+{
+  "mode": "bf16-hand-guided-teaching-display-only",
+  "checkpoint_step": 16500,
+  "predictions": 31,
+  "elapsed_s": 16.315208178013563,
+  "error": null,
+  "motion_commands": 0,
+  "sdk_clients": 1,
+  "cleanup_confirmed": 1,
+  "cleanup_unconfirmed": 0
+}

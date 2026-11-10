@@ -1,0 +1,44 @@
+{
+  "date_local": "2026-11-03",
+  "timezone": "Asia/Shanghai",
+  "entry": "g1_lora_force_guard/run_force_guard.sh",
+  "model_checkpoint_step": 18500,
+  "implementation": "independent force protection, 5cm base-Z recovery, new-observation resume",
+  "tests": {
+    "new_package_test_count": 28,
+    "host_regression_test_count": 153,
+    "host_regression_passed": true,
+    "sdk_network_none_test_count": 111,
+    "sdk_network_none_passed": true,
+    "test_sets_overlap": true,
+    "sdk_image": "vla-g1-teleop:lerobot-0.4.4",
+    "standalone_worker_transport_tested_with_simulated_backend": true
+  },
+  "recorded_pose_planning": {
+    "source_run": "lerobot_runs/lora_fixed5_20261103_201647_3991852",
+    "duration_s": 5.0,
+    "sdk_points": 61,
+    "displacement_base_m": [1.6633825428158389e-9, -5.600839098063304e-10, 0.04999999784319509],
+    "native_sdk_message_constructed": true,
+    "native_sdk_message_published": false
+  },
+  "live_read_only_probe": {
+    "run": "lerobot_runs/lora_force_guard_20261103_213310_4016813",
+    "stage": "SSH URDF hash preflight",
+    "ssh_exit_code": 255,
+    "launcher_exit_code": 1,
+    "sdk_probe_started": false,
+    "motion_commands_sent": 0,
+    "cleanup_errors": []
+  },
+  "pending_physical_validation": [
+    "Restore wired robot connection and validate current PC-side force/pose acquisition",
+    "Capture at least eight contact-free static poses with the actual tool/load",
+    "Fit gravity, bias, sensor orientation and sign; verify with a light upward force",
+    "Select application-specific vertical-force and torque thresholds",
+    "Validate three-client read-only operation and actual contact-triggered 5cm recovery"
+  ],
+  "actual_calibration_collected": false,
+  "actual_thresholds_selected": false,
+  "actual_recovery_executed": false
+}

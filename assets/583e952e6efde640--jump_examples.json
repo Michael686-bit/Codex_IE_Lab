@@ -1,0 +1,632 @@
+{
+  "date": "2026-10-29",
+  "dt_s": 0.1,
+  "demonstrations": {
+    "training": {
+      "title": "训练集：episode_000007，左臂关节 1",
+      "bundle": "milk_left_20260930_145800",
+      "parquet": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "parquet_sha256": "4892ca0ccdff7cecb1524c6924b2557a9bf4e832b8a878432837913bf8cab32b",
+      "source_rows": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/source_rows.jsonl",
+      "source_rows_sha256": "c7af0abc045f79c73fd02dbc9ce04b4aecfeb55eab7e7c768d9452930372e2a1",
+      "split": "train",
+      "joint": 1,
+      "training_or_validation_window_ref": [
+        1,
+        1377,
+        6,
+        "episode_000007"
+      ],
+      "context": [
+        {
+          "dataset_global_row": 1419,
+          "source_jsonl_line": 1420,
+          "episode_frame": 185,
+          "time_s": 18.5,
+          "stored_timestamp_s": 18.5,
+          "target_rad": 0.6455901265144348,
+          "measured_rad": 0.6218137145042419,
+          "source_command_id": 2757,
+          "accepted_pc_monotonic_ns": 1276871331288740,
+          "grid_pc_monotonic_ns": 1276871395210638,
+          "command_age_ms": 63.921898,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1420,
+          "source_jsonl_line": 1421,
+          "episode_frame": 186,
+          "time_s": 18.6,
+          "stored_timestamp_s": 18.600000381469727,
+          "target_rad": 0.6822975277900696,
+          "measured_rad": 0.6575266122817993,
+          "source_command_id": 2758,
+          "accepted_pc_monotonic_ns": 1276871436695616,
+          "grid_pc_monotonic_ns": 1276871495210638,
+          "command_age_ms": 58.515022,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1421,
+          "source_jsonl_line": 1422,
+          "episode_frame": 187,
+          "time_s": 18.7,
+          "stored_timestamp_s": 18.700000762939453,
+          "target_rad": 0.7215402722358704,
+          "measured_rad": 0.6904591917991638,
+          "source_command_id": 2759,
+          "accepted_pc_monotonic_ns": 1276871552433218,
+          "grid_pc_monotonic_ns": 1276871595210638,
+          "command_age_ms": 42.77742,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1422,
+          "source_jsonl_line": 1423,
+          "episode_frame": 188,
+          "time_s": 18.8,
+          "stored_timestamp_s": 18.799999237060547,
+          "target_rad": 0.7706754803657532,
+          "measured_rad": 0.7251424193382263,
+          "source_command_id": 2760,
+          "accepted_pc_monotonic_ns": 1276871668474962,
+          "grid_pc_monotonic_ns": 1276871695210638,
+          "command_age_ms": 26.735676,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1423,
+          "source_jsonl_line": 1424,
+          "episode_frame": 189,
+          "time_s": 18.900000000000002,
+          "stored_timestamp_s": 18.899999618530273,
+          "target_rad": 0.8200505375862122,
+          "measured_rad": 0.763035237789154,
+          "source_command_id": 2761,
+          "accepted_pc_monotonic_ns": 1276871784235580,
+          "grid_pc_monotonic_ns": 1276871795210638,
+          "command_age_ms": 10.975058,
+          "temporal_match_valid": false,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1424,
+          "source_jsonl_line": 1425,
+          "episode_frame": 190,
+          "time_s": 19.0,
+          "stored_timestamp_s": 19.0,
+          "target_rad": 0.8782280087471008,
+          "measured_rad": 0.8048132061958313,
+          "source_command_id": 2762,
+          "accepted_pc_monotonic_ns": 1276871889778537,
+          "grid_pc_monotonic_ns": 1276871895210638,
+          "command_age_ms": 5.432101,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1425,
+          "source_jsonl_line": 1426,
+          "episode_frame": 191,
+          "time_s": 19.1,
+          "stored_timestamp_s": 19.100000381469727,
+          "target_rad": 0.8782280087471008,
+          "measured_rad": 0.8633201122283936,
+          "source_command_id": 2762,
+          "accepted_pc_monotonic_ns": 1276871889778537,
+          "grid_pc_monotonic_ns": 1276871995210638,
+          "command_age_ms": 105.432101,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1426,
+          "source_jsonl_line": 1427,
+          "episode_frame": 192,
+          "time_s": 19.200000000000003,
+          "stored_timestamp_s": 19.200000762939453,
+          "target_rad": 0.9782280325889587,
+          "measured_rad": 0.9259006381034851,
+          "source_command_id": 2763,
+          "accepted_pc_monotonic_ns": 1276872016294856,
+          "grid_pc_monotonic_ns": 1276872095210638,
+          "command_age_ms": 78.915782,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1427,
+          "source_jsonl_line": 1428,
+          "episode_frame": 193,
+          "time_s": 19.3,
+          "stored_timestamp_s": 19.299999237060547,
+          "target_rad": 1.046594500541687,
+          "measured_rad": 1.0020248889923096,
+          "source_command_id": 2764,
+          "accepted_pc_monotonic_ns": 1276872120581761,
+          "grid_pc_monotonic_ns": 1276872195210638,
+          "command_age_ms": 74.628877,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1428,
+          "source_jsonl_line": 1429,
+          "episode_frame": 194,
+          "time_s": 19.400000000000002,
+          "stored_timestamp_s": 19.399999618530273,
+          "target_rad": 1.1019138097763062,
+          "measured_rad": 1.0650854110717773,
+          "source_command_id": 2765,
+          "accepted_pc_monotonic_ns": 1276872225862509,
+          "grid_pc_monotonic_ns": 1276872295210638,
+          "command_age_ms": 69.348129,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1429,
+          "source_jsonl_line": 1430,
+          "episode_frame": 195,
+          "time_s": 19.5,
+          "stored_timestamp_s": 19.5,
+          "target_rad": 1.1494311094284058,
+          "measured_rad": 1.1152513027191162,
+          "source_command_id": 2766,
+          "accepted_pc_monotonic_ns": 1276872330662140,
+          "grid_pc_monotonic_ns": 1276872395210638,
+          "command_age_ms": 64.548498,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1430,
+          "source_jsonl_line": 1431,
+          "episode_frame": 196,
+          "time_s": 19.6,
+          "stored_timestamp_s": 19.600000381469727,
+          "target_rad": 1.1815189123153687,
+          "measured_rad": 1.1571968793869019,
+          "source_command_id": 2767,
+          "accepted_pc_monotonic_ns": 1276872445357541,
+          "grid_pc_monotonic_ns": 1276872495210638,
+          "command_age_ms": 49.853097,
+          "temporal_match_valid": true,
+          "action_valid": true
+        }
+      ],
+      "triad": [
+        {
+          "dataset_global_row": 1424,
+          "source_jsonl_line": 1425,
+          "episode_frame": 190,
+          "time_s": 19.0,
+          "stored_timestamp_s": 19.0,
+          "target_rad": 0.8782280087471008,
+          "measured_rad": 0.8048132061958313,
+          "source_command_id": 2762,
+          "accepted_pc_monotonic_ns": 1276871889778537,
+          "grid_pc_monotonic_ns": 1276871895210638,
+          "command_age_ms": 5.432101,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1425,
+          "source_jsonl_line": 1426,
+          "episode_frame": 191,
+          "time_s": 19.1,
+          "stored_timestamp_s": 19.100000381469727,
+          "target_rad": 0.8782280087471008,
+          "measured_rad": 0.8633201122283936,
+          "source_command_id": 2762,
+          "accepted_pc_monotonic_ns": 1276871889778537,
+          "grid_pc_monotonic_ns": 1276871995210638,
+          "command_age_ms": 105.432101,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 1426,
+          "source_jsonl_line": 1427,
+          "episode_frame": 192,
+          "time_s": 19.200000000000003,
+          "stored_timestamp_s": 19.200000762939453,
+          "target_rad": 0.9782280325889587,
+          "measured_rad": 0.9259006381034851,
+          "source_command_id": 2763,
+          "accepted_pc_monotonic_ns": 1276872016294856,
+          "grid_pc_monotonic_ns": 1276872095210638,
+          "command_age_ms": 78.915782,
+          "temporal_match_valid": true,
+          "action_valid": true
+        }
+      ],
+      "target_differences": {
+        "speed_rad_s": [
+          0.0,
+          1.000000238418579
+        ],
+        "acceleration_rad_s2": [
+          10.00000238418579
+        ]
+      },
+      "measured_position_differences": {
+        "speed_rad_s": [
+          0.5850690603256226,
+          0.6258052587509155
+        ],
+        "acceleration_rad_s2": [
+          0.40736198425292963
+        ]
+      },
+      "notes": "Target values are latest SDK-accepted endpoint, held until another accepted command."
+    },
+    "validation": {
+      "title": "原表的验证窗口：episode_000005，左臂关节 4",
+      "bundle": "milk_left_20260930",
+      "parquet": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "parquet_sha256": "b9b3145416e60976090672e69bbe355ea51068fc3222a9bc505a44bcf7d04a04",
+      "source_rows": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/source_rows.jsonl",
+      "source_rows_sha256": "af15c1b46b961bebd1cf9de5ce289308c04fa573122b85599eb5c960ecf3632e",
+      "split": "validation",
+      "joint": 4,
+      "training_or_validation_window_ref": [
+        0,
+        488,
+        3,
+        "episode_000005"
+      ],
+      "context": [
+        {
+          "dataset_global_row": 495,
+          "source_jsonl_line": 496,
+          "episode_frame": 8,
+          "time_s": 0.8,
+          "stored_timestamp_s": 0.800000011920929,
+          "target_rad": -1.6067487001419067,
+          "measured_rad": -1.6090242862701416,
+          "source_command_id": 1428,
+          "accepted_pc_monotonic_ns": 1274525687618469,
+          "grid_pc_monotonic_ns": 1274525731520981,
+          "command_age_ms": 43.902512,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 496,
+          "source_jsonl_line": 497,
+          "episode_frame": 9,
+          "time_s": 0.9,
+          "stored_timestamp_s": 0.8999999761581421,
+          "target_rad": -1.6135321855545044,
+          "measured_rad": -1.6069386005401611,
+          "source_command_id": 1429,
+          "accepted_pc_monotonic_ns": 1274525793192927,
+          "grid_pc_monotonic_ns": 1274525831520981,
+          "command_age_ms": 38.328054,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 497,
+          "source_jsonl_line": 498,
+          "episode_frame": 10,
+          "time_s": 1.0,
+          "stored_timestamp_s": 1.0,
+          "target_rad": -1.629135251045227,
+          "measured_rad": -1.609095811843872,
+          "source_command_id": 1430,
+          "accepted_pc_monotonic_ns": 1274525898266666,
+          "grid_pc_monotonic_ns": 1274525931520981,
+          "command_age_ms": 33.254315,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 498,
+          "source_jsonl_line": 499,
+          "episode_frame": 11,
+          "time_s": 1.1,
+          "stored_timestamp_s": 1.100000023841858,
+          "target_rad": -1.6590720415115356,
+          "measured_rad": -1.6260900497436523,
+          "source_command_id": 1431,
+          "accepted_pc_monotonic_ns": 1274526003552452,
+          "grid_pc_monotonic_ns": 1274526031520981,
+          "command_age_ms": 27.968529,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 499,
+          "source_jsonl_line": 500,
+          "episode_frame": 12,
+          "time_s": 1.2000000000000002,
+          "stored_timestamp_s": 1.2000000476837158,
+          "target_rad": -1.6950665712356567,
+          "measured_rad": -1.653198480606079,
+          "source_command_id": 1432,
+          "accepted_pc_monotonic_ns": 1274526108353183,
+          "grid_pc_monotonic_ns": 1274526131520981,
+          "command_age_ms": 23.167798,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 500,
+          "source_jsonl_line": 501,
+          "episode_frame": 13,
+          "time_s": 1.3,
+          "stored_timestamp_s": 1.2999999523162842,
+          "target_rad": -1.7400976419448853,
+          "measured_rad": -1.6869217157363892,
+          "source_command_id": 1433,
+          "accepted_pc_monotonic_ns": 1274526224564713,
+          "grid_pc_monotonic_ns": 1274526231520981,
+          "command_age_ms": 6.956268,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 501,
+          "source_jsonl_line": 502,
+          "episode_frame": 14,
+          "time_s": 1.4000000000000001,
+          "stored_timestamp_s": 1.399999976158142,
+          "target_rad": -1.7400976419448853,
+          "measured_rad": -1.7238564491271973,
+          "source_command_id": 1433,
+          "accepted_pc_monotonic_ns": 1274526224564713,
+          "grid_pc_monotonic_ns": 1274526331520981,
+          "command_age_ms": 106.956268,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 502,
+          "source_jsonl_line": 503,
+          "episode_frame": 15,
+          "time_s": 1.5,
+          "stored_timestamp_s": 1.5,
+          "target_rad": -1.7723413705825806,
+          "measured_rad": -1.7600493431091309,
+          "source_command_id": 1434,
+          "accepted_pc_monotonic_ns": 1274526339201427,
+          "grid_pc_monotonic_ns": 1274526431520981,
+          "command_age_ms": 92.319554,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 503,
+          "source_jsonl_line": 504,
+          "episode_frame": 16,
+          "time_s": 1.6,
+          "stored_timestamp_s": 1.600000023841858,
+          "target_rad": -1.7987123727798462,
+          "measured_rad": -1.788260817527771,
+          "source_command_id": 1435,
+          "accepted_pc_monotonic_ns": 1274526444094732,
+          "grid_pc_monotonic_ns": 1274526531520981,
+          "command_age_ms": 87.426249,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 504,
+          "source_jsonl_line": 505,
+          "episode_frame": 17,
+          "time_s": 1.7000000000000002,
+          "stored_timestamp_s": 1.7000000476837158,
+          "target_rad": -1.8346410989761353,
+          "measured_rad": -1.8108872175216675,
+          "source_command_id": 1436,
+          "accepted_pc_monotonic_ns": 1274526559682370,
+          "grid_pc_monotonic_ns": 1274526631520981,
+          "command_age_ms": 71.838611,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 505,
+          "source_jsonl_line": 506,
+          "episode_frame": 18,
+          "time_s": 1.8,
+          "stored_timestamp_s": 1.7999999523162842,
+          "target_rad": -1.8562427759170532,
+          "measured_rad": -1.8414218425750732,
+          "source_command_id": 1437,
+          "accepted_pc_monotonic_ns": 1274526675204118,
+          "grid_pc_monotonic_ns": 1274526731520981,
+          "command_age_ms": 56.316863,
+          "temporal_match_valid": true,
+          "action_valid": true
+        }
+      ],
+      "triad": [
+        {
+          "dataset_global_row": 499,
+          "source_jsonl_line": 500,
+          "episode_frame": 12,
+          "time_s": 1.2000000000000002,
+          "stored_timestamp_s": 1.2000000476837158,
+          "target_rad": -1.6950665712356567,
+          "measured_rad": -1.653198480606079,
+          "source_command_id": 1432,
+          "accepted_pc_monotonic_ns": 1274526108353183,
+          "grid_pc_monotonic_ns": 1274526131520981,
+          "command_age_ms": 23.167798,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 500,
+          "source_jsonl_line": 501,
+          "episode_frame": 13,
+          "time_s": 1.3,
+          "stored_timestamp_s": 1.2999999523162842,
+          "target_rad": -1.7400976419448853,
+          "measured_rad": -1.6869217157363892,
+          "source_command_id": 1433,
+          "accepted_pc_monotonic_ns": 1274526224564713,
+          "grid_pc_monotonic_ns": 1274526231520981,
+          "command_age_ms": 6.956268,
+          "temporal_match_valid": true,
+          "action_valid": true
+        },
+        {
+          "dataset_global_row": 501,
+          "source_jsonl_line": 502,
+          "episode_frame": 14,
+          "time_s": 1.4000000000000001,
+          "stored_timestamp_s": 1.399999976158142,
+          "target_rad": -1.7400976419448853,
+          "measured_rad": -1.7238564491271973,
+          "source_command_id": 1433,
+          "accepted_pc_monotonic_ns": 1274526224564713,
+          "grid_pc_monotonic_ns": 1274526331520981,
+          "command_age_ms": 106.956268,
+          "temporal_match_valid": true,
+          "action_valid": true
+        }
+      ],
+      "target_differences": {
+        "speed_rad_s": [
+          -0.45031070709228516,
+          0.0
+        ],
+        "acceleration_rad_s2": [
+          4.503107070922851
+        ]
+      },
+      "measured_position_differences": {
+        "speed_rad_s": [
+          -0.3372323513031006,
+          -0.36934733390808105
+        ],
+        "acceleration_rad_s2": [
+          -0.32114982604980463
+        ]
+      },
+      "notes": "Target values are latest SDK-accepted endpoint, held until another accepted command."
+    }
+  },
+  "model_example": {
+    "checkpoint": "step_002000",
+    "reference": [
+      0,
+      488,
+      3,
+      "episode_000005"
+    ],
+    "joint": 4,
+    "action_indices": [
+      35,
+      36,
+      37
+    ],
+    "triad_horizon_times_s": [
+      3.5,
+      3.6,
+      3.7
+    ],
+    "target_rad": [
+      -1.536521553993225,
+      -1.5263406038284302,
+      -1.5181251764297485
+    ],
+    "prediction_rad": [
+      -1.6987701700161528,
+      -1.8735425062950986,
+      -1.7813559707336024
+    ],
+    "prediction_error_rad": [
+      -0.16224861602292773,
+      -0.3472019024666684,
+      -0.2632307943038539
+    ],
+    "target_differences": {
+      "speed_rad_s": [
+        0.10180950164794922,
+        0.0821542739868164
+      ],
+      "acceleration_rad_s2": [
+        -0.1965522766113281
+      ]
+    },
+    "prediction_differences": {
+      "speed_rad_s": [
+        -1.7477233627894573,
+        0.9218653556149614
+      ],
+      "acceleration_rad_s2": [
+        26.69588718404418
+      ]
+    },
+    "error_differences": {
+      "speed_rad_s": [
+        -1.8495328644374065,
+        0.839711081628145
+      ],
+      "acceleration_rad_s2": [
+        26.89243946065551
+      ]
+    },
+    "context_action_indices": [
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "context_target_rad": [
+      -1.6199074983596802,
+      -1.6199074983596802,
+      -1.5969754457473755,
+      -1.575637936592102,
+      -1.5592914819717407,
+      -1.536521553993225,
+      -1.5263406038284302,
+      -1.5181251764297485,
+      -1.507076382637024,
+      -1.4967519044876099,
+      -1.4907714128494263,
+      -1.4831677675247192
+    ],
+    "context_prediction_rad": [
+      -1.7574391282470123,
+      -1.7690598101187915,
+      -1.6789568027657744,
+      -1.7204629687529889,
+      -1.7474423399383245,
+      -1.6987701700161528,
+      -1.8735425062950986,
+      -1.7813559707336024,
+      -1.7276267753703107,
+      -1.6498866526611071,
+      -1.6158029786883394,
+      -1.6944075431642642
+    ]
+  },
+  "method": [
+    "Only existing labels, source command records and saved reference outputs are read.",
+    "No model inference, robot connection or source-data change.",
+    "Position differences use nominal 100ms training grid; float timestamp rounding is not treated as physical jitter.",
+    "Measured-position derivatives are sampled position differences, not high-frequency hardware acceleration.",
+    "Step plots describe label holding; they are not an assertion of instantaneous physical motion.",
+    "Prediction peaks are raw model outputs before deployment velocity limiting.",
+    "These specific examples establish the mechanisms; they do not quantify each cause's share of all prediction errors."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "schema_version": "g1_lerobot_capture/1",
+  "status": "capture_contract",
+  "episode_unit": "one task attempt between record-key start and end/cancel",
+  "export": {
+    "fps": 10,
+    "state_key": "observation.state",
+    "action_key": "action",
+    "task_key": "task",
+    "image_streams_default": [
+      "HEAD_LEFT_CAMERA",
+      "LEFT_ARM_CAMERA",
+      "RIGHT_FRONT_SURROUND_CAMERA"
+    ],
+    "image_streams_all": [
+      "HEAD_LEFT_CAMERA",
+      "LEFT_ARM_CAMERA",
+      "RIGHT_FRONT_SURROUND_CAMERA"
+    ],
+    "depth_streams": [
+      "LEFT_ARM_DEPTH_CAMERA"
+    ],
+    "additional_streams": [
+      "LEFT_WRIST_FORCE"
+    ]
+  },
+  "state": {
+    "key": "observation.state",
+    "dtype": "float32",
+    "shape": [
+      8
+    ],
+    "units": "rad for joints, m for gripper widths",
+    "names": [
+      "left_arm_joint1",
+      "left_arm_joint2",
+      "left_arm_joint3",
+      "left_arm_joint4",
+      "left_arm_joint5",
+      "left_arm_joint6",
+      "left_arm_joint7",
+      "left_gripper_width"
+    ],
+    "source": "measured slave feedback plus measured gripper width",
+    "validity": "feedback_fresh and a verified source timestamp are required for export"
+  },
+  "action": {
+    "key": "action",
+    "dtype": "float32",
+    "shape": [
+      8
+    ],
+    "units": "rad for joint targets, m for gripper widths",
+    "names": [
+      "left_arm_joint1",
+      "left_arm_joint2",
+      "left_arm_joint3",
+      "left_arm_joint4",
+      "left_arm_joint5",
+      "left_arm_joint6",
+      "left_arm_joint7",
+      "left_gripper_width"
+    ],
+    "source": "accepted, mapped and limited target submitted to the SDK",
+    "invalid_sources": [
+      "raw GP001 position",
+      "requested but rejected command",
+      "measured state substituted for a missing command"
+    ]
+  },
+  "time": {
+    "reference_clock": "pc_monotonic_ns",
+    "required_fields": [
+      "pc_monotonic_ns",
+      "pc_wall_ns",
+      "source_timestamp_ns",
+      "source_clock_domain",
+      "clock_segment_id"
+    ],
+    "mapping_status_initial": "unverified",
+    "fixed_legacy_offset_ms": 104,
+    "fixed_offset_usage": "control compatibility only; never a proof of observation/action alignment",
+    "export_rule": "do not silently interpolate across a missing frame or a clock segment marked invalid"
+  },
+  "raw_stream_contract": "../raw_recorder/capture_contract.left7.json",
+  "quality": {
+    "task_result_values": [
+      "success",
+      "failure",
+      "interrupted",
+      "unlabeled"
+    ],
+    "data_quality_values": [
+      "complete",
+      "incomplete",
+      "alignment_unverified",
+      "rejected"
+    ],
+    "required_for_training": [
+      "raw_sensor_summary.status == complete",
+      "recording_status.dropped == 0",
+      "recording_status.pending == 0",
+      "all exported action rows accepted",
+      "clock mapping verified for every exported row"
+    ]
+  },
+  "controller_buttons": {
+    "record_left": 1,
+    "record_right": 10,
+    "cancel_left": 8,
+    "cancel_right": 17,
+    "source": "teleoperation/GP001_IDENTIFICATION_20260910.md",
+    "status": "candidate mapping; verify read-only before first physical capture"
+  },
+  "capture_profile": "left7",
+  "sensor_streams": [
+    "HEAD_LEFT_CAMERA",
+    "LEFT_ARM_CAMERA",
+    "LEFT_ARM_DEPTH_CAMERA",
+    "RIGHT_FRONT_SURROUND_CAMERA",
+    "JOINT_left_arm",
+    "LEFT_GRIPPER",
+    "LEFT_WRIST_FORCE"
+  ],
+  "active_arms": [
+    "left_arm"
+  ]
+}
