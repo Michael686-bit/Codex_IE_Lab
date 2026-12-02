@@ -1,0 +1,61 @@
+{
+  "session": "s1_20261127_150420_03fe7654",
+  "episode_id": 2,
+  "episode_status": "ended",
+  "episode_start_beijing": "15:05:36.740",
+  "episode_end_beijing": "15:06:00.837",
+  "episode_duration_s": 24.096636766,
+  "paired_samples": 422,
+  "episode_accepted_actions": 422,
+  "episode_accepted_gripper_commands": 31,
+  "mean_abs_difference_deg": [
+    1.3299997873917908,
+    0.6609667269947571,
+    1.0373513036262396,
+    0.5836427488163485,
+    0.37910680784357986,
+    0.5018585433516672,
+    0.25398886982043095
+  ],
+  "p95_abs_difference_deg": [
+    4.2357430673700005,
+    2.9568687214207676,
+    4.657018336084612,
+    1.909926687826818,
+    1.3659226592252456,
+    1.5472203577045476,
+    1.1547316335703148
+  ],
+  "max_abs_difference_deg": [
+    6.4977295530713235,
+    3.8115621851781825,
+    6.119041179184168,
+    3.1056961281230997,
+    1.9692982988980035,
+    2.79911540616025,
+    2.5244519539202273
+  ],
+  "feedback_time_description": "S1 monotonic acquisition time; GP001 uses S1 input-receive time; not sensor-level synchronization",
+  "j6_limit_events": [
+    {
+      "time_beijing": "15:06:12.966",
+      "target_deg": -40.52685549591329,
+      "measured_deg": -40.11039665465758,
+      "lower_limit_deg": -40.50010522957486,
+      "exceeded_deg": 0.026750266338432027,
+      "clear_and_settle_ms": 860.042517,
+      "accepted_gap_ms": 972.264777,
+      "episode_id": null
+    },
+    {
+      "time_beijing": "15:06:20.146",
+      "target_deg": -40.515490061134386,
+      "measured_deg": -40.26145866379948,
+      "lower_limit_deg": -40.50010522957486,
+      "exceeded_deg": 0.015384831559529744,
+      "clear_and_settle_ms": 975.987651,
+      "accepted_gap_ms": 1088.592535,
+      "episode_id": null
+    }
+  ]
+}

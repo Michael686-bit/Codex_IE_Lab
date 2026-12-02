@@ -1,0 +1,24 @@
+{
+  "host": "galbot@192.168.1.88",
+  "config": "/userdata/config/pw1/robot_config.yaml",
+  "configured_tool": "galbot_gripper",
+  "configured_width_m": [
+    0,
+    0.12
+  ],
+  "installed_sdk_declared_width_m": [
+    0,
+    0.12
+  ],
+  "local_teleop_target_width_m": [
+    0,
+    0.1
+  ],
+  "local_feedback_valid_width_m": [
+    0,
+    0.12
+  ],
+  "physical_stroke_measured": false,
+  "motion_api_called": false,
+  "conclusion": "configuration and installed SDK agree; physical calibration and overshoot/feedback fault not yet established"
+}

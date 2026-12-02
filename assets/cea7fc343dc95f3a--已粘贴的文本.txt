@@ -1,0 +1,37 @@
++------+---------+----------+----------+--------+--------+--------------+
+左夹爪 120.0 mm   右夹爪 49.5 mm
+左扳机 0.700   映射开度 120.0 mm   最近受理 120.0 mm   已接合
+{"schema": "s1.live.session/1", "mode": "capture", "sdk_accepted_trajectories": 242, "phase": "teleop_session", "tracking": "absolute-50ms-c", "wrist_j1_1p5": true, "tracking_limits": {"joint_names": ["left_arm_joint1", "left_arm_joint2", "left_arm_joint3", "left_arm_joint4", "left_arm_joint5", "left_arm_joint6", "left_arm_joint7"], "speed_rad_s": [1.5, 1.5, 1.5, 1.5, 2.25, 2.25, 2.25], "max_acquisition_lead_ms": 12.0, "alignment_accel_rad_s2": [1.5, 1.5, 1.5, 1.5, 2.25, 2.25, 2.25], "follow_accel_rad_s2": [1.5, 1.5, 1.8, 1.8, 2.25, 2.25, 2.25], "alignment_samples": 3, "alignment_error_deg": 3.0000000000000004, "alignment_velocity_error_rad_s": 0.2, "measured_instant_rad_s": [1.74, 1.8, 1.8, 1.8, 2.61, 2.61, 2.61], "measured_sustained_rad_s": [1.65, 1.65, 1.65, 1.65, 2.475, 2.475, 2.475], "sustained_ms": 150}, "mapping": {"type": "absolute", "scale": 1.0, "direction": [1, 1, 1, 1, 1, -1, 1], "offset_rad": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "left_trigger_gripper": {"group": "left_gripper", "closed_m": 0.0, "open_m": 0.12, "velocity_m_s": 0.06, "effort_nm": 5.0}, "recheck_open_zero": true, "reason": "Refused: base moving", "g1_timing": {"period_ms": 50.0, "accepted_intervals": 241, "median_ms": 56.20796, "p95_ms": 61.171685, "max_ms": 68.048661, "over_100ms": 0, "feedback_read_to_submit_ms": {"count": 242, "median": 1.252534, "p95": 1.612188}, "submit_interval_ms": {"count": 241, "median": 57.262061, "p95": 60.804213}, "following_cycles": 244, "following_cycles_without_arm_receipt": 2}, "sdk_accepted_left_gripper_commands": 15, "open_zero_recheck_counts": {}, "stop_outcome": "confirmed", "status": "incomplete", "stop_confirmed": true, "left_gripper_hold_confirmed": true, "capture_status": "incomplete", "episode_progress": {"ended": 0, "ended_with_actions": 0, "cancelled": 0, "interrupted": 0, "empty": 0, "target_basis": "ended_with_actions", "target": 40, "target_reached": false}}
+{"kind": "result", "schema": "s1.live.session/1", "mode": "capture", "sdk_accepted_trajectories": 242, "phase": "teleop_session", "tracking": "absolute-50ms-c", "wrist_j1_1p5": true, "tracking_limits": {"joint_names": ["left_arm_joint1", "left_arm_joint2", "left_arm_joint3", "left_arm_joint4", "left_arm_joint5", "left_arm_joint6", "left_arm_joint7"], "speed_rad_s": [1.5, 1.5, 1.5, 1.5, 2.25, 2.25, 2.25], "max_acquisition_lead_ms": 12.0, "alignment_accel_rad_s2": [1.5, 1.5, 1.5, 1.5, 2.25, 2.25, 2.25], "follow_accel_rad_s2": [1.5, 1.5, 1.8, 1.8, 2.25, 2.25, 2.25], "alignment_samples": 3, "alignment_error_deg": 3.0000000000000004, "alignment_velocity_error_rad_s": 0.2, "measured_instant_rad_s": [1.74, 1.8, 1.8, 1.8, 2.61, 2.61, 2.61], "measured_sustained_rad_s": [1.65, 1.65, 1.65, 1.65, 2.475, 2.475, 2.475], "sustained_ms": 150}, "mapping": {"type": "absolute", "scale": 1.0, "direction": [1, 1, 1, 1, 1, -1, 1], "offset_rad": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "left_trigger_gripper": {"group": "left_gripper", "closed_m": 0.0, "open_m": 0.12, "velocity_m_s": 0.06, "effort_nm": 5.0}, "recheck_open_zero": true, "reason": "Refused: base moving", "g1_timing": {"period_ms": 50.0, "accepted_intervals": 241, "median_ms": 56.20796, "p95_ms": 61.171685, "max_ms": 68.048661, "over_100ms": 0, "feedback_read_to_submit_ms": {"count": 242, "median": 1.252534, "p95": 1.612188}, "submit_interval_ms": {"count": 241, "median": 57.262061, "p95": 60.804213}, "following_cycles": 244, "following_cycles_without_arm_receipt": 2}, "sdk_accepted_left_gripper_commands": 15, "open_zero_recheck_counts": {}, "stop_outcome": "confirmed", "status": "incomplete", "stop_confirmed": true, "left_gripper_hold_confirmed": true, "capture_status": "incomplete", "episode_progress": {"ended": 0, "ended_with_actions": 0, "cancelled": 0, "interrupted": 0, "empty": 0, "target_basis": "ended_with_actions", "target": 40, "target_reached": false}}
+lsy03@lsy03-System-Product-Name:~$ \
+
+我在运行新的脚本，这是遇到了什么问题？
+
+
+
+
+
+
+
+15:13
+
+
+
+
+
+
+已完成
+
+这次是底盘静止保护触发，脚本结束了遥操作。 我只读核对了这次会话 s1_20261126_151159_73e66e1d。新版腕部参数已生效，退出原因明确记录为 Refused: base moving，随后手臂停稳、左夹爪保持都已确认。
+
+这条保护检查 S1 底盘的三个线速度分量和三个角速度分量。任一线速度分量超过 5 mm/s，或任一角速度分量超过 0.005 rad/s（约 0.286°/s），单帧就会触发。 [底盘保护判定 (line 345)](/home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/robot.py:345)
+底盘反馈	停机阈值	本次 719 帧已保存反馈中的最大绝对值
+线速度	5.00 mm/s	1.30 mm/s，出现在 X 方向
+角速度	0.00500 rad/s	0.00437 rad/s，出现在绕 Z 轴转动方向，约为阈值的 87%
+
+
+最接近阈值的是底盘绕 Z 轴的角速度。 这次峰值出现在最后一条已保存记录前 3.41 秒，最后一条已保存记录的底盘线速度、角速度都是零。之所以所有已保存值都低于阈值，程序却报了超限，是因为程序先检查底盘，再写本帧遥测。触发退出的那一帧没有写入 control.jsonl。因此可以确定底盘反馈触发了保护，但无法从这次记录确定究竟哪个分量越线、越了多少，也无法区分实际底盘微动和单帧反馈波动。[反馈检查 (line 504)](/home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/robot.py:504) · [遥测写入位置 (line 1157)](/home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/robot.py:1157)
+
+你关心的腕部和夹爪也有对应记录。J5、J6、J7 已保存的实测速度峰值分别是 0.979、0.605、0.354 rad/s，均低于新版腕部持续超速阈值 2.475 rad/s。夹爪满开报零复读触发 0 次。这次会话共受理 242 条手臂轨迹、15 条夹爪命令；录制窗口数为 0，所以有效样本是 0/40。终端末尾两段 JSON 是同一次退出结果打印了两遍。
+
+如果后续要查清底盘为什么报动，最直接的改动是在触发 base moving 时，把当帧六个底盘速度分量和时间戳写进 result.json。这样下次可以直接看到哪一项越线，本次未修改脚本。

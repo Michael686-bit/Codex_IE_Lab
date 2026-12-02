@@ -1,0 +1,27 @@
+/userdata/config/robot_config/robot_info.toml
+   2  ROBOT_SERIES="S1"
+   3  HARDWARE_VERSION="2.0"
+
+/userdata/config/robot_body.toml
+  15  cur_left_arm_end_tool = "GE103V1"
+
+/data/galbot/config/default/SingoriX/real/galbot_s1-v2.0/robot_config.toml
+ 208  [groups.left_gripper]
+ 209  group_interface = "GalbotS1EtherCatInterface"
+ 210  group_controller_default = "left_gripper_ctrl"
+ 211  group_joints = ["left_gripper_joint1"]
+ 212  group_controllers = [
+ 213      { class_name = "GalbotS1GripperController", ctrl_name = "left_gripper_ctrl", ctrl_id = 0 },
+ 214  ]
+
+/data/galbot/config/default/SingoriX/real/galbot_s1-v2.0/left_gripper_ctrl.toml
+   1  [controller]
+   2  ctrl_type = 17
+   3  ctrl_priority = 1
+   4
+   5  [controller.custom_params]
+   6  command_sent_skip = 50
+
+/data/galbot/config/galbot_porter_config/galbot_porter_motion.toml
+  10  close_set_width = 0.0
+  12  open_set_width = 110.0

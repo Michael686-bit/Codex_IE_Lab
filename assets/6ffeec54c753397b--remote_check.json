@@ -1,0 +1,560 @@
+[
+  {
+    "session_id": "abe5f89c-de92-4d88-a0fc-dee25ad36ffc",
+    "directory": "/home/galbot/vla_capture/data/capture_sessions/abe5f89c-de92-4d88-a0fc-dee25ad36ffc/episode_000001",
+    "integrity": {
+      "integrity_passed": true,
+      "status": "complete",
+      "counts": {
+        "HEAD_LEFT_CAMERA": 245,
+        "LEFT_ARM_CAMERA": 244,
+        "LEFT_ARM_DEPTH_CAMERA": 244,
+        "LEFT_FRONT_SURROUND_CAMERA": 160,
+        "RIGHT_FRONT_SURROUND_CAMERA": 159,
+        "LEFT_WRIST_FORCE": 1877,
+        "JOINT_left_arm": 970,
+        "LEFT_GRIPPER": 1881
+      },
+      "chunks": 5,
+      "raw_capture_complete": true,
+      "training_ready": false,
+      "action_present": false
+    },
+    "stream_statistics": {
+      "HEAD_LEFT_CAMERA": {
+        "count": 245,
+        "span_s": 16.235070032,
+        "effective_hz": 15.029192945830589,
+        "max_source_gap_ms": 68.373032
+      },
+      "LEFT_ARM_CAMERA": {
+        "count": 244,
+        "span_s": 16.19621504,
+        "effective_hz": 15.003505411595226,
+        "max_source_gap_ms": 66.759424
+      },
+      "LEFT_ARM_DEPTH_CAMERA": {
+        "count": 244,
+        "span_s": 16.19621504,
+        "effective_hz": 15.003505411595226,
+        "max_source_gap_ms": 66.759424
+      },
+      "LEFT_FRONT_SURROUND_CAMERA": {
+        "count": 160,
+        "span_s": 16.366671148,
+        "effective_hz": 9.714864957094816,
+        "max_source_gap_ms": 199.999904
+      },
+      "RIGHT_FRONT_SURROUND_CAMERA": {
+        "count": 159,
+        "span_s": 16.366671148,
+        "effective_hz": 9.653765177490447,
+        "max_source_gap_ms": 199.999904
+      },
+      "LEFT_WRIST_FORCE": {
+        "count": 1877,
+        "span_s": 16.300439675,
+        "effective_hz": 115.08892013981826,
+        "max_source_gap_ms": 70.745
+      },
+      "JOINT_left_arm": {
+        "count": 970,
+        "span_s": 16.283809024,
+        "effective_hz": 59.506961704834104,
+        "max_source_gap_ms": 77.445632
+      },
+      "LEFT_GRIPPER": {
+        "count": 1881,
+        "span_s": 16.300439552,
+        "effective_hz": 115.33431316392516,
+        "max_source_gap_ms": 70.745088
+      }
+    },
+    "chunk_bytes": 609463241,
+    "numeric_metadata_errors": [],
+    "operation": "read-only existing files; no SDK or motion",
+    "sampled_images_decoded": 20,
+    "image_samples": [
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794629885745517537,
+        "payload_sha256": "b5a047176c093c9d098eff784dd1720be272acc7aa4bdcc5af1b0e49260f4734",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794629885770106368,
+        "payload_sha256": "aa9de02cd6016ecab83de54cc2371368c0ee679a75b4474070c0ea46d7c252b2",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794629885333407384,
+        "payload_sha256": "ca120cf0bfd6c4324f20d184c12f355f5bdeae27ce46f8d8ba3f52c6515055c7",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794629885333407384,
+        "payload_sha256": "a2f24eb4966b6705ea5b6b0e7851957f6a16a0680b81950a9b40466aa1d9fae7",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 41,
+        "timestamp_ns": 1794629889266774943,
+        "payload_sha256": "1bfe77432e25c3fb75fda74050ad5f895610e64f2b34950f6f856e309515fb00",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 40,
+        "timestamp_ns": 1794629889266774943,
+        "payload_sha256": "ddf51d6dd4fc26d7cc360066b314ab1ddaae04b238d96489f286a0852cd98769",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 62,
+        "timestamp_ns": 1794629889805524569,
+        "payload_sha256": "d044a48486661372bb7aa77c58c7b8b4e6fa96e1dd776cdb712308ff3869f55c",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 62,
+        "timestamp_ns": 1794629889836473344,
+        "payload_sha256": "8e1563c6096073fb70d4de9d6510ae01d5f4e44f1e7f88642ebdf8f7a3642c92",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 80,
+        "timestamp_ns": 1794629893166742413,
+        "payload_sha256": "eb90b29e55f5a211e41c80db8ed18de2a49f5901bc2620c3713c714ae18ec774",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 80,
+        "timestamp_ns": 1794629893266742349,
+        "payload_sha256": "c72d19d0f1663f53bac0b4dd5f328e704b5fca3a59517dc928a20c41b5f632a0",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 122,
+        "timestamp_ns": 1794629893836191744,
+        "payload_sha256": "e5a33ee426e269262c733dea9b7e2d1a39add6f4b57dc0cfadb943cabd6da6d1",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 123,
+        "timestamp_ns": 1794629893861474537,
+        "payload_sha256": "8129bc560874fac72309a689cf06c6fd5c860410eba0ba852b556005f0fbb1dd",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 120,
+        "timestamp_ns": 1794629897300081739,
+        "payload_sha256": "3557361cb7c862eea9832bd788d5865509df57cda9c5f4408d50f9546281b863",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 120,
+        "timestamp_ns": 1794629897400081611,
+        "payload_sha256": "2674fa4b02f7efcfd4a99a3e70d005274929f5b0e14d3da2c3524c8f51fc4f36",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 183,
+        "timestamp_ns": 1794629897896304128,
+        "payload_sha256": "0b4e66be41ecc167ed0ebc424cfd1805ca9a6a66ce80a231a9693838d3c06dea",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 184,
+        "timestamp_ns": 1794629897919486569,
+        "payload_sha256": "c934e3a71a89392019085f652a6acd7bfca83e581bdf4603c4a2cafc2dc3b95e",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 244,
+        "timestamp_ns": 1794629901966321408,
+        "payload_sha256": "071170e19c676c599ef3f655e68d7df2bfcd8309bca6ec44f92d52cefb06564d",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 245,
+        "timestamp_ns": 1794629901980587569,
+        "payload_sha256": "f78d38dbcbe9d93fcc9867a9d3f63bebc292cb6a1612c1f02b76272966ce0749",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 160,
+        "timestamp_ns": 1794629901700078532,
+        "payload_sha256": "93c96cddc6e51deb0177e218b657ecae4a7f291f2b0b692022f43a56ba648cb9",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 159,
+        "timestamp_ns": 1794629901700078532,
+        "payload_sha256": "8a2a19b728cbae37c9ad3229babbd36c20ca4f85a913a304af037b7785d17dbd",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      }
+    ],
+    "contact_sheet": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_capture_check_20261114_1335/abe5f89c-de92-4d88-a0fc-dee25ad36ffc_contact.jpg"
+  },
+  {
+    "session_id": "c7481ab5-7336-48c0-b3a5-b2b23da10531",
+    "directory": "/home/galbot/vla_capture/data/capture_sessions/c7481ab5-7336-48c0-b3a5-b2b23da10531/episode_000001",
+    "integrity": {
+      "integrity_passed": true,
+      "status": "complete",
+      "counts": {
+        "HEAD_LEFT_CAMERA": 234,
+        "LEFT_ARM_CAMERA": 234,
+        "LEFT_ARM_DEPTH_CAMERA": 234,
+        "LEFT_FRONT_SURROUND_CAMERA": 156,
+        "RIGHT_FRONT_SURROUND_CAMERA": 156,
+        "LEFT_WRIST_FORCE": 1614,
+        "JOINT_left_arm": 866,
+        "LEFT_GRIPPER": 1611
+      },
+      "chunks": 5,
+      "raw_capture_complete": true,
+      "training_ready": false,
+      "action_present": false
+    },
+    "stream_statistics": {
+      "HEAD_LEFT_CAMERA": {
+        "count": 234,
+        "span_s": 15.504377,
+        "effective_hz": 15.02801434717435,
+        "max_source_gap_ms": 68.069
+      },
+      "LEFT_ARM_CAMERA": {
+        "count": 234,
+        "span_s": 15.531591936,
+        "effective_hz": 15.0016817954082,
+        "max_source_gap_ms": 66.662656
+      },
+      "LEFT_ARM_DEPTH_CAMERA": {
+        "count": 234,
+        "span_s": 15.531591936,
+        "effective_hz": 15.0016817954082,
+        "max_source_gap_ms": 66.662656
+      },
+      "LEFT_FRONT_SURROUND_CAMERA": {
+        "count": 156,
+        "span_s": 15.533365051,
+        "effective_hz": 9.97852039729289,
+        "max_source_gap_ms": 166.70513
+      },
+      "RIGHT_FRONT_SURROUND_CAMERA": {
+        "count": 156,
+        "span_s": 15.533365051,
+        "effective_hz": 9.97852039729289,
+        "max_source_gap_ms": 166.70513
+      },
+      "LEFT_WRIST_FORCE": {
+        "count": 1614,
+        "span_s": 15.490784335,
+        "effective_hz": 104.12642543577184,
+        "max_source_gap_ms": 91.277333
+      },
+      "JOINT_left_arm": {
+        "count": 866,
+        "span_s": 15.504453632,
+        "effective_hz": 55.790421289964485,
+        "max_source_gap_ms": 91.230976
+      },
+      "LEFT_GRIPPER": {
+        "count": 1611,
+        "span_s": 15.490784512,
+        "effective_hz": 103.93276071672206,
+        "max_source_gap_ms": 91.277312
+      }
+    },
+    "chunk_bytes": 587036359,
+    "numeric_metadata_errors": [],
+    "operation": "read-only existing files; no SDK or motion",
+    "sampled_images_decoded": 20,
+    "image_samples": [
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794634477664172728,
+        "payload_sha256": "9cc5baf2cac02923a54e7345d97af1eca5d16feb7bdeee682a1ec253cdba62f8",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794634477696471552,
+        "payload_sha256": "3d12b205dd9fcaa95cbcd559d8650daf8dec7286a086cb2f9c6d01be5480e9d7",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794634477600080351,
+        "payload_sha256": "8ca1beddc2e993c1aacba99e717fc2dbe49d45a2b62144414bea1283ee9f39cd",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 1,
+        "timestamp_ns": 1794634477600080351,
+        "payload_sha256": "4942e2ad2b7ea39d565ecf5587b52b2758e8a69e9356a8fe99de37c0f2907689",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 59,
+        "timestamp_ns": 1794634481524234728,
+        "payload_sha256": "02dcaaf89ac9fb03226a951115297a6e770fd142abb14542869dd693a4e04a78",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 59,
+        "timestamp_ns": 1794634481562806272,
+        "payload_sha256": "533192a43fa7542acdbbce1cfeb655c886d8636f6b32fcc56ff5053c37c05bcb",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 40,
+        "timestamp_ns": 1794634481566743860,
+        "payload_sha256": "8a0f3fba9cf929a16b232179c59efce5f0cadb98ba2955aefd5e851f45c2082a",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 40,
+        "timestamp_ns": 1794634481566743860,
+        "payload_sha256": "cd991f3e579e537eda87c23e9900cf08d2ca714909c11cff6ecea9153c3140b8",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 78,
+        "timestamp_ns": 1794634485333403096,
+        "payload_sha256": "3de6a6a65c738bc9ce347f77deef56264a56d4a396e926a064bc62a60aefb52e",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 78,
+        "timestamp_ns": 1794634485333403096,
+        "payload_sha256": "d1b1f42273294fbe2c214cd3a28881210735bf5061ebeb56d30aeea57b1ee20c",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 118,
+        "timestamp_ns": 1794634485448320728,
+        "payload_sha256": "67c9ee7d57980b8fb4fa2d066e6760fb807d3a59807e16dc79ae484204e71667",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 118,
+        "timestamp_ns": 1794634485495698432,
+        "payload_sha256": "b3cf5e6bf585c4df81dbe60c6961941e30f6d61dba87aa77d9e403163befa015",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 117,
+        "timestamp_ns": 1794634489233405763,
+        "payload_sha256": "e355e4bf9c653e315819d1db53a30857ffcad08f00202b26365491aa0be25275",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 117,
+        "timestamp_ns": 1794634489233405763,
+        "payload_sha256": "0b1ec34eab0332363f2827822484cc4be15f33d2a547bec33c13a0e502bd3ffd",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 176,
+        "timestamp_ns": 1794634489308399760,
+        "payload_sha256": "41de35c39c92a6241b904777d858816d2b34c020ce0e7772209677130b7a1428",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 176,
+        "timestamp_ns": 1794634489361843456,
+        "payload_sha256": "34ce20f0ad84e33b22613d4df9e34445b20b731d660ee4e6ae221e2fe67dc809",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "HEAD_LEFT_CAMERA",
+        "sequence": 234,
+        "timestamp_ns": 1794634493168549728,
+        "payload_sha256": "a886fca92c968923dd03947522f281982334745a2f5d0f81b12350b3c183cb65",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "LEFT_ARM_CAMERA",
+        "sequence": 234,
+        "timestamp_ns": 1794634493228063488,
+        "payload_sha256": "78e75fb00859e256306348d9bd3f6a381c9bc08a2e89fb0296caf50a9b440905",
+        "decoded_size": [
+          1280,
+          720
+        ]
+      },
+      {
+        "stream": "LEFT_FRONT_SURROUND_CAMERA",
+        "sequence": 156,
+        "timestamp_ns": 1794634493133445402,
+        "payload_sha256": "efeb66c30ba1128a2b4ac52d39a87eb7b9d3d75a63add1fa75c2bb5e3f665ff7",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      },
+      {
+        "stream": "RIGHT_FRONT_SURROUND_CAMERA",
+        "sequence": 156,
+        "timestamp_ns": 1794634493133445402,
+        "payload_sha256": "c16ad1774679777f049e6c393a7ed7f51ff909b78068565fcf57caf71db72e4b",
+        "decoded_size": [
+          1280,
+          960
+        ]
+      }
+    ],
+    "contact_sheet": "/home/lsy03/文档/ChatGPT/VLA G1 项目/reports/g1_capture_check_20261114_1335/c7481ab5-7336-48c0-b3a5-b2b23da10531_contact.jpg"
+  }
+]

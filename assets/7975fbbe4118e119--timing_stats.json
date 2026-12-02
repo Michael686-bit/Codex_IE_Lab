@@ -1,0 +1,40 @@
+{
+  "checked_at": "2026-11-14T10:57:24.812287+08:00",
+  "scope": "All 3398 unique training window starts from 35 training episodes. Validation and test excluded. Alignment plan and row SHA256 matched preparation manifest.",
+  "limitations": [
+    "SDK source timestamps are not certified exposure times.",
+    "Arrival refers to the G1 recorder, not the desktop PC.",
+    "These timing statistics do not establish model success-rate differences."
+  ],
+  "cameras": {
+    "HEAD_LEFT_CAMERA": {
+      "abs_source_grid_delta_p95_ms": 31.11,
+      "recorder_arrival_after_grid_p50_ms": 63.01,
+      "recorder_arrival_after_grid_p95_ms": 92.83
+    },
+    "LEFT_ARM_CAMERA": {
+      "abs_source_grid_delta_p95_ms": 32.22,
+      "recorder_arrival_after_grid_p50_ms": 28.17,
+      "recorder_arrival_after_grid_p95_ms": 59.97
+    },
+    "RIGHT_FRONT_SURROUND_CAMERA": {
+      "abs_source_grid_delta_p95_ms": 47.89,
+      "recorder_arrival_after_grid_p50_ms": 79.3,
+      "recorder_arrival_after_grid_p95_ms": 150.54
+    },
+    "LEFT_FRONT_SURROUND_CAMERA": {
+      "abs_source_grid_delta_p95_ms": 47.89,
+      "recorder_arrival_after_grid_p50_ms": 79.14,
+      "recorder_arrival_after_grid_p95_ms": 150.12
+    }
+  },
+  "inter_camera_source_spread_ms": {
+    "p50": 37.83,
+    "p95": 69.52,
+    "p99": 78.18,
+    "max": 81.97
+  },
+  "training_camera_code": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_full_aux/data.py",
+  "alignment_code": "/home/lsy03/文档/ChatGPT/VLA G1 项目/acquisition/lerobot_capture/align_left7.py",
+  "input_manifest": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_4view_training/prepared/manifest.json"
+}

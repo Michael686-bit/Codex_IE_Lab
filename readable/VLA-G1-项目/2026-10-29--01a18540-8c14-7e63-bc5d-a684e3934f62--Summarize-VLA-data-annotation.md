@@ -205,7 +205,7 @@ _工具输出图片（原始工具文本未纳入归档）。_
 - **比赛 RoboTwin：**2,500 条示教、549,787 帧；2,250 条训练、250 条验证。全体数据有 **2,412 种不同指令文本**，其中训练部分有 **2,178 种**。
 - **当前 G1 牛奶：**59 条示教、10,569 帧；40 条训练、9 条验证、9 条测试、1 条排除。所有示教使用 **同一种指令文本**。
 
-这些数量来自本地数据表和标签文件的统计，而不是官方数据集的宣传规模。[比赛训练清单](<../../assets/1d04e2b16fe7ee8b--robotwin50-data-manifest.json>)、[牛奶训练清单](<../../assets/1776d362a636b95e--manifest.json>)
+这些数量来自本地数据表和标签文件的统计，而不是官方数据集的宣传规模。[比赛训练清单](</home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/reports/robotwin50-data-manifest.json>)、[牛奶训练清单](<../../assets/1776d362a636b95e--manifest.json>)
 
 三者的区别可以这样看：
 
@@ -231,7 +231,7 @@ RoboTwin 的 `seen`、`unseen` 也值得借鉴，但要理解准确：
 
 - 原始 episode 指令文件分别保存 `seen` 和 `unseen` 两组候选表达。我抽查的 4 个任务、12 条原始记录，每组各有 100 个候选。
 - 我们转换时，从 `seen` 中**随机选一句并固定下来**，写入该 episode 的所有帧。当前训练没有在每次读取时重新抽取其余 99 句。[本地转换代码](</home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/scripts/prepare_robotwin50.py:86>)
-- 比赛闭环评测配置使用 `instruction_type: unseen`。[本地评测配置](<../../assets/995333dc8541285c--local-gpu1-full30k-500.json#L19>)
+- 比赛闭环评测配置使用 `instruction_type: unseen`。[本地评测配置](</home/lsy03/文档/ChatGPT/蚂蚁灵波具身大模型挑战赛/deployments/local-gpu1/configs/local-gpu1-full30k-500.json:19>)
 - 这里的 `unseen` 主要是保留的语言模板、对象描述表达，**不等于机器人面对一种完全没训练过的新任务**。我们离线留出的 250 条验证示教仍来自 `seen` 指令池，也不能把“留出 episode”直接当作“未见语言测试”。[官方语言生成说明](https://robotwin-platform.github.io/doc/usage/description.html)
 
 因此，对于牛奶数据，当前最明显的限制是：模型看到的训练目标始终相同，语言也始终相同。**如果只要求它完成固定的牛奶抓放，这种标注可以成立；如果希望它听懂“抓牛奶”“抓胶带”“抓面包”并选择不同目标，现有牛奶数据没有提供这种区别。**仅把一句话改写一百遍，也不会凭空产生不同目标对应不同动作的示教。
@@ -303,8 +303,12 @@ RoboTwin 的 `seen`、`unseen` 也值得借鉴，但要理解准确：
 
 A 与 B 应使用相同的轨迹划分和评测场景；D 应与使用相同数据、相同训练预算的总任务版本比较。评测分别记录**目标选对、抓取成功、放置成功、释放完成、任务结束**，并分别测试新措辞与新布局。这样才能判断后续收益来自数据质量、语言多样性、任务覆盖，还是子任务标注。
 
-[附件：1d04e2b16fe7ee8b--robotwin50-data-manifest.json](../../assets/1d04e2b16fe7ee8b--robotwin50-data-manifest.json)
-
-[附件：995333dc8541285c--local-gpu1-full30k-500.json](../../assets/995333dc8541285c--local-gpu1-full30k-500.json)
-
 [附件：1776d362a636b95e--manifest.json](../../assets/1776d362a636b95e--manifest.json)
+
+## 此前归档的附件补充
+
+以下资源在此前归档中与此对话关联，原始引用现已不可读取：
+
+[1d04e2b16fe7ee8b--robotwin50-data-manifest.json](../../assets/1d04e2b16fe7ee8b--robotwin50-data-manifest.json)
+
+[995333dc8541285c--local-gpu1-full30k-500.json](../../assets/995333dc8541285c--local-gpu1-full30k-500.json)

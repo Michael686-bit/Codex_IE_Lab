@@ -1,0 +1,101 @@
+{
+  "schema": "s1.live.capture/1",
+  "mode": "capture",
+  "accepted_actions": 413,
+  "status": "complete",
+  "error": null,
+  "telemetry": {
+    "schema": "s1.raw.journal/1",
+    "counts": {
+      "master": 864,
+      "control": 864,
+      "episodes": 2,
+      "buttons": 2
+    },
+    "written": 1732,
+    "dropped": 0,
+    "pending": 0,
+    "error": null,
+    "queue_high_water_bytes": 5199,
+    "status": "complete"
+  },
+  "sensors": {
+    "counts": {
+      "head_left_rgb": 733,
+      "left_wrist_rgb": 732,
+      "left_wrist_depth": 732,
+      "head_left_info": 733,
+      "left_wrist_info": 732,
+      "left_depth_info": 732
+    },
+    "duplicate_source_timestamps": {
+      "head_left_rgb": 0,
+      "left_wrist_rgb": 0,
+      "left_wrist_depth": 0,
+      "head_left_info": 0,
+      "left_wrist_info": 0,
+      "left_depth_info": 0
+    },
+    "camera_info_available": {
+      "head_left_info": true,
+      "left_wrist_info": true,
+      "left_depth_info": true
+    },
+    "missing_required": [],
+    "error": null,
+    "journal": {
+      "schema": "s1.raw.journal/1",
+      "counts": {
+        "head_left_info": 733,
+        "head_left_rgb": 733,
+        "left_wrist_info": 732,
+        "left_depth_info": 732,
+        "left_wrist_rgb": 732,
+        "left_wrist_depth": 732
+      },
+      "written": 4394,
+      "dropped": 0,
+      "pending": 0,
+      "error": null,
+      "queue_high_water_bytes": 1893075,
+      "status": "complete"
+    },
+    "sensor_sync_verified": false,
+    "training_ready": false,
+    "status": "complete",
+    "hardware_commands": 0
+  },
+  "episodes": [
+    {
+      "episode_id": 1,
+      "begin_monotonic_ns": 8791106807461,
+      "source": "button",
+      "mode": "capture",
+      "training_ready": false,
+      "end_monotonic_ns": 8806709136160,
+      "status": "ended",
+      "reason": "operator_end",
+      "task_result": "unlabeled",
+      "accepted_action_count": 241,
+      "event": "end",
+      "received_monotonic_ns": 8806709136160,
+      "accepted_left_gripper_commands": 31,
+      "counts_toward_target": true
+    }
+  ],
+  "episode_progress": {
+    "ended": 1,
+    "ended_with_actions": 1,
+    "cancelled": 0,
+    "interrupted": 0,
+    "empty": 0,
+    "target_basis": "ended_with_actions",
+    "target": 40,
+    "target_reached": false
+  },
+  "sensor_sync_verified": false,
+  "training_ready": false,
+  "accepted_left_gripper_commands": 31,
+  "g1_gripper_120mm": true,
+  "ordered_button_events": 2
+}

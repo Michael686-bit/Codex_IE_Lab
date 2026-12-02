@@ -1,0 +1,197 @@
+{
+  "scope": "offline; left-arm relative-joint preview",
+  "map_sha256": "e78b3a827e09416f22521352dd7d38ae6c8284906b7fd5cb1278bdc1f22e3c5f",
+  "source_sha256": {
+    "gp001_g1_profile": "46bdfc1c9aad3b48515dea5aa4085a764b1cac172f0130ed607f7f64e67cd486",
+    "g1_urdf": "b9c18f055dc9989423734a672a6276dc3545e448429580c128a0bfab07cea504",
+    "s1_urdf": "e9f88a770b8a548c5b01124c838bcc005e5f0a42d0fe3f79e776c2419de11755"
+  },
+  "urdf_maps": {
+    "left": {
+      "names": [
+        "left_arm_joint1",
+        "left_arm_joint2",
+        "left_arm_joint3",
+        "left_arm_joint4",
+        "left_arm_joint5",
+        "left_arm_joint6",
+        "left_arm_joint7"
+      ],
+      "master_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "g1_direction": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "g1_scale": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "g1_offset_rad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "g1_to_s1_direction": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "composed_direction": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "axis_angle_deg_at_zero_in_arm_base": [
+        0.0,
+        0.046528976893642035,
+        0.10899830983853256,
+        3.564157791408751,
+        0.38979922639489495,
+        176.486556305642,
+        3.5202927854659665
+      ]
+    },
+    "right": {
+      "names": [
+        "right_arm_joint1",
+        "right_arm_joint2",
+        "right_arm_joint3",
+        "right_arm_joint4",
+        "right_arm_joint5",
+        "right_arm_joint6",
+        "right_arm_joint7"
+      ],
+      "master_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "g1_direction": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "g1_scale": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "g1_offset_rad": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "g1_to_s1_direction": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "composed_direction": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        -1,
+        1
+      ],
+      "axis_angle_deg_at_zero_in_arm_base": [
+        0.0,
+        0.07782690584632168,
+        0.2849651091387152,
+        0.26479491353635387,
+        0.988490150378057,
+        179.62895442991424,
+        1.3788170498867829
+      ]
+    }
+  },
+  "g1_recording": {
+    "path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261117_191327_1540547",
+    "distinct_following_master_samples": 73878,
+    "max_error_vs_logged_g1_raw_target_rad": 0.0
+  },
+  "posture_checks": {
+    "inside_both_model_boxes": 72441,
+    "sampled_poses": 1024,
+    "max_axis_residual_deg_by_joint": [
+      0.0,
+      0.046528976940640454,
+      0.15291438316277536,
+      3.6123162067134893,
+      3.5532416400235443,
+      3.573867101649378,
+      3.0921180305272618
+    ],
+    "positive_direction_agreement": true,
+    "frame": "each calibrated left_arm_base_link; homologous joint-coordinate poses"
+  },
+  "s1_closed_log_replay": {
+    "mode": "preview",
+    "states": [
+      "PAUSED",
+      "FOLLOWING"
+    ],
+    "final_state": "FOLLOWING",
+    "reason": "relative clutch engaged",
+    "end_t": 21.150448869999764,
+    "max_reference_real_gap_rad": 0.10974005768134733,
+    "max_control_tracking_error_rad": 0.001555747777181371,
+    "hardware_commands": 0,
+    "replay_source": "recorded master and recorded actual feedback",
+    "expiry_reconstruction": "conservative; not an exact protocol replay",
+    "ticks_available": 2115,
+    "gp001_samples": 1931
+  },
+  "physical_motion_verified": false
+}

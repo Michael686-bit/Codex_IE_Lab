@@ -1,0 +1,33 @@
+{
+  "hardware_execution": false,
+  "feedback_model": "ideal reference following",
+  "reference_speed_limit_rad_s": 1.5,
+  "period_ms": 100,
+  "velocity_feedforward": false,
+  "baseline_and_mild": [
+    {
+      "acceleration_rad_s2": 1.0,
+      "mean_joint_mae_deg": 3.246652598118649,
+      "maximum_reference_speed_rad_s": 1.3989244232698184,
+      "maximum_slope_change_rad_s": 0.10000000000000009,
+      "matches_previously_proposed_candidate": true
+    },
+    {
+      "acceleration_rad_s2": 1.5,
+      "mean_joint_mae_deg": 2.2793041999310875,
+      "maximum_reference_speed_rad_s": 1.4999999999986358,
+      "maximum_slope_change_rad_s": 0.1500000000005457,
+      "matches_previously_proposed_candidate": true
+    }
+  ],
+  "predicted_error_reduction_percent": 29.795254310489362,
+  "original_entry_and_input_consumption_unchanged": true,
+  "source_sha256": {
+    "teleoperation/smooth_follow.py": "a2df0dd270534de83b31f217c54573cb760373cf0c525e58fcce693e61f6fdad",
+    "teleoperation/dual_arm_direct.py": "b46e8dc9c471c4226e22fc77df3e27bc9851814aa4cfd30323c760939d3feb31",
+    "teleoperation/capture_pilot.py": "e2169c8a2bfd25e61579119ecf1f2b13a1b311072430b555e84d81a31e6cf47b",
+    "teleoperation/command_inputs.py": "20f5007e7d67d705064456ed6a0930719e64d7ec0b899c04e66cd4189988decf",
+    "teleoperation/run_capture_left_bread.sh": "daeeed6bb03b2013095d1f0ff7f9bed7219bf9dd7a424e4ce154eed082e03111",
+    "teleoperation/run_capture_left_bread_mild.sh": "cef41e872cfa49c719f1b6e5034534a5b5f86a59b11935f0c6143f59bfc34ab3"
+  }
+}

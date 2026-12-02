@@ -1,0 +1,109 @@
+{
+  "hardware_execution": false,
+  "control_period_ms": 50,
+  "reference_acceleration_rad_s2": 1.5,
+  "speed_cap_rad_s": 1.5,
+  "input_policy": "new_since_last_accepted_command_v1",
+  "audio_prompts": true,
+  "feedback_window_deg": 12,
+  "hard_deviation_deg": 15,
+  "timeouts_ms": 300,
+  "fault_snapshot": {
+    "historical_input_only": true,
+    "prior_period_ms": 100,
+    "new_period_ms": 50,
+    "next_j3_reference_velocity_rad_s": 0.9362730563701012,
+    "next_j3_lead_deg": 10.493816935792985,
+    "limited_joints": [
+      3
+    ],
+    "full_closed_loop_hardware_replay": false
+  },
+  "simulated_feedback_delay_cases": [
+    {
+      "feedback_delay_ms": 0,
+      "plant_response_fraction_per_tick": 1.0,
+      "peak_reference_rad_s": 1.4999999999986358,
+      "governed_segments": 0,
+      "max_reference_lead_deg": 4.297183463477266,
+      "settled_s": 2.7054
+    },
+    {
+      "feedback_delay_ms": 0,
+      "plant_response_fraction_per_tick": 0.5,
+      "peak_reference_rad_s": 1.2636051288785966,
+      "governed_segments": 25,
+      "max_reference_lead_deg": 7.09668342868491,
+      "settled_s": 3.507
+    },
+    {
+      "feedback_delay_ms": 0,
+      "plant_response_fraction_per_tick": 0.2,
+      "peak_reference_rad_s": 0.75,
+      "governed_segments": 74,
+      "max_reference_lead_deg": 8.632403197777991,
+      "settled_s": 7.014
+    },
+    {
+      "feedback_delay_ms": 50,
+      "plant_response_fraction_per_tick": 1.0,
+      "peak_reference_rad_s": 1.0499999999999998,
+      "governed_segments": 36,
+      "max_reference_lead_deg": 5.801197675699589,
+      "settled_s": 3.1563
+    },
+    {
+      "feedback_delay_ms": 50,
+      "plant_response_fraction_per_tick": 0.5,
+      "peak_reference_rad_s": 0.8272546762221364,
+      "governed_segments": 53,
+      "max_reference_lead_deg": 6.823251331933056,
+      "settled_s": 4.3086
+    },
+    {
+      "feedback_delay_ms": 50,
+      "plant_response_fraction_per_tick": 0.2,
+      "peak_reference_rad_s": 0.6000000000000001,
+      "governed_segments": 97,
+      "max_reference_lead_deg": 8.248681469894839,
+      "settled_s": 7.9658999999999995
+    },
+    {
+      "feedback_delay_ms": 100,
+      "plant_response_fraction_per_tick": 1.0,
+      "peak_reference_rad_s": 0.7859025125740289,
+      "governed_segments": 62,
+      "max_reference_lead_deg": 6.324616215534737,
+      "settled_s": 4.0581
+    },
+    {
+      "feedback_delay_ms": 100,
+      "plant_response_fraction_per_tick": 0.5,
+      "peak_reference_rad_s": 0.6328801439990901,
+      "governed_segments": 78,
+      "max_reference_lead_deg": 6.894173615799167,
+      "settled_s": 5.2604999999999995
+    },
+    {
+      "feedback_delay_ms": 100,
+      "plant_response_fraction_per_tick": 0.2,
+      "peak_reference_rad_s": 0.5250000000000001,
+      "governed_segments": 119,
+      "max_reference_lead_deg": 8.064530279548016,
+      "settled_s": 8.9178
+    }
+  ],
+  "baseline_100ms_old_new_max_difference_rad": 0,
+  "source_sha256": {
+    "teleoperation/smooth_follow.py": "d614e9dfc7cb29cd42e9185d7900a697085cfa6109a04751265a15d364fa7723",
+    "teleoperation/dual_arm_direct.py": "1c2e41fc86f8def53617da75d8ad914833ecb7ec0f076b50c5a1af67ffce68ca",
+    "teleoperation/capture_pilot.py": "2bfcb6757fb5b00fd5611345603ccba6c88b583e74fcb6ce54dde5c4ae2229a3",
+    "teleoperation/command_inputs.py": "20f5007e7d67d705064456ed6a0930719e64d7ec0b899c04e66cd4189988decf",
+    "teleoperation/run_capture_left_bread_adaptive_audio.sh": "ce4f69494a1fadb95a4112a3caa4b8410ef852517b71218e35bbf93b8465f83b"
+  },
+  "limitations": [
+    "J3 check is a single recorded state, not a full hardware replay.",
+    "Simple response models do not represent actual robot dynamics or establish physical safety.",
+    "Controller execution timing, collisions and 50ms performance require on-site validation."
+  ]
+}

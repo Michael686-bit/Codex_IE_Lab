@@ -1,0 +1,152 @@
+{
+  "input_policy": "new_since_last_accepted_command_v1",
+  "replay_scope": "per-gap input eligibility only",
+  "motion_trajectory_validation_performed": false,
+  "hardware_execution": false,
+  "decision_time_margin_ms": 1.0,
+  "runs": [
+    {
+      "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261113_143541_2468404",
+      "source_sample_sha256": "319431720a37a02f5935e43f141e75b3fb005558296408e8f80707d936e86c92",
+      "original_mode": "smooth",
+      "original_speed_cap_rad_s": 1.0,
+      "accepted_follow_commands": 430,
+      "long_gaps": []
+    },
+    {
+      "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261113_153924_2813680",
+      "source_sample_sha256": "d7c754d81ab03e0bca6210314bada88bd25402b344027c596143a03f2c2371fe",
+      "original_mode": "smooth",
+      "original_speed_cap_rad_s": 1.5,
+      "accepted_follow_commands": 543,
+      "long_gaps": [
+        {
+          "previous_command": 201,
+          "next_command": 202,
+          "actual_gap_ms": 154.132703,
+          "next_command_log_line": 13622,
+          "input_eligibility": {
+            "eligible_at_ms": 102.467795,
+            "feedback_age_ms": 19.952128,
+            "gp_age_ms": 6.486365,
+            "sample_id": 6604,
+            "sample_log_line": 13609
+          }
+        },
+        {
+          "previous_command": 212,
+          "next_command": 213,
+          "actual_gap_ms": 185.06649,
+          "next_command_log_line": 13898,
+          "input_eligibility": {
+            "eligible_at_ms": 102.799638,
+            "feedback_age_ms": 107.265536,
+            "gp_age_ms": 2.37942,
+            "sample_id": 6728,
+            "sample_log_line": 13879
+          }
+        },
+        {
+          "previous_command": 299,
+          "next_command": 300,
+          "actual_gap_ms": 154.865072,
+          "next_command_log_line": 16980,
+          "input_eligibility": {
+            "eligible_at_ms": 103.286111,
+            "feedback_age_ms": 16.30976,
+            "gp_age_ms": 1.082244,
+            "sample_id": 8185,
+            "sample_log_line": 16967
+          }
+        },
+        {
+          "previous_command": 461,
+          "next_command": 462,
+          "actual_gap_ms": 154.854921,
+          "next_command_log_line": 20742,
+          "input_eligibility": {
+            "eligible_at_ms": 103.197599,
+            "feedback_age_ms": 82.8224,
+            "gp_age_ms": 10.039996,
+            "sample_id": 9904,
+            "sample_log_line": 20729
+          }
+        }
+      ]
+    },
+    {
+      "run": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261113_155032_2876838",
+      "source_sample_sha256": "a0584e7ee13624e7e874b9b8093ac8aefc2041260ff0bf0d7e0d1c324674cc50",
+      "original_mode": "smooth",
+      "original_speed_cap_rad_s": 1.0,
+      "accepted_follow_commands": 399,
+      "long_gaps": [
+        {
+          "previous_command": 27,
+          "next_command": 28,
+          "actual_gap_ms": 207.018713,
+          "next_command_log_line": 2298,
+          "input_eligibility": {
+            "eligible_at_ms": 103.337389,
+            "feedback_age_ms": 40.498944,
+            "gp_age_ms": 10.094878,
+            "sample_id": 1111,
+            "sample_log_line": 2275
+          }
+        },
+        {
+          "previous_command": 130,
+          "next_command": 131,
+          "actual_gap_ms": 155.100049,
+          "next_command_log_line": 4712,
+          "input_eligibility": {
+            "eligible_at_ms": 102.91355,
+            "feedback_age_ms": 43.065344,
+            "gp_age_ms": 10.148318,
+            "sample_id": 2220,
+            "sample_log_line": 4699
+          }
+        },
+        {
+          "previous_command": 202,
+          "next_command": 203,
+          "actual_gap_ms": 154.562072,
+          "next_command_log_line": 6398,
+          "input_eligibility": {
+            "eligible_at_ms": 102.893721,
+            "feedback_age_ms": 43.09248,
+            "gp_age_ms": 10.070348,
+            "sample_id": 2991,
+            "sample_log_line": 6385
+          }
+        },
+        {
+          "previous_command": 321,
+          "next_command": 322,
+          "actual_gap_ms": 154.269774,
+          "next_command_log_line": 9150,
+          "input_eligibility": {
+            "eligible_at_ms": 102.641144,
+            "feedback_age_ms": 15.016192,
+            "gp_age_ms": 5.200082,
+            "sample_id": 4248,
+            "sample_log_line": 9137
+          }
+        },
+        {
+          "previous_command": 335,
+          "next_command": 336,
+          "actual_gap_ms": 164.929525,
+          "next_command_log_line": 9500,
+          "input_eligibility": {
+            "eligible_at_ms": 103.069386,
+            "feedback_age_ms": 34.826752,
+            "gp_age_ms": 0.659018,
+            "sample_id": 4408,
+            "sample_log_line": 9485
+          }
+        }
+      ]
+    }
+  ]
+}

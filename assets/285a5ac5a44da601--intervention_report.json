@@ -1,0 +1,14 @@
+{
+  "schema": "g1_lora_intervention/1",
+  "session_id": "b53d12f4908f4012a6dd6a3fada4f6fa",
+  "task_result": "interrupted",
+  "errors": [
+    "InterruptedError: 启动已取消"
+  ],
+  "completed": false,
+  "original_scripts_modified": false,
+  "training_ready": false,
+  "raw_location": "/home/galbot/vla_capture/data/capture_sessions/b53d12f4908f4012a6dd6a3fada4f6fa/episode_000001",
+  "phase_count": 0,
+  "segments": []
+}

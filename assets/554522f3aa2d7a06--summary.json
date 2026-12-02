@@ -1,0 +1,97 @@
+{
+  "source": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_gpu0_trajectory/runs/bread-lora-r16-fourview-gpu0-20k-20261105/validation/step_018000.json",
+  "source_sha256": "3069055cb540c885dfd7bd99436efb548156152e4208a14bcf5da8593bbc72d9",
+  "checkpoint_step": 18000,
+  "validation_episodes": 8,
+  "trajectory_windows": 64,
+  "fixed_seeds_per_window": 2,
+  "predictions": 128,
+  "dt_s": 0.1,
+  "horizon": 50,
+  "scope": "fixed validation episodes/noises; raw full50 actions; no clipping/filtering; test set unused",
+  "reference_semantics": "SDK-accepted recorded demonstration action targets; not measured execution positions",
+  "prediction_semantics": "saved raw 18K model actions, not smoothed or clipped",
+  "planned_semantics": "offline fixed-5-second planner using zero assumed starting joint velocity; not live execution",
+  "overall_joint_mae_deg": 5.223345807212433,
+  "overall_gripper_mae_mm": 9.736280787056728,
+  "gripper_out_of_range_rate": 0.153125,
+  "phase_metrics": [
+    {
+      "time_s": "0.0-0.9",
+      "joint_mae_deg": 1.8822970848897511,
+      "gripper_mae_mm": 6.759290284414021
+    },
+    {
+      "time_s": "1.0-2.9",
+      "joint_mae_deg": 5.347908208657917,
+      "gripper_mae_mm": 9.26115141796231
+    },
+    {
+      "time_s": "3.0-4.9",
+      "joint_mae_deg": 6.769307766928295,
+      "gripper_mae_mm": 11.6999054074725
+    }
+  ],
+  "sample_A": {
+    "ref": [
+      2,
+      773,
+      4,
+      "episode_000006"
+    ],
+    "bundle": "bread_left8_20261104_195554",
+    "seed": 165,
+    "selection": "64 个起点按关节误差排序的中位附近",
+    "mean_joint_mae_deg": 4.83337056984585,
+    "per_joint_mae_deg": [
+      3.4066181153407125,
+      4.522507715897743,
+      3.9665652736198247,
+      6.03738097266999,
+      9.704344530284441,
+      2.5738114422937675,
+      3.622365938814474
+    ],
+    "gripper_mae_mm": 1.3876095414161682,
+    "reference_gripper_range_mm": 0.0,
+    "prediction_gripper_outside_0_100_ratio": 0.36,
+    "offline_plan_start_velocity_assumed_zero": true,
+    "offline_plan_fit_max_error_rad": 0.08801915488052392,
+    "offline_plan_gripper_first_below_50mm_s": null,
+    "png": "sample_A_joint_median.png",
+    "csv": "sample_A_joint_median.csv",
+    "reference_first_below_50mm_s": null,
+    "prediction_first_below_50mm_s": null
+  },
+  "sample_B": {
+    "ref": [
+      5,
+      1408,
+      8,
+      "episode_000010"
+    ],
+    "bundle": "bread_left8_20261105_101401",
+    "seed": 165,
+    "selection": "夹爪变化至少 20 mm 的样本中，关节误差取中位附近",
+    "mean_joint_mae_deg": 4.702270943708926,
+    "per_joint_mae_deg": [
+      7.4282095929821255,
+      3.518958061525849,
+      6.027071620673342,
+      7.638198226560944,
+      2.667051310880094,
+      4.3766878899484984,
+      1.2597199033916224
+    ],
+    "gripper_mae_mm": 34.14476337027736,
+    "reference_gripper_range_mm": 96.41577210277319,
+    "prediction_gripper_outside_0_100_ratio": 0.22,
+    "offline_plan_start_velocity_assumed_zero": true,
+    "offline_plan_fit_max_error_rad": 0.054750587916198024,
+    "offline_plan_gripper_first_below_50mm_s": 3.7,
+    "png": "sample_B_gripper_motion.png",
+    "csv": "sample_B_gripper_motion.csv",
+    "reference_first_below_50mm_s": 4.9,
+    "prediction_first_below_50mm_s": 3.2
+  }
+}

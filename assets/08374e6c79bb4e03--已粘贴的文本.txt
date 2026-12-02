@@ -1,0 +1,3 @@
+cn01-igb7130-a@cn01-igb7130-a-HP-ZBook-X-G1i-16-inch-Mobile-Workstation-PC:~/Documents$ hostname -I
+10.175.149.11 10.70.1.59 172.28.60.18 2408:8448:2620:2155:9eba:5e79:64f0:df04 2408:8448:2620:2155:230b:98ae:1ec1:1c9c
+cn01-igb7130-a@cn01-igb7130-a-HP-ZBook-X-G1i-16-inch-Mobile-Workstation-PC:~/Documents$

@@ -1351,6 +1351,11 @@ def preserve_assets(previous: Path, output: Path, store: AssetStore) -> int:
     count = 0
     for asset in read_json(previous / "catalog/assets.json", {}).get("assets", []):
         if asset["asset_id"] in store.records:
+            current = store.records[asset["asset_id"]]
+            if current["sha256"] != asset["sha256"]:
+                raise RuntimeError("Asset ID collision with a different SHA-256")
+            for key in ("original_names", "source_references", "thread_ids"):
+                current[key].update(asset.get(key, []))
             continue
         source = (previous / asset["path"]).resolve()
         if not source.is_relative_to(previous) or not source.is_file():
@@ -1370,6 +1375,64 @@ def preserve_assets(previous: Path, output: Path, store: AssetStore) -> int:
     return count
 
 
+def preserve_previous_thread_links(
+    previous: Path, output: Path, rows: list[dict[str, Any]], store: AssetStore
+) -> tuple[int, int]:
+    """Keep links to previously archived assets if the source has since disappeared."""
+    index = previous / "catalog" / "threads.csv"
+    if not index.is_file():
+        raise RuntimeError("Previous archive index is missing")
+    with index.open(encoding="utf-8", newline="") as stream:
+        previous_rows = {row["thread_id"]: row for row in csv.DictReader(stream)}
+    current_rows = {str(row["thread_id"]): row for row in rows}
+    absent = previous_rows.keys() - current_rows.keys()
+    if absent:
+        raise RuntimeError(f"Previous archive has {len(absent)} threads missing from the new index")
+    link_pattern = re.compile(r"!?\[[^\]]*\]\((<?\.\./\.\./assets/[^)]+)\)")
+    thread_count = link_count = 0
+    for thread_id, old_row in previous_rows.items():
+        row = current_rows[thread_id]
+        old_path = (previous / old_row["file"]).resolve()
+        new_path = (output / row["file"]).resolve()
+        if not old_path.is_relative_to(previous) or not new_path.is_relative_to(output):
+            raise RuntimeError("Thread path escaped the archive")
+        if not old_path.is_file() or not new_path.is_file():
+            raise RuntimeError(f"A thread archive is missing: {thread_id}")
+        old_text = old_path.read_text(encoding="utf-8")
+        new_text = new_path.read_text(encoding="utf-8")
+
+        def references(text: str) -> dict[str, bool]:
+            result: dict[str, bool] = {}
+            for match in link_pattern.finditer(text):
+                target = urllib.parse.unquote(match.group(1).strip("<>").split("#", 1)[0])
+                asset_id = Path(target).name[:16]
+                if asset_id in store.records:
+                    result[asset_id] = result.get(asset_id, False) or match.group(0).startswith("!")
+            return result
+
+        old_refs = references(old_text)
+        missing_refs = old_refs.keys() - references(new_text).keys()
+        if not missing_refs:
+            continue
+        additions = ["", "## 此前归档的附件补充", "", "以下资源在此前归档中与此对话关联，原始引用现已不可读取：", ""]
+        for asset_id in sorted(missing_refs):
+            asset = store.records[asset_id]
+            relative = os.path.relpath(output / asset["path"], start=new_path.parent)
+            link = quote_relative_path(relative)
+            label = str(asset["filename"]).replace("[", "(").replace("]", ")")
+            additions.extend([f"{'!' if old_refs[asset_id] else ''}[{label}]({link})", ""])
+            asset["thread_ids"].add(thread_id)
+            asset["reference_count"] += 1
+            store._mention(thread_id=thread_id, turn_id="previous-archive", kind="previous_archive_link", source="previous-archive/" + asset_id, status="archived", asset_id=asset_id)
+        content = new_text.rstrip() + "\n" + "\n".join(additions).rstrip() + "\n"
+        new_path.write_text(content, encoding="utf-8")
+        row["sha256"] = hashlib.sha256(content.encode("utf-8")).hexdigest()
+        row["asset_count"] = int(row["asset_count"]) + len(missing_refs)
+        thread_count += 1
+        link_count += len(missing_refs)
+    return thread_count, link_count
+
+
 def write_json(path: Path, value: Any) -> None:
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -1383,7 +1446,7 @@ def write_sync_report(
     mentions: list[dict[str, Any]],
 ) -> None:
     status_counts = Counter(str(item.get("status") or "unknown") for item in mentions)
-    missing = [item for item in mentions if item.get("status") not in {"archived", "outside_allowed_root", "unsupported_type", "excluded_sensitive"}]
+    missing = [item for item in mentions if item.get("status") not in {"archived", "outside_allowed_root", "unsupported_type", "excluded_sensitive", "orphan_unassociated"}]
     lines = [
         "# Codex 对话归档同步报告",
         "",
@@ -1656,6 +1719,14 @@ def main() -> int:
         link_collector=link_collector,
     )
 
+    preserved_link_threads = preserved_link_count = 0
+    if args.previous_archive:
+        previous = args.previous_archive.resolve()
+        preserve_assets(previous, output, asset_store)
+        preserved_link_threads, preserved_link_count = preserve_previous_thread_links(
+            previous, output, index_rows, asset_store
+        )
+
     fieldnames = [
         "thread_id",
         "title",
@@ -1675,8 +1746,6 @@ def main() -> int:
         writer.writeheader()
         writer.writerows(index_rows)
 
-    if args.previous_archive:
-        preserve_assets(args.previous_archive.resolve(), output, asset_store)
     assets = asset_store.finalize()
     for asset_id, text in asset_store.text_sources.items():
         record = asset_store.records.get(asset_id)
@@ -1756,6 +1825,8 @@ def main() -> int:
         "asset_count": asset_summary["asset_count"],
         "asset_bytes": asset_summary["bytes"],
         "asset_reference_count": asset_summary["mention_count"],
+        "preserved_link_thread_count": preserved_link_threads,
+        "preserved_link_count": preserved_link_count,
         "unresolved_reference_count": sum(1 for item in asset_store.mentions if item.get("status") != "archived"),
         "visualization_count": asset_summary["visualization_count"],
         "orphan_attachment_count": asset_summary["orphan_attachment_count"],

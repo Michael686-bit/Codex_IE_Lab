@@ -1,0 +1,12 @@
+{
+  "seed": 0,
+  "success": true,
+  "sim_seconds": 5.32,
+  "control_dt": 0.04,
+  "stride": 1,
+  "start_continuous_within_3mm_of_axis_s": 1.48,
+  "net_turns_projected_on_bolt_axis_within_3mm": -6.244058653549143,
+  "total_orientation_path_revolutions_entire_episode": 7.010328590863806,
+  "axial_advance_mm_within_3mm": 14.576620070625466,
+  "sample_count": 134
+}

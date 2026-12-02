@@ -1,0 +1,57 @@
+{
+  "schema": "s1.left.teleop.v1",
+  "joint_names": [
+    "left_arm_joint1",
+    "left_arm_joint2",
+    "left_arm_joint3",
+    "left_arm_joint4",
+    "left_arm_joint5",
+    "left_arm_joint6",
+    "left_arm_joint7"
+  ],
+  "evidence": "Calibrated G1/S1 same-name revolute axes compared in their respective arm-base frames. Relative joint-angle changes at clutch engagement.",
+  "source_sha256": {
+    "gp001_g1_profile": "46bdfc1c9aad3b48515dea5aa4085a764b1cac172f0130ed607f7f64e67cd486",
+    "g1_urdf": "b9c18f055dc9989423734a672a6276dc3545e448429580c128a0bfab07cea504",
+    "s1_urdf": "e9f88a770b8a548c5b01124c838bcc005e5f0a42d0fe3f79e776c2419de11755"
+  },
+  "control": {
+    "master_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "direction": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1
+    ],
+    "scale": 1.0,
+    "lower": [
+      -2.9409200612200848,
+      -1.9808200612200852,
+      -2.923420061220085,
+      -2.5918,
+      -2.923420061220085,
+      -0.759220061220085,
+      -1.5620200612200852
+    ],
+    "upper": [
+      2.9409200612200848,
+      1.7191200612200852,
+      2.923420061220085,
+      1.8938,
+      2.923420061220085,
+      0.759220061220085,
+      1.5620200612200852
+    ]
+  }
+}

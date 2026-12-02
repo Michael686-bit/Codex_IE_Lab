@@ -1,0 +1,58 @@
+{
+  "hardware_execution": false,
+  "simulation": {
+    "joint": "left_arm_joint1",
+    "start_rad": 0.0,
+    "target_rad": 2.5,
+    "sample_interval_s": 0.1001,
+    "trajectory_segment_s": 0.1,
+    "reference_acceleration_rad_s2": 1.0,
+    "next_endpoint_feedback_window_deg": 12.0,
+    "hard_tracking_error_deg": 15.0,
+    "results": [
+      {
+        "mode": "braking",
+        "speed_cap_rad_s": 1.5,
+        "response_fraction_per_tick": 1.0,
+        "peak_reference_speed_rad_s": 0.5990658503983468,
+        "settled_reference_and_simulated_pose_s": 4.8048
+      },
+      {
+        "mode": "tracking",
+        "speed_cap_rad_s": 1.5,
+        "response_fraction_per_tick": 1.0,
+        "peak_reference_speed_rad_s": 1.4999999999986358,
+        "settled_reference_and_simulated_pose_s": 3.2032
+      },
+      {
+        "mode": "tracking",
+        "speed_cap_rad_s": 1.5,
+        "response_fraction_per_tick": 0.8,
+        "peak_reference_speed_rad_s": 1.4999999999986358,
+        "settled_reference_and_simulated_pose_s": 3.6035999999999997
+      },
+      {
+        "mode": "tracking",
+        "speed_cap_rad_s": 1.5,
+        "response_fraction_per_tick": 0.5,
+        "peak_reference_speed_rad_s": 1.0999999999999999,
+        "settled_reference_and_simulated_pose_s": 4.8048
+      }
+    ]
+  },
+  "stable_input_policy_retained": "new_since_last_accepted_command_v1",
+  "stable_real_run": {
+    "run": "dual_arm_capture_20261114_100528_376100",
+    "accepted_follow_commands": 596,
+    "max_publish_interval_ms": 113.433487,
+    "intervals_above_150ms": 0
+  },
+  "source_sha256": {
+    "teleoperation/smooth_follow.py": "bf93612bac0c5b515ff9d42fb7baa907d47ddafe8c23b84973a90ec4462d6a66",
+    "teleoperation/command_inputs.py": "20f5007e7d67d705064456ed6a0930719e64d7ec0b899c04e66cd4189988decf",
+    "teleoperation/dual_arm_direct.py": "c3a10238c6b8fd295238e1d44c26268e50b2e6803847bfb3df7e6512b6f67e06",
+    "teleoperation/capture_pilot.py": "6816dd34620f95d2e35e18cd00231bd3eff8db4b9ad368591d45ef3546c22c3a",
+    "teleoperation/run_capture_left_bread.sh": "daeeed6bb03b2013095d1f0ff7f9bed7219bf9dd7a424e4ce154eed082e03111",
+    "teleoperation/dual_arm_direct_profile.json": "46bdfc1c9aad3b48515dea5aa4085a764b1cac172f0130ed607f7f64e67cd486"
+  }
+}

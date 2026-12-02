@@ -1,0 +1,34 @@
+arm_joint3": 0.00037151097785681486, "right_arm_joint4": -2.3968450477696024e-05, "right_arm_joint5": 0.0, "right_arm_joint6": 0.00011984225420746952, "right_arm_joint7": 0.0, "head_joint1": -1.1984225238848012e-05, "head_joint2": -0.0010785802733153105, "torso_lift_joint1": 1.9669532775878906e-05}}, "g1_timing": {"period_ms": 50.0, "accepted_intervals": 6191, "median_ms": 56.141147, "p95_ms": 60.552026, "max_ms": 111.515703, "over_100ms": 4, "feedback_read_to_submit_ms": {"count": 6198, "median": 1.2197405, "p95": 1.528436}, "submit_interval_ms": {"count": 6191, "median": 56.921896, "p95": 59.521704}, "following_cycles": 6210, "following_cycles_without_arm_receipt": 12}, "sdk_accepted_left_gripper_commands": 240, "open_zero_recheck_counts": {"abnormal": 1}, "stop_outcome": "confirmed", "status": "incomplete", "stop_confirmed": true, "left_gripper_hold_confirmed": true, "capture_status": "incomplete", "episode_progress": {"ended": 7, "ended_with_actions": 7, "cancelled": 1, "interrupted": 0, "empty": 0, "target_basis": "ended_with_actions", "target": 40, "target_reached": false}}
+{"kind": "result", "schema": "s1.live.session/1", "mode": "capture", "sdk_accepted_trajectories": 6198, "phase": "teleop_session", "tracking": "absolute-50ms-c", "wrist_j1_1p5": true, "tracking_limits": {"joint_names": ["left_arm_joint1", "left_arm_joint2", "left_arm_joint3", "left_arm_joint4", "left_arm_joint5", "left_arm_joint6", "left_arm_joint7"], "speed_rad_s": [1.5, 1.5, 1.5, 1.5, 2.25, 2.25, 2.25], "max_acquisition_lead_ms": 12.0, "alignment_accel_rad_s2": [1.5, 1.5, 1.5, 1.5, 2.25, 2.25, 2.25], "follow_accel_rad_s2": [1.5, 1.5, 1.8, 1.8, 2.25, 2.25, 2.25], "alignment_samples": 3, "alignment_error_deg": 3.0000000000000004, "alignment_velocity_error_rad_s": 0.2, "measured_instant_rad_s": [1.74, 1.8, 1.8, 1.8, 2.61, 2.61, 2.61], "measured_sustained_rad_s": [1.65, 1.65, 1.65, 1.65, 2.475, 2.475, 2.475], "sustained_ms": 150}, "mapping": {"type": "absolute", "scale": 1.0, "direction": [1, 1, 1, 1, 1, -1, 1], "offset_rad": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]}, "left_trigger_gripper": {"group": "left_gripper", "closed_m": 0.0, "open_m": 0.12, "velocity_m_s": 0.06, "effort_nm": 5.0}, "recheck_open_zero": true, "reason": "stationary feedback timed out: left_gripper hold not verified at the requested opening", "stillness": {"blocking_check": "left_gripper hold not verified at the requested opening", "samples": 47, "window_resets": 47, "last_reset": "left_gripper hold not verified at the requested opening", "required_dwell_ms": 350, "trajectories": {"left_arm": "COMPLETED", "right_arm": "COMPLETED", "head": "COMPLETED", "torso": "COMPLETED"}, "cached_left_controller": "left_arm_pvt_ctrl", "base_linear_m_s": [0.0, 0.0, 0.0], "base_angular_rad_s": [0.0, 0.0, 0.0], "grippers": {"left": {"width": 0.043, "velocity": 5.249102041125297e-05, "is_moving": false}, "right": {"width": 0.0495, "velocity": -5.247462540864944e-05, "is_moving": false}}, "joint_velocity": {"left_arm_joint1": -9.58738019107841e-05, "left_arm_joint2": -0.00011984225420746952, "left_arm_joint3": 0.0, "left_arm_joint4": -0.00016777915880084038, "left_arm_joint5": 4.793690095539205e-05, "left_arm_joint6": 0.0, "left_arm_joint7": 0.00027563716867007315, "right_arm_joint1": 0.00016777915880084038, "right_arm_joint2": -3.5952674807049334e-05, "right_arm_joint3": 0.00037151097785681486, "right_arm_joint4": -2.3968450477696024e-05, "right_arm_joint5": 0.0, "right_arm_joint6": 0.00011984225420746952, "right_arm_joint7": 0.0, "head_joint1": -1.1984225238848012e-05, "head_joint2": -0.0010785802733153105, "torso_lift_joint1": 1.9669532775878906e-05}}, "g1_timing": {"period_ms": 50.0, "accepted_intervals": 6191, "median_ms": 56.141147, "p95_ms": 60.552026, "max_ms": 111.515703, "over_100ms": 4, "feedback_read_to_submit_ms": {"count": 6198, "median": 1.2197405, "p95": 1.528436}, "submit_interval_ms": {"count": 6191, "median": 56.921896, "p95": 59.521704}, "following_cycles": 6210, "following_cycles_without_arm_receipt": 12}, "sdk_accepted_left_gripper_commands": 240, "open_zero_recheck_counts": {"abnormal": 1}, "stop_outcome": "confirmed", "status": "incomplete", "stop_confirmed": true, "left_gripper_hold_confirmed": true, "capture_status": "incomplete", "episode_progress": {"ended": 7, "ended_with_actions": 7, "cancelled": 1, "interrupted": 0, "empty": 0, "target_basis": "ended_with_actions", "target": 40, "target_reached": false}}
+lsy03@lsy03-System-Product-Name:~/文档/ChatGPT/VLA G1 项目/g1_bread_dualteacher1315$ \
+
+帮我查一下这个是什么问题
+
+
+
+
+
+
+
+10:05
+
+
+
+
+
+
+用时 2分钟 33秒
+
+这次是左夹爪保持确认超时，发生在遥操作运行期间。程序尝试让夹爪保持当前开度，但在约 2.5 秒内的 47 次检查都没有通过保持确认，因此结束了会话。
+
+随后程序执行收尾停机，手臂停止和左夹爪保持都已确认。收尾时左夹爪的目标开度和反馈开度都是 43.0 mm，底盘速度反馈为零。
+
+我对照了真机上这次会话的记录，停机前后的情况是：
+- 10:04:05.403，SDK 最后一次受理左夹爪的跟随目标为 0 mm。这条回执表示命令被受理。
+- 10:04:08.036 起，已保存的夹爪反馈为 43.0 mm。最后一帧在 10:04:09.123，同样报告 43.0 mm，且 is_moving=false。
+- 随后的保持检查没有连续通过。这个检查要求夹爪反馈时间戳更新、反馈开度与当次保持目标相差不超过 0.7 mm，并满足持续稳定时间。[保持确认逻辑 (line 341)](/home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/robot.py:341)
+目前无法确定是哪一项条件导致了首次保持确认失败。 记录里没有保存那一次保持命令的目标开度及检查过程中的逐帧时间戳。前面跟随时受理的 0 mm 和收尾时重新设置的 43 mm，也不能代替首次保持命令的目标值。因此，现有记录还不足以判断是开度偏差、反馈时间戳问题，还是两者同时出现。
+
+另外，10:01:14 曾出现一次夹爪满开时反馈跳到零的异常。复读仍为零且报告运动中，程序短暂进入夹爪保护，随后在 10:01:15 恢复跟随。它发生在最终退出约 3 分钟前，现有记录不足以确定两者有直接关系。
+
+采集数据方面，7 条录制窗口已正常结束，另有 1 条被取消。我核对了各窗口的动作计数，以及相机和遥测文件的条数、索引偏移和文件长度，均与记录清单一致。整场会话因异常退出标记为 incomplete，相机同步和训练可用性尚未验证。数据仍保存在 S1 的 /home/galbot/ie_lab/data/s1_live_teleop/s1_20261127_095431_e04ea846/。

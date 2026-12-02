@@ -1,0 +1,658 @@
+{
+  "schema_version": "s1_assistant_visual_review_v1",
+  "status": "assistant_visual_review_complete",
+  "reviewer": "assistant_visual_review",
+  "method": {
+    "whole_timeline_sampling_hz": 1,
+    "dense_boundary_sampling_hz": "2–4",
+    "cameras": [
+      "main",
+      "left_wrist",
+      "right_wrist"
+    ],
+    "boundary_note": "动作边界为画面复核后的近似值，非逐帧人工真值；不确定度逐段给出。",
+    "not_verified": [
+      "拍照触发事件",
+      "物料类别与目标料箱规则",
+      "源传感器物理时钟同步"
+    ]
+  },
+  "samples": [
+    {
+      "id": "s1_103243",
+      "source_episode": "20261028_103243_307_b733942664054ece96e34ec32f359273",
+      "robot_identity": {
+        "series": "S1",
+        "urdf_robot_name": "galbot_s1"
+      },
+      "duration_s": 37.266666666666666,
+      "fps": 30,
+      "task_success": "unknown",
+      "notes": [
+        "约 33.0–33.5 秒之间可见包装物离开右夹爪，随后料箱内可见物体；无法据画面确认料箱类别是否正确。",
+        "不能从视频确认是否触发拍照，不将持物展示写成拍照成功。"
+      ],
+      "reviewed_segments": [
+        {
+          "review_id": "s1_103243_r01",
+          "start_s": 0,
+          "end_s": 4,
+          "start_frame": 0,
+          "end_frame_exclusive": 120,
+          "caption_zh": "左夹爪靠近并夹住蓝色料箱边缘，将料箱提起。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "left_wrist@2.5",
+            "left_wrist@3.0",
+            "main@4.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103243_r02",
+          "start_s": 4,
+          "end_s": 6.8,
+          "start_frame": 120,
+          "end_frame_exclusive": 204,
+          "caption_zh": "左手将蓝色料箱移至桌面中部，放下后松开。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "main@5.0",
+            "left_wrist@6.5",
+            "main@7.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103243_r03",
+          "start_s": 6.8,
+          "end_s": 15,
+          "start_frame": 204,
+          "end_frame_exclusive": 450,
+          "caption_zh": "左手撤离料箱，机器人视角向右转至分格料盘。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 1.0,
+          "evidence": [
+            "main@8.0",
+            "main@11.0",
+            "main@14.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103243_r04",
+          "start_s": 15,
+          "end_s": 24.9,
+          "start_frame": 450,
+          "end_frame_exclusive": 747,
+          "caption_zh": "右手伸入分格料盘，夹取一件银灰色包装物并抬起。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "right_wrist@19.0",
+            "right_wrist@24.5",
+            "right_wrist@25.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103243_r05",
+          "start_s": 24.9,
+          "end_s": 27.2,
+          "start_frame": 747,
+          "end_frame_exclusive": 816,
+          "caption_zh": "右手将包装物保持在料盘上方，调整持物姿态。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "right_wrist@25.0",
+            "right_wrist@26.0",
+            "right_wrist@27.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103243_r06",
+          "start_s": 27.2,
+          "end_s": 31.5,
+          "start_frame": 816,
+          "end_frame_exclusive": 945,
+          "caption_zh": "机器人视角向左转回，右手持物移向蓝色料箱。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "main@28.0",
+            "main@30.0",
+            "right_wrist@31.5"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103243_r07",
+          "start_s": 31.5,
+          "end_s": 33.5,
+          "start_frame": 945,
+          "end_frame_exclusive": 1005,
+          "caption_zh": "右手将包装物送入蓝色料箱并松开。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "right_wrist@33.0",
+            "right_wrist@33.5",
+            "main@34.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103243_r08",
+          "start_s": 33.5,
+          "end_s": 37.266666666666666,
+          "start_frame": 1005,
+          "end_frame_exclusive": 1118,
+          "caption_zh": "右手空爪撤离料箱并回到抬起的位置。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "main@35.0",
+            "right_wrist@35.0",
+            "main@37.0"
+          ],
+          "review_status": "assistant_reviewed"
+        }
+      ],
+      "auto_source": "raw_auto/s1_103243.json",
+      "input_sha256": {
+        "main": "57e88ba51148d4f3cbbf189ba0c5ab900b38c6fc1a221185aa1843fbe8110ba4",
+        "left_wrist": "c48201fe77032b5b2bc0cd4cd98e7382506d33b2c8f12c596090afb1082c195d",
+        "right_wrist": "17dfd7bb1b49aabaf474133a50b56c23bac8078c345984c17ce3c24fa6a6aaf5"
+      },
+      "auto_segment_count": 7,
+      "reviewed_segment_count": 8,
+      "model_revisions": {
+        "tempseg": {
+          "repo": "nvidia/Flora-TempSeg",
+          "revision": "114a1076f70eb53f4a58ac045505db3087e79347",
+          "sha256": "1d80fe544e4cd1a7ff6b0ea4be71e988972408dab81d4c8af72e3a628739d6c3",
+          "repo_env": "FLORA_TEMPSEG_REPO"
+        },
+        "captioner": {
+          "repo": "nvidia/Flora-Captioner",
+          "revision": "fef0bbfe11829ca7f3539d58da7a6a2c2f109dc6",
+          "source_manifest_identity": "2ab6cafd286df7f446bfb84fbc4af7c54773d5e890dd277ac5a0453d0d4fb778",
+          "repo_env": "FLORA_CAPTIONER_REPO"
+        },
+        "tempseg_base": {
+          "repo": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": {
+        "tempseg": "native BF16 with FP32 LoRA/GDN",
+        "captioner": "experimental NF4 double; visual, lm_head and GDN retained"
+      },
+      "audit_decisions": [
+        {
+          "sample_id": "s1_103243",
+          "auto_index": 1,
+          "auto_start_s": 0.0,
+          "auto_end_s": 4.0,
+          "auto_caption_en": "Pick up the blue bin from the left table with the left hand.",
+          "auto_status": "complete",
+          "decision": "accept_semantics",
+          "reason_zh": "与左腕和头部画面一致：先夹住并提起料箱；保留原区间。",
+          "reviewed_ids": [
+            "s1_103243_r01"
+          ]
+        },
+        {
+          "sample_id": "s1_103243",
+          "auto_index": 2,
+          "auto_start_s": 4.0,
+          "auto_end_s": 6.8,
+          "auto_caption_en": "Put the blue bin in the center of the table with the left hand.",
+          "auto_status": "complete",
+          "decision": "accept_semantics",
+          "reason_zh": "与料箱移到桌面中部并松开的画面一致。",
+          "reviewed_ids": [
+            "s1_103243_r02"
+          ]
+        },
+        {
+          "sample_id": "s1_103243",
+          "auto_index": 3,
+          "auto_start_s": 6.8,
+          "auto_end_s": 25.0,
+          "auto_caption_en": "Pick up the clear plastic package from the front-right compartment of the dark blue bin with the right hand.",
+          "auto_status": "complete",
+          "decision": "split_interval",
+          "reason_zh": "6.8–15 秒主要是撤手和转向；真正右手伸入料盘、抓起包装物出现在后半段。拆开动作并采用银灰色包装物的保守称呼。",
+          "reviewed_ids": [
+            "s1_103243_r03",
+            "s1_103243_r04"
+          ]
+        },
+        {
+          "sample_id": "s1_103243",
+          "auto_index": 4,
+          "auto_start_s": 25.0,
+          "auto_end_s": 27.2,
+          "auto_caption_en": "Turn the gray plastic package upright with the right hand.",
+          "auto_status": "complete",
+          "decision": "accept_semantics",
+          "reason_zh": "可见右手持物并调整姿态；不据此推断拍照已触发。",
+          "reviewed_ids": [
+            "s1_103243_r05"
+          ]
+        },
+        {
+          "sample_id": "s1_103243",
+          "auto_index": 5,
+          "auto_start_s": 27.2,
+          "auto_end_s": 34.5,
+          "auto_caption_en": "Put the gray plastic bag in the blue bin with the right hand.",
+          "auto_status": "complete",
+          "decision": "split_interval",
+          "reason_zh": "该范围同时包含转回、持物移动和放入。按画面分开，并把松开边界调整到约 33.5 秒。",
+          "reviewed_ids": [
+            "s1_103243_r06",
+            "s1_103243_r07"
+          ]
+        },
+        {
+          "sample_id": "s1_103243",
+          "auto_index": 6,
+          "auto_start_s": 27.2,
+          "auto_end_s": 37.266667,
+          "auto_caption_en": "Put the gray plastic bag in the blue bin with the right hand.",
+          "auto_status": "complete",
+          "decision": "merge_duplicate",
+          "reason_zh": "与第 5 条起点相同、描述相同且高度重叠，合并为同一次转移和放置。",
+          "reviewed_ids": [
+            "s1_103243_r06",
+            "s1_103243_r07"
+          ]
+        },
+        {
+          "sample_id": "s1_103243",
+          "auto_index": 7,
+          "auto_start_s": 34.5,
+          "auto_end_s": 37.266667,
+          "auto_caption_en": "Return the right hand to its resting position.",
+          "auto_status": "complete",
+          "decision": "adjust_boundary",
+          "reason_zh": "撤手动作可在约 33.5 秒之后看到，较原标签起点提前约 1 秒；后续空爪撤离有画面支持。",
+          "reviewed_ids": [
+            "s1_103243_r08"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1_103501",
+      "source_episode": "20261028_103501_932_15923e3a8137412495c721715593dd09",
+      "robot_identity": {
+        "series": "S1",
+        "urdf_robot_name": "galbot_s1"
+      },
+      "duration_s": 28.466666666666665,
+      "fps": 30,
+      "task_success": "unknown",
+      "notes": [
+        "片段结束前未见将物料送往目标蓝色料箱，更未见目标料箱内松开动作。",
+        "23–28 秒遮挡及包装物反光使短暂松开/重新夹取难以确定；使用保守描述，不给出抓稳或任务成功标签。"
+      ],
+      "reviewed_segments": [
+        {
+          "review_id": "s1_103501_r01",
+          "start_s": 0,
+          "end_s": 3,
+          "start_frame": 0,
+          "end_frame_exclusive": 90,
+          "caption_zh": "左夹爪靠近并夹住蓝色料箱边缘，将料箱提起。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "left_wrist@1.0",
+            "left_wrist@2.0",
+            "main@3.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103501_r02",
+          "start_s": 3,
+          "end_s": 6.5,
+          "start_frame": 90,
+          "end_frame_exclusive": 195,
+          "caption_zh": "左手将蓝色料箱移至桌面中部，放下并松开。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 1.0,
+          "evidence": [
+            "main@4.0",
+            "left_wrist@6.0",
+            "main@7.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103501_r03",
+          "start_s": 6.5,
+          "end_s": 13.5,
+          "start_frame": 195,
+          "end_frame_exclusive": 405,
+          "caption_zh": "左手撤离，机器人视角向右转向分格料盘。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 1.0,
+          "evidence": [
+            "main@7.0",
+            "main@10.0",
+            "main@13.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103501_r04",
+          "start_s": 13.5,
+          "end_s": 23,
+          "start_frame": 405,
+          "end_frame_exclusive": 690,
+          "caption_zh": "右手伸向分格料盘，在包装物附近调整并夹取。",
+          "visual_confidence": "medium",
+          "boundary_uncertainty_s": 1.0,
+          "evidence": [
+            "right_wrist@16.0",
+            "right_wrist@21.5",
+            "right_wrist@23.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_103501_r05",
+          "start_s": 23,
+          "end_s": 28.466666666666665,
+          "start_frame": 690,
+          "end_frame_exclusive": 854,
+          "caption_zh": "右夹爪在源料盘上方继续调整并提起银灰色包装物；片段在持物阶段结束。",
+          "visual_confidence": "medium",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "right_wrist@24.5",
+            "right_wrist@27.5",
+            "right_wrist@28.433333"
+          ],
+          "review_status": "assistant_reviewed"
+        }
+      ],
+      "auto_source": "raw_auto/s1_103501.json",
+      "input_sha256": {
+        "main": "ca9cc8fedc03aa4101d893f86bb5f7fc69056ea36c2b66ab8e54e4883b063584",
+        "left_wrist": "d2472fe511945da0f007ac1ac62d4f75f5532197dc052971e36bfb4b2f277b5b",
+        "right_wrist": "fafb0e5ac086485d91f93d432f28bc20928db9d1acae0ffa99ed13c583eda4d1"
+      },
+      "auto_segment_count": 5,
+      "reviewed_segment_count": 5,
+      "model_revisions": {
+        "tempseg": {
+          "repo": "nvidia/Flora-TempSeg",
+          "revision": "114a1076f70eb53f4a58ac045505db3087e79347",
+          "sha256": "1d80fe544e4cd1a7ff6b0ea4be71e988972408dab81d4c8af72e3a628739d6c3",
+          "repo_env": "FLORA_TEMPSEG_REPO"
+        },
+        "captioner": {
+          "repo": "nvidia/Flora-Captioner",
+          "revision": "fef0bbfe11829ca7f3539d58da7a6a2c2f109dc6",
+          "source_manifest_identity": "2ab6cafd286df7f446bfb84fbc4af7c54773d5e890dd277ac5a0453d0d4fb778",
+          "repo_env": "FLORA_CAPTIONER_REPO"
+        },
+        "tempseg_base": {
+          "repo": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": {
+        "tempseg": "native BF16 with FP32 LoRA/GDN",
+        "captioner": "experimental NF4 double; visual, lm_head and GDN retained"
+      },
+      "audit_decisions": [
+        {
+          "sample_id": "s1_103501",
+          "auto_index": 1,
+          "auto_start_s": 0.0,
+          "auto_end_s": 3.0,
+          "auto_caption_en": "Pick up the blue bin from beside the chair with the left hand.",
+          "auto_status": "complete",
+          "decision": "accept_semantics",
+          "reason_zh": "可见左手夹住并提起蓝色料箱。",
+          "reviewed_ids": [
+            "s1_103501_r01"
+          ]
+        },
+        {
+          "sample_id": "s1_103501",
+          "auto_index": 2,
+          "auto_start_s": 3.0,
+          "auto_end_s": 5.5,
+          "auto_caption_en": "Put the blue bin in the center of the table with the left hand.",
+          "auto_status": "complete",
+          "decision": "adjust_boundary",
+          "reason_zh": "约 6 秒时左手仍在料箱边缘，约 7 秒时已撤离；将结束边界近似调到 6.5 秒。",
+          "reviewed_ids": [
+            "s1_103501_r02"
+          ]
+        },
+        {
+          "sample_id": "s1_103501",
+          "auto_index": 3,
+          "auto_start_s": 5.5,
+          "auto_end_s": 23.2,
+          "auto_caption_en": "Pick up the silver packet from the black compartmented tray with the right hand.",
+          "auto_status": "complete",
+          "decision": "split_interval",
+          "reason_zh": "原区间混入左手撤离及向右转向；真正的右手取料发生在后半段。",
+          "reviewed_ids": [
+            "s1_103501_r03",
+            "s1_103501_r04"
+          ]
+        },
+        {
+          "sample_id": "s1_103501",
+          "auto_index": 4,
+          "auto_start_s": 22.0,
+          "auto_end_s": 28.466667,
+          "auto_caption_en": "Pick up the silver packet from the right side of the toolbox with the right hand.",
+          "auto_status": "complete",
+          "decision": "rewrite_with_uncertainty",
+          "reason_zh": "22–28 秒包含持续调整和持物，不能确认每次抓稳、短暂松开或重抓。合并为连续操作，明确视频在源料盘附近持物时结束。",
+          "reviewed_ids": [
+            "s1_103501_r05"
+          ]
+        },
+        {
+          "sample_id": "s1_103501",
+          "auto_index": 5,
+          "auto_start_s": 23.2,
+          "auto_end_s": 28.466667,
+          "auto_caption_en": "Pick up the silver packet from the right side of the black toolbox with the right hand.",
+          "auto_status": "complete",
+          "decision": "merge_duplicate",
+          "reason_zh": "与第 4 条大幅重叠且同一右手、同一包装物，画面不足以支持另一条独立抓取事件，合并处理。",
+          "reviewed_ids": [
+            "s1_103501_r05"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "s1_155252",
+      "source_episode": "20261028_155252_189_e5b32001e4f4408ebde3280820242edd",
+      "robot_identity": {
+        "series": "S1",
+        "urdf_robot_name": "galbot_s1"
+      },
+      "duration_s": 27.033333333333335,
+      "fps": 30,
+      "task_success": "unknown",
+      "notes": [
+        "约 4–15.5 秒存在明显停顿，不能把整个 0–23.5 秒都标成抓取料箱。",
+        "料箱在约 21–23 秒倾翻，不能仅凭该动作声称稳定抓取或按要求摆放成功。",
+        "本片段没有右手取料、拍照或投料的可见证据。"
+      ],
+      "reviewed_segments": [
+        {
+          "review_id": "s1_155252_r01",
+          "start_s": 0,
+          "end_s": 4,
+          "start_frame": 0,
+          "end_frame_exclusive": 120,
+          "caption_zh": "左臂向前伸出并调整姿态，尚未接触蓝色料箱。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 1.0,
+          "evidence": [
+            "main@2.0",
+            "left_wrist@3.0",
+            "main@4.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_155252_r02",
+          "start_s": 4,
+          "end_s": 15.5,
+          "start_frame": 120,
+          "end_frame_exclusive": 465,
+          "caption_zh": "左臂保持伸出姿态，画面中没有明显的料箱操作。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "main@6.0",
+            "main@10.0",
+            "main@15.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_155252_r03",
+          "start_s": 15.5,
+          "end_s": 21,
+          "start_frame": 465,
+          "end_frame_exclusive": 630,
+          "caption_zh": "左手重新调整姿态，靠近并接触蓝色料箱。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "main@16.0",
+            "left_wrist@19.0",
+            "left_wrist@21.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_155252_r04",
+          "start_s": 21,
+          "end_s": 23.5,
+          "start_frame": 630,
+          "end_frame_exclusive": 705,
+          "caption_zh": "左夹爪调整蓝色料箱，料箱出现明显倾翻后回到桌面；是否抓稳无法确认。",
+          "visual_confidence": "medium",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "left_wrist@21.5",
+            "main@22.0",
+            "left_wrist@23.0"
+          ],
+          "review_status": "assistant_reviewed"
+        },
+        {
+          "review_id": "s1_155252_r05",
+          "start_s": 23.5,
+          "end_s": 27.033333333333335,
+          "start_frame": 705,
+          "end_frame_exclusive": 811,
+          "caption_zh": "左手离开料箱并抬回，右手在本片段中基本未参与操作。",
+          "visual_confidence": "high",
+          "boundary_uncertainty_s": 0.5,
+          "evidence": [
+            "left_wrist@24.0",
+            "main@25.0",
+            "right_wrist@27.0"
+          ],
+          "review_status": "assistant_reviewed"
+        }
+      ],
+      "auto_source": "raw_auto/s1_155252.json",
+      "input_sha256": {
+        "main": "931a1b3d36f9a78ea8eabf8f09a68f42b0fc8cb4217dfdf820113acbf53eeb83",
+        "left_wrist": "c71f7a16f101163a94836019503771a8ed28d9c4474b12cc1462efd240b9d9d5",
+        "right_wrist": "dc9c16e27c7f3c6b518b9126103ce59e3f356579fbc48dfa40b1c551c473e010"
+      },
+      "auto_segment_count": 2,
+      "reviewed_segment_count": 5,
+      "model_revisions": {
+        "tempseg": {
+          "repo": "nvidia/Flora-TempSeg",
+          "revision": "114a1076f70eb53f4a58ac045505db3087e79347",
+          "sha256": "1d80fe544e4cd1a7ff6b0ea4be71e988972408dab81d4c8af72e3a628739d6c3",
+          "repo_env": "FLORA_TEMPSEG_REPO"
+        },
+        "captioner": {
+          "repo": "nvidia/Flora-Captioner",
+          "revision": "fef0bbfe11829ca7f3539d58da7a6a2c2f109dc6",
+          "source_manifest_identity": "2ab6cafd286df7f446bfb84fbc4af7c54773d5e890dd277ac5a0453d0d4fb778",
+          "repo_env": "FLORA_CAPTIONER_REPO"
+        },
+        "tempseg_base": {
+          "repo": "Qwen/Qwen3.5-9B",
+          "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a"
+        }
+      },
+      "precision": {
+        "tempseg": "native BF16 with FP32 LoRA/GDN",
+        "captioner": "experimental NF4 double; visual, lm_head and GDN retained"
+      },
+      "audit_decisions": [
+        {
+          "sample_id": "s1_155252",
+          "auto_index": 1,
+          "auto_start_s": 0.0,
+          "auto_end_s": 23.5,
+          "auto_caption_en": "Push the blue bin to the right on the table with the left hand.",
+          "auto_status": "complete",
+          "decision": "split_interval",
+          "reason_zh": "推/调整料箱主要发生在后段；0–23.5 秒还包括伸臂、约 4–15.5 秒停顿及重新接近。分开记录，料箱倾翻不等同于抓稳成功。",
+          "reviewed_ids": [
+            "s1_155252_r01",
+            "s1_155252_r02",
+            "s1_155252_r03",
+            "s1_155252_r04"
+          ]
+        },
+        {
+          "sample_id": "s1_155252",
+          "auto_index": 2,
+          "auto_start_s": 23.2,
+          "auto_end_s": 27.033333,
+          "auto_caption_en": "Return the left hand to its resting position.",
+          "auto_status": "complete",
+          "decision": "adjust_boundary",
+          "reason_zh": "撤回左手的语义有画面支持，将起点改到约 23.5 秒，消除与料箱调整区间的重叠。",
+          "reviewed_ids": [
+            "s1_155252_r05"
+          ]
+        }
+      ]
+    }
+  ],
+  "human_gold_standard": false,
+  "auto_segment_count": 14,
+  "reviewed_segment_count": 18,
+  "audit_decision_counts": {
+    "accept_semantics": 4,
+    "split_interval": 4,
+    "merge_duplicate": 2,
+    "adjust_boundary": 3,
+    "rewrite_with_uncertainty": 1
+  },
+  "source_dataset_modified": false
+}

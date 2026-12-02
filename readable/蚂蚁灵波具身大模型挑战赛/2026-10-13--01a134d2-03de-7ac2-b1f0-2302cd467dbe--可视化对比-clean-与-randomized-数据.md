@@ -195,8 +195,6 @@ docker stop lingbo-robotwin-3d-viewer
 
 _历史投影中的图片引用（用于补全本地对话资源）。_
 
-![f0e16dd78e906a03--robotwin_3d_viewer.png](../../assets/f0e16dd78e906a03--robotwin_3d_viewer.png)
-
 > 资源未归档：`/tmp/robotwin-demo-preview.png`（missing）
 
 > 资源未归档：`/tmp/robotwin-comparison-preview.png`（missing）
@@ -204,3 +202,9 @@ _历史投影中的图片引用（用于补全本地对话资源）。_
 > 资源未归档：`/tmp/robotwin-randomized-compare.png`（missing）
 
 > 资源未归档：`/tmp/robotwin-continuous-playback.png`（missing）
+
+## 此前归档的附件补充
+
+以下资源在此前归档中与此对话关联，原始引用现已不可读取：
+
+![f0e16dd78e906a03--robotwin_3d_viewer.png](../../assets/f0e16dd78e906a03--robotwin_3d_viewer.png)

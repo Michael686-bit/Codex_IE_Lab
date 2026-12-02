@@ -1,0 +1,102 @@
+{
+  "session": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261114_133336_590937",
+  "source_hash_matches": {
+    "dual_arm_direct.py": true,
+    "command_inputs.py": true,
+    "smooth_follow.py": true,
+    "arm7_follow_collision.py": true
+  },
+  "error": {
+    "event": "control_loop_error",
+    "reason": "SafetyReject: left_arm_joint3反馈/限位余量不足以平滑制动",
+    "session_id": "c7481ab5-7336-48c0-b3a5-b2b23da10531",
+    "episode_id": null,
+    "episode_state": "armed",
+    "clock_mapping_status": "unverified",
+    "wall_ns": 1794634511360807383,
+    "monotonic_ns": 880288432234935
+  },
+  "failed_sample_line": 15680,
+  "last_accepted_command_id": 302,
+  "j3": {
+    "measured_position_deg": -60.81489787914799,
+    "master_target_deg": -33.6641685132007,
+    "previous_reference_endpoint_deg": -53.00330567344606,
+    "reference_lead_deg": 7.8115922057019365,
+    "prior_reference_speed_rad_s": 1.0112730563701011,
+    "measured_velocity_rad_s": 0.8943067789077759,
+    "max_next_speed_from_12deg_window_rad_s": 0.7310150642669466,
+    "min_next_speed_from_acceleration_limit_rad_s": 0.8612730563701011,
+    "configured_acceleration_rad_s2": 1.5,
+    "required_acceleration_for_this_step_rad_s2": 2.802579921031545,
+    "candidate_endpoint_lead_deg": 12.74632331953592
+  },
+  "freshness": {
+    "feedback_age_ms": 46.788608,
+    "master_age_ms": 10.050726,
+    "loop_ms": 10.276048,
+    "since_last_publish_ms": 102.38694
+  },
+  "failed_candidate_was_published": false,
+  "recording_active_at_failure": false,
+  "stop_events": [
+    {
+      "event": "emergency_stop_request",
+      "api": "stop_trajectory_execution",
+      "status": "ControlStatus.SUCCESS",
+      "session_id": "c7481ab5-7336-48c0-b3a5-b2b23da10531",
+      "episode_id": null,
+      "episode_state": "armed",
+      "clock_mapping_status": "unverified",
+      "wall_ns": 1794634511448685526,
+      "monotonic_ns": 880288520113158
+    },
+    {
+      "event": "emergency_stop_request",
+      "api": "stop_base",
+      "status": "ControlStatus.SUCCESS",
+      "session_id": "c7481ab5-7336-48c0-b3a5-b2b23da10531",
+      "episode_id": null,
+      "episode_state": "armed",
+      "clock_mapping_status": "unverified",
+      "wall_ns": 1794634511463728087,
+      "monotonic_ns": 880288535155776
+    },
+    {
+      "event": "emergency_joints_stationary",
+      "stamps": [
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480,
+        1794634512324276480
+      ],
+      "base_stop_acknowledged": true,
+      "base_stationary_verified": false,
+      "session_id": "c7481ab5-7336-48c0-b3a5-b2b23da10531",
+      "episode_id": null,
+      "episode_state": "armed",
+      "clock_mapping_status": "unverified",
+      "wall_ns": 1794634512349087640,
+      "monotonic_ns": 880289420515247
+    }
+  ],
+  "controls_modified": false,
+  "remote_checks_read_only": true
+}

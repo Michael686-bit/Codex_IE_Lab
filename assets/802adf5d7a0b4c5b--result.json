@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-13",
+  "schema": "g1_lora_intervention_validation/1",
+  "passed": true,
+  "host_offline_tests": 75,
+  "sdk_container_offline_tests": 34,
+  "native_sdk_check": {
+    "passed": true,
+    "cases": [
+      {
+        "mode": "teleop",
+        "native_arm_messages": 13,
+        "gripper_commands": 1,
+        "measured_records": 100,
+        "real_sdk_client_initialized": false,
+        "robot_commands_sent": false
+      },
+      {
+        "mode": "drag",
+        "native_arm_messages": 0,
+        "gripper_commands": 1,
+        "measured_records": 100,
+        "real_sdk_client_initialized": false,
+        "robot_commands_sent": false
+      }
+    ]
+  },
+  "original_source_files_checked": 371,
+  "changed_original_files": [],
+  "python_syntax": "passed",
+  "shell_syntax": "passed",
+  "dry_run": "passed",
+  "real_robot_connected": false,
+  "real_model_inference_started": false,
+  "real_robot_commands_sent": false,
+  "physical_validation": "pending_operator_site_test",
+  "source_sha256": {
+    "g1_lora_intervention/worker.py": "28ef093050b5e482702cd32f3251ed4dc4bae6051532cd7849a29791eefd3b5d",
+    "g1_lora_intervention/__init__.py": "0766705558e334f5348697e8cc0a80631272cb76750618474c70cd5a2f16ac20",
+    "g1_lora_intervention/human.py": "d1cb9652db6b3b235de468808a9aef9745144811b04fce02c340ee5421361d20",
+    "g1_lora_intervention/launcher.py": "02cbb866562c593ca18869020105db989425e1e7c80f4623298eda3cd6cac643",
+    "g1_lora_intervention/recording.py": "98e9dd41e542fcd72e212ca416b7d90f423cb2da4020b3c54ff5fa4259cb73b1",
+    "g1_lora_intervention/sdk_offline_check.py": "d107a48e53300e68c8c3c87e4f6aa9a27629b24f5f20d8df8fbd2fe622cbbc35",
+    "g1_lora_intervention/test_launcher.py": "b11d50df101b28d822a4a4ddd662e696bc0c91731a6337338009111ba141c71a",
+    "g1_lora_intervention/test_intervention.py": "a8d9a7affe397ba747a4738cb7bf2dc436a0f97deb43494e21273591c9b7c8cd",
+    "g1_lora_intervention/run.sh": "bf4cfa6a388f5a16819903d491f72199ccddb5b64436ab1c07feffed0b273d27",
+    "g1_lora_intervention/README.md": "af85285dcf39799fba04df1e50d9b37afc584975bac0c21d08934f7e05c691f9",
+    "g1_lora_intervention/protocol.py": "53df86d011a8a3a64e43133639c4d57f85f879306e25e3190b2fb439eaef6e66"
+  }
+}

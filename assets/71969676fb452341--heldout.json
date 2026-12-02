@@ -1,0 +1,196 @@
+{
+  "published_pretrained": {
+    "checkpoint": "e8192_it12500.pt",
+    "success_count": 8,
+    "trial_count": 10,
+    "episodes": [
+      {
+        "start": 0,
+        "family": "loose",
+        "success": false,
+        "timeout": false,
+        "safety_stop": true,
+        "sim_seconds": 1.04,
+        "assembly_error_mm": 70.6448
+      },
+      {
+        "start": 1,
+        "family": "loose",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 6.04,
+        "assembly_error_mm": 0.6475
+      },
+      {
+        "start": 2,
+        "family": "pickup",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 5.84,
+        "assembly_error_mm": 0.632
+      },
+      {
+        "start": 3,
+        "family": "pickup",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 5.48,
+        "assembly_error_mm": 0.9617
+      },
+      {
+        "start": 4,
+        "family": "inhand",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 5.0,
+        "assembly_error_mm": 0.7496
+      },
+      {
+        "start": 5,
+        "family": "inhand",
+        "success": false,
+        "timeout": false,
+        "safety_stop": true,
+        "sim_seconds": 0.56,
+        "assembly_error_mm": 14.0886
+      },
+      {
+        "start": 6,
+        "family": "partial",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 5.36,
+        "assembly_error_mm": 0.9
+      },
+      {
+        "start": 7,
+        "family": "partial",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 0.72,
+        "assembly_error_mm": 0.9803
+      },
+      {
+        "start": 8,
+        "family": "near",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 5.2,
+        "assembly_error_mm": 0.6586
+      },
+      {
+        "start": 9,
+        "family": "near",
+        "success": true,
+        "timeout": false,
+        "safety_stop": false,
+        "sim_seconds": 5.0,
+        "assembly_error_mm": 0.6975
+      }
+    ]
+  },
+  "local_three_updates": {
+    "checkpoint": "model_000003.pt",
+    "success_count": 0,
+    "trial_count": 10,
+    "episodes": [
+      {
+        "start": 0,
+        "family": "loose",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 326.3045
+      },
+      {
+        "start": 1,
+        "family": "loose",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 434.401
+      },
+      {
+        "start": 2,
+        "family": "pickup",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 324.2138
+      },
+      {
+        "start": 3,
+        "family": "pickup",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 426.7722
+      },
+      {
+        "start": 4,
+        "family": "inhand",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 278.6504
+      },
+      {
+        "start": 5,
+        "family": "inhand",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 63.8923
+      },
+      {
+        "start": 6,
+        "family": "partial",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 29.9926
+      },
+      {
+        "start": 7,
+        "family": "partial",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 2.4972
+      },
+      {
+        "start": 8,
+        "family": "near",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 21.4391
+      },
+      {
+        "start": 9,
+        "family": "near",
+        "success": false,
+        "timeout": true,
+        "safety_stop": false,
+        "sim_seconds": 15.0,
+        "assembly_error_mm": 146.7186
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "model_image": "lingbo-competition-model-train:be969b8",
+  "base_checkpoint": "lingbot_pretrain_g1/checkpoints/global_step_0/hf_ckpt",
+  "micro_batch_size": 4,
+  "gradient_accumulation": 4,
+  "max_steps": 20000,
+  "warmup_steps": 500,
+  "checkpoint_interval": 500,
+  "validation_interval": 500,
+  "preflight_steps": 32,
+  "learning_rates": {
+    "language": 1e-05,
+    "vision": 2e-06,
+    "action_attention": 1e-05,
+    "action_projections": 5e-06,
+    "moe_routed": 1e-05,
+    "moe_shared": 1e-05,
+    "router": 1e-06,
+    "other": 5e-06
+  },
+  "minimum_lr_ratio": 0.1,
+  "weight_decay": 0.01,
+  "gradient_clip": 1,
+  "resolution": 256,
+  "chunk_size": 50,
+  "seed": 42,
+  "precision": "bf16",
+  "gpu_minimum_free_mib": 21000,
+  "gpu_reserve_mib": 4096,
+  "allocator_fraction": 0.86,
+  "disk_reserve_gib": 80,
+  "output_parent": "bread_full_trajectory/runs",
+  "stage_interval": 5000,
+  "keep_latest_checkpoints": 2,
+  "selection_weights": {
+    "joint_accuracy": 0.45,
+    "gripper_accuracy": 0.2,
+    "speed_excess": 0.15,
+    "smoothness": 0.05,
+    "acceleration": 0.075,
+    "jerk": 0.075
+  },
+  "experiment": "g1_bread_fourview_pretrained_bf16_full50_dynamics",
+  "data_policy": "uniform_episode_then_valid_window",
+  "model_image_id": "sha256:5eacc8bb2a81954789b82ea3ae6614ce0755fd1c1ea46fda2ac3925f1705e90a",
+  "world_size": 1,
+  "physical_gpu_uuids": [
+    "GPU-bf88a688-d563-4e0b-c1d6-283b0592ea4a"
+  ],
+  "sampling_execution": "shared_global_sampler_then_disjoint_rank_microbatches",
+  "base_repo": "robbyant/lingbot-vla-v2-6b",
+  "base_revision": "11c703bf6a5c1f45b3b69168482da11fdbba53d7",
+  "base_manifest": "lingbot_pretrain_g1/source_manifest.json",
+  "prepared_dir": "bread_4view_training/prepared",
+  "data_root": "/home/catl/vla-g1-migration/bread_4view_20261105/datasets",
+  "validation_prediction_windows_per_episode": 8,
+  "run_name": "bread-full-bf16-fourview-20k-20261105",
+  "qwen_dir": "/home/catl/文档/LSY_ssh/lingbo-competition/models/Qwen3-VL-4B-Instruct",
+  "config_file": "bread_full_trajectory/config.json",
+  "validation_noise_seeds": [
+    165,
+    498
+  ],
+  "optimizer": "bitsandbytes.AdamW8bit",
+  "bitsandbytes_version": "0.50.2",
+  "fp32_master_weights": false,
+  "optimizer_kwargs": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01
+  },
+  "calibration": "bread_4view_training/prepared/calibration.json",
+  "trajectory_ramp_steps": 500,
+  "trajectory_weights": {
+    "velocity_fit": 0.05,
+    "speed_limit": 0.1,
+    "acceleration_fit": 0.02,
+    "jerk_fit": 0.01,
+    "smooth_excess": 0.02
+  },
+  "expected_model_code_sha256": "490c8f210bb50e65d6be17770af962585d3f60223c2327fee09092b6c25febd8",
+  "gripper_constraint": "event-aware raw target rate: max(0.06 m/s, demonstrated interval target rate); no execution velocity claim",
+  "joint_speed_limit_rad_s": 1.0,
+  "trajectory_derivatives": "prepend current observed state; 50 velocity, 49 acceleration, 48 jerk intervals at dt=0.1 s"
+}

@@ -1,0 +1,561 @@
+{
+  "robot": "Galbot S1 (galbot-echo)",
+  "measurement_window": {
+    "date": "2026-11-25",
+    "zone": "Asia/Shanghai",
+    "start": "16:31:47",
+    "end": "16:33:17",
+    "warm_up_excluded_seconds": 3,
+    "duration_seconds": 90,
+    "complete": true
+  },
+  "method": {
+    "transport": "SSH to galbot@10.34.216.17, EmbOSA on the robot, no image forwarding for rate measurement",
+    "commands": [
+      "ps -eo pid,comm,args",
+      "read current camera service logs under /userdata/log/{front_head,left_arm,right_arm}_camera_capture and configuration under /data/galbot/config/{default,data_collection}",
+      "env LD_LIBRARY_PATH=/data/galbot/lib PYTHONDONTWRITEBYTECODE=1 /usr/bin/python3 -u - (transient EmbOSA subscribers)",
+      "ffprobe -v error -threads 1 -f h264 -count_frames -show_entries stream=width,height,codec_name,nb_read_frames -of compact pipe:0"
+    ],
+    "sensor_control_commands_sent": 0,
+    "clock": "Camera header timestamps for source rate. S1 monotonic receive timestamps for arrival rate and causal tick selection. Header age compares S1 wall time with the publisher-provided timestamp, without independent exposure calibration.",
+    "stats_order": [
+      "median",
+      "p95",
+      "p99",
+      "maximum"
+    ],
+    "rates": "(unique source stamp count - 1) divided by elapsed source time. Arrival rate uses message count and monotonic arrival span.",
+    "pairs": "A frame of first stream compared with nearest source timestamp from second stream within their overlapping source time ranges. Nearest may include a future frame.",
+    "grid": "At each synthetic periodic tick choose the last packet arrived on the S1 subscriber for each stream. new_all counts ticks on which every stream has a different source timestamp from the previous tick. oldest_header_age measures the oldest such stamp at each decision; latest_source_spread is the difference between newest/oldest selected stamps.",
+    "limitations": [
+      "No model inference, end-to-end autonomous motion test, physical exposure sync test, or six-stream continuous disk capture in this measurement.",
+      "H.264 rate uses nonempty timestamped messages; an independent seven-second subscription checked full frame decoding after the first keyframe."
+    ]
+  },
+  "channels": {
+    "headL": "/cam_head_f/stereo_color_l/video",
+    "headR": "/cam_head_f/stereo_color_r/video",
+    "wristL": "/cam_arm_l/color/video",
+    "wristR": "/cam_arm_r/color/video",
+    "depthL": "/left_arm_camera/depth/image_raw",
+    "depthR": "/right_arm_camera/depth/image_raw"
+  },
+  "streams": {
+    "headL": {
+      "n": 1350,
+      "uniq": 1350,
+      "source_hz": 14.9998,
+      "rx_hz": 15.0001,
+      "src_ms": [
+        66.668,
+        66.669,
+        66.67,
+        66.672
+      ],
+      "rx_ms": [
+        66.628,
+        69.387,
+        70.49,
+        72.22
+      ],
+      "src_gt100ms": 0,
+      "rx_gt100ms": 0,
+      "regressed": 0,
+      "seq_deltas": {
+        "2": 1349
+      },
+      "wall_minus_header_ms": [
+        66.459,
+        68.824,
+        69.968,
+        71.715
+      ],
+      "fmt": [
+        "H264",
+        "head_left_camera_color_optical_frame"
+      ]
+    },
+    "headR": {
+      "n": 1350,
+      "uniq": 1350,
+      "source_hz": 14.9998,
+      "rx_hz": 15.0003,
+      "src_ms": [
+        66.668,
+        66.669,
+        66.67,
+        66.672
+      ],
+      "rx_ms": [
+        66.644,
+        69.578,
+        70.872,
+        72.954
+      ],
+      "src_gt100ms": 0,
+      "rx_gt100ms": 0,
+      "regressed": 0,
+      "seq_deltas": {
+        "2": 1349
+      },
+      "wall_minus_header_ms": [
+        66.684,
+        69.416,
+        70.338,
+        72.819
+      ],
+      "fmt": [
+        "H264",
+        "head_right_camera_color_optical_frame"
+      ]
+    },
+    "wristL": {
+      "n": 1349,
+      "uniq": 1349,
+      "source_hz": 14.9891,
+      "rx_hz": 14.9894,
+      "src_ms": [
+        66.715,
+        66.716,
+        66.717,
+        66.717
+      ],
+      "rx_ms": [
+        66.684,
+        70.18,
+        71.944,
+        73.815
+      ],
+      "src_gt100ms": 0,
+      "rx_gt100ms": 0,
+      "regressed": 0,
+      "seq_deltas": {
+        "1": 1348
+      },
+      "wall_minus_header_ms": [
+        72.854,
+        75.977,
+        77.873,
+        79.627
+      ],
+      "fmt": [
+        "H264",
+        "left_arm_camera_color_optical_frame"
+      ]
+    },
+    "wristR": {
+      "n": 1349,
+      "uniq": 1349,
+      "source_hz": 14.9891,
+      "rx_hz": 14.9886,
+      "src_ms": [
+        66.715,
+        66.716,
+        66.716,
+        66.716
+      ],
+      "rx_ms": [
+        66.648,
+        70.113,
+        71.958,
+        74.573
+      ],
+      "src_gt100ms": 0,
+      "rx_gt100ms": 0,
+      "regressed": 0,
+      "seq_deltas": {
+        "1": 1348
+      },
+      "wall_minus_header_ms": [
+        72.211,
+        76.054,
+        78.104,
+        79.597
+      ],
+      "fmt": [
+        "H264",
+        "right_arm_camera_color_optical_frame"
+      ]
+    },
+    "depthL": {
+      "n": 1349,
+      "uniq": 1349,
+      "source_hz": 14.9891,
+      "rx_hz": 14.9894,
+      "src_ms": [
+        66.715,
+        66.716,
+        66.717,
+        66.717
+      ],
+      "rx_ms": [
+        66.653,
+        69.953,
+        71.239,
+        72.691
+      ],
+      "src_gt100ms": 0,
+      "rx_gt100ms": 0,
+      "regressed": 0,
+      "seq_deltas": {
+        "1": 1348
+      },
+      "wall_minus_header_ms": [
+        71.449,
+        74.377,
+        75.805,
+        78.275
+      ],
+      "fmt": [
+        "16UC1",
+        "left_arm_camera_depth_optical_frame"
+      ]
+    },
+    "depthR": {
+      "n": 1349,
+      "uniq": 1349,
+      "source_hz": 14.9891,
+      "rx_hz": 14.989,
+      "src_ms": [
+        66.715,
+        66.716,
+        66.716,
+        66.716
+      ],
+      "rx_ms": [
+        66.619,
+        69.92,
+        71.161,
+        74.957
+      ],
+      "src_gt100ms": 0,
+      "rx_gt100ms": 0,
+      "regressed": 0,
+      "seq_deltas": {
+        "1": 1348
+      },
+      "wall_minus_header_ms": [
+        71.237,
+        74.22,
+        75.622,
+        79.532
+      ],
+      "fmt": [
+        "16UC1",
+        "right_arm_camera_depth_optical_frame"
+      ]
+    }
+  },
+  "pairs": {
+    "headL-headR": {
+      "n_within_overlap": 1350,
+      "identical_source_stamp": 1350,
+      "same_stamp_and_seq": 1350,
+      "nearest_abs_ms": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "wristL-depthL": {
+      "n_within_overlap": 1349,
+      "identical_source_stamp": 1349,
+      "same_stamp_and_seq": 1349,
+      "nearest_abs_ms": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "wristR-depthR": {
+      "n_within_overlap": 1349,
+      "identical_source_stamp": 1349,
+      "same_stamp_and_seq": 1349,
+      "nearest_abs_ms": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "headL-wristL": {
+      "n_within_overlap": 1349,
+      "identical_source_stamp": 0,
+      "same_stamp_and_seq": 0,
+      "nearest_abs_ms": [
+        17.189,
+        31.742,
+        33.03,
+        33.35
+      ]
+    },
+    "headL-wristR": {
+      "n_within_overlap": 1349,
+      "identical_source_stamp": 0,
+      "same_stamp_and_seq": 0,
+      "nearest_abs_ms": [
+        17.393,
+        31.736,
+        33.026,
+        33.354
+      ]
+    },
+    "wristL-wristR": {
+      "n_within_overlap": 1348,
+      "identical_source_stamp": 0,
+      "same_stamp_and_seq": 0,
+      "nearest_abs_ms": [
+        22.235,
+        22.338,
+        22.345,
+        22.348
+      ]
+    }
+  },
+  "grid": {
+    "10": {
+      "headL+wristL+depthL": {
+        "new_all": 898,
+        "ticks": 898,
+        "oldest_header_age_ms": [
+          108.124,
+          136.64,
+          139.683,
+          141.419
+        ],
+        "latest_source_spread_ms": [
+          22.219,
+          61.58,
+          66.715,
+          67.551
+        ]
+      },
+      "headL+headR+wristL+wristR+depthL+depthR": {
+        "new_all": 898,
+        "ticks": 898,
+        "oldest_header_age_ms": [
+          122.642,
+          137.649,
+          140.107,
+          142.434
+        ],
+        "latest_source_spread_ms": [
+          44.462,
+          64.139,
+          66.716,
+          67.653
+        ]
+      }
+    },
+    "15": {
+      "headL+wristL+depthL": {
+        "new_all": 1314,
+        "ticks": 1348,
+        "oldest_header_age_ms": [
+          108.168,
+          136.591,
+          139.905,
+          142.629
+        ],
+        "latest_source_spread_ms": [
+          17.189,
+          33.493,
+          66.716,
+          66.717
+        ]
+      },
+      "headL+headR+wristL+wristR+depthL+depthR": {
+        "new_all": 1300,
+        "ticks": 1348,
+        "oldest_header_age_ms": [
+          122.93,
+          137.626,
+          140.184,
+          142.629
+        ],
+        "latest_source_spread_ms": [
+          28.467,
+          44.539,
+          66.716,
+          66.717
+        ]
+      }
+    },
+    "20": {
+      "headL+wristL+depthL": {
+        "new_all": 987,
+        "ticks": 1798,
+        "oldest_header_age_ms": [
+          117.8,
+          137.13,
+          140.089,
+          142.95
+        ],
+        "latest_source_spread_ms": [
+          20.647,
+          58.322,
+          66.715,
+          67.551
+        ]
+      },
+      "headL+headR+wristL+wristR+depthL+depthR": {
+        "new_all": 621,
+        "ticks": 1798,
+        "oldest_header_age_ms": [
+          124.546,
+          138.289,
+          140.587,
+          144.817
+        ],
+        "latest_source_spread_ms": [
+          42.188,
+          65.709,
+          66.716,
+          67.653
+        ]
+      }
+    },
+    "30": {
+      "headL+wristL+depthL": {
+        "new_all": 662,
+        "ticks": 2697,
+        "oldest_header_age_ms": [
+          108.115,
+          136.346,
+          139.668,
+          143.295
+        ],
+        "latest_source_spread_ms": [
+          21.843,
+          60.818,
+          66.715,
+          69.39
+        ]
+      },
+      "headL+headR+wristL+wristR+depthL+depthR": {
+        "new_all": 198,
+        "ticks": 2697,
+        "oldest_header_age_ms": [
+          122.585,
+          137.571,
+          140.107,
+          143.295
+        ],
+        "latest_source_spread_ms": [
+          44.462,
+          63.293,
+          66.716,
+          69.39
+        ]
+      }
+    }
+  },
+  "parse_errors": {},
+  "decode_from_first_keyframe": {
+    "headL": {
+      "resolution": [
+        896,
+        672
+      ],
+      "messages": 95,
+      "decoded": 95
+    },
+    "headR": {
+      "resolution": [
+        896,
+        672
+      ],
+      "messages": 95,
+      "decoded": 95
+    },
+    "wristL": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "messages": 91,
+      "decoded": 91
+    },
+    "wristR": {
+      "resolution": [
+        1280,
+        720
+      ],
+      "messages": 89,
+      "decoded": 89
+    }
+  },
+  "historical_motion_comparison": {
+    "date": "2026-11-24",
+    "archive": "/mnt/data/robot_archives/s1_teleop_recordings_20261124",
+    "streams": [
+      "headL",
+      "wristL",
+      "depthL"
+    ],
+    "episodes": [
+      {
+        "run": "s1_20261124_135241_512bba53",
+        "button_window_seconds": 9.827,
+        "unique_packets": [
+          147,
+          147,
+          147
+        ],
+        "source_hz": [
+          15,
+          14.989,
+          14.989
+        ],
+        "accepted_arm_actions": 193,
+        "j3_measured_span_deg": 31.88
+      },
+      {
+        "run": "s1_20261124_153155_c7e115d8",
+        "button_window_seconds": 25.569,
+        "unique_packets": [
+          384,
+          383,
+          383
+        ],
+        "source_hz": [
+          15,
+          14.989,
+          14.989
+        ],
+        "accepted_arm_actions": 502,
+        "j3_measured_span_deg": 130.44
+      }
+    ],
+    "export_validation": {
+      "fps": 10,
+      "frames": 352,
+      "head_rgb_decoded": 352,
+      "wrist_rgb_decoded": 352,
+      "depth_bit_exact": 352
+    },
+    "offline_alignment": "Nearest source RGB timestamp on the export grid; this is different from latest arrived image for online inference."
+  },
+  "alternative_profile": {
+    "directory": "/data/galbot/config/data_collection",
+    "head_rgb": {
+      "resolution": [
+        1280,
+        960
+      ],
+      "configured_fps": 30
+    },
+    "wrist_rgb": {
+      "resolution": [
+        640,
+        480
+      ],
+      "configured_fps": 30,
+      "depth_enabled": false
+    },
+    "tested": false
+  }
+}

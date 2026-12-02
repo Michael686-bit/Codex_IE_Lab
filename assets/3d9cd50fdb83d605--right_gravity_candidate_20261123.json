@@ -1,0 +1,86 @@
+{
+  "schema": "g1_wrist_gravity/1",
+  "urdf_sha256": "e9f88a770b8a548c5b01124c838bcc005e5f0a42d0fe3f79e776c2419de11755",
+  "sensor_from_mount": [
+    [
+      0.9997242953940649,
+      -0.017792252092199312,
+      0.015322172310972881
+    ],
+    [
+      0.01720623189164283,
+      0.9991460604237427,
+      0.037564551425595005
+    ],
+    [
+      -0.01597744607033702,
+      -0.03729055785588126,
+      0.9991767288682554
+    ]
+  ],
+  "wrench_sign": 1.0,
+  "mass_kg": 1.1908540427837007,
+  "com_sensor_m": [
+    0.06003556648739232,
+    -0.001303258238370783,
+    8.273779997446801e-05
+  ],
+  "force_bias_n": [
+    138.12456433533265,
+    39.051979065327984,
+    -12.892115549194301
+  ],
+  "torque_bias_nm": [
+    1.68291931615215,
+    1.0145722719079966,
+    -0.5987942624116479
+  ],
+  "force_rms_n": 1.0250927390898448,
+  "torque_rms_nm": 0.03803430216930336,
+  "pose_count": 9,
+  "direction_verified": false,
+  "scope": "Static tool/load gravity only; no inertial compensation",
+  "side": "right",
+  "display_status": "candidate, independent direction check pending",
+  "max_scale_deviation_allowed": 0.14,
+  "measured_max_scale_deviation": 0.13617453036597538,
+  "source_captures": [
+    {
+      "path": "captures/gripper_up_20261120_170226_010956.json",
+      "sha256": "0b25e14322d0ef589ef3547fbc336d974c741c6ebdda93730e2fbe7b3036c6ce"
+    },
+    {
+      "path": "captures/pose_20261120_171313_461996.json",
+      "sha256": "0e03e565b0a11f1693a986e838d34dd616416eb95ce9f66e75c3324b95ce35f9"
+    },
+    {
+      "path": "captures/pose_20261120_171548_864999.json",
+      "sha256": "e790426ac33dd3faa341c6267c8c954eb4eadbb31680eae9d4b5486ffe8d773d"
+    },
+    {
+      "path": "captures/pose_20261120_172101_247916.json",
+      "sha256": "19bd68411d7ddd00324631e518aa86f93beee7b154d6385fa3e7a4cd0cd7e33c"
+    },
+    {
+      "path": "captures/pose_20261120_172304_851922.json",
+      "sha256": "1652f0ee6f6815fdd480286dc56ec06d698279ccd5df6564da21c49ce7c16169"
+    },
+    {
+      "path": "captures/pose_20261120_172732_267751.json",
+      "sha256": "c81d2cc091bf18a676e2b75b088a45fe6bf394b38ffdb727d441d591000021d7"
+    },
+    {
+      "path": "captures/pose_20261120_173123_031726.json",
+      "sha256": "03c68c6064b60597754fb2bd33838e2ead5a35e7930243c326bb2afb99c1d164"
+    },
+    {
+      "path": "captures/pose_20261120_173418_877873.json",
+      "sha256": "92a9bfe1ca67bbb983a2f2e1aaf0c5b31925719eee717dca47425212269739ee"
+    },
+    {
+      "path": "rechecks/pose07_recheck_20261123_171251_059956.json",
+      "sha256": "74a96eb3c1cfdfe70b24f91697f5513f3ba3ba50ec2ffec1b585a30ade26c8c4"
+    }
+  ],
+  "fit_source_sha256": "7559f770493a5a52e3555443d84e639d57a05968a974ff4fa4a26499104abd1c"
+}

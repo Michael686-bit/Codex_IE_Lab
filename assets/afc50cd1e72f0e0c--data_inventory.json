@@ -1,0 +1,2178 @@
+{
+  "schema_version": 1,
+  "created_at_utc": "2026-11-06T07:01:48.459774+00:00",
+  "mode": "inventory_only",
+  "dataset_hash_validation": "not_performed",
+  "size_basis": "Live file stat sizes for manifest-listed files; not a new complete hash audit.",
+  "purpose": "Transport existing separately prepared datasets and metadata; no training or multi-task adaptation.",
+  "training_adapter_warning": "The upstream trainer cannot simply consume these roots while bypassing manifest.items split/window filtering. Preserve selected windows, action-valid masks, camera mapping, and train-only normalization. Milk has 3 RGB views and bread has 4; joint training needs an explicit adapter and normalization policy.",
+  "normalization_note": "Existing task-specific statistics and calibration are copied unchanged. No joint statistics are computed.",
+  "excluded_from_transport": [
+    "model weights",
+    "credentials",
+    "raw capture bundles",
+    "unlisted dataset files"
+  ],
+  "tasks": {
+    "milk": {
+      "source_manifest": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/prepared/manifest.json",
+      "manifest_sha256": "0f3f43cdc2512b3a7540a59d8c3e692f93405e839b95c7d82517757aa16b0cd2",
+      "task_text": "Pick up the milk bottle from the table and place it into the blue bin.",
+      "episode_counts": {
+        "train": 40,
+        "validation": 9,
+        "test": 9,
+        "excluded": 1
+      },
+      "window_counts": {
+        "train": 4431,
+        "validation": 948,
+        "test": 1008
+      },
+      "fps": 10,
+      "chunk_size": 50,
+      "camera_mapping": {
+        "camera_top": "head_left_camera",
+        "camera_wrist_left": "left_arm_camera",
+        "camera_aux_right": "right_front_surround_camera"
+      },
+      "canonical_valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        28
+      ],
+      "action_semantics": "joint delta from current measured state; absolute gripper width",
+      "source_action_semantics": "SDK-accepted absolute target; not measured executed motion",
+      "physical_sync_certified": false,
+      "calibration_included": true,
+      "batches": [
+        {
+          "bundle": "milk_left_20260930",
+          "dataset_relative": "milk_left_20260930/lerobot/milk_left_v3",
+          "repo_id": "local/g1_left_milk",
+          "episodes": 11,
+          "frames": 1941,
+          "listed_file_bytes": 125565583
+        },
+        {
+          "bundle": "milk_left_20260930_145800",
+          "dataset_relative": "milk_left_20260930_145800/lerobot/milk_left_v3",
+          "repo_id": "local/g1_left_milk_20260930_145800",
+          "episodes": 11,
+          "frames": 2262,
+          "listed_file_bytes": 145183167
+        },
+        {
+          "bundle": "milk_left_20260930_154454",
+          "dataset_relative": "milk_left_20260930_154454/lerobot/milk_left_v3",
+          "repo_id": "local/g1_left_milk_20260930_154454",
+          "episodes": 17,
+          "frames": 2981,
+          "listed_file_bytes": 187421607
+        },
+        {
+          "bundle": "milk_left_20261009_100031",
+          "dataset_relative": "milk_left_20261009_100031/lerobot/dataset_v3",
+          "repo_id": "local/g1_c6ecfe92_aa5d_4731_b325_04388e225284",
+          "episodes": 10,
+          "frames": 1721,
+          "listed_file_bytes": 116289488
+        },
+        {
+          "bundle": "milk_left_20261009_103445",
+          "dataset_relative": "milk_left_20261009_103445/lerobot/dataset_v3",
+          "repo_id": "local/g1_c02ac1d2_3264_4df0_b2c8_38f7b728477f",
+          "episodes": 10,
+          "frames": 1664,
+          "listed_file_bytes": 114068041
+        }
+      ]
+    },
+    "bread": {
+      "source_manifest": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_4view_training/prepared/manifest.json",
+      "manifest_sha256": "557f5641054774708858bb8ac2775748d6ded38324a57693173696366c4254e2",
+      "task_text": "Pick up the bread from the table and place it into the blue bin.",
+      "episode_counts": {
+        "train": 35,
+        "validation": 8,
+        "test": 8,
+        "excluded": 0
+      },
+      "window_counts": {
+        "train": 3398,
+        "validation": 826,
+        "test": 745
+      },
+      "fps": 10,
+      "chunk_size": 50,
+      "camera_mapping": {
+        "camera_top": "head_left_camera",
+        "camera_wrist_left": "left_arm_camera",
+        "camera_aux_right": "right_front_surround_camera",
+        "camera_aux_left": "left_front_surround_camera"
+      },
+      "canonical_valid_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        28
+      ],
+      "action_semantics": "joint delta from current measured state; absolute gripper width",
+      "source_action_semantics": "SDK-accepted absolute target; not measured executed motion",
+      "physical_sync_certified": false,
+      "calibration_included": true,
+      "batches": [
+        {
+          "bundle": "bread_left8_20261104_192052",
+          "dataset_relative": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3",
+          "repo_id": "local/g1_77fc4086_9159_4a6e_9fe3_c3dd08c08fa7_6a1a5dd9",
+          "episodes": 3,
+          "frames": 526,
+          "listed_file_bytes": 48949470
+        },
+        {
+          "bundle": "bread_left8_20261104_192753",
+          "dataset_relative": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3",
+          "repo_id": "local/g1_a2d4a325_5a2d_469e_8527_bde81cf9a6b6_6a1a5dd9",
+          "episodes": 12,
+          "frames": 2350,
+          "listed_file_bytes": 215449937
+        },
+        {
+          "bundle": "bread_left8_20261104_195554",
+          "dataset_relative": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3",
+          "repo_id": "local/g1_65f92fcf_9529_4978_ac2d_875440404ad8_6a1a5dd9",
+          "episodes": 9,
+          "frames": 1656,
+          "listed_file_bytes": 151544639
+        },
+        {
+          "bundle": "bread_left8_20261104_201507",
+          "dataset_relative": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3",
+          "repo_id": "local/g1_121d49e3_52d1_4c7b_b428_d7021cc12ec1_6a1a5dd9",
+          "episodes": 8,
+          "frames": 1298,
+          "listed_file_bytes": 118013583
+        },
+        {
+          "bundle": "bread_left8_20261105_095930",
+          "dataset_relative": "bread_left8_20261105_095930/lerobot/dataset_v3",
+          "repo_id": "local/g1_9127ed22_e7c0_44d6_a404_266ba6bb06c5",
+          "episodes": 10,
+          "frames": 1663,
+          "listed_file_bytes": 158314476
+        },
+        {
+          "bundle": "bread_left8_20261105_101401",
+          "dataset_relative": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3",
+          "repo_id": "local/g1_ee447095_0fb5_41b3_8841_20c8fe8159fd_6a1a5dd9",
+          "episodes": 9,
+          "frames": 1549,
+          "listed_file_bytes": 148077750
+        }
+      ]
+    }
+  },
+  "summary": {
+    "file_count": 124,
+    "dataset_file_count": 116,
+    "dataset_bytes": 1528877741,
+    "prepared_bytes": 1555883,
+    "total_source_bytes": 1530433624
+  },
+  "files": [
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/capture_provenance.json",
+      "bytes": 10039,
+      "expected_sha256": "3ce6360f70ca7d3effce73fd3a8ad2ce60cc4cdfeea758fd7c78d6fd140098cd",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868208,
+        10039,
+        1790752180522414386,
+        1790752180558414321
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "bytes": 268061,
+      "expected_sha256": "b9b3145416e60976090672e69bbe355ea51068fc3222a9bc505a44bcf7d04a04",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868703,
+        268061,
+        1790752079234597719,
+        1790752079234597719
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 232163,
+      "expected_sha256": "d375bc21467782dcb546a69b534b097d464a24b8de8bec00f90d33f669d6862f",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868225,
+        232163,
+        1790752079242597705,
+        1790752079242597705
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/meta/info.json",
+      "bytes": 7225,
+      "expected_sha256": "f53175a492f16d9e26e7ef84e40ec4055f4265c4b045cd40b3b7062d014d1374",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868207,
+        7225,
+        1790752079230597726,
+        1790752079230597726
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/meta/stats.json",
+      "bytes": 25815,
+      "expected_sha256": "44f573a8db28d55f2aaa0d1097e5c0aa1a1c401ef089276269c46581f96fca58",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868221,
+        25815,
+        1790752079234597719,
+        1790752079234597719
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/meta/tasks.parquet",
+      "bytes": 2447,
+      "expected_sha256": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868344,
+        2447,
+        1790751726183248015,
+        1790751726183248015
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/source_rows.jsonl",
+      "bytes": 16495830,
+      "expected_sha256": "af15c1b46b961bebd1cf9de5ce289308c04fa573122b85599eb5c960ecf3632e",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868209,
+        16495830,
+        1790752050282650123,
+        1790752050282650123
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 40986313,
+      "expected_sha256": "8a05f4145e88daf988a920f56c0bb58871d6e32541a5d3d968b371c5cfa183b5",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868705,
+        40986313,
+        1790752069006616232,
+        1790752069190615899
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 27575885,
+      "expected_sha256": "3216ec65af48b57afe74e4fc06b3e4eb2e1c3125955a263992afa579efd10a16",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868226,
+        27575885,
+        1790752073142608746,
+        1790752073246608558
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 39961805,
+      "expected_sha256": "7db8efd6a1c653e64d138f6f0bc0d36d10de3edb8a9e103d06bde05c6f4c874e",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868223,
+        39961805,
+        1790752079042598067,
+        1790752079226597734
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/capture_provenance.json",
+      "bytes": 9538,
+      "expected_sha256": "7723f3eab63ef2e5edf21074b07fa906dc2b7149d37ba6245eeb76c09d8213bd",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868725,
+        9538,
+        1790753974035164613,
+        1790753974075164537
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "bytes": 302976,
+      "expected_sha256": "4892ca0ccdff7cecb1524c6924b2557a9bf4e832b8a878432837913bf8cab32b",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869349,
+        302976,
+        1790753854091385183,
+        1790753854091385183
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 232445,
+      "expected_sha256": "f32cb7c5eb2b3d9f5a7a125825a447eb51d9fec88745195400f38cdb1a8d7ebe",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868742,
+        232445,
+        1790753854099385168,
+        1790753854099385168
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/meta/info.json",
+      "bytes": 7225,
+      "expected_sha256": "3daafa5176d560358e93357ccf018896ef5f88c6e9d264fe6deafc78baa2a943",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868724,
+        7225,
+        1790753854091385183,
+        1790753854091385183
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/meta/stats.json",
+      "bytes": 25807,
+      "expected_sha256": "e3f0323f3828d71383449bbf522e99163b1a08c3a8b81fd202c575b330d1ea3b",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868738,
+        25807,
+        1790753854091385183,
+        1790753854091385183
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/meta/tasks.parquet",
+      "bytes": 2447,
+      "expected_sha256": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868986,
+        2447,
+        1790753456216105347,
+        1790753456216105347
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/source_rows.jsonl",
+      "bytes": 19212204,
+      "expected_sha256": "c7af0abc045f79c73fd02dbc9ce04b4aecfeb55eab7e7c768d9452930372e2a1",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868726,
+        19212204,
+        1790753821199444719,
+        1790753821199444719
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 48178465,
+      "expected_sha256": "4225f22599d6f4a8b127b403413cb1dc1c51086dfadc593a8b77a3e37a0e7ddc",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869351,
+        48178465,
+        1790753843023405216,
+        1790753843183404926
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 31382353,
+      "expected_sha256": "00fa375c91e4cfa78c1fa44a4aedcf53896dc871d5330691d6988e538e50a38c",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868743,
+        31382353,
+        1790753847567396992,
+        1790753847715396724
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_145800/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 45829707,
+      "expected_sha256": "6e88bfe5503a4307667eb6d902882ee9a112cf378a41ae6ef244a178e8826dab",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115868740,
+        45829707,
+        1790753853915385501,
+        1790753854083385198
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/capture_provenance.json",
+      "bytes": 12732,
+      "expected_sha256": "12f952e534e8bce8cc2e335bebfce44175b5499015e366818460fedf81de3078",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869608,
+        12732,
+        1790756340094709398,
+        1790756340118709354
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/data/chunk-000/file-000.parquet",
+      "bytes": 405538,
+      "expected_sha256": "720ced4173751aeae087df92480482ddf2eef2e8ca4080b49921283d7e1f1337",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115870172,
+        405538,
+        1790756184570992636,
+        1790756184570992636
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 247606,
+      "expected_sha256": "fd5b0162b35e971e7042fb90257be69f9476b93526d31e7cab229042b9c3850e",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869625,
+        247606,
+        1790756184578992621,
+        1790756184578992621
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/meta/info.json",
+      "bytes": 7225,
+      "expected_sha256": "09235a5c423b9fb54b8b9e8f67f74cc834513b8bda25a85bda6a682ac979ed74",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869607,
+        7225,
+        1790756184570992636,
+        1790756184570992636
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/meta/stats.json",
+      "bytes": 25834,
+      "expected_sha256": "0d21f0e69a08710f2aff266120d3fa32c2c1a616a71e63245be8c1d8d7e3f893",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869621,
+        25834,
+        1790756184570992636,
+        1790756184570992636
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/meta/tasks.parquet",
+      "bytes": 2447,
+      "expected_sha256": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869860,
+        2447,
+        1790755645819990142,
+        1790755645819990142
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/source_rows.jsonl",
+      "bytes": 25339348,
+      "expected_sha256": "3417432e12ce02e63a30b16d81889f813ce8bfb6ad14b3800a1ab48602c8ab61",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869609,
+        25339348,
+        1790756157803041382,
+        1790756157803041382
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 64345386,
+      "expected_sha256": "cb1c24e98e9f1778f766f88a8b51399ab276493dc1b1b5e8f8b495c4a56bdedd",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115870174,
+        64345386,
+        1790756174639010722,
+        1790756174983010095
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 42967277,
+      "expected_sha256": "ad4b3b2b525c34abe3b35a439efcaef9170c7b82ef79a1e971d3bc25d7f5a3e2",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869626,
+        42967277,
+        1790756178627003459,
+        1790756178911002942
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20260930_154454/lerobot/milk_left_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 54068214,
+      "expected_sha256": "9182d96c46c0f3fffc510435c26e1fbfe9a73ebcf3567e218415be62f4023f16",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        115869623,
+        54068214,
+        1790756184326993080,
+        1790756184562992649
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 9417,
+      "expected_sha256": "faf1852c69538285ce9d6f3aa455d2ccf5444f1b609bfc787b968fd3683a22d5",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163113,
+        9417,
+        1791512795237702035,
+        1791512795493701314
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 238003,
+      "expected_sha256": "ba527d86f264285e2ae0947b29da986cabe1603576c95eb32bb89494d273f76a",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116195331,
+        238003,
+        1791512712161936123,
+        1791512712161936123
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 161410,
+      "expected_sha256": "050858423c8979fd4af00a59e154636fb652a48de48576eeadf1e4d1ff2e7098",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163122,
+        161410,
+        1791512712161936123,
+        1791512712161936123
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/meta/info.json",
+      "bytes": 7225,
+      "expected_sha256": "3f43787e407fd1999c8fb8ec464e1729786bdb43b202229eb3b4892fadddbdf8",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163112,
+        7225,
+        1791512712157936134,
+        1791512712157936134
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 25824,
+      "expected_sha256": "5dcf7996b18268105d1ef0c86735300551a78b80f1ef27f2e143f9b359bf95d1",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163117,
+        25824,
+        1791512712161936123,
+        1791512712161936123
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2447,
+      "expected_sha256": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163245,
+        2447,
+        1791512409082790129,
+        1791512409082790129
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 14593169,
+      "expected_sha256": "af385099ae1d7c09937aedef8b95d2a8825292d514c7cb968e769ee8cc42ae67",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163114,
+        14593169,
+        1791512684658013622,
+        1791512684658013622
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 46534247,
+      "expected_sha256": "19ff6ec5d97e733df4f74e3f4a6baa0ce554e8d0ecf040c76f654aa3f8fea776",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116195333,
+        46534247,
+        1791512703717959915,
+        1791512703909959375
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 24794108,
+      "expected_sha256": "25bcc6f185f5da54f40a9b2281d34ee9c64e869a14ac3cc8edeed4f3b81170d1",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116195337,
+        24794108,
+        1791512707289949851,
+        1791512707341949704
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_100031/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 29923638,
+      "expected_sha256": "5548608af5076289f811efd74159d61a0813664779370ec4af537f3215b3a256",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116195340,
+        29923638,
+        1791512712061936405,
+        1791512712145936168
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 9419,
+      "expected_sha256": "98129b94b659b0ff03950aa81e6de4853bc8727e61848b6f9a8c2f364d18f09b",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163322,
+        9419,
+        1791514805276015744,
+        1791514805312015643
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 231763,
+      "expected_sha256": "cd00ed1f70bc2ddab5fca66f4c0b7493836aa31d702f84efc167f5845cdfffce",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163652,
+        231763,
+        1791514729236232234,
+        1791514729236232234
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 161431,
+      "expected_sha256": "c8678debf80914307d532e78aca4ad59c7e189006ff17eda1b9b9dd32b56726b",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163338,
+        161431,
+        1791514729236232234,
+        1791514729236232234
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/meta/info.json",
+      "bytes": 7225,
+      "expected_sha256": "3d16bb098e1c4724fd3097f0c75f11aa10e908f97d599917dd441fcf3843f38f",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163321,
+        7225,
+        1791514729236232234,
+        1791514729236232234
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 25812,
+      "expected_sha256": "20a32d20cf5438f699b7f3495ca5f3add06f3da31f1161689f8f14214a85b9b4",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163331,
+        25812,
+        1791514729236232234,
+        1791514729236232234
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2447,
+      "expected_sha256": "275bb97f8e8648d8c45be1ed07f3292ba40a5e79602d8bafbea301d533d8c7fb",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163396,
+        2447,
+        1791514441233052193,
+        1791514441233052193
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 14106684,
+      "expected_sha256": "5bec2f61832ab7884fe47d372b016af851b32ab6d25d4abee2c7e29e9b841256",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163323,
+        14106684,
+        1791514702704307772,
+        1791514702704307772
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 45238158,
+      "expected_sha256": "6143474754805e8ef1790eeeaf732be0884888e93d2bc390b5c436b8bc578aa7",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163654,
+        45238158,
+        1791514721300254827,
+        1791514721464254361
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 25047477,
+      "expected_sha256": "b8edcce44292996d0a4b3a515ca6a978435a1e83c15a966626e27195f74e1dd4",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163340,
+        25047477,
+        1791514724624245365,
+        1791514724728245068
+      ]
+    },
+    {
+      "archive_path": "datasets/milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/milk_left_20261009_103445/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 29237625,
+      "expected_sha256": "e047fdcf2f9a88f64e7da685164e1ae77e66f277e8af6b0d6d3c60a7b667b6c9",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        116163335,
+        29237625,
+        1791514729124232552,
+        1791514729220232280
+      ]
+    },
+    {
+      "archive_path": "prepared/milk/manifest.json",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "lingbot_joint_g1/prepared/manifest.json",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/prepared/manifest.json",
+      "bytes": 802277,
+      "expected_sha256": "0f3f43cdc2512b3a7540a59d8c3e692f93405e839b95c7d82517757aa16b0cd2",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        53637195,
+        802277,
+        1792638314653813047,
+        1792638314653813047
+      ]
+    },
+    {
+      "archive_path": "prepared/milk/norm_stats.json",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "lingbot_joint_g1/prepared/norm_stats.json",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/prepared/norm_stats.json",
+      "bytes": 57514,
+      "expected_sha256": "006fccfcb91eca4f6e713fc9fcfa07888c8aa21f5f59ba6df1df3442c4bac62a",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        53637191,
+        57514,
+        1792638301968830505,
+        1792638301968830505
+      ]
+    },
+    {
+      "archive_path": "prepared/milk/g1_left7.yaml",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "lingbot_joint_g1/prepared/g1_left7.yaml",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/lingbot_joint_g1/prepared/g1_left7.yaml",
+      "bytes": 849,
+      "expected_sha256": "0da98ac6df3ca45cae087b3f1f97b3970fb13bc27d8cee3c5d4b33323160957a",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        53637192,
+        849,
+        1792638301968830505,
+        1792638301968830505
+      ]
+    },
+    {
+      "archive_path": "prepared/milk/calibration.json",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "milk_gpu1_trajectory/calibration.json",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/milk_gpu1_trajectory/calibration.json",
+      "bytes": 3962,
+      "expected_sha256": "382df1458d461bf9af152dc95a82f152bc71a1944530001468f5a3d9605deb9f",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        54419982,
+        3962,
+        1793248770873226205,
+        1793248770873226205
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 7381,
+      "expected_sha256": "899f4bdfff6a5871d7b7deac51ca8c24f251879f7ef697b699e886eee3cc1993",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174986,
+        7381,
+        1793794175838731994,
+        1793794175877731947
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 79106,
+      "expected_sha256": "104f0e87785ea94c8b1e5a03e572ab807a7a81bd26130b36153cb3f43fd169df",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123175646,
+        79106,
+        1793794136269778975,
+        1793794136269778975
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 159232,
+      "expected_sha256": "4a865259a5254293bb3da6c82302193a8f42fb8780268790be8e7d4b95820e64",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174984,
+        159232,
+        1793794136276778966,
+        1793794136276778966
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "bytes": 8133,
+      "expected_sha256": "e551014d4f2d66a52d5c40c750157f43427097f80960d9eb714ed147433e1e6c",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174962,
+        8133,
+        1793794136266778978,
+        1793794136266778978
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 29519,
+      "expected_sha256": "9ab3df1d829ff7bfd2b31587a80bc822be2d4a8f16bcbecbfff5d0afe2432aa9",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174978,
+        29519,
+        1793794136269778975,
+        1793794136269778975
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2417,
+      "expected_sha256": "c72f30742e70b2f09d302b0c500b3bfec8c569bd884f71480e86a62fc1d73e14",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123175114,
+        2417,
+        1793793990853951632,
+        1793793990853951632
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 4855603,
+      "expected_sha256": "5b2497717a1b2bc81fb0fe24651cd4caaf842b013c60f13a4e50d219d97f7154",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174964,
+        4855603,
+        1793794091212832473,
+        1793794091212832473
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 14518755,
+      "expected_sha256": "57214cb45b705828ecbbda7bdac5a8704c6fafee489493a901a2f507f3cd6220",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123175648,
+        14518755,
+        1793794119938798365,
+        1793794119961798338
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 8930421,
+      "expected_sha256": "ba78f3e33b51877af3391cc235ac8859d13a12813f148bd2afc4906901209899",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174982,
+        8930421,
+        1793794124496792953,
+        1793794124511792936
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 11410501,
+      "expected_sha256": "b9cdf969f9e15a40dc22167d78af43c3a209f6f458037b59b3e018d1ef0dc621",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174980,
+        11410501,
+        1793794136241779008,
+        1793794136265778980
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192052/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 8948402,
+      "expected_sha256": "06376deffc4c974b9495f02c557557b0a0b50774ec68727a578ee3fc746fc6d8",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123174979,
+        8948402,
+        1793794130198786183,
+        1793794130214786164
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 10607,
+      "expected_sha256": "943246d6c721ae4232c5c20ad3ca79a8f8d456fe25f25295d5e8439e09a5f063",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437133,
+        10607,
+        1793795030122549349,
+        1793795030148549311
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 319787,
+      "expected_sha256": "837c2775e5aeb1c3725b1d8b6ec7020739dce155212e3e560e3838e0132f4d8c",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437993,
+        319787,
+        1793794854674800173,
+        1793794854674800173
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 260138,
+      "expected_sha256": "4efa5dd14fac2ee61070ba45d19dfd49bb3d167662418e7bdb8880f8285bdaac",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123469827,
+        260138,
+        1793794854680800165,
+        1793794854680800165
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "bytes": 8136,
+      "expected_sha256": "d654e79b35be926286f1b400a819b0540205ed61ab4be8a9beb917019d25bde0",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437114,
+        8136,
+        1793794854668800182,
+        1793794854668800182
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 29616,
+      "expected_sha256": "6a9bfa0b3251646ae3c62d49d5c5237802cb2c37affb97270af00cd27c2de6ce",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437128,
+        29616,
+        1793794854673800174,
+        1793794854673800174
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2417,
+      "expected_sha256": "c72f30742e70b2f09d302b0c500b3bfec8c569bd884f71480e86a62fc1d73e14",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437304,
+        2417,
+        1793794216655683530,
+        1793794216655683530
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 21733294,
+      "expected_sha256": "ed010dfb32e91ceec8a5fae4edb380a62f841a026659383315d11ed552b7ebbe",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437116,
+        21733294,
+        1793794805955869824,
+        1793794805955869824
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 64607656,
+      "expected_sha256": "bf81e06f1c16da19d88e0464323fcfc78f035bd4b857f04a53a9213f97fa7d85",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437995,
+        64607656,
+        1793794837046825375,
+        1793794837321824982
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 39029729,
+      "expected_sha256": "2417271bcb41c096ae1d828b61f79973b2c17af94eab03316ab702c1df322e2a",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437138,
+        39029729,
+        1793794841773818617,
+        1793794841951818363
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 49734197,
+      "expected_sha256": "6b683f19d5bdec6ff3252a9c82578b9ad537fa5a785506e3d60391490903c9e2",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437131,
+        49734197,
+        1793794854441800506,
+        1793794854661800192
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_192753/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 39714360,
+      "expected_sha256": "889eb5ca289dd0cd690f00c48bbe20da32bb086d9b0d2834b45865fb8e05b746",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123437134,
+        39714360,
+        1793794847774810038,
+        1793794847906809849
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 9446,
+      "expected_sha256": "d93458b9f90a1741a0621d7daabd91d3735bed705761b130587d010fba2815c9",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568519,
+        9446,
+        1793796102274336218,
+        1793796102333336160
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 228163,
+      "expected_sha256": "eb5ea336071ab67cd4629f95e84a1cb3d6867bef7cddcce1d41e7c428d1e2ff3",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123569281,
+        228163,
+        1793795988193449144,
+        1793795988193449144
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 176345,
+      "expected_sha256": "d2e81313f3696efaa8176a076cc11118061314207be4d9bd80fae4c9863fa386",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568540,
+        176345,
+        1793795988201449136,
+        1793795988201449136
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "bytes": 8134,
+      "expected_sha256": "0b9d701568b877cb732a67d2f005d53022c68f3c057694cc45e1e2be352033f1",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568518,
+        8134,
+        1793795988190449147,
+        1793795988190449147
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 29702,
+      "expected_sha256": "2bbcac4db5a1de35f84865931395b0e7a1183d48d5ec0591623e47e984536d74",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568534,
+        29702,
+        1793795988193449144,
+        1793795988193449144
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2417,
+      "expected_sha256": "c72f30742e70b2f09d302b0c500b3bfec8c569bd884f71480e86a62fc1d73e14",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568687,
+        2417,
+        1793795581042852175,
+        1793795581042852175
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 15327447,
+      "expected_sha256": "ba523cd671d09b05e3e8e2b51976500031a62baa8ea2fa9f7b806908375895c5",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568520,
+        15327447,
+        1793795945909490999,
+        1793795945909490999
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 44879342,
+      "expected_sha256": "07ae7b819f4806a6cca32f1243752dcd9a3431dc82f737b4b10152b18839db1c",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123569283,
+        44879342,
+        1793795973051464132,
+        1793795973261463925
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 27930817,
+      "expected_sha256": "94fca1a18d2ef4ab4b0d29ca151f7ab74352c3f54c7e7c892538890948074df6",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568538,
+        27930817,
+        1793795977332459895,
+        1793795977412459816
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 35151390,
+      "expected_sha256": "90947f86504e821bb0df8fa0501bb16aaa31eaba651b14cb58416114f7a103cb",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568536,
+        35151390,
+        1793795988069449266,
+        1793795988187449150
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_195554/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 27801436,
+      "expected_sha256": "40e4f2d8288953bca8f57e793a7ac908dd9288c23fc1c9864a859af49baceff9",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568535,
+        27801436,
+        1793795982522454757,
+        1793795982630454650
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 9060,
+      "expected_sha256": "77d56b00515fd7f2f3a7802b52d749d00d92ffbf136d34b8e78130dee91e2a86",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568604,
+        9060,
+        1793797534889897851,
+        1793797534928897804
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 184999,
+      "expected_sha256": "8dea2b15f50e02afa206a4632d961be5bae73e1ac70118dd7f4afbee1ae08b34",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123569339,
+        184999,
+        1793797450425999884,
+        1793797450425999884
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 173295,
+      "expected_sha256": "41aa1a730d22eeaa38ac7392558e6523b381f2fad184d30989fb979eef4fa68e",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568624,
+        173295,
+        1793797450433999874,
+        1793797450433999874
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "bytes": 8134,
+      "expected_sha256": "8d5244d65e0b1baf16367e027c8d72e8fb19e2260d83918cd982b4f6c1ebf9e1",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568603,
+        8134,
+        1793797450423999886,
+        1793797450423999886
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 29634,
+      "expected_sha256": "5abf5475650cd873f5e55cab02ba6b10c367e49a5946fc89f10ea5696ef095d4",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568617,
+        29634,
+        1793797450425999884,
+        1793797450425999884
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2417,
+      "expected_sha256": "c72f30742e70b2f09d302b0c500b3bfec8c569bd884f71480e86a62fc1d73e14",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568758,
+        2417,
+        1793797133924315017,
+        1793797133924315017
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 12016272,
+      "expected_sha256": "eb543ad92d80d28b837693a45b5aade668132f6a9a72d5b9cf4a8e98f012ba36",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568605,
+        12016272,
+        1793797412749039017,
+        1793797412749039017
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 34960518,
+      "expected_sha256": "08aa11f704c9ca3623b28e08a340291e4b04fca6c43aff7a021836db71858d70",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123569341,
+        34960518,
+        1793797437150014863,
+        1793797437313014702
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 21312761,
+      "expected_sha256": "d3f497f8c9ff52f08730f10fe33c673cb50aadfa62d2f1f92e25c9f6d8440ff4",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568627,
+        21312761,
+        1793797440800011250,
+        1793797440877011174
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 27695699,
+      "expected_sha256": "8d8cfbc9989db69de351bd9342f2d00294815b9333237291e6af29925ea209a4",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568620,
+        27695699,
+        1793797450312000022,
+        1793797450420999890
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261104_201507/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 21620794,
+      "expected_sha256": "519902d3e1fe16b2cbdd0f3b5ee9cb59ec971449b2d1734f398115e5ff0c03fb",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568623,
+        21620794,
+        1793797445426005924,
+        1793797445513005819
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 9541,
+      "expected_sha256": "3190d979810110f2ed2bca7f82b3094f88509d560896e8ca31737986b66d4a64",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568822,
+        9541,
+        1793845468779542674,
+        1793845468973542360
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 234707,
+      "expected_sha256": "bb223ec918972fd570e6d78b1a6570c6ec1d0ffbfaf7ca86a5678e83f2eed308",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123569476,
+        234707,
+        1793845338104754683,
+        1793845338104754683
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 178603,
+      "expected_sha256": "61f23b72547c347a2ac35c5fa82fe7f4383cfd76dd6dc081ff0ab57a2eb8ad2a",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123600899,
+        178603,
+        1793845338106754680,
+        1793845338106754680
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/meta/info.json",
+      "bytes": 8136,
+      "expected_sha256": "c8b5c3f2f25a7c8790d11f2eb8ac486b191988110bed7d397adb3a83ea44045b",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568821,
+        8136,
+        1793845338099754691,
+        1793845338099754691
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 29434,
+      "expected_sha256": "9f9e58cd50998aca4856265d1fc6126410e4a749f1090cfc48da12530b9422d2",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568836,
+        29434,
+        1793845338104754683,
+        1793845338104754683
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2417,
+      "expected_sha256": "c72f30742e70b2f09d302b0c500b3bfec8c569bd884f71480e86a62fc1d73e14",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568978,
+        2417,
+        1793844875988510529,
+        1793844875988510529
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 15343323,
+      "expected_sha256": "006d2c2cef0150aa90dc01be22398f8e935144ff215a4a9c400de54715e5586b",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568823,
+        15343323,
+        1793845296280822540,
+        1793845296280822540
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 42063065,
+      "expected_sha256": "6acdbb3aef5a1622ca5759ebbedd78517b47c6749205dd66f4df9862bf346d33",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123569478,
+        42063065,
+        1793845322600779837,
+        1793845322768779565
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 27027632,
+      "expected_sha256": "0f8adafc28a087e53e7d6368dcc527a5049edb934d6638b6ef47e7a67079ca87",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568845,
+        27027632,
+        1793845326919772830,
+        1793845327008772686
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 42930057,
+      "expected_sha256": "ea7e93a84aa863c246f26244bab498590740fc6d45203b2f8af4316d4b30cb67",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568843,
+        42930057,
+        1793845337913754993,
+        1793845338086754712
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_095930/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 30487561,
+      "expected_sha256": "92233d04acb7d0713956dfc278f0f90a589180eed6fbcb41b5b6ed3bc75edbfd",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123568841,
+        30487561,
+        1793845332010764570,
+        1793845332128764379
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/capture_provenance.json",
+      "bytes": 9446,
+      "expected_sha256": "54403bc1473d99864d59bdc9827a537c5a2a52998f759f04b554b2de27becc95",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765533,
+        9446,
+        1793846394690044292,
+        1793846394725044236
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/data/chunk-000/file-000.parquet",
+      "bytes": 217893,
+      "expected_sha256": "a4ed3a88141921ef928477811e69118c4dd9be2277ef5e96da91d0fe5365ede8",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123766236,
+        217893,
+        1793846287966216165,
+        1793846287966216165
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/episodes/chunk-000/file-000.parquet",
+      "bytes": 176158,
+      "expected_sha256": "3ab979601507eaf52ba8be139a8db3f9d2c99a847278eab30588c41ab54fe519",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765531,
+        176158,
+        1793846287973216154,
+        1793846287973216154
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/info.json",
+      "bytes": 8134,
+      "expected_sha256": "9163bff93af074c14f4b92ceb542d7059a12e095cfcc97dbf77eb1686af464f4",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765501,
+        8134,
+        1793846287962216172,
+        1793846287962216172
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/stats.json",
+      "bytes": 29582,
+      "expected_sha256": "e58728bad11a5ce46845da481712990fa580db999f0bd9db488a92beba20c1c4",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765525,
+        29582,
+        1793846287965216167,
+        1793846287965216167
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/meta/tasks.parquet",
+      "bytes": 2417,
+      "expected_sha256": "c72f30742e70b2f09d302b0c500b3bfec8c569bd884f71480e86a62fc1d73e14",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765672,
+        2417,
+        1793845894021852745,
+        1793845894021852745
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/source_rows.jsonl",
+      "bytes": 14308579,
+      "expected_sha256": "3a672c8266e18c05df8c483c846ba3d5acca3b9582f8b7cad94dcce7a0b57f78",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765503,
+        14308579,
+        1793846245755284143,
+        1793846245755284143
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.head_left_camera/chunk-000/file-000.mp4",
+      "bytes": 39111218,
+      "expected_sha256": "44e530ba5f18c32f6d56358eb9fc6ba33cc7212098fd5076ec3f4487b8cdc5f2",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123766238,
+        39111218,
+        1793846272306241385,
+        1793846272427241190
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_arm_camera/chunk-000/file-000.mp4",
+      "bytes": 25461826,
+      "expected_sha256": "4410883db52d32b33f3b4a46cd0bd027fa0a04c0fd4bccbfdf60c60598d12192",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765529,
+        25461826,
+        1793846276442234724,
+        1793846276528234585
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.left_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 39932882,
+      "expected_sha256": "433675267a0e61e5913c25c4815122f585edb62f28b776632fccdf45c1d8a617",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765527,
+        39932882,
+        1793846287830216384,
+        1793846287958216178
+      ]
+    },
+    {
+      "archive_path": "datasets/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "root": "/mnt/data/VLA_data",
+      "relative_source": "bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "source_path": "/mnt/data/VLA_data/bread_left8_20261105_101401/variants/skip_missing_action_start/lerobot/dataset_v3/videos/observation.images.right_front_surround_camera/chunk-000/file-000.mp4",
+      "bytes": 28819615,
+      "expected_sha256": "e35155be749eee0bd57c5158f6d995969f6de67f7cf272dcd857a02760cdd0cc",
+      "kind": "dataset",
+      "fingerprint": [
+        2049,
+        123765526,
+        28819615,
+        1793846281852226011,
+        1793846282020225741
+      ]
+    },
+    {
+      "archive_path": "prepared/bread/manifest.json",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "bread_4view_training/prepared/manifest.json",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_4view_training/prepared/manifest.json",
+      "bytes": 629097,
+      "expected_sha256": "557f5641054774708858bb8ac2775748d6ded38324a57693173696366c4254e2",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        54542177,
+        629097,
+        1793853707045975389,
+        1793853707045975389
+      ]
+    },
+    {
+      "archive_path": "prepared/bread/norm_stats.json",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "bread_4view_training/prepared/norm_stats.json",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_4view_training/prepared/norm_stats.json",
+      "bytes": 57290,
+      "expected_sha256": "60cbbfe8a140af0ac8d21ea5e0cc4150b1e8169d7fb609d81c96b6052a4a3fd8",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        54542170,
+        57290,
+        1793853707033975409,
+        1793853707033975409
+      ]
+    },
+    {
+      "archive_path": "prepared/bread/g1_left7.yaml",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "bread_4view_training/prepared/g1_left7.yaml",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_4view_training/prepared/g1_left7.yaml",
+      "bytes": 958,
+      "expected_sha256": "fca4f1b13e18c0c4b1880cdebf814483db51188e99f3ab0f6cb6e37f8b12415d",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        54542176,
+        958,
+        1793853707033975409,
+        1793853707033975409
+      ]
+    },
+    {
+      "archive_path": "prepared/bread/calibration.json",
+      "root": "/home/lsy03/文档/ChatGPT/VLA G1 项目",
+      "relative_source": "bread_4view_training/prepared/calibration.json",
+      "source_path": "/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_4view_training/prepared/calibration.json",
+      "bytes": 3936,
+      "expected_sha256": "000f4058497fdc169dbba18da491eab4f7ffff673893319acec44894c73fb79e",
+      "kind": "prepared",
+      "fingerprint": [
+        66306,
+        54542178,
+        3936,
+        1793853707174975174,
+        1793853707174975174
+      ]
+    }
+  ]
+}

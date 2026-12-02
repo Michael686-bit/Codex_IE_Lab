@@ -1,0 +1,23 @@
+{
+  "source": "offline replay CLI, seven isolated synthetic +5 degree pulses",
+  "observed_requested_s1_deltas_deg": [
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    5.0,
+    -5.0,
+    5.0
+  ],
+  "unselected_targets_changed": false,
+  "clutch_start_continuous": true,
+  "states": [
+    "PAUSED",
+    "FOLLOWING",
+    "BRAKING",
+    "PAUSED"
+  ],
+  "ticks": 1050,
+  "final_state": "PAUSED",
+  "hardware_commands": 0
+}

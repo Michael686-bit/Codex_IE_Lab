@@ -1,0 +1,789 @@
+# 11_17 总结 A800 训练配方 并对比 双教师
+
+> 给我总结一下之前a800训练配方，我要发到另一个codex对比一下
+
+<details><summary>4 previous messages</summary>
+
+> 我先查一下工作区和之前的相关聊天，整理出训练配置、关键参数和已有结果，方便你直接转发给另一个 Codex。
+>
+> <details><summary>Explored a list, ran 8 commands</summary>
+>
+> <details><summary>Explored a list</summary>
+>
+> - Listed files in `.`
+>
+> </details>
+>
+> - Ran `pwd && rg --files -g '!*\.git*' -g '!node_modules' -g '!*.pt' -g '!*.bin' -g '!*.safetensors' -g '!*.jsonl' | head -200`
+>
+> - Ran `cat training/runtime/recipes.py training/service-formal.json training/service-benchmark.json training/service-qa.json`
+>
+> - Ran `cat training/analysis-20261113/train.yaml training/analysis-20261113/dataset-stats-verified.json training/analysis-20261113/tensorboard-audit.json`
+>
+> - Ran `cat training/README.md training/requirements-20261111.json training/proposed-parameters-20261111.json training/formal-start-verification-20261111.json training/benchmark-results-20261111.json`
+>
+> - Ran `cat training/analysis-20261116/loss_summary.json training/analysis-20261116/time_summary.json training/analysis-20261116/bread_selection_state.json training/analysis-20261116/milk_selection_state.json`
+>
+> - Ran `cat training/analysis-20261113/curve-summary.json training/analysis-20261113/decode-failure-timing.json`
+>
+> - Ran `cat training/analysis-20261116/time_summary.json training/analysis-20261116/bread_selection_state.json training/analysis-20261116/milk_selection_state.json`
+>
+> - Ran `rg -n -i 'episode|camera|instruction|task|train.*val|split|frame|horizon|action_dim|chunk_size|delta|state' training/runtime/{g1_dataset.py,inspect_data.py,make_config.py,train_g1.py,training_control.py} | head -250`
+>
+> Tool call
+>
+> Tool: list_threads
+> Status: completed
+>
+> </details>
+>
+> 已经找到当时实际使用的配置和两项任务的完整训练记录。一个关键结果是：训练损失持续下降，但验证损失从首次验证后明显上升；我正在核对数据切分和最终选出的检查点。
+>
+> <details><summary>Explored 6 files, a search, a list, ran 6 commands</summary>
+>
+> Tool call
+>
+> Tool: read_thread
+> Status: completed
+>
+> Tool call
+>
+> Tool: read_thread
+> Status: completed
+>
+> <details><summary>Explored a file</summary>
+>
+> - Read `./training/analysis-20261116/time_summary.json`
+>
+> </details>
+>
+> - Ran `cat training/analysis-20261116/bread_selection_state.json training/analysis-20261116/milk_selection_state.json training/analysis-20261116/delivery_support/bread/g1_left7.yaml training/analysis-20261116/delivery_support/milk/g1_left7.yaml`
+>
+> <details><summary>Explored 2 files</summary>
+>
+> - Read `./training/runtime/g1_dataset.py`
+> - Read `./training/runtime/make_config.py`
+>
+> </details>
+>
+> Tool call
+>
+> Tool: read_thread
+> Status: completed
+>
+> Tool call
+>
+> Tool: read_thread
+> Status: completed
+>
+> Tool call
+>
+> Tool: read_thread
+> Status: completed
+>
+> Tool call
+>
+> Tool: read_thread
+> Status: completed
+>
+> Tool call
+>
+> Tool: read_thread
+> Status: completed
+>
+> <details><summary>Explored 3 files</summary>
+>
+> - Read `./training/analysis-20261116/time_summary.json`
+> - Read `./training/runtime/training_control.py`
+> - Read `./training/runtime/train_g1.py`
+>
+> </details>
+>
+> - Ran `rg -n -i --glob '!*.jsonl' --glob '!image-source/**' --glob '!*.pyc' '3,398|3398|4431|4,431|episode|轨迹|split' training/README.md training/*.json training/analysis-20261113/*.json training/analysis-20261116/*.json | cut -c1-250 | head -100`
+>
+> <details><summary>Explored a file</summary>
+>
+> - Read `./training/analysis-20261113/curve-summary.json`
+>
+> </details>
+>
+> - Ran `python3 - <<'PY'
+> import json
+> for n in ['milk','bread']:
+>  p='training/analysis-20261116/'+n+'_validation_metrics.jsonl'
+>  rows=[json.loads(s) for s in open(p)]
+>  print(n, [(r['step'],round(r['fm_loss'],6)) for r in rows if r['step'] in [500,1000,5000,10000,15000,20000]])
+> PY`
+>
+> - Ran `python3 - <<'PY'
+> import json,collections
+> p=json.load(open('training/template-metadata.json'))
+> print('matching keys:',[x for x in p if 'manifest.json' in x or 'g1_left7.yaml' in x])
+> for k in p:
+>  if 'manifest.json' not in k: continue
+>  m=json.loads(p[k]); print('\n',k)
+>  print({a:m.get(a) for a in ['task','fps','chunk_size','counts','camera_mapping','canonical_valid_indices']})
+>  print('items',len(m.get('items',[])),'batches',len(m.get('batches',[])))
+>  counts=collections.Counter(); ep=collections.defaultdict(set)
+>  for b in m.get('batches',[]):
+>   for ent in b.get('entries',[]):
+>    s=ent.get('split'); counts[s]+=1; ep[s].add((ent.get('source_episode_id'),b.get('dataset_relative')))
+>  print('episode entries',dict(counts),'unique episodes', {s:len(es) for s,es in ep.items()})
+> PY`
+>
+> <details><summary>Explored a search, a list</summary>
+>
+> - Listed files in `fm_loss_curves.png`
+> - Searched for `lr_schedule|Warmup|Scheduler|vit_lr|lr_min|betas|eps|max_grad|weight_decay` in `training_control.py`
+>
+> </details>
+>
+> - Ran `python3 - <<'PY'
+> import json,collections
+> p=json.load(open('training/template-metadata.json'))
+> for task in ['milk','bread']:
+>  m=json.loads(p[f'data/prepared/{task}/manifest.json'])
+>  print(task,'train', m['counts']['train'], 'val',m['counts']['validation'],'test',m['counts']['test'], 'window passes',20000*32/m['counts']['train'], '500 step passes',500*32/m['counts']['train'])
+> PY`
+>
+> - Ran `python3 - <<'PY'
+> import json,collections
+> p=json.load(open('training/template-metadata.json'))
+> for task in ['milk','bread']:
+>  m=json.loads(p[f'data/prepared/{task}/manifest.json']); byid=collections.defaultdict(set)
+>  for b in m['batches']:
+>   for e in b['entries']:
+>    if e.get('split') in ('train','validation','test'):byid[str(e.get('source_episode_id'))].add(e['split'])
+>  multi={x: sorted(v) for x,v in byid.items() if len(v)>1}
+>  print(task, 'cross_split_source_ids', len(multi))
+>  print('examples', list(multi.items())[:6])
+> PY`
+>
+> </details>
+</details>
+
+下面这份可以直接转发给另一个 Codex。内容是 **2026 年 11 月在 A800 上实际跑完的牛奶、面包两项训练**。
+
+---
+
+请帮我对比以下训练配方与我接下来提供的方案，重点分析数据规模、有效 batch、精度、学习率、训练步数和验证结果的差异。
+
+### 任务与模型
+
+- **模型**：LingBot-VLA 2.0 6B。
+- **任务**：分别训练“拿起牛奶放入蓝色箱子”和“拿起面包放入蓝色箱子”。
+- **初始化**：两个任务各自从原始预训练权重开始，先训练牛奶，再训练面包；不是在牛奶权重上继续训练面包。
+- **硬件**：8 × NVIDIA A800 SXM4 80GB，GPU 间通过 NVLink/NVSwitch 互连。
+- **训练方式**：全参数 SFT，使用 FSDP2 全分片和梯度检查点；不使用 LoRA，不冻结视觉编码器或学生主干。未参与前向计算的辅助头可能没有梯度。
+- **训练目标**：仅使用动作预测的 **Flow Matching（FM）loss**；视频教师、深度、轨迹约束和点图融合损失均未启用。
+- **计算精度**：动作专家 FP32，视觉语言主干 BF16，沿用交付代码的 TF32 设置。**不是严格全模型 FP32**。
+
+### 数据
+
+| 项目 | 牛奶 | 面包 |
+|---|---:|---:|
+| 训练轨迹／窗口 | 40 条／4,431 个 | 35 条／3,398 个 |
+| 验证轨迹／窗口 | 9 条／948 个 | 8 条／826 个 |
+| 测试轨迹／窗口 | 9 条／1,008 个 | 8 条／745 个 |
+| 相机视角 | 3 路 | 4 路 |
+
+数据按轨迹切分。采样频率为 **10 Hz**，每个样本预测 **50 步动作**；相邻窗口可能高度重叠，不能把窗口数当作独立演示数。
+
+原始状态和动作各为 **8 维**：左臂 7 个关节加 1 个夹爪维度。关节动作采用相对当前状态的 `joint_delta`，夹爪不减当前状态；模型内部映射到 55 维槽位，只对有效动作维度计算损失。图像缩放至 256 × 256，训练时未启用图像增强；归一化统计量仅由训练窗口计算。
+
+### 训练参数
+
+| 参数 | 实际使用值 |
+|---|---|
+| 优化器 | AdamW，β = `(0.9, 0.95)`，`eps = 1e-8` |
+| 权重衰减／梯度裁剪 | `0.01`／`1.0` |
+| 全局 batch size | **32 = 8 卡 × 每卡 micro batch 1 × 梯度累积 4** |
+| 训练步数 | 每个任务 **20,000 次优化器更新** |
+| 主网络峰值学习率 | `1e-5` |
+| 视觉部分峰值学习率 | `1e-6` |
+| 学习率计划 | 前 500 步线性 warmup，之后余弦衰减；到 20K 步分别降至 `1e-6`、`1e-7` |
+| 验证 | 每 500 步跑一次完整验证集，固定噪声种子，指标为验证 FM loss |
+| 保存 | 每个独立 5K 区间保留一个验证 loss 最低的检查点；另保留 5K 边界检查点和近期续跑状态 |
+
+按 `20,000 × 32 ÷ 训练窗口数` 粗略折算，名义训练量相当于牛奶窗口约 **144 遍**、面包约 **188 遍**，不包含故障重算；由于窗口重叠，这不代表独立数据遍历次数。
+
+MoE 仍然启用，序列负载均衡损失和 router z-loss 系数为 0，路由 bias 更新速度也设为 0。
+
+### 实际结果
+
+两项任务均完成 20K 更新。训练 loss 持续下降，但验证 loss 整体上升：
+
+| 任务 | 500 步训练／验证 loss | 5K 步训练／验证 loss | 20K 步训练／验证 loss |
+|---|---:|---:|---:|
+| 牛奶 | 0.196／0.223 | 0.035／0.552 | 0.0085／0.990 |
+| 面包 | 0.195／0.304 | 0.0318／0.916 | 0.0075／1.614 |
+
+训练值为最近 200 步平均，验证值是每 500 步的全量验证结果。两个任务在已记录的 40 个验证点中，**最低验证 loss 都出现在第 500 步**。
+
+这提示可能存在过拟合或训练／验证数据分布差异，但原因尚未通过对照实验确认。记录中没有第 0 步验证基线，也没有可用于判断最终效果的真实机器人任务成功率，因此不能仅凭这些 loss 断言 500 步模型优于原始模型，或直接推断实机成功率。此前还观察到 MoE 专家负载不均，但尚未证明其与验证 loss 上升存在因果关系。
+
+### 耗时与运行情况
+
+- 牛奶约 **59 小时 23 分**，面包约 **57 小时 29 分**；两项合计约 **4 天 20 小时 52 分**。
+- 单次优化器更新的日志均值约 **8.84～8.85 秒**；计入验证、保存、故障重算和等待后，按有效步数折算分别约 **10.69 秒**和 **10.35 秒**。
+- 两项任务各记录了 **39 次异常退出后自动续跑**。牛奶的历史日志中出现过多次视频解码错误；不能据此认定两项任务所有退出的原因都相同。
+- 建议评测时比较**原始模型、第 500 步和第 20,000 步**，结合多组固定噪声、动作误差及真实任务成功率。
+
+服务器上的导出权重目录格式为：
+
+```text
+/data/user01/g1-output/{milk|bread}-fm-b32-20k-20261111-v3/checkpoints/global_step_{500|20000}/hf_ckpt/
+```
+
+---
+
+本次总结主要依据本地保存的[实际参数记录](<./training/proposed-parameters-20261111.json>)、[验证与训练 loss 汇总](<./training/analysis-20261116/loss_summary.json>)和[耗时统计](<./training/analysis-20261116/time_summary.json>)。
+
+> 请将下面这个模型版本，与我此前训练的其他版本进行对比。请重点比较初始化、训练数据、可训练参数范围、损失函数、精度和优化器、选模方法，以及真机部署控制方式；对于无法从记录确认的差异，请明确标注，不要推测成事实。
+>
+> 一、版本身份
+>
+> - 方便交流的简称：面包全参数双教师 FP32 Master 14.5K。
+> - 正式训练运行名：bread-full-aux-fp32master-20k-20261113。
+> - 实验标识：g1_bread_full_sft_fm_dual_teacher_fp32master。
+> - 任务：银河通用 Galbot G1 左臂抓取桌面面包，放入蓝色箱子。
+> - 训练服务器：单张 NVIDIA RTX PRO 5000 Blackwell 48 GB。
+> - 训练已完成 20,000 次参数更新；验证集选出的全程最优检查点为 step_014500。
+> - 当前真机部署的是 14,500 步，不是最终的 20,000 步。
+> - 训练基座：robbyant/lingbot-vla-v2-6b，revision 为 11c703bf6a5c1f45b3b69168482da11fdbba53d7。
+> - 直接从上述原始预训练权重初始化，并非从旧模型续训；采用全参数 SFT，不是 LoRA。约 63.76 亿参数可训练。
+>
+> 二、训练数据和模型输入输出
+>
+> - 共 51 条面包任务示教，按 episode 划分：训练 35、验证 8、测试 8。
+> - 有效 50 步动作窗口：训练 3,398、验证 826、测试 745。
+> - 采样方式：先均匀选择训练 episode，再从该 episode 的有效窗口中均匀取样。
+> - 学生输入：当前四路 RGB（头左、左腕、右前环视、左前环视），分辨率 256×256；左臂 7 关节实测状态、左夹爪开度，以及任务文本。
+> - 任务文本：Pick up the bread from the table and place it into the blue bin.
+> - 动作块：50 步 × 8 维，10 Hz，覆盖约 5 秒。
+> - 数据源动作是 SDK 接受的绝对目标，并非实测执行轨迹；训练表示中关节动作为相对当前实测状态的变化，夹爪为绝对开度。部署时还原为绝对关节角和夹爪开度。
+> - 模型内部动作空间为 55 维，此任务有效动作索引为 0–6 和 28，FM 损失使用相应掩码。
+> - 没有把深度图、点云、六维力或未来图像作为学生推理输入。数据的物理同步和在线因果可用性尚未完整认证。
+>
+> 三、训练损失：FM + 双教师蒸馏
+>
+> 总损失：
+> L = L_FM + α × [
+>       0.004 × L_当前深度
+>     + 0.004 × L_未来深度
+>     + 0.004 × (L_当前视频 + L_未来视频)
+> ]
+>
+> - α 在训练前 500 步从 0 线性升至 1。
+> - FM 是带有效动作维度掩码的 Flow Matching 动作损失。
+> - 深度教师使用 MoGe2 / MoRGBD（LingBot-Depth）生成的特征；深度特征损失为 Smooth L1。
+> - 视频教师使用 DINO-Video 特征；视频特征损失为 MSE + 0.2 × (1 − cosine similarity)。
+> - 教师特征离线预计算并冻结，监督只使用头左相机。未来目标为 t+49 帧，在 10 Hz 下约为 4.9 秒后。
+> - 学生不输入未来图像。未来帧无效时，屏蔽对应的未来蒸馏项，不改变动作窗口；有效样本按完整梯度累积更新进行归一化。
+> - trajectory_enabled=false：训练时没有加入速度、加速度、jerk 或其他轨迹约束损失。
+> - 配置文件里虽保留了 trajectory_weights 字段，但本次训练关闭了该分支，不能把那些数值当作实际生效的训练损失。
+> - 验证选模仍会计算动作误差与速度、平滑度、加速度、jerk 诊断；这与训练时加入轨迹损失是两回事。
+>
+> 四、精度、优化器和学习率
+>
+> - BF16 前向和反向计算；BF16 参数使用保存在 CPU 的 FP32 主权重累积更新，再同步回 BF16 计算权重。MoE router 参数保持 FP32。
+> - 优化器：bitsandbytes AdamW8bit 0.50.2；betas=(0.9, 0.999)，eps=1e-8，weight decay=0.01。
+> - micro-batch=4，梯度累积=4，有效 batch=16；梯度裁剪范数=1.0。
+> - 前 500 步学习率 warmup，之后余弦衰减至初始学习率的 10%；随机种子 42。
+> - 分组初始学习率：
+>   - 语言主干、动作注意力、MoE routed/shared expert、辅助头及其他参数：1e-5。
+>   - 视觉主干：2e-6。
+>   - 状态/动作投影层：5e-6。
+>   - MoE router：1e-6。
+> - 使用梯度检查点。完整续训 checkpoint 包含优化器、CPU FP32 主权重、随机数和采样状态；本机单独复制的是推理文件。
+>
+> 五、验证与选模
+>
+> - 每 500 步验证并保存候选；按全 50 步原始预测的动作误差、速度超限和平滑性等综合评分选模，分数越低越好。
+> - 最优：14,500 步，综合评分约 1.634085；最终 20,000 步约 1.639043。
+> - 14,500 步验证 FM loss 约 1.29576。
+> - 其验证轨迹指标：关节 MAE 约 0.08733 rad；夹爪 MAE 约 0.00946 m。
+> - FM 验证使用 826 个窗口；轨迹验证使用 64 个窗口 × 2 个固定噪声种子，共 128 组原始完整预测。上述误差是离线预测指标，不是真机成功率或实测跟踪误差。
+> - 测试集未用于训练或选模，当前材料未给出正式测试集或真机成功率。
+> - 原始预测的夹爪越界统计为 36.25%；该统计直接按 0–0.1 m 比较，也可能计入极小的浮点边界误差，不能直接解释为真机越界率。
+>
+> 六、部署和现场反馈
+>
+> - 目前 14,500 步在本机 RTX 4090 GPU 0 常驻推理，仍使用四路当前 RGB。
+> - 真机控制使用固定 5 秒、50 步的平滑轨迹规划；规划参考上限为关节速度 0.5 rad/s、加速度 0.5 rad/s²、jerk 2 rad/s³，夹爪目标限速 0.06 m/s。这里是部署控制约束，不是训练损失。
+> - Pro5000 与本机 4090 存在 BF16 数值差异。对 128 组离线验证预测做跨设备对照，两端均为 114 组通过平滑规划、14 组被拒绝；这是有限样本结果。
+> - 用户反馈这版现场表现明显优于此前版本，但目前没有提供统一条件下的试验次数和成功率。FP32 主权重、全参数微调、双教师监督等各自贡献尚未通过消融实验确认，不能直接作因果归因。
+>
+> 七、可核查的本机文件
+>
+> - 训练配置：/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_full_aux/config.json
+> - 训练损失实现：/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_full_aux/loss.py
+> - 训练结果：/mnt/data/robot_archives/bread_full_aux_pro5000_20261113/control/results.json
+> - 14,500 步推理权重：/mnt/data/robot_archives/bread_full_aux_pro5000_20261113/checkpoints/step_014500/trainable.safetensors
+> - 14,500 步权重 SHA-256：4fb66dfbe9440332a0a2000fb6637b8005a48d61245afd572d493aea99e67f6a
+>
+> 这个是我另一组的配方，给我对比这两种看看区别是啥
+
+<details><summary>4 previous messages</summary>
+
+> 我会以此前 A800 的面包 FM 基线为对照，逐项核对实际配置和训练记录；数据是否完全同一版本、指标是否可直接比较，以及 A800 版的部署方式，我会单独标明确认程度。
+>
+> <details><summary>Explored 7 files, ran 6 commands</summary>
+>
+> - Ran `ls -ld '/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_full_aux' '/mnt/data/robot_archives/bread_full_aux_pro5000_20261113' 2>&1`
+>
+> - Ran `cat training/proposed-parameters-20261111.json training/requirements-20261111.json training/analysis-20261116/bread_selection_state.json`
+>
+> - Ran `rg -n 'sampler|batch_sampler|shuffle|DataLoader|dataloader|seed|generator|train_dataset|train_dataloader' training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py training/image-source/lingbot-vla-v2/lingbotvla/data training/runtime/{g1_dataset.py,training_control.py,make_config.py,train_g1.py} | head -220`
+>
+> - Ran `rg -n -i 'adamw|weight_decay|betas|eps|gradient_accum|mixed.precision|enable_fp32|fp32|bfloat16|bf16|enable_mixed_precision|allow_tf32|param_dtype|reduce_dtype|sampler' training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py training/image-source/lingbot-vla-v2/lingbotvla/optim/optimizer.py training/runtime/{training_control.py,make_config.py,train_g1.py} | head -240`
+>
+> - Ran `python3 - <<'PY'
+> import json
+> p='training/analysis-20261116/bread_validation_metrics.jsonl'
+> for s in open(p):
+>  r=json.loads(s)
+>  if r['step'] in (500,1000,5000,10000,14000,14500,15000,20000): print(json.dumps(r))
+> PY`
+>
+> <details><summary>Explored 3 files</summary>
+>
+> - Read `./training/analysis-20261116/delivery_support/bread/g1_left7.yaml`
+> - Read `./training/analysis-20261113/training_control.json`
+> - Read `./training/runtime/training_control.py`
+>
+> </details>
+>
+> - Ran `rg -n -i 'clip|clamp|smooth|jerk|speed|accel|rate|chunk|50|saf(e|ety)|controller' training/image-source/lingbot-vla-v2/deploy/*.py | head -120`
+>
+> <details><summary>Explored 6 files</summary>
+>
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/data/data_loader.py`
+> - Read `./training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/optim/optimizer.py`
+> - Read `./training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py`
+> - Read `./training/runtime/train_g1.py`
+> - Read `./training/runtime/train_g1.py`
+>
+> </details>
+>
+> </details>
+>
+> 已经确认一个容易忽略的差别：A800 版按窗口打乱采样，而你提供的新版本先均匀抽轨迹、再抽窗口；两者即使轨迹和窗口数量相同，训练时各条轨迹的权重也可能不同。新版本给出的本机文件在当前工作区不可访问，因此那一侧我会明确按你提供的信息描述。
+>
+> <details><summary>Explored 2 files, a search, ran 4 commands</summary>
+>
+> <details><summary>Explored a search</summary>
+>
+> - Searched for `master|float32|bfloat16|mixed_precision|param_dtype|reduce_dtype|enable_fp32|fully_shard|mp_policy|param_dtype|fp32_reduce` in `distributed`
+>
+> </details>
+>
+> - Ran `python3 - <<'PY'
+> import json
+> p=json.load(open('training/template-metadata.json')); m=json.loads(p['data/prepared/bread/manifest.json'])
+> from collections import Counter
+> c=Counter(tuple(item['ref'])[2] for item in m['items'] if item['split']=='train')
+> print('naive_episode_index_counts',sorted(c.values())[:5], sorted(c.values())[-5:])
+> print('bread valid selected 14500:', 'not retained in selection state; validate existence separately')
+> PY`
+>
+> - Ran `python3 - <<'PY'
+> import json,hashlib
+> p=json.load(open('training/template-metadata.json'))
+> print('files:',list(p)[:35])
+> for task in ['bread','milk']:
+>  k=f'data/prepared/{task}/manifest.json'; raw=p[k].encode(); m=json.loads(raw)
+>  print(task, 'manifest_sha256',hashlib.sha256(raw).hexdigest())
+>  print('declared hashes:',{k:v for k,v in m.items() if 'sha' in k.lower() or 'hash' in k.lower()})
+>  print('extra summary fields:',{k:v for k,v in m.items() if k not in {'items','batches'} and len(str(v))<2000})
+> PY`
+>
+> <details><summary>Explored 4 files</summary>
+>
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py`
+> - Read `./training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py`
+>
+> </details>
+>
+> - Ran `rg -n 'trainable|total_parameters|parameter_audit|fp32|float32' training/*json training/analysis-20261116/*json training/analysis-20261113/*json | cut -c1-250 | head -80`
+>
+> - Ran `python3 - <<'PY'
+> import json,collections
+> m=json.loads(json.load(open('training/template-metadata.json'))['data/prepared/bread/manifest.json'])
+> c=collections.Counter((x['ref'][0],x['ref'][2]) for x in m['items'] if x['split']=='train')
+> print('n episodes',len(c),'min windows',min(c.values()),'max windows',max(c.values()))
+> PY`
+>
+> </details>
+</details>
+
+这两版的共同点是：都针对**面包任务**，都从 LingBot-VLA 2.0 6B 原始预训练模型开始，采用全参数 SFT。主要区别在于**数据采样、是否使用双教师、精度和优化器实现、有效 batch、学习率分组、选模指标，以及已知的真机控制方案**。
+
+**不能把新版本现场表现较好，直接归因于双教师或 FP32 Master。** 两次训练同时改变了多项因素，也没有提供统一条件下的真机对照和消融结果。
+
+下面将此前的 `bread-fm-b32-20k-20261111-v3` 称为 **A800 FM 版**，将你提供的 `bread-full-aux-fp32master-20k-20261113` 称为 **双教师 14.5K 版**。
+
+双教师版的信息以下按你提供的材料整理：你列出的 `/home/lsy03/...` 和 `/mnt/data/...` 路径在我当前环境中不可访问，因此我没有独立读取其配置或权重。
+
+### 1. 初始化、任务和数据
+
+| 项目 | A800 FM 版 | 双教师 14.5K 版 |
+|---|---|---|
+| 初始化 | 从原始 LingBot-VLA 2.0 6B 权重开始 | 从 `robbyant/lingbot-vla-v2-6b` 原始权重开始 |
+| 基座 revision | **记录中未确认** | `11c703bf6a5c1f45b3b69168482da11fdbba53d7` |
+| 是否从旧模型续训 | 否 | 否 |
+| 任务 | G1 左臂拿面包放入蓝箱 | 相同 |
+| 训练／验证／测试轨迹 | 35／8／8 条 | 35／8／8 条 |
+| 训练／验证／测试窗口 | 3,398／826／745 | 3,398／826／745 |
+| 相机 | 头左、左腕、右前、左前四路 RGB | 相同 |
+| 动作表示 | 50 步 × 8 维，10 Hz；关节相对当前状态、夹爪绝对开度 | 相同 |
+| 内部动作槽位 | 55 维，有效索引为 0–6、28 | 相同 |
+
+数据的**数量、视角和动作定义一致**，但目前没有核对两边的数据清单、划分成员、归一化文件和原始文件哈希，因此还不能确认它们是字节级完全相同的数据版本。
+
+两边记录都表明：数据源动作是 **SDK 接受的绝对目标**，不等同于机器人实测执行轨迹；物理同步也尚未完整认证。
+
+一个比较重要的差别是**采样方式**：
+
+- **A800 FM 版**：把有效窗口作为样本，通过分布式采样器打乱窗口。理论上，包含更多有效窗口的轨迹会贡献更多训练样本。
+- **双教师版**：先均匀抽取训练 episode，再从该 episode 中均匀抽取窗口，各条轨迹被抽中的概率更接近。
+
+因此，即使两边最终确认使用了同一批数据，**每条示教对训练的相对影响也不完全一样**。A800 的数据集和采样器实现可见 [g1_dataset.py](<./training/runtime/g1_dataset.py>) 和 [data_loader.py](<./training/image-source/lingbot-vla-v2/lingbotvla/data/data_loader.py:207>)。
+
+### 2. 可训练参数和损失函数
+
+| 项目 | A800 FM 版 | 双教师 14.5K 版 |
+|---|---|---|
+| 学生模型 | 全参数 SFT，不用 LoRA，不冻结视觉主干 | 全参数 SFT，不用 LoRA |
+| 可训练参数量 | 记录确认全参数，但**未核实精确数量** | 约 63.76 亿 |
+| 实际训练损失 | **仅 FM 动作损失** | **FM + 深度教师 + 视频教师蒸馏损失** |
+| 未来图像 | 不作为学生输入 | 不作为学生输入；未来帧用于离线教师监督 |
+| 轨迹约束训练损失 | 未启用 | 未启用 |
+
+A800 版虽然保留了部分辅助头结构，但教师与辅助损失分支没有参与本次 FM 训练；没有参与前向的辅助头可能没有梯度。双教师版则通过辅助监督训练相关学生参数，但教师特征是**离线计算、冻结的**，不意味着真机推理时需要深度或未来图像。
+
+双教师版的辅助损失在前 500 步逐渐加权到完整系数：
+
+- 当前深度、未来深度：各 `0.004`，采用 Smooth L1。
+- 当前视频、未来视频：各 `0.004`，采用 MSE 加余弦距离项。
+- 教师只监督头左相机；未来目标为 `t+49` 帧，约 4.9 秒后。
+
+两版都**没有在训练损失中加入速度、加速度或 jerk 约束**。双教师版用于验证选模的轨迹诊断，以及部署时的平滑规划，是另外两件事。
+
+### 3. 精度、优化器和训练量
+
+| 项目 | A800 FM 版 | 双教师 14.5K 版 |
+|---|---|---|
+| 训练硬件 | 8 × A800 SXM4 80GB，FSDP2 全分片 | 1 × RTX PRO 5000 Blackwell 48GB |
+| 计算精度 | 动作专家 FP32，视觉语言主干 BF16 | BF16 前向和反向；MoE router 参数 FP32 |
+| 参数更新 | 混合精度代码在送入优化器前执行 `model.float()`，并使用 FSDP2 分片 | BF16 参数使用 **CPU FP32 主权重**更新，再同步回计算权重 |
+| 优化器 | PyTorch AdamW | bitsandbytes AdamW8bit |
+| AdamW betas | `(0.9, 0.95)` | `(0.9, 0.999)` |
+| eps／weight decay／梯度裁剪 | `1e-8`／`0.01`／`1.0` | 相同 |
+| 有效 batch | 8 卡 × 1 × 累积 4 = **32** | 1 卡 × 4 × 累积 4 = **16** |
+| 完成更新步数 | 20,000 | 20,000 |
+| 学习率计划 | 500 步 warmup，之后余弦衰减至峰值 10% | 相同的总体计划 |
+
+**精度上的关键细节**：不能简单说“A800 版只用 BF16 更新，新版才有 FP32 参数”。A800 版代码也会在混合精度路径中将模型转换为 FP32 后交给优化器；但现有记录不足以证明它采用了与新版相同的 **CPU 独立 FP32 Master** 机制，也不足以逐参数确认两版优化器状态的精度。[A800 精度实现](<./training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py:108>)
+
+学习率分组也不同：
+
+| 参数组 | A800 FM 版峰值 | 双教师版初始学习率 |
+|---|---:|---:|
+| 视觉主干 | `1e-6` | `2e-6` |
+| 语言主干、动作网络及其他 | `1e-5` | 主要为 `1e-5` |
+| 状态／动作投影 | 未见单独分组，按名称归入原有两组 | `5e-6` |
+| MoE router | 未见单独分组，按名称归入原有两组 | `1e-6` |
+
+虽然都训练了 20K 更新，按有效 batch 粗略计算，A800 版名义处理 **约 64 万个窗口样本**，双教师版约 **32 万个**；这不包含 A800 故障后的重算，也不能视为独立样本数量。两版采样方式不同，所以不能只用这个数判断哪版“看过的数据更多或更有效”。
+
+### 4. 验证和选模
+
+| 项目 | A800 FM 版 | 双教师 14.5K 版 |
+|---|---|---|
+| 验证频率 | 每 500 步 | 每 500 步 |
+| 选模指标 | 完整验证集的 **FM loss**，越低越好 | 动作误差、速度超限、平滑性等的**综合评分**，越低越好 |
+| 保存规则 | 每个独立 5K 区间保存一个 FM 最优点，另保留 5K 边界 | 根据提供的材料，全程比较候选，选择综合评分最优点 |
+| 已记录最佳点 | **500 步**，验证 FM loss 约 `0.30450` | **14,500 步**，综合评分约 `1.634085` |
+| 最终 20K | 验证 FM loss 约 `1.61377` | 综合评分约 `1.639043` |
+
+A800 版的训练 loss 持续下降，但验证 FM loss 从 500 步之后总体上升。双教师版提供了 14.5K 和 20K 的综合评分，但没有提供完整的 FM 验证曲线，**不能据此判断它是否不存在类似的训练／验证分离**。
+
+如果只看两版在 14,500 步报告的验证 FM 数值：
+
+- A800 FM 版：约 **1.47308**。
+- 双教师版：约 **1.29576**。
+
+但这两个数字**暂时不能直接排名**：尚未核对两版 FM loss 的具体实现、归约方式、验证噪声和时间采样、预处理及验证样本身份是否完全一致。A800 的 `14,500` 步数值来自日志，不能仅凭日志确认该步权重现在仍被保留。[A800 验证记录](<./training/analysis-20261116/bread_validation_metrics.jsonl>)
+
+### 5. 真机部署与控制
+
+| 项目 | A800 FM 版 | 双教师 14.5K 版 |
+|---|---|---|
+| 已知部署检查点 | 有 500 步和 20K 步的导出权重；**现有记录未确认真机实际使用了哪一步** | 当前部署 **14,500 步** |
+| 已知推理设备 | **未确认** | 本机 RTX 4090 GPU 0 |
+| 控制方式 | 有支持动作块推理的代码；**实际真机控制器和参数未确认** | 固定 5 秒、50 步平滑轨迹规划 |
+| 部署约束 | **未确认** | 关节速度 `0.5 rad/s`、加速度 `0.5 rad/s²`、jerk `2 rad/s³`；夹爪目标限速 `0.06 m/s` |
+| 真机结果 | **现有材料无统一条件下的成功率** | 你反馈现场表现明显优于此前版本；没有统一试验次数和成功率 |
+
+因此，当前也不能确定两版的现场差异有多少来自**模型权重**，有多少来自**推理设备、轨迹规划或控制参数**。双教师版的速度、加速度、jerk 限制是部署控制约束，不是训练时额外加入了轨迹损失。
+
+双教师版的 36.25% 夹爪越界是**原始离线预测按边界统计**，可能包括极小的浮点边界误差，不能直接当作真机越界率。
+
+### 建议怎样做公平对比
+
+优先固定比较对象为 **A800 的 500 步、A800 的 20K 步、双教师的 14.5K 步**：
+
+1. 先核对基座 revision、数据划分、归一化文件及动作变换；统一离线输入、验证窗口、噪声和指标实现。
+2. 在同一推理设备和同一控制器下测试，保持相机顺序、规划参数、物体摆放和任务条件一致。
+3. 分别记录离线动作指标、规划拒绝次数，以及真机测试的成功次数／总次数。
+
+这样可以先回答“**实际部署哪一版权重更好**”。若要进一步回答“双教师、FP32 Master 或采样方式各自带来多少提升”，还需要在其他条件固定时逐项做消融。
+
+> 能否给我说明一下整个模型的精度情况是什么吗，官方下载的精用度是BF16还是fp32,  A800和我双教师训练的时候是使用的哪种？如果不同模块有不同，还请给我说明，最好列个表格来对比。我发现双教师fp32主权重更新的效果真机验证的结果还是不错的
+
+<details><summary>4 previous messages</summary>
+
+> 我会分开核对下载权重的存储精度、各模块前后向计算精度，以及优化器更新精度。这三者不一定相同，我会把官方基座、A800 版和双教师版放在一张表里比较。
+>
+> <details><summary>Explored 4 files, a search, 5 lists, ran 5 commands, searched the web</summary>
+>
+> - Ran `ls -ld /home/cn01-igb7130-a/Documents/Lsy03/delivery /home/cn01-igb7130-a/Documents/Lsy03/test_1113_delivery /mnt/data/robot_archives/bread_full_aux_pro5000_20261113 '/home/lsy03/文档/ChatGPT/VLA G1 项目/bread_full_aux' 2>&1`
+>
+> <details><summary>Explored a list</summary>
+>
+> - Listed files
+>
+> </details>
+>
+> - Ran `rg -n 'dtype|float32|bfloat16|bf16|fp32|master|precision|autocast|router' training/runtime/{preflight.py,train_g1.py,training_control.py,make_config.py,objectives.py} training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py | head -240`
+>
+> Searched the web for `https://huggingface.co/robbyant/lingbot-vla-v2-6b/tree/11c703bf6a5c1f45b3b69168482da11fdbba53d7`
+>
+> <details><summary>Explored 4 files, a search, 2 lists</summary>
+>
+> - Searched for `class|dtype|float\(|bfloat16|autocast|gate|router|F.linear|group_gemm|fused_moe|expert` in `qwen2_action_expert.py`
+> - Listed files in `delivery`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py`
+> - Read `./training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+> - Listed files in `Lsy03`
+>
+> </details>
+>
+> Searched the web for `site:huggingface.co/robbyant/lingbot-vla-v2-6b safetensors F32 BF16 ...`
+>
+> <details><summary>Explored a file, 2 lists</summary>
+>
+> - Listed files in `delivery`
+> - Listed files in `test_1113_delivery`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/ops/fused_moe.py`
+>
+> </details>
+>
+> Searched the web for `https://huggingface.co/robbyant/lingbot-vla-v2-6b`
+>
+> - Ran `rg -n '_no_split_modules|action_fp32|state_proj|action_in_proj|action_out_proj|embed_suffix|_fp32_linear' training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/{modeling_lingbot_vla_v2.py,modeling_pi0.py,configuration_lingbot_vla.py} training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py && sed -n '745,790p' training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py && sed -n '1220,1275p' training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+>
+> - Ran `python3 - <<'PY'
+> import pathlib,json,struct,collections,math
+> base=pathlib.Path('/home/cn01-igb7130-a/Documents/Lsy03/test_1113_delivery')
+> for task in ['bread','milk']:
+>  d=base/task/'checkpoints/global_step_20000/hf_ckpt'
+>  c=json.loads((d/'config.json').read_text());print(task,'config dtype:',{k:v for k,v in c.items() if 'dtype' in k or k in ['enable_fp32','action_fp32']})
+>  p=d/'model-00001-of-00006.safetensors'
+>  with p.open('rb') as f:
+>   hlen=struct.unpack('<Q',f.read(8))[0]
+>   if hlen>10_000_000: raise ValueError(hlen)
+>   h=json.loads(f.read(hlen))
+>  counts=collections.Counter(); n=collections.Counter();examples={}
+>  for k,v in h.items():
+>   if k=='__metadata__': continue
+>   counts[v['dtype']]+=1;n[v['dtype']]+=math.prod(v['shape']);examples.setdefault(v['dtype'],[])
+>   if len(examples[v['dtype']])<3:examples[v['dtype']].append(k)
+>  print(json.dumps({'shard':p.name,'header_length':hlen,'actual_file_bytes':p.stat().st_size,'expected_file_bytes':8+hlen+max(v['data_offsets'][1] for k,v in h.items() if k!='__metadata__'),'tensor_counts':counts,'parameter_counts':n,'examples':examples},ensure_ascii=False))
+> PY`
+>
+> - Ran `python3 - <<'PY'
+> import json, urllib.request
+> base='https://huggingface.co/api/models/robbyant/lingbot-vla-v2-6b/revision/'
+> rev='11c703bf6a5c1f45b3b69168482da11fdbba53d7'
+> try:
+>  req=urllib.request.Request(base+rev,headers={'User-Agent':'precision-audit/1.0'})
+>  with urllib.request.urlopen(req,timeout=20) as r: data=json.load(r)
+>  print(json.dumps({k:data.get(k) for k in ['id','sha','safetensors','config']},ensure_ascii=False))
+>  print('safetensor files:',[x['rfilename'] for x in data.get('siblings',[]) if x['rfilename'].endswith('.safetensors')])
+> except Exception as e: print(type(e).__name__,str(e)[:500])
+> PY`
+>
+> </details>
+>
+> 官方模型页面标明发布权重是 F32（FP32）。本地代码还确认了一个重要细节：A800 版也使用 FP32 参数进行优化器更新，只是部分模块计算时转成 BF16；双教师版的 CPU FP32 Master 是另一种实现。另外，“动作专家 FP32”并不代表状态／动作投影层也全部用 FP32，我正在核对这些边界。
+>
+> <details><summary>Explored 9 files, 4 searches, ran 3 commands, searched the web</summary>
+>
+> <details><summary>Explored 3 files, a search</summary>
+>
+> - Read `./training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+> - Searched for `def embed_suffix|def _fp32_linear|input_precision|tf32|float32|bfloat16` in `modeling_lingbot_vla.py`
+>
+> </details>
+>
+> Searched the web for `https://huggingface.co/robbyant/lingbot-vla-v2-6b/tree/main`
+>
+> <details><summary>Explored 4 files, a search</summary>
+>
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/qwen2_action_expert.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/qwen2_action_expert.py`
+> - Searched for `fp32|float32|bfloat16|cast|dtype|def fused_moe|def .*eager|torch.bmm` in `fused_moe.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla.py`
+>
+> </details>
+>
+> - Ran `python3 - <<'PY'
+> import json, urllib.request
+> rev='11c703bf6a5c1f45b3b69168482da11fdbba53d7'
+> base='https://huggingface.co/api/models/robbyant/lingbot-vla-v2-6b/revision/'
+> req=urllib.request.Request(base+rev,headers={'User-Agent':'precision-audit/1.0'})
+> with urllib.request.urlopen(req,timeout=25) as r: data=json.load(r)
+> print(json.dumps({k:data.get(k) for k in ['id','sha','safetensors','config']},ensure_ascii=False))
+> print('safetensor files:',[x['rfilename'] for x in data.get('siblings',[]) if x['rfilename'].endswith('.safetensors')])
+> PY`
+>
+> <details><summary>Explored 4 files, a search</summary>
+>
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/ops/fused_moe.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+> - Searched for `dtype|float|bfloat16|cast|def flex_attention` in `flex_attention.py`
+> - Read `./training/image-source/lingbot-vla-v2/tasks/vla/train_lingbotvla.py`
+>
+> </details>
+>
+> - Ran `python3 - <<'PY'
+> import hashlib,json,ast
+> from pathlib import Path
+> root=Path('training/image-source/lingbot-vla-v2')
+> t=ast.parse(Path('training/runtime/train_g1.py').read_text())
+> consts={}
+> for n in t.body:
+>  if isinstance(n,ast.Assign) and len(n.targets)==1 and isinstance(n.targets[0],ast.Name) and n.targets[0].id.endswith('_SHA'):
+>   consts[n.targets[0].id]=ast.literal_eval(n.value)
+> for k,p in [('TRAINER_SHA','tasks/vla/train_lingbotvla.py'),('MODEL_SHA','lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py')]:
+>  actual=hashlib.sha256((root/p).read_bytes()).hexdigest()
+>  print(k, 'pinned', consts.get(k), 'actual',actual,'match',actual==consts.get(k))
+> print('config')
+> p=Path('/home/cn01-igb7130-a/Documents/Lsy03/test_1113_delivery/bread/lingbotvla_cli.yaml')
+> for ln in p.read_text().splitlines():
+>  if any(x in ln for x in ['action_fp32','enable_fp32','enable_mixed_precision','moe_implementation','vlm_fsdp','module_fsdp_enable','enable_fsdp_offload','data_parallel_mode','freeze_']):print(ln)
+> PY`
+>
+> Searched the web for `https://docs.pytorch.org/docs/stable/distributed.fsdp.fully_shard.html`
+>
+> <details><summary>Explored 5 files</summary>
+>
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/modeling_lingbot_vla_v2.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/ops/fused_moe.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/qwen2_action_expert.py`
+> - Read `./training/image-source/lingbot-vla-v2/lingbotvla/models/vla/lingbot_vla/flex_attention.py`
+>
+> </details>
+>
+> Searched the web for `https://docs.pytorch.org/docs/2.8/distributed.fsdp.fully_shard.html`
+>
+> <details><summary>Explored 2 files, a search</summary>
+>
+> - Read `./training/runtime/objectives.py`
+> - Read `./training/runtime/training_control.py`
+> - Searched for `model_fwd_context|dtype=torch.float|autocast` in `train_lingbotvla.py`
+>
+> </details>
+>
+> Searched the web for `'original'`
+>
+> - Ran `python3 - <<'PY'
+> import json, urllib.request
+> url='https://huggingface.co/robbyant/lingbot-vla-v2-6b/resolve/11c703bf6a5c1f45b3b69168482da11fdbba53d7/config.json'
+> with urllib.request.urlopen(url,timeout=20) as r: c=json.load(r)
+> def pick(obj,p=''):
+>  for k,v in obj.items():
+>   if any(s in k for s in ('dtype','fp32','precision','moe_implementation')):print(p+k,repr(v))
+>   if isinstance(v,dict):pick(v,p+k+'.')
+> pick(c)
+> PY`
+>
+> </details>
+</details>
+
+可以。核对后的核心结论是：**官方下载的这个基座以 FP32 保存；A800 和双教师版都采用混合精度计算，并且都保留了用于参数更新的 FP32 权重。** 双教师版的“FP32 Master”指更新时使用的主权重，并不表示整个模型都用 FP32 做前向和反向。
+
+我也需要修正前面一个过于简化的说法：**A800 的“动作专家 FP32”内部仍有 BF16 计算分支，尤其是 MoE routed experts。**
+
+先区分四件事，才能看懂下面的表：
+
+- **文件存储精度**：下载的权重文件用什么格式保存数字。
+- **计算精度**：前向、反向时各模块实际使用什么格式。
+- **更新权重精度**：优化器把每一步的变化累积到哪种精度的参数上。
+- **优化器状态精度**：Adam 的动量、二阶矩等历史统计使用什么格式。它们与模型权重是不同的东西。
+
+我查询了你指定的官方 revision：`11c703bf…ba53d7`。其 Safetensors 元数据统计约 **63.76 亿参数，全部标为 F32**，也就是 FP32。**这确认的是发布文件的存储精度，不能据此反推官方预训练全过程都使用 FP32。** [指定 revision 的官方元数据](https://huggingface.co/api/models/robbyant/lingbot-vla-v2-6b/revision/11c703bf6a5c1f45b3b69168482da11fdbba53d7)
+
+| 精度层面 | 官方发布基座 | A800 FM 版 | 双教师 FP32 Master 版 |
+|---|---|---|---|
+| 下载权重 | **FP32** | 从原始基座加载；此前记录未锁定其 revision | 从上述指定 revision 加载 |
+| 前向／反向 | 由加载和运行代码决定 | **BF16 与 FP32 混合**，见下表 | 按你提供的说明，**BF16 为主，router 参数 FP32** |
+| 用于更新的权重 | 发布文件不代表训练时更新方案 | **FP32 参数分片，保存在 GPU，由 FSDP2 管理** | **CPU 保存 FP32 Master**，更新后同步到 BF16 计算权重 |
+| 优化器状态 | 未由发布权重说明 | 标准 AdamW；按当前代码，FP32 参数对应 FP32 动量和二阶矩 | AdamW8bit；状态以 8-bit 为主，具体哪些张量保留 FP32 尚未核验 |
+| 真机推理 | 可按部署代码转换精度 | 现有记录未确认最终真机运行精度 | 你提供的材料表明使用 BF16 推理；逐模块例外尚未核验 |
+
+A800 的 FP32 更新机制这次可以说得更明确：代码先执行 `model.float()`，FSDP2 保留原始精度的参数分片用于优化器更新，只在计算时按模块转换精度。它同样具有“保留高精度参数、使用低精度计算”的机制。[A800 实现](<./training/image-source/lingbot-vla-v2/lingbotvla/distributed/torch_parallelize.py:108>)、[PyTorch FSDP2 说明](https://docs.pytorch.org/docs/2.8/distributed.fsdp.fully_shard.html#torch.distributed.fsdp.MixedPrecisionPolicy)
+
+另外，**AdamW8bit 不代表模型是 INT8，也不代表 FP32 Master 变成了 8-bit**。这里的 8-bit 主要针对优化器历史状态；小张量或指定模块可以保留 FP32。[bitsandbytes 官方说明](https://huggingface.co/docs/bitsandbytes/optimizers)
+
+各模块的计算精度如下。**A800 列来自实际配置和固定版本代码；双教师列来自你提供的说明，我尚未读取它的实现，因此不把“BF16 为主”扩大为“所有算子都是 BF16”。**
+
+| 模块／计算部分 | A800 FM 版 | 双教师版 |
+|---|---|---|
+| 视觉编码器 | **BF16 为主** | 按提供方案，BF16 为主 |
+| 语言主干线性层／MLP | **BF16 为主** | 按提供方案，BF16 为主 |
+| 动作专家的注意力投影层 | **FP32** | 按提供方案，BF16 为主；逐层未核验 |
+| 动作专家的共享专家 Shared Expert | **FP32** | 按提供方案，BF16 为主 |
+| 动作专家的路由专家 Routed Experts | **实际转成 BF16 计算**，即使外层开启 `enable_fp32` | 按提供方案，BF16 为主 |
+| MoE Router | 显式将输入和 gate 权重转成 **FP32** 计算路由分数 | **参数保持 FP32**；路由运算是否禁用 autocast 尚未核验 |
+| 状态投影、动作输入／输出投影、动作时间 MLP | 按当前 FSDP 配置走 **BF16**；`action_fp32=false` | 按提供方案，BF16 为主；有无单独 FP32 处理尚未核验 |
+| 视觉语言与动作的联合 Attention 核心 | Q/K/V 显式提升为 **FP32**，进入 Flex Attention | **未确认**是否存在相同的内部 FP32 转换 |
+| 学生深度／视频预测头 | 本轮辅助预测损失分支关闭 | 参与双教师监督；具体计算和 loss 归约精度尚未核验 |
+| 深度／视频教师 | 本轮不加载 | 冻结、离线生成特征；教师计算及缓存文件精度**未提供** |
+
+最容易被配置名称掩盖的是这一行：**A800 的 fused MoE 实现会明确把 routed experts 的输入、路由权重和专家权重转为 BF16。** 因此，“动作专家整体严格 FP32”的说法不成立。[实际转换代码](<./training/image-source/lingbot-vla-v2/lingbotvla/ops/fused_moe.py:284>)
+
+还有一个较底层的区别：A800 代码设置了 `torch.set_float32_matmul_precision("high")`，允许部分 FP32 矩阵乘内部采用 TF32 等加速路径。所以表中的 **FP32 张量／模块策略，也不等于每个乘法都采用严格的完整 FP32 尾数计算**。[PyTorch 对该设置的解释](https://docs.pytorch.org/docs/2.8/generated/torch.set_float32_matmul_precision.html)
+
+你观察到 FP32 Master 版本真机效果不错，从数值机制上看，**保留 FP32 主权重确实有明确作用：让较小的参数更新能够积累下来。**
+
+例如，一个权重是 `1.0`，某一步希望减去 `0.0001`：
+
+- 如果每次都把结果直接写回 BF16，舍入后可能仍是 `1.0`，这次小变化就丢失了。
+- FP32 Master 可以保留接近 `0.9999` 的结果。即使同步后的 BF16 计算权重暂时没变，后续更新仍能继续在主权重上积累。
+
+这里的收益来自 **FP32 保存更新结果**；CPU 只是主权重的存放位置，CPU 上的 FP32 并不比 GPU 上的 FP32 更精确。FP32 Master 也不能恢复前向、反向过程中已经因 BF16 舍入丢失的信息。
+
+因此，你的现场反馈支持继续保留这套双教师 14.5K 配方作为对照基线。但**目前不能把它优于此前版本归结为“A800 没有 FP32 更新，而新版有”——A800 版本来就有 FP32 更新参数。** 两版还同时改变了教师监督、采样方式、batch、优化器及学习率分组、选模方式和可能的部署控制条件。要单独判断 FP32 Master 带来的提升，需要在同一套双教师训练代码中，仅切换主权重更新方式进行对照。
+
+> 我的意思是 	双教师版 使用了 FP32 主权重更新，你知道吗
+
+知道，**你的双教师版确实使用 FP32 主权重更新**：
+
+- **BF16 计算权重**：用于前向和反向计算。
+- **CPU 上的 FP32 Master**：保留并累积参数更新。
+- 更新后，再将 FP32 主权重同步回 BF16 计算权重。
+
+你说真机效果不错，指的是这套 **“BF16 计算＋FP32 主权重更新”** 训练出的双教师 14.5K 模型。我理解并认可这是你已经明确提供的配置事实，前面的解释绕得太多了。

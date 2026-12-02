@@ -1,0 +1,53 @@
+{
+  "mode": "read_only_gripper_timing",
+  "motion_commands": 0,
+  "duration_s": 30.000104906968772,
+  "samples": 299,
+  "source_clock_offset_ms": -53.188003,
+  "gripper_getter_ms": {
+    "count": 299,
+    "mean": 0.04386352842809364,
+    "p50": 0.042179,
+    "p95": 0.06404159999999999,
+    "p99": 0.10207821999999993,
+    "min": 0.012738,
+    "max": 0.182085
+  },
+  "combined_snapshot_rpc_ms": {
+    "count": 299,
+    "mean": 0.26778858862876254,
+    "p50": 0.251898,
+    "p95": 0.3850448999999996,
+    "p99": 0.47285431999999983,
+    "min": 0.117852,
+    "max": 0.611888
+  },
+  "joint_getter_ms": {
+    "count": 299,
+    "mean": 0.019959411371237457,
+    "p50": 0.020122,
+    "p95": 0.026082900000000003,
+    "p99": 0.06797683999999965,
+    "min": 0.008878,
+    "max": 0.090045
+  },
+  "feedback_source_age_ms": {
+    "count": 298,
+    "mean": 10.926451305369127,
+    "p50": 6.097224,
+    "p95": 22.79162964999998,
+    "p99": 138.84281888999726,
+    "min": 0.884537,
+    "max": 341.125536
+  },
+  "feedback_age_over_300ms": 1,
+  "source_timestamps_advanced": 294,
+  "source_timestamp_regressions": 0,
+  "missing_state_count": 1,
+  "snapshot_error_count": 0,
+  "cancelled": false,
+  "sdk_cleanup_confirmed": true,
+  "error": null,
+  "scope": "get_gripper_state cached SDK read, source age, and gripper-plus-joint IPC snapshot; no gripper command",
+  "collection_success": true
+}

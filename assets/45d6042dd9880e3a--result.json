@@ -1,0 +1,323 @@
+{
+  "schema": "s1.live.session/1",
+  "mode": "capture",
+  "sdk_accepted_trajectories": 1126,
+  "phase": "teleop_session",
+  "tracking": "absolute-50ms-c",
+  "tracking_limits": {
+    "joint_names": [
+      "left_arm_joint1",
+      "left_arm_joint2",
+      "left_arm_joint3",
+      "left_arm_joint4",
+      "left_arm_joint5",
+      "left_arm_joint6",
+      "left_arm_joint7"
+    ],
+    "speed_rad_s": [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "max_acquisition_lead_ms": 12.0,
+    "alignment_accel_rad_s2": [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "follow_accel_rad_s2": [
+      1.5,
+      1.5,
+      1.8,
+      1.8,
+      1.5,
+      1.5,
+      1.5
+    ],
+    "alignment_samples": 3,
+    "alignment_error_deg": 3.0000000000000004,
+    "alignment_velocity_error_rad_s": 0.2
+  },
+  "mapping": {
+    "type": "absolute",
+    "scale": 1.0,
+    "direction": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1
+    ],
+    "offset_rad": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "left_trigger_gripper": {
+    "group": "left_gripper",
+    "closed_m": 0.007,
+    "open_m": 0.076,
+    "velocity_m_s": 0.06,
+    "effort_nm": 5.0
+  },
+  "reason": "operator_exit",
+  "g1_timing": {
+    "period_ms": 50.0,
+    "accepted_intervals": 1124,
+    "median_ms": 56.134637999999995,
+    "p95_ms": 60.642897,
+    "max_ms": 68.056935,
+    "over_100ms": 0,
+    "feedback_read_to_submit_ms": {
+      "count": 1126,
+      "median": 1.2222425000000001,
+      "p95": 1.565078
+    },
+    "submit_interval_ms": {
+      "count": 1124,
+      "median": 56.9490185,
+      "p95": 58.738098
+    },
+    "following_cycles": 1128,
+    "following_cycles_without_arm_receipt": 2
+  },
+  "sdk_accepted_left_gripper_commands": 25,
+  "prior_stop": {
+    "reason": "PAUSED",
+    "confirmed": true,
+    "ack": true,
+    "sdk_status": "S1 WBC accepted target",
+    "left_gripper_hold": {
+      "ack": true,
+      "confirmed": true,
+      "sdk_status": "ControlStatus.SUCCESS",
+      "width_m": 0.076,
+      "observed_width_m": 0.076,
+      "source_timestamp_ns": 1795658426195823360,
+      "measured_width_m": 0.076
+    },
+    "scope": "left_arm_target+left_gripper",
+    "feedback": {
+      "joints": {
+        "left_arm_joint1": {
+          "position": 0.3981878499130249,
+          "velocity": -3.5952674807049334e-05,
+          "stamp_ns": 1795658426624028160
+        },
+        "left_arm_joint2": {
+          "position": -1.306771845613861,
+          "velocity": -0.0004913532175123692,
+          "stamp_ns": 1795658426624028160
+        },
+        "left_arm_joint3": {
+          "position": -0.22000639705963135,
+          "velocity": 0.0,
+          "stamp_ns": 1795658426624028160
+        },
+        "left_arm_joint4": {
+          "position": -1.2129593346549987,
+          "velocity": 0.0,
+          "stamp_ns": 1795658426624028160
+        },
+        "left_arm_joint5": {
+          "position": -0.4529198041221619,
+          "velocity": -0.001270327833481133,
+          "stamp_ns": 1795658426624028160
+        },
+        "left_arm_joint6": {
+          "position": -0.03875698268280029,
+          "velocity": 2.3968450477696024e-05,
+          "stamp_ns": 1795658426624028160
+        },
+        "left_arm_joint7": {
+          "position": 0.05209542477493286,
+          "velocity": -0.0006351639167405665,
+          "stamp_ns": 1795658426624028160
+        },
+        "right_arm_joint1": {
+          "position": -0.6406047471633911,
+          "velocity": -0.0004074636672157794,
+          "stamp_ns": 1795658426624028160
+        },
+        "right_arm_joint2": {
+          "position": 1.6908063261550903,
+          "velocity": 0.0,
+          "stamp_ns": 1795658426624028160
+        },
+        "right_arm_joint3": {
+          "position": 0.7102091242263794,
+          "velocity": 0.0,
+          "stamp_ns": 1795658426624028160
+        },
+        "right_arm_joint4": {
+          "position": 2.2208566004524233,
+          "velocity": 0.0,
+          "stamp_ns": 1795658426624028160
+        },
+        "right_arm_joint5": {
+          "position": 0.19692478028564453,
+          "velocity": 0.0002037318336078897,
+          "stamp_ns": 1795658426624028160
+        },
+        "right_arm_joint6": {
+          "position": -0.6145510426635742,
+          "velocity": -0.0001917476038215682,
+          "stamp_ns": 1795658426624028160
+        },
+        "right_arm_joint7": {
+          "position": -0.1810097298828125,
+          "velocity": 0.00017976337403524667,
+          "stamp_ns": 1795658426624028160
+        },
+        "head_joint1": {
+          "position": -0.006339655257761478,
+          "velocity": -0.00045540055725723505,
+          "stamp_ns": 1795658426624028160
+        },
+        "head_joint2": {
+          "position": -0.2223433256149292,
+          "velocity": -0.001701759989373386,
+          "stamp_ns": 1795658426624028160
+        },
+        "torso_lift_joint1": {
+          "position": 0.593999755859375,
+          "velocity": 0.0003075599670410156,
+          "stamp_ns": 1795658426624028160
+        }
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "trajectories": {
+        "left_arm": "COMPLETED",
+        "right_arm": "COMPLETED",
+        "head": "COMPLETED",
+        "torso": "COMPLETED"
+      },
+      "observed_wall_ns": 1795658426634606255,
+      "grippers": {
+        "left": {
+          "width": 0.076,
+          "velocity": -5.247462540864944e-05,
+          "effort": 0.0,
+          "timestamp_ns": 1795658426627799040,
+          "is_moving": false
+        },
+        "right": {
+          "width": 0.0495,
+          "velocity": -5.247462540864944e-05,
+          "effort": 0.0,
+          "timestamp_ns": 1795658426627799040,
+          "is_moving": false
+        }
+      },
+      "controller": "left_arm_pvt_ctrl",
+      "received_monotonic_ns": 3683355820842
+    }
+  },
+  "stop_outcome": "no_inflight_trajectory",
+  "capture": {
+    "schema": "s1.live.capture/1",
+    "mode": "capture",
+    "accepted_actions": 1126,
+    "status": "complete",
+    "error": null,
+    "telemetry": {
+      "schema": "s1.raw.journal/1",
+      "counts": {
+        "master": 7259,
+        "control": 7259
+      },
+      "written": 14518,
+      "dropped": 0,
+      "pending": 0,
+      "error": null,
+      "queue_high_water_bytes": 5231,
+      "status": "complete"
+    },
+    "sensors": {
+      "counts": {
+        "head_left_rgb": 5644,
+        "left_wrist_rgb": 5640,
+        "left_wrist_depth": 5640,
+        "head_left_info": 5644,
+        "left_wrist_info": 5640,
+        "left_depth_info": 5640
+      },
+      "duplicate_source_timestamps": {
+        "head_left_rgb": 0,
+        "left_wrist_rgb": 0,
+        "left_wrist_depth": 0,
+        "head_left_info": 0,
+        "left_wrist_info": 0,
+        "left_depth_info": 0
+      },
+      "camera_info_available": {
+        "head_left_info": true,
+        "left_wrist_info": true,
+        "left_depth_info": true
+      },
+      "missing_required": [],
+      "error": null,
+      "journal": {
+        "schema": "s1.raw.journal/1",
+        "counts": {
+          "head_left_info": 5644,
+          "head_left_rgb": 5644,
+          "left_wrist_info": 5640,
+          "left_depth_info": 5640,
+          "left_wrist_depth": 5640,
+          "left_wrist_rgb": 5640
+        },
+        "written": 33848,
+        "dropped": 0,
+        "pending": 0,
+        "error": null,
+        "queue_high_water_bytes": 1909633,
+        "status": "complete"
+      },
+      "sensor_sync_verified": false,
+      "training_ready": false,
+      "status": "complete",
+      "hardware_commands": 0
+    },
+    "episodes": [],
+    "episode_progress": {
+      "ended": 0,
+      "ended_with_actions": 0,
+      "cancelled": 0,
+      "interrupted": 0,
+      "empty": 0,
+      "target_basis": "ended_with_actions",
+      "target": 40,
+      "target_reached": false
+    },
+    "sensor_sync_verified": false,
+    "training_ready": false,
+    "accepted_left_gripper_commands": 25,
+    "ordered_button_events": 0
+  },
+  "status": "complete"
+}

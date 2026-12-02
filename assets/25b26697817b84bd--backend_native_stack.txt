@@ -1,0 +1,860 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+{'event': 'sdk_startup_stage', 'stage': 'sdk_import_begin'}
+{'event': 'sdk_startup_stage', 'stage': 'sdk_import_complete'}
+{'event': 'sdk_startup_stage', 'stage': 'robot_construct_begin'}
+{'event': 'sdk_startup_stage', 'stage': 'robot_construct_complete'}
+{'event': 'sdk_startup_stage', 'stage': 'sdk_init_begin', 'sensors': ['SensorType.HEAD_LEFT_CAMERA', 'SensorType.LEFT_ARM_CAMERA', 'SensorType.LEFT_ARM_DEPTH_CAMERA', 'SensorType.RIGHT_FRONT_SURROUND_CAMERA']}
+[New Thread 0x7ffff2bdb640 (LWP 47)]
+[New Thread 0x7ffff23da640 (LWP 48)]
+[New Thread 0x7ffff1bd9640 (LWP 49)]
+[New Thread 0x7fffe3fff640 (LWP 50)]
+[New Thread 0x7fffe2a7d640 (LWP 51)]
+[New Thread 0x7fffe227c640 (LWP 52)]
+[New Thread 0x7fffe1a7b640 (LWP 53)]
+[New Thread 0x7fffe127a640 (LWP 54)]
+[New Thread 0x7fffe0a79640 (LWP 55)]
+[New Thread 0x7fffd2bf8640 (LWP 56)]
+[New Thread 0x7fffd23f7640 (LWP 57)]
+[New Thread 0x7fffd1bf6640 (LWP 58)]
+[New Thread 0x7fffd13f5640 (LWP 59)]
+[New Thread 0x7fffd0bf4640 (LWP 60)]
+[New Thread 0x7fffb7fff640 (LWP 61)]
+[New Thread 0x7fffb77fe640 (LWP 62)]
+[New Thread 0x7fffb6ffd640 (LWP 63)]
+[New Thread 0x7fffb67fc640 (LWP 64)]
+[New Thread 0x7fffb5ffb640 (LWP 65)]
+[New Thread 0x7fffb57fa640 (LWP 66)]
+[New Thread 0x7fffb4ff9640 (LWP 67)]
+[New Thread 0x7fffabfff640 (LWP 68)]
+[New Thread 0x7fffab7fe640 (LWP 69)]
+[New Thread 0x7fffaaffd640 (LWP 70)]
+[New Thread 0x7fffaa7fc640 (LWP 71)]
+[New Thread 0x7fffa9ffb640 (LWP 72)]
+[New Thread 0x7fffa97fa640 (LWP 73)]
+[New Thread 0x7fffa8ff9640 (LWP 74)]
+[New Thread 0x7fff9bfff640 (LWP 75)]
+[New Thread 0x7fff9b7fe640 (LWP 76)]
+[New Thread 0x7fff9affd640 (LWP 77)]
+[New Thread 0x7fff9a7fc640 (LWP 78)]
+[New Thread 0x7fff99ffb640 (LWP 79)]
+[New Thread 0x7fff997fa640 (LWP 80)]
+[New Thread 0x7fff98ff9640 (LWP 81)]
+[New Thread 0x7fff7bfff640 (LWP 82)]
+[New Thread 0x7fff73fff640 (LWP 83)]
+[New Thread 0x7fff7b7fe640 (LWP 84)]
+[New Thread 0x7fff7affd640 (LWP 85)]
+[New Thread 0x7fff7a7fc640 (LWP 86)]
+[New Thread 0x7fff79ffb640 (LWP 87)]
+[New Thread 0x7fff797fa640 (LWP 88)]
+[New Thread 0x7fff78ff9640 (LWP 89)]
+[New Thread 0x7fff737fe640 (LWP 90)]
+[New Thread 0x7fff72ffd640 (LWP 91)]
+[New Thread 0x7fff727fc640 (LWP 92)]
+[New Thread 0x7fff71ffb640 (LWP 93)]
+[New Thread 0x7fff717fa640 (LWP 94)]
+[New Thread 0x7fff70ff9640 (LWP 95)]
+[New Thread 0x7fff3bfff640 (LWP 96)]
+[New Thread 0x7ffeefbff640 (LWP 97)]
+[New Thread 0x7ffeef3fe640 (LWP 98)]
+[New Thread 0x7ffe971ff640 (LWP 99)]
+[New Thread 0x7ffe969fe640 (LWP 100)]
+[New Thread 0x7ffe4e7ff640 (LWP 101)]
+[New Thread 0x7ffe4dffe640 (LWP 102)]
+[New Thread 0x7ffe05dff640 (LWP 103)]
+[New Thread 0x7ffe055fe640 (LWP 104)]
+[New Thread 0x7ffe04dfd640 (LWP 105)]
+[New Thread 0x7ffdf7fff640 (LWP 106)]
+[Thread 0x7ffff1bd9640 (LWP 49) exited]
+[New Thread 0x7ffff1bd9640 (LWP 107)]
+[New Thread 0x7ffdf77fe640 (LWP 108)]
+[New Thread 0x7ffdab5ff640 (LWP 109)]
+[New Thread 0x7ffd5b9ff640 (LWP 110)]
+[New Thread 0x7ffd5b1fe640 (LWP 111)]
+[New Thread 0x7ffd5a9fd640 (LWP 112)]
+[New Thread 0x7ffd5a1fc640 (LWP 113)]
+[New Thread 0x7ffd599fb640 (LWP 114)]
+A new version 1.10.0 is available. Visit https://github.com/GalaxyGeneralRobotics/GalbotSDK/releases for upgrade instructions
+[Thread 0x7ffff23da640 (LWP 48) exited]
+[New Thread 0x7ffff23da640 (LWP 115)]
+{'event': 'sdk_startup_stage', 'stage': 'sdk_init_complete', 'initialized': True}
+{'event': 'sdk_startup_stage', 'stage': 'feedback_wait_begin'}
+{'event': 'sdk_startup_stage', 'stage': 'controller_read_begin'}
+{'event': 'sdk_startup_stage', 'stage': 'joint_feedback_read_begin'}
+{'event': 'sdk_startup_stage', 'stage': 'gripper_feedback_read_begin'}
+{'event': 'sdk_startup_stage', 'stage': 'backend_ready'}
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+Stale/future wrench: 0.311s
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+observation accepted
+
+Thread 1 "python3" received signal SIGALRM, Alarm clock.
+0x00007ffff7d7b7f8 in clock_nanosleep () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 70 (Thread 0x7ffff23da640 (LWP 115) "dds.dsha.7684"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 69 (Thread 0x7ffd599fb640 (LWP 114) "dds.dsha.7428"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 68 (Thread 0x7ffd5a1fc640 (LWP 113) "dds.dsha.7172"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 67 (Thread 0x7ffd5a9fd640 (LWP 112) "dds.dsha.6916"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 66 (Thread 0x7ffd5b1fe640 (LWP 111) "dds.dsha.6660"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 65 (Thread 0x7ffd5b9ff640 (LWP 110) "dds.dsha.6404"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 64 (Thread 0x7ffdab5ff640 (LWP 109) "dds.dsha.5892"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 63 (Thread 0x7ffdf77fe640 (LWP 108) "dds.dsha.5124"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 62 (Thread 0x7ffff1bd9640 (LWP 107) "dds.dsha.4868"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 61 (Thread 0x7ffdf7fff640 (LWP 106) "dds.dsha.4612"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 60 (Thread 0x7ffe04dfd640 (LWP 105) "dds.dsha.4356"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 59 (Thread 0x7ffe055fe640 (LWP 104) "dds.dsha.4100"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 58 (Thread 0x7ffe05dff640 (LWP 103) "dds.dsha.3844"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 57 (Thread 0x7ffe4dffe640 (LWP 102) "dds.dsha.3588"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 56 (Thread 0x7ffe4e7ff640 (LWP 101) "dds.dsha.3332"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 55 (Thread 0x7ffe969fe640 (LWP 100) "dds.dsha.3076"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 54 (Thread 0x7ffe971ff640 (LWP 99) "dds.dsha.2820"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 53 (Thread 0x7ffeef3fe640 (LWP 98) "dds.dsha.2564"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 52 (Thread 0x7ffeefbff640 (LWP 97) "dds.dsha.2308"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 51 (Thread 0x7fff3bfff640 (LWP 96) "dds.dsha.2052"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 50 (Thread 0x7fff70ff9640 (LWP 95) "dds.dsha.1796"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32c78 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b5c28d in eprosima::fastrtps::rtps::DataSharingListener::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b5c340 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::DataSharingListener::start()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 49 (Thread 0x7fff717fa640 (LWP 94) "python3"):
+#0  0x00007ffff7d7b7f8 in clock_nanosleep () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d80677 in nanosleep () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff557508d in galbot::embosa::Statistics::Statistics()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#3  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 48 (Thread 0x7fff71ffb640 (LWP 93) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 47 (Thread 0x7fff727fc640 (LWP 92) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 46 (Thread 0x7fff72ffd640 (LWP 91) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 45 (Thread 0x7fff737fe640 (LWP 90) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 44 (Thread 0x7fff78ff9640 (LWP 89) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 43 (Thread 0x7fff797fa640 (LWP 88) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 42 (Thread 0x7fff79ffb640 (LWP 87) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 41 (Thread 0x7fff7a7fc640 (LWP 86) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 40 (Thread 0x7fff7affd640 (LWP 85) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 39 (Thread 0x7fff7b7fe640 (LWP 84) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 38 (Thread 0x7fff73fff640 (LWP 83) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 37 (Thread 0x7fff7bfff640 (LWP 82) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 36 (Thread 0x7fff98ff9640 (LWP 81) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 35 (Thread 0x7fff997fa640 (LWP 80) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 34 (Thread 0x7fff99ffb640 (LWP 79) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 33 (Thread 0x7fff9a7fc640 (LWP 78) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 32 (Thread 0x7fff9affd640 (LWP 77) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 31 (Thread 0x7fff9b7fe640 (LWP 76) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 30 (Thread 0x7fff9bfff640 (LWP 75) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 29 (Thread 0x7fffa8ff9640 (LWP 74) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 28 (Thread 0x7fffa97fa640 (LWP 73) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 27 (Thread 0x7fffa9ffb640 (LWP 72) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 26 (Thread 0x7fffaa7fc640 (LWP 71) "embosa-thread-9"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 25 (Thread 0x7fffaaffd640 (LWP 70) "embosa-thread-8"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 24 (Thread 0x7fffab7fe640 (LWP 69) "embosa-thread-7"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 23 (Thread 0x7fffabfff640 (LWP 68) "embosa-thread-6"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 22 (Thread 0x7fffb4ff9640 (LWP 67) "embosa-thread-5"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 21 (Thread 0x7fffb57fa640 (LWP 66) "embosa-thread-4"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 20 (Thread 0x7fffb5ffb640 (LWP 65) "embosa-thread-3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 19 (Thread 0x7fffb67fc640 (LWP 64) "embosa-thread-2"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 18 (Thread 0x7fffb6ffd640 (LWP 63) "embosa-thread-1"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 17 (Thread 0x7fffb77fe640 (LWP 62) "embosa-thread-0"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5595f8d in galbot::embosa::EmbosaThreadPool::EmbosaThreadPool()::{lambda()#1}::operator()() const [clone .isra.0] () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 16 (Thread 0x7fffb7fff640 (LWP 61) "dds.asyn.0.0"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5df7bf1 in void std::_V2::condition_variable_any::wait<std::unique_lock<std::timed_mutex> >(std::unique_lock<std::timed_mutex>&) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#6  0x00007ffff5dfdafb in eprosima::fastdds::rtps::FlowControllerImpl<eprosima::fastdds::rtps::FlowControllerSyncPublishMode, eprosima::fastdds::rtps::FlowControllerFifoSchedule>::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#7  0x00007ffff5dfe0b3 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::rtps::FlowControllerImpl<eprosima::fastdds::rtps::FlowControllerSyncPublishMode, eprosima::fastdds::rtps::FlowControllerFifoSchedule>::initialize_async_thread<eprosima::fastdds::rtps::FlowControllerSyncPublishMode>()::{lambda()#1}, unsigned int, unsigned int>(eprosima::fastdds::rtps::FlowControllerImpl<eprosima::fastdds::rtps::FlowControllerSyncPublishMode, eprosima::fastdds::rtps::FlowControllerFifoSchedule>::initialize_async_thread<eprosima::fastdds::rtps::FlowControllerSyncPublishMode>()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#8  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#9  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 15 (Thread 0x7fffd0bf4640 (LWP 60) "dds.shm.23911"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d32a53 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5f0056a in eprosima::fastdds::rtps::SharedMemGlobal::Port::wait_pop(eprosima::fastdds::rtps::MultiProducerConsumerRingBuffer<eprosima::fastdds::rtps::SharedMemGlobal::BufferDescriptor>::Listener&, std::atomic<bool> const&, unsigned int) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5f1177f in eprosima::fastdds::rtps::SharedMemManager::Listener::pop() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff5f121f5 in eprosima::fastdds::rtps::SharedMemChannelResource::Receive(eprosima::fastrtps::rtps::Locator_t&) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#5  0x00007ffff5f0ae42 in eprosima::fastdds::rtps::SharedMemChannelResource::perform_listen_operation(eprosima::fastrtps::rtps::Locator_t) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#6  0x00007ffff5f0b518 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::rtps::SharedMemChannelResource::init_thread(eprosima::fastrtps::rtps::Locator_t const&, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, unsigned int>(eprosima::fastdds::rtps::SharedMemChannelResource::init_thread(eprosima::fastrtps::rtps::Locator_t const&, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 14 (Thread 0x7fffd13f5640 (LWP 59) "dds.udp.23911"):
+#0  0x00007ffff7dbd804 in recvfrom () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff5cb71fe in eprosima::fastdds::rtps::UDPChannelResource::Receive(unsigned char*, unsigned int, unsigned int&, eprosima::fastrtps::rtps::Locator_t&) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#2  0x00007ffff5cb7567 in eprosima::fastdds::rtps::UDPChannelResource::perform_listen_operation(eprosima::fastrtps::rtps::Locator_t) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5cb79f8 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, unsigned int>(eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 13 (Thread 0x7fffd1bf6640 (LWP 58) "dds.udp.23911"):
+#0  0x00007ffff7dbd804 in recvfrom () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff5cb71fe in eprosima::fastdds::rtps::UDPChannelResource::Receive(unsigned char*, unsigned int, unsigned int&, eprosima::fastrtps::rtps::Locator_t&) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#2  0x00007ffff5cb7567 in eprosima::fastdds::rtps::UDPChannelResource::perform_listen_operation(eprosima::fastrtps::rtps::Locator_t) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5cb79f8 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, unsigned int>(eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 12 (Thread 0x7fffd23f7640 (LWP 57) "dds.udp.23910"):
+#0  0x00007ffff7dbd804 in recvfrom () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff5cb71fe in eprosima::fastdds::rtps::UDPChannelResource::Receive(unsigned char*, unsigned int, unsigned int&, eprosima::fastrtps::rtps::Locator_t&) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#2  0x00007ffff5cb7567 in eprosima::fastdds::rtps::UDPChannelResource::perform_listen_operation(eprosima::fastrtps::rtps::Locator_t) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5cb79f8 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, unsigned int>(eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 11 (Thread 0x7fffd2bf8640 (LWP 56) "dds.udp.23910"):
+#0  0x00007ffff7dbd804 in recvfrom () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff5cb71fe in eprosima::fastdds::rtps::UDPChannelResource::Receive(unsigned char*, unsigned int, unsigned int&, eprosima::fastrtps::rtps::Locator_t&) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#2  0x00007ffff5cb7567 in eprosima::fastdds::rtps::UDPChannelResource::perform_listen_operation(eprosima::fastrtps::rtps::Locator_t) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5cb79f8 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, unsigned int>(eprosima::fastdds::rtps::UDPChannelResource::UDPChannelResource(eprosima::fastdds::rtps::UDPTransportInterface*, eprosima::fastdds::rtps::eProsimaUDPSocket&, unsigned int, eprosima::fastrtps::rtps::Locator_t const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, eprosima::fastdds::rtps::TransportReceiverInterface*, eprosima::fastdds::rtps::ThreadSettings const&)::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 10 (Thread 0x7fffe0a79640 (LWP 55) "dds.ev.0"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29e9b in pthread_cond_timedwait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5b07ace in eprosima::fastrtps::rtps::ResourceEvent::event_service() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff5b07d80 in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastrtps::rtps::ResourceEvent::init_thread(eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}, unsigned int>(eprosima::fastrtps::rtps::ResourceEvent::init_thread(eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*, unsigned int)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#4  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#5  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 9 (Thread 0x7fffe127a640 (LWP 54) "dds.shm.wdog"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29e9b in pthread_cond_timedwait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff5ef8b7c in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::rtps::SharedMemWatchdog::SharedMemWatchdog()::{lambda()#1}>(eprosima::fastdds::rtps::SharedMemWatchdog::SharedMemWatchdog()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#3  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#4  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 8 (Thread 0x7fffe1a7b640 (LWP 53) "dds.log"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff5b03960 in eprosima::fastdds::dds::detail::LogResources::run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#6  0x00007ffff5b042cd in void* eprosima::thread::ThreadProxy<eprosima::create_thread<eprosima::fastdds::dds::detail::LogResources::StartThread()::{lambda()#1}>(eprosima::fastdds::dds::detail::LogResources::StartThread()::{lambda()#1}, eprosima::fastdds::rtps::ThreadSettings const&, char const*)::{lambda()#1}>(void*) () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libfastrtps.so.2.14
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 7 (Thread 0x7fffe227c640 (LWP 52) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff555805b in galbot::embosa::ShutdownWorker::ProcessShutdown() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libembosa.so.9
+#6  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#7  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#8  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 6 (Thread 0x7fffe2a7d640 (LWP 51) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff65bb54b in spdlog::details::thread_pool::process_next_msg_() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libgalbot_sdk.so.1.9.1
+#6  0x00007ffff65bc208 in std::thread::_State_impl<std::thread::_Invoker<std::tuple<spdlog::details::thread_pool::thread_pool(unsigned long, unsigned long, std::function<void ()>, std::function<void ()>)::{lambda()#1}> > >::_M_run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libgalbot_sdk.so.1.9.1
+#7  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#8  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#9  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 5 (Thread 0x7fffe3fff640 (LWP 50) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff65bb54b in spdlog::details::thread_pool::process_next_msg_() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libgalbot_sdk.so.1.9.1
+#6  0x00007ffff65bc208 in std::thread::_State_impl<std::thread::_Invoker<std::tuple<spdlog::details::thread_pool::thread_pool(unsigned long, unsigned long, std::function<void ()>, std::function<void ()>)::{lambda()#1}> > >::_M_run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libgalbot_sdk.so.1.9.1
+#7  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#8  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#9  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 2 (Thread 0x7ffff2bdb640 (LWP 47) "python3"):
+#0  0x00007ffff7d27117 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00007ffff7d29a41 in pthread_cond_wait () from /lib/x86_64-linux-gnu/libc.so.6
+#2  0x00007ffff3ccbe78 in __gthread_cond_wait (__cond=<optimized out>, __mutex=<optimized out>) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/x86_64-conda-linux-gnu/bits/gthr-default.h:911
+#3  std::__condvar::wait (this=<optimized out>, __m=...) at /home/task_177920891980694/croot/gcc_compilers_1779209350299/work/build/x86_64-conda-linux-gnu/libstdc++-v3/include/bits/std_mutex.h:173
+#4  __gnu_cxx::__nothrow_wait_cv::wait (this=<optimized out>, lock=...) at ../../../../libstdc++-v3/src/c++11/compatibility-condvar.cc:99
+#5  0x00007ffff65bb54b in spdlog::details::thread_pool::process_next_msg_() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libgalbot_sdk.so.1.9.1
+#6  0x00007ffff65bc208 in std::thread::_State_impl<std::thread::_Invoker<std::tuple<spdlog::details::thread_pool::thread_pool(unsigned long, unsigned long, std::function<void ()>, std::function<void ()>)::{lambda()#1}> > >::_M_run() () from /opt/galbot/galbot_sdk/linux-x86_64-gcc940/lib/libgalbot_sdk.so.1.9.1
+#7  0x00007ffff3cea0e6 in std::execute_native_thread_routine (__p=<optimized out>) at ../../../../../libstdc++-v3/src/c++11/thread.cc:104
+#8  0x00007ffff7d2aac3 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+#9  0x00007ffff7dbc8d0 in ?? () from /lib/x86_64-linux-gnu/libc.so.6
+
+Thread 1 (Thread 0x7ffff7c95480 (LWP 44) "python3"):
+#0  0x00007ffff7d7b7f8 in clock_nanosleep () from /lib/x86_64-linux-gnu/libc.so.6
+#1  0x00005555558701c6 in pysleep (timeout=<optimized out>) at /usr/local/src/conda/python-3.11.15/Modules/timemodule.c:2159
+#2  time_sleep (self=<optimized out>, timeout_obj=<optimized out>) at /usr/local/src/conda/python-3.11.15/Modules/timemodule.c:383
+#3  0x000055555573bea3 in _PyEval_EvalFrameDefault (tstate=<optimized out>, frame=<optimized out>, throwflag=<optimized out>) at /usr/local/src/conda/python-3.11.15/Python/ceval.c:5020
+#4  0x00005555557f7c75 in _PyEval_EvalFrame (tstate=0x555555ace078 <_PyRuntime+166328>, frame=0x7ffff7fb7020, throwflag=0) at /usr/local/src/conda/python-3.11.15/Include/internal/pycore_ceval.h:73
+#5  _PyEval_Vector (tstate=0x555555ace078 <_PyRuntime+166328>, func=0x7ffff7c01f80, locals=0x7ffff7c27440, args=0x0, argcount=0, kwnames=<optimized out>) at /usr/local/src/conda/python-3.11.15/Python/ceval.c:6434
+#6  0x00005555557f73bd in PyEval_EvalCode (co=0x555555c10dd0, globals=<optimized out>, locals=0x7ffff7c27440) at /usr/local/src/conda/python-3.11.15/Python/ceval.c:1148
+#7  0x0000555555814c8a in run_eval_code_obj (tstate=0x555555ace078 <_PyRuntime+166328>, co=0x555555c10dd0, globals=0x7ffff7c27440, locals=0x7ffff7c27440) at /usr/local/src/conda/python-3.11.15/Python/pythonrun.c:1741
+#8  0x00005555558109a3 in run_mod (mod=<optimized out>, filename=<optimized out>, globals=0x7ffff7c27440, locals=0x7ffff7c27440, flags=<optimized out>, arena=<optimized out>) at /usr/local/src/conda/python-3.11.15/Python/pythonrun.c:1762
+#9  0x0000555555825fb0 in pyrun_file (fp=fp@entry=0x555555b11370, filename=filename@entry=0x7ffff7ac2e90, start=start@entry=257, globals=globals@entry=0x7ffff7c27440, locals=locals@entry=0x7ffff7c27440, closeit=closeit@entry=1, flags=0x7fffffffe758) at /usr/local/src/conda/python-3.11.15/Python/pythonrun.c:1657
+#10 0x000055555582559a in _PyRun_SimpleFileObject (fp=0x555555b11370, filename=0x7ffff7ac2e90, closeit=1, flags=0x7fffffffe758) at /usr/local/src/conda/python-3.11.15/Python/pythonrun.c:440
+#11 0x0000555555825294 in _PyRun_AnyFileObject (fp=0x555555b11370, filename=0x7ffff7ac2e90, closeit=1, flags=0x7fffffffe758) at /usr/local/src/conda/python-3.11.15/Python/pythonrun.c:79
+#12 0x000055555581fc81 in pymain_run_file_obj (program_name=0x7ffff7c28350, filename=0x7ffff7ac2e90, skip_source_first_line=0) at /usr/local/src/conda/python-3.11.15/Modules/main.c:360
+#13 pymain_run_file (config=0x555555ab40c0 <_PyRuntime+59904>) at /usr/local/src/conda/python-3.11.15/Modules/main.c:379
+Kill the program being debugged? (y or n) [answered Y; input not from terminal]
+[Inferior 1 (process 44) killed]

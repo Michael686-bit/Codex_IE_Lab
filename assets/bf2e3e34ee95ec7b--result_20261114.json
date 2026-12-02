@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-14",
+  "schema": "g1_lora_intervention_validation/2",
+  "passed": true,
+  "supersedes": "result.json (2026-11-13; retained as historical evidence)",
+  "host_offline_tests": 101,
+  "sdk_container_offline_tests": 41,
+  "native_sdk_check": {
+    "passed": true,
+    "cases": [
+      {
+        "mode": "teleop",
+        "input_timing": "synchronous",
+        "native_arm_messages": 13,
+        "gripper_commands": 1,
+        "measured_records": 100,
+        "real_sdk_client_initialized": false,
+        "robot_commands_sent": false
+      },
+      {
+        "mode": "teleop",
+        "input_timing": "alternating",
+        "native_arm_messages": 13,
+        "gripper_commands": 1,
+        "measured_records": 100,
+        "real_sdk_client_initialized": false,
+        "robot_commands_sent": false
+      },
+      {
+        "mode": "drag",
+        "input_timing": "synchronous",
+        "native_arm_messages": 0,
+        "gripper_commands": 1,
+        "measured_records": 100,
+        "real_sdk_client_initialized": false,
+        "robot_commands_sent": false
+      }
+    ]
+  },
+  "original_source_files_checked": 387,
+  "changed_original_files_during_revalidation": [],
+  "original_files_changed_since_20261113": 15,
+  "original_files_added_since_20261113": 16,
+  "python_syntax": "passed",
+  "shell_syntax": "passed",
+  "dry_run": "passed",
+  "real_robot_connected": false,
+  "real_model_inference_started": false,
+  "real_robot_commands_sent": false,
+  "physical_validation": "pending_operator_site_test",
+  "source_sha256": {
+    "g1_lora_intervention/README.md": "8aea056e216815066cca8c827445f84839054b8971466b3a6f3be401c5dfdbe1",
+    "g1_lora_intervention/__init__.py": "0766705558e334f5348697e8cc0a80631272cb76750618474c70cd5a2f16ac20",
+    "g1_lora_intervention/human.py": "b6c4b665704c58ed54889ea19cdcf85b097865fdf6e98301bdba870b5aadc922",
+    "g1_lora_intervention/launcher.py": "a006858e615d5ba4c130f8a7f71e8f44d67351cb4983d82e921d7c9b0671e0d4",
+    "g1_lora_intervention/protocol.py": "53df86d011a8a3a64e43133639c4d57f85f879306e25e3190b2fb439eaef6e66",
+    "g1_lora_intervention/recording.py": "98e9dd41e542fcd72e212ca416b7d90f423cb2da4020b3c54ff5fa4259cb73b1",
+    "g1_lora_intervention/run.sh": "bf4cfa6a388f5a16819903d491f72199ccddb5b64436ab1c07feffed0b273d27",
+    "g1_lora_intervention/sdk_offline_check.py": "f55f2a639fa3a8ed3fa51c3addbe54f3ce4699433f838c6ff41f8db1b3aa1bd0",
+    "g1_lora_intervention/test_current_teleop.py": "97349b00bba3748b89afac6816d9d5df6336b7010f26bb8d006efff90028c919",
+    "g1_lora_intervention/test_intervention.py": "a8d9a7affe397ba747a4738cb7bf2dc436a0f97deb43494e21273591c9b7c8cd",
+    "g1_lora_intervention/test_launcher.py": "e03098497de8abd3bfc51fa67b007777ca5153809599e24088db872a5272e718",
+    "g1_lora_intervention/test_pause_faults.py": "8718035e39930a01509f7843e28a98671bf5f25813d40350c5df2d57370ca948",
+    "g1_lora_intervention/worker.py": "650d5aae948e578c8e0f2c1a1a1030224df45d3819c89c181f96649807453c2a"
+  }
+}

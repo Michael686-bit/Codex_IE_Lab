@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-18",
+  "offline_tests_passed": 20,
+  "live_read_only_checks_passed": 6,
+  "submitted_motion_events": 0,
+  "remote_manifest_verified": true,
+  "physical_motion_tested": false,
+  "docker_isolation": true,
+  "remote_logs": [
+    "/home/galbot/ie_lab/data/s1_joint_tools_20261118/run_20261118_094933_3v6TDy/events.jsonl",
+    "/home/galbot/ie_lab/data/s1_joint_tools_20261118/run_20261118_094933_1ptuhA/events.jsonl",
+    "/home/galbot/ie_lab/data/s1_joint_tools_20261118/run_20261118_094942_AtxOeG/events.jsonl",
+    "/home/galbot/ie_lab/data/s1_joint_tools_20261118/run_20261118_094950_jgOM95/events.jsonl",
+    "/home/galbot/ie_lab/data/s1_joint_tools_20261118/run_20261118_094957_BzHZmc/events.jsonl",
+    "/home/galbot/ie_lab/data/s1_joint_tools_20261118/run_20261118_095005_wDUl32/events.jsonl"
+  ]
+}

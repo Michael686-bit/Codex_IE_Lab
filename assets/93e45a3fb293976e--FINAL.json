@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-18",
+  "release_id": "20261118_7894576ab34e",
+  "image_id": "sha256:537521ebfbc591d1f0ee49cefa478263c7ae9360bcfa4260b32d15e9b8d868ff",
+  "image_tag": "s1-wired-capture:20261118_7894576ab34e",
+  "remote_release": "/home/galbot/ie_lab/projects/s1_wired_capture_20261118/releases/20261118_7894576ab34e",
+  "local_source": "/home/lsy03/文档/ChatGPT/S1  VLA 控制/wired_capture_20261118/reports/deployments/20261118_7894576ab34e/source",
+  "status": "wired_shadow_capture_verified",
+  "motion_enabled": false,
+  "local_tests_passed": 117,
+  "robot_tests_passed": 117,
+  "release_files_verified": 48,
+  "preservation": {
+    "checked_original_files": 541,
+    "changed_files": [],
+    "containers_unchanged": true,
+    "original_container_count": 4
+  },
+  "gp001_wired_60s": "passed",
+  "button_shadow_180s": "record/end/cancel and clutch/pause passed; initial launcher cleanup issue preserved",
+  "final_frozen_entry_20s": "both endpoints exit 0; capture complete",
+  "accepted_actions": 0,
+  "training_ready": false
+}
