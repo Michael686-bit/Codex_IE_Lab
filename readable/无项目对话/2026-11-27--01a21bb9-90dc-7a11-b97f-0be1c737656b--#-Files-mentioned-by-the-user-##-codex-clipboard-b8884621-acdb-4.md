@@ -36,3 +36,9 @@
 [附件：e8ecf93a5cb97509--README.md](../../assets/e8ecf93a5cb97509--README.md)
 
 [附件：ece089fae0af5a2a--README.md](../../assets/ece089fae0af5a2a--README.md)
+
+## 5. 助手
+
+_历史投影中的图片引用（用于补全本地对话资源）。_
+
+> 资源未归档：`/tmp/codex-clipboard-b8884621-acdb-43fa-928e-cc4c36745b59.png`（missing）

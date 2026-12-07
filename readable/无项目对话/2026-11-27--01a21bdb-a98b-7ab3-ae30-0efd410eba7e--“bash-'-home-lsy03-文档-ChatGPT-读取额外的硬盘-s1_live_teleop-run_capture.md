@@ -234,7 +234,7 @@ WBC 每次收到的是一段名义长度为 **50 ms** 的线性位置轨迹；�
 
 这张是 11 月 26 日旧夹爪版本排查时保存的图。**右图**能看到正常跟随的 1,091 对连续 WBC 下发集中在约 57 ms；**左图**展示的是另一类长停顿，不能与右图的正常周期混为一谈。
 
-![旧版夹爪保护长停顿与正常 WBC 下发间隔](../../assets/7a56e78da7a6b5e6--image-7a56e78da7a6.png)
+![旧版夹爪保护长停顿与正常 WBC 下发间隔](/tmp/s1-diag-095426-5e7dj6x9/gripper-and-wbc-timing.png)
 
 ---
 
@@ -321,4 +321,10 @@ J6 的两次越限发生在第 2 条录制之后；对应的目标、允许下�
 
 ![f95c8214eaffe6a8--image-f95c8214eaff.png](../../assets/f95c8214eaffe6a8--image-f95c8214eaff.png)
 
-![7a56e78da7a6b5e6--image-7a56e78da7a6.png](../../assets/7a56e78da7a6b5e6--image-7a56e78da7a6.png)
+> 资源未归档：`/tmp/s1-diag-095426-5e7dj6x9/gripper-and-wbc-timing.png`（missing）
+
+## 10. 助手
+
+_历史投影中的图片引用（用于补全本地对话资源）。_
+
+> 资源未归档：`/tmp/s1-diag-095426-5e7dj6x9/gripper-and-wbc-timing.png`（missing）

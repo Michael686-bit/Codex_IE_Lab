@@ -1,0 +1,210 @@
+{
+  "changed_config_fields": [
+    "bank_dir",
+    "history"
+  ],
+  "eval_seed": 20261202,
+  "groups": {
+    "loose": {
+      "original": {
+        "successes": 0,
+        "trials": 128,
+        "success_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.02913799589810803
+        ],
+        "timeouts": 123,
+        "safety_stops": 5,
+        "physics_instability": 0
+      },
+      "paper": {
+        "successes": 0,
+        "trials": 128,
+        "success_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.02913799589810803
+        ],
+        "timeouts": 0,
+        "safety_stops": 128,
+        "physics_instability": 0
+      },
+      "paired": {
+        "both_success": 0,
+        "only_baseline": 0,
+        "only_paper": 0,
+        "both_fail": 128
+      }
+    },
+    "aligned": {
+      "original": {
+        "successes": 1,
+        "trials": 128,
+        "success_rate": 0.0078125,
+        "wilson_95": [
+          0.0013803963628788857,
+          0.04292731834932121
+        ],
+        "timeouts": 106,
+        "safety_stops": 21,
+        "physics_instability": 0
+      },
+      "paper": {
+        "successes": 0,
+        "trials": 128,
+        "success_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.02913799589810803
+        ],
+        "timeouts": 0,
+        "safety_stops": 128,
+        "physics_instability": 0
+      },
+      "paired": {
+        "both_success": 0,
+        "only_baseline": 1,
+        "only_paper": 0,
+        "both_fail": 127
+      }
+    },
+    "near": {
+      "original": {
+        "successes": 0,
+        "trials": 128,
+        "success_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.02913799589810803
+        ],
+        "timeouts": 116,
+        "safety_stops": 12,
+        "physics_instability": 0
+      },
+      "paper": {
+        "successes": 0,
+        "trials": 128,
+        "success_rate": 0.0,
+        "wilson_95": [
+          0.0,
+          0.02913799589810803
+        ],
+        "timeouts": 0,
+        "safety_stops": 128,
+        "physics_instability": 0
+      },
+      "paired": {
+        "both_success": 0,
+        "only_baseline": 0,
+        "only_paper": 0,
+        "both_fail": 128
+      }
+    },
+    "partial": {
+      "original": {
+        "successes": 109,
+        "trials": 128,
+        "success_rate": 0.8515625,
+        "wilson_95": [
+          0.7797712148689779,
+          0.902866131765165
+        ],
+        "timeouts": 14,
+        "safety_stops": 5,
+        "physics_instability": 0
+      },
+      "paper": {
+        "successes": 12,
+        "trials": 128,
+        "success_rate": 0.09375,
+        "wilson_95": [
+          0.05444326547008603,
+          0.15673135619712675
+        ],
+        "timeouts": 0,
+        "safety_stops": 116,
+        "physics_instability": 0
+      },
+      "paired": {
+        "both_success": 12,
+        "only_baseline": 97,
+        "only_paper": 0,
+        "both_fail": 19
+      }
+    }
+  },
+  "bank_sha256": {
+    "N16_aligned_eval.npz": "9b0ae487dca45a698e1d573a6c2935200007fcb2a3fd94a437fa1daec9c04a29",
+    "N16_eval.npz": "a715316e7ee7dc75e7471409776d678f0bd2ff13ba19a12b09ae6c1a168a5028",
+    "N16_train.npz": "668a471f0c2cab2b016834e88c65bb7991c4b4af3d627e1fcebde3351526b08d"
+  },
+  "training": {
+    "baseline": {
+      "history_length": 50,
+      "total_finished_episodes": 190128,
+      "per_family": {
+        "loose": {
+          "observed_episode_count": 6441,
+          "final_sampling_probability": 0.00409284361388114,
+          "first_training_success_iteration": null
+        },
+        "pickup": {
+          "observed_episode_count": 6314,
+          "final_sampling_probability": 0.00409284361388114,
+          "first_training_success_iteration": null
+        },
+        "inhand": {
+          "observed_episode_count": 6312,
+          "final_sampling_probability": 0.00409284361388114,
+          "first_training_success_iteration": null
+        },
+        "partial": {
+          "observed_episode_count": 164606,
+          "final_sampling_probability": 0.9836286255444755,
+          "first_training_success_iteration": 223
+        },
+        "near": {
+          "observed_episode_count": 6455,
+          "final_sampling_probability": 0.00409284361388114,
+          "first_training_success_iteration": 842
+        }
+      },
+      "last_25_iterations_safety_stop_rate": 0.07181136120042872,
+      "last_25_iterations_mean_episode_steps": 109.34967845659163
+    },
+    "paper": {
+      "history_length": 100,
+      "total_finished_episodes": 2587077,
+      "per_family": {
+        "loose": {
+          "observed_episode_count": 494383,
+          "final_sampling_probability": 0.18816082406433368,
+          "first_training_success_iteration": null
+        },
+        "pickup": {
+          "observed_episode_count": 494310,
+          "final_sampling_probability": 0.18816082406433368,
+          "first_training_success_iteration": null
+        },
+        "inhand": {
+          "observed_episode_count": 495134,
+          "final_sampling_probability": 0.18816082406433368,
+          "first_training_success_iteration": null
+        },
+        "partial": {
+          "observed_episode_count": 608694,
+          "final_sampling_probability": 0.24735670374266563,
+          "first_training_success_iteration": 223
+        },
+        "near": {
+          "observed_episode_count": 494556,
+          "final_sampling_probability": 0.18816082406433368,
+          "first_training_success_iteration": null
+        }
+      },
+      "last_25_iterations_safety_stop_rate": 0.922905767829945,
+      "last_25_iterations_mean_episode_steps": 5.427958413350109
+    }
+  }
+}

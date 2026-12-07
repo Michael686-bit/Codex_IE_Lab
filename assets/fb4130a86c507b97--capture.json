@@ -1,0 +1,190 @@
+{
+  "schema": "s1.live.capture/1",
+  "mode": "capture",
+  "accepted_actions": 1268,
+  "status": "complete",
+  "error": null,
+  "telemetry": {
+    "schema": "s1.raw.journal/1",
+    "counts": {
+      "master": 2347,
+      "control": 2347,
+      "episodes": 2,
+      "buttons": 2
+    },
+    "written": 4698,
+    "dropped": 0,
+    "pending": 0,
+    "error": null,
+    "queue_high_water_bytes": 5425,
+    "status": "complete"
+  },
+  "sensors": {
+    "counts": {
+      "head_left_rgb": 2592,
+      "left_wrist_rgb": 2590,
+      "left_wrist_depth": 2590,
+      "head_left_info": 2592,
+      "left_wrist_info": 2590,
+      "left_depth_info": 2590
+    },
+    "duplicate_source_timestamps": {
+      "head_left_rgb": 0,
+      "left_wrist_rgb": 0,
+      "left_wrist_depth": 0,
+      "head_left_info": 0,
+      "left_wrist_info": 0,
+      "left_depth_info": 0
+    },
+    "camera_info_available": {
+      "head_left_info": true,
+      "left_wrist_info": true,
+      "left_depth_info": true
+    },
+    "missing_required": [],
+    "error": null,
+    "journal": {
+      "schema": "s1.raw.journal/1",
+      "counts": {
+        "left_wrist_info": 2590,
+        "left_depth_info": 2590,
+        "left_wrist_depth": 2590,
+        "left_wrist_rgb": 2590,
+        "head_left_info": 2592,
+        "head_left_rgb": 2592
+      },
+      "written": 15544,
+      "dropped": 0,
+      "pending": 0,
+      "error": null,
+      "queue_high_water_bytes": 1914300,
+      "status": "complete"
+    },
+    "sensor_sync_verified": false,
+    "training_ready": false,
+    "status": "complete",
+    "hardware_commands": 0
+  },
+  "episodes": [
+    {
+      "episode_id": 1,
+      "begin_monotonic_ns": 1356137048917,
+      "source": "button",
+      "mode": "capture",
+      "training_ready": false,
+      "end_monotonic_ns": 1391389408069,
+      "status": "cancelled",
+      "reason": "operator_cancel",
+      "task_result": "unlabeled",
+      "accepted_action_count": 828,
+      "event": "end",
+      "received_monotonic_ns": 1391389408069,
+      "accepted_left_gripper_commands": 64,
+      "counts_toward_target": false
+    }
+  ],
+  "episode_progress": {
+    "ended": 0,
+    "ended_with_actions": 0,
+    "cancelled": 1,
+    "interrupted": 0,
+    "empty": 0,
+    "target_basis": "ended_with_actions",
+    "target": 40,
+    "target_reached": false
+  },
+  "sensor_sync_verified": false,
+  "training_ready": false,
+  "joint_feedback": {
+    "schema": "s1.native.left_arm/1",
+    "status": "complete",
+    "topic": "singorix/wbcs/sensor",
+    "stream": "joint_feedback",
+    "error": null,
+    "journal": {
+      "schema": "s1.raw.journal/1",
+      "counts": {
+        "joint_feedback": 10856
+      },
+      "written": 10856,
+      "dropped": 0,
+      "pending": 0,
+      "error": null,
+      "queue_high_water_bytes": 8257,
+      "status": "complete"
+    },
+    "samples": 10856,
+    "unique_samples": 10856,
+    "source_hz": 124.98388046164199,
+    "first_source_ns": 1796523896890419143,
+    "last_source_ns": 1796523983741619153,
+    "max_source_gap_ns": 19180000,
+    "hardware_commands": 0
+  },
+  "accepted_left_gripper_commands": 103,
+  "g1_gripper_120mm": true,
+  "joint_target_policy": "absolute-joint-clamp-v1",
+  "joint_clamp_bounds_rad": [
+    [
+      -2.888560183660255,
+      2.888560183660255
+    ],
+    [
+      -1.9284601836602553,
+      1.6667601836602552
+    ],
+    [
+      -2.8710601836602554,
+      2.8710601836602554
+    ],
+    [
+      -2.5394401224401704,
+      1.84144012244017
+    ],
+    [
+      -2.8710601836602554,
+      2.8710601836602554
+    ],
+    [
+      -0.6806784082777885,
+      0.6806784082777885
+    ],
+    [
+      -1.5096601836602552,
+      1.5096601836602552
+    ]
+  ],
+  "joint_target_profile": "absolute-joint-clamp-j6-39-v1",
+  "joint_measured_bounds_rad": [
+    [
+      -2.888560183660255,
+      2.888560183660255
+    ],
+    [
+      -1.9284601836602553,
+      1.6667601836602552
+    ],
+    [
+      -2.8710601836602554,
+      2.8710601836602554
+    ],
+    [
+      -2.5394401224401704,
+      1.84144012244017
+    ],
+    [
+      -2.8710601836602554,
+      2.8710601836602554
+    ],
+    [
+      -0.7068601836602552,
+      0.7068601836602552
+    ],
+    [
+      -1.5096601836602552,
+      1.5096601836602552
+    ]
+  ],
+  "right_gripper_policy": "right-gripper-observe-only-v1",
+  "ordered_button_events": 2
+}

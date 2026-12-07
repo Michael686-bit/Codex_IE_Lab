@@ -87,3 +87,9 @@ Use this reference with read_thread, send_message_to_thread, or wait_threads whe
 从臂自身也有少量变化。两端记录中的 S1 左臂 J4 反馈约从 **−97.77° 变为 −98.50°**，净变化约 −0.73°。这两点反映了保护停稳前后的姿态，无法单独还原期间的运动过程。
 
 我检查了该次 S1 会话及本机相关工程目录，没有发现这段时间独立保存的 GP001 USB 逐帧日志。代码显示，电脑端会持续读取主臂并更新内存中的最新采样，S1 会话主要保存参与控制交换的采样，因此中间过程无法仅靠这份会话恢复。 [主臂采样代码](</home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/pc.py:208>)、[会话记录代码](</home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/recording.py:174>)
+
+## 8. 助手
+
+_历史投影中的图片引用（用于补全本地对话资源）。_
+
+> 资源未归档：`/tmp/codex-clipboard-f4a44704-9d7c-4761-9263-31eec6a821a2.png`（missing）

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T20:40:32.685183+08:00",
+  "generated_at": "2026-12-07T19:22:55.417596+08:00",
   "links": [
     {
       "url": "http://10.34.216.11:7861",
@@ -732,6 +732,20 @@
       "detail": ""
     },
     {
+      "url": "http://127.0.0.1:8200/predict",
+      "references": [
+        {
+          "thread_id": "01a23e94-27fa-7fb0-8775-cfa8909f1116",
+          "turn_id": "asset:1db652e2042ada3e",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "http://127.0.0.1:8765",
       "references": [
         {
@@ -1390,6 +1404,25 @@
       "detail": ""
     },
     {
+      "url": "http://ros.org/wiki/xacro\\",
+      "references": [
+        {
+          "thread_id": "01a23970-d0d7-7f82-8b02-c5787050da81",
+          "turn_id": "asset:477b1e3bd5d8f332",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a2495c-8b8e-7323-92b6-bc3ad2675725",
+          "turn_id": "asset:477b1e3bd5d8f332",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "http://www.mujoco.org/book/XMLreference.html",
       "references": [
         {
@@ -1810,6 +1843,34 @@
       "detail": ""
     },
     {
+      "url": "https://a.storyblok.com/f/298593/x/c630717603/dobot-atom-w-wheeled-humanoid-robot-user-guide_v1-0_20260807_en.pdf",
+      "references": [
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://adaptive-compliance.github.io/documents/CompliantPolicy.pdf#page=5",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://ai.google.dev/gemini-api/docs/models",
       "references": [
         {
@@ -1891,6 +1952,20 @@
           "thread_id": "01a0ccce-3d4c-74b0-b95e-e6e9cc5dabe9",
           "turn_id": "asset:81891aa303786a4b",
           "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://anrrobot.com/robots/experiments/dagger.html",
+      "references": [
+        {
+          "thread_id": "01a24ac6-1fae-7411-a933-1e471b1315ad",
+          "turn_id": "01a24aca-277d-79c3-aa44-20f7cba5e4ca",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -2018,6 +2093,11 @@
         {
           "thread_id": "01a23683-be36-70c2-bcd5-1a1e00d95a2a",
           "turn_id": "01a23683-c223-7822-a91d-62947b75e898",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a24ab9-1ca4-7111-87b0-c4706452f415",
+          "turn_id": "01a24ab9-205e-7f81-bfea-581c101e1687",
           "role": "assistant"
         }
       ],
@@ -2682,6 +2762,20 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/html/2304.13705",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/html/2304.13705v1",
       "references": [
         {
@@ -2730,6 +2824,25 @@
           "thread_id": "01a1aa9b-22ab-7160-b58c-f045c0324fa9",
           "turn_id": "01a1aa9b-94e1-7940-bb27-feec0ae9a3dd",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2403.07788",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -2766,11 +2879,39 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/html/2410.04370",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/html/2410.21845v1#S1",
       "references": [
         {
           "thread_id": "01a2368b-ced1-75f2-b326-59e7a5f72ff9",
           "turn_id": "01a2368b-f029-7ae1-9066-ef8e093e3109",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2410.24164",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
           "role": "assistant"
         }
       ],
@@ -2827,6 +2968,25 @@
         {
           "thread_id": "01a1c4a5-3614-73f2-b429-5d7d1820b55b",
           "turn_id": "01a1c4a5-7322-78a0-b6ab-c246a309ef85",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2503.06669",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
           "role": "assistant"
         }
       ],
@@ -3030,6 +3190,20 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/html/2509.19047",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/html/2510.10274v1",
       "references": [
         {
@@ -3147,6 +3321,20 @@
         {
           "thread_id": "01a1d263-5b1b-7351-9eac-b152ea031d2b",
           "turn_id": "01a1d263-5df9-7a21-ade6-bf554eabdd05",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2602.15922",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
           "role": "assistant"
         }
       ],
@@ -3515,6 +3703,34 @@
       "detail": ""
     },
     {
+      "url": "https://arxiv.org/html/2607.08639",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2608.07065",
+      "references": [
+        {
+          "thread_id": "01a24ac6-1fae-7411-a933-1e471b1315ad",
+          "turn_id": "01a24ac6-6d21-73b2-a676-581bbc8f24ea",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://arxiv.org/html/2609.16745v1",
       "references": [
         {
@@ -3540,6 +3756,11 @@
           "thread_id": "01a236bc-a4e6-7963-b85b-b3625dce2079",
           "turn_id": "01a236bc-a81d-7cd1-922d-996abaf9bc98",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a23baf-5447-7a83-ada5-7655f94a0d98",
+          "turn_id": "01a23baf-5730-7661-b2cf-c2ff79dda368",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -3554,6 +3775,21 @@
           "thread_id": "01a2369c-ae74-7650-918f-4617a1dee76f",
           "turn_id": "01a2369c-b22b-72c1-92b3-537bd60aaf0d",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a2369c-ae74-7650-918f-4617a1dee76f",
+          "turn_id": "01a236cf-b792-7d90-9bca-bf7b48776f57",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a236b3-78bf-77a3-b461-b93cb7407283",
+          "turn_id": "01a23aa4-089f-7142-9e73-866010376199",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a236b3-78bf-77a3-b461-b93cb7407283",
+          "turn_id": "asset:2ca592345c1a3369",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -3577,6 +3813,11 @@
         {
           "thread_id": "01a2369c-ae74-7650-918f-4617a1dee76f",
           "turn_id": "01a236b9-f18f-7c00-b903-a6be7dd0cf5a",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a236b3-78bf-77a3-b461-b93cb7407283",
+          "turn_id": "01a23bae-659a-7bc2-9f19-43ce54cd53bb",
           "role": "assistant"
         }
       ],
@@ -3633,6 +3874,34 @@
         {
           "thread_id": "01a2118d-6e7c-7332-9b6f-af3016a6fcf2",
           "turn_id": "01a2118d-722a-76d2-8c4b-39e3ed64a17c",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2611.15491",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://arxiv.org/html/2611.28943",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
           "role": "assistant"
         }
       ],
@@ -3745,6 +4014,20 @@
         {
           "thread_id": "01a1c4a5-3614-73f2-b429-5d7d1820b55b",
           "turn_id": "01a1c4ad-f33e-7a73-a3ff-51ca4f5cc182",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://autolab.berkeley.edu/assets/publications/media/2024-RSS-DROID.pdf#page=14",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
           "role": "assistant"
         }
       ],
@@ -4262,11 +4545,39 @@
       "detail": ""
     },
     {
+      "url": "https://dev.realsenseai.com/docs/depth-post-processing-for-intel-realsense-depth-camera-d400-series/",
+      "references": [
+        {
+          "thread_id": "01a23efe-f64b-7082-a6e7-669a85bc9326",
+          "turn_id": "01a23f0a-5506-7083-8c08-3fc9c951acef",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://dev.realsenseai.com/docs/high-speed-capture-mode-of-intel-realsense-depth-camera-d435/",
       "references": [
         {
           "thread_id": "01a22b1b-4159-7663-b568-d6ebf1d5cf11",
           "turn_id": "01a22b2c-8ae7-7c93-a59d-c668c525d349",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://dev.realsenseai.com/docs/tuning-depth-cameras-for-best-performance/",
+      "references": [
+        {
+          "thread_id": "01a23efe-f64b-7082-a6e7-669a85bc9326",
+          "turn_id": "01a23f0a-5506-7083-8c08-3fc9c951acef",
           "role": "assistant"
         }
       ],
@@ -4351,6 +4662,20 @@
       "detail": ""
     },
     {
+      "url": "https://developer.galbot.com/docs/SDK/1.10.0/g1/zh/api_python_reference/",
+      "references": [
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://developer.galbot.com/docs/SDK/1.10.0/s1/en/api_python_reference/",
       "references": [
         {
@@ -4382,6 +4707,11 @@
           "thread_id": "01a2158b-96e4-7693-8229-49d4ed46368e",
           "turn_id": "asset:a3362b24c596729f",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a24017-852f-72c1-a0b6-b6733f6c2dbb",
+          "turn_id": "01a24017-885f-7461-8bfb-4a4835eba6f3",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -4561,6 +4891,16 @@
           "thread_id": "01a229e3-f514-74d2-a85b-47e415f5729d",
           "turn_id": "asset:ece089fae0af5a2a",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a24972-1d2d-7141-964d-c19d3554d460",
+          "turn_id": "01a24972-28e2-7332-a38e-b8dc4dbd9e93",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a2498b-48ca-7721-890c-79c1cb35631f",
+          "turn_id": "01a2498c-76e4-79a1-84a8-bb46a32b18a8",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -4764,6 +5104,11 @@
           "thread_id": "01a2103e-6cf3-7961-bbd5-3b3b96306ecd",
           "turn_id": "01a2103f-9fe6-7083-8996-7af19d082615",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -4864,6 +5209,11 @@
           "thread_id": "01a1c31f-6bc1-7603-9783-c4e21068cfd9",
           "turn_id": "asset:779d70974b2cf69a",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a236c8-c56e-79d0-b3b3-aee15c0bd21a",
+          "turn_id": "asset:779d70974b2cf69a",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -4902,6 +5252,21 @@
           "thread_id": "01a1d3d1-5482-7012-8ee2-acd39d450a68",
           "turn_id": "asset:698922d890c38c92",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a24f71-f19a-7fb1-8bdd-73203d71359c",
+          "turn_id": "01a24f72-24b0-7f70-a981-3c3918154bb5",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a24f71-f19a-7fb1-8bdd-73203d71359c",
+          "turn_id": "01a25023-d8d2-7021-b1ba-4119efb8c3cd",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a24f71-f19a-7fb1-8bdd-73203d71359c",
+          "turn_id": "01a25025-d72c-7843-8ec1-75fe7b5391ed",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -6481,6 +6846,11 @@
           "thread_id": "01a0667b-ce68-75f0-b8e7-bbfb74cfbf87",
           "turn_id": "asset:8f7267aa4bcdb93e",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
+          "turn_id": "asset:8f7267aa4bcdb93e",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -6770,6 +7140,11 @@
         },
         {
           "thread_id": "01a0667b-ce68-75f0-b8e7-bbfb74cfbf87",
+          "turn_id": "asset:8f7267aa4bcdb93e",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
           "turn_id": "asset:8f7267aa4bcdb93e",
           "role": "asset"
         }
@@ -7101,6 +7476,34 @@
       "detail": ""
     },
     {
+      "url": "https://developer.nvidia.com/blog/frontier-reasoning-reaches-the-edge-how-to-deploy-and-optimize-models-on-nvidia-jetson/",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f18-fddb-7bb3-a748-69d25d0375ea",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://developer.nvidia.com/blog/mastering-llm-techniques-inference-optimization/",
+      "references": [
+        {
+          "thread_id": "01a239b4-8d4a-7820-ac44-83c825a8fc32",
+          "turn_id": "01a239b8-f010-79b0-8bbf-1aa310c398cf",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://developer.nvidia.com/tensorrt",
       "references": [
         {
@@ -7368,6 +7771,34 @@
       "detail": ""
     },
     {
+      "url": "https://developers.openai.com/blog/mastering-codex-remote-for-engineering",
+      "references": [
+        {
+          "thread_id": "01a2405f-d399-70f2-bea1-8443ad0f4b56",
+          "turn_id": "01a2405f-d708-7913-ad5c-7292f1e2fe6e",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://developers.openai.com/blog/run-long-horizon-tasks-with-codex",
+      "references": [
+        {
+          "thread_id": "01a2405f-d399-70f2-bea1-8443ad0f4b56",
+          "turn_id": "01a2405f-d708-7913-ad5c-7292f1e2fe6e",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://developers.openai.com/codex/mcp",
       "references": [
         {
@@ -7504,6 +7935,20 @@
       "detail": ""
     },
     {
+      "url": "https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-09-29/7df51f8f-8980-441c-9b77-becdc0b90ba7.PDF#page=69",
+      "references": [
+        {
+          "thread_id": "01a2495c-8b8e-7323-92b6-bc3ad2675725",
+          "turn_id": "01a2495c-96a8-7fd1-bc22-eb19063f0d4f",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://dl.flathub.org/repo",
       "references": [
         {
@@ -7603,6 +8048,20 @@
         {
           "thread_id": "01a0ae20-e41a-73f1-86c4-574bfdf5404f",
           "turn_id": "01a0ae21-cbe0-7bb1-92af-1067905811d0",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.dexforce.com/en/Humanoid/W1Usermanual/V0.4.0/cg1oebgr/",
+      "references": [
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
           "role": "assistant"
         }
       ],
@@ -7750,6 +8209,11 @@
         {
           "thread_id": "01a09332-12d3-7b91-970d-c2e04a7232fc",
           "turn_id": "01a1d8f5-041b-74d0-a0f0-b67dadfcb609",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a09332-12d3-7b91-970d-c2e04a7232fc",
+          "turn_id": "01a25037-0e5a-7823-b4b1-f46b5a406898",
           "role": "assistant"
         }
       ],
@@ -7923,6 +8387,25 @@
         {
           "thread_id": "01a09489-66ea-77e1-93ed-daabbba07f5f",
           "turn_id": "01a0948c-28c2-7362-af3f-62601d8fcca1",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#data-transfer-between-host-and-device",
+      "references": [
+        {
+          "thread_id": "01a239b4-8d4a-7820-ac44-83c825a8fc32",
+          "turn_id": "01a239b4-93c1-71a0-b4bc-d78f89298473",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a239b4-8d4a-7820-ac44-83c825a8fc32",
+          "turn_id": "01a239b8-f010-79b0-8bbf-1aa310c398cf",
           "role": "assistant"
         }
       ],
@@ -8173,6 +8656,20 @@
       "detail": ""
     },
     {
+      "url": "https://docs.nvidia.com/deeplearning/performance/dl-performance-getting-started/index.html",
+      "references": [
+        {
+          "thread_id": "01a239b4-8d4a-7820-ac44-83c825a8fc32",
+          "turn_id": "01a239b8-f010-79b0-8bbf-1aa310c398cf",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://docs.nvidia.com/deeplearning/transformer-engine-releases/release-2.15/user-guide/features/low_precision_training/introduction/introduction.html",
       "references": [
         {
@@ -8197,6 +8694,20 @@
         {
           "thread_id": "01a1ed99-a299-7dd0-bf8e-43cab4371d0f",
           "turn_id": "01a1ed9a-20d5-71e2-a5ee-eb0f507bddbf",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.nvidia.com/deploy/nvidia-smi/index.html#gpu-link-information",
+      "references": [
+        {
+          "thread_id": "01a239b4-8d4a-7820-ac44-83c825a8fc32",
+          "turn_id": "01a239b4-93c1-71a0-b4bc-d78f89298473",
           "role": "assistant"
         }
       ],
@@ -8243,6 +8754,11 @@
         },
         {
           "thread_id": "01a0667b-ce68-75f0-b8e7-bbfb74cfbf87",
+          "turn_id": "asset:8f7267aa4bcdb93e",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
           "turn_id": "asset:8f7267aa4bcdb93e",
           "role": "asset"
         }
@@ -8325,6 +8841,20 @@
         {
           "thread_id": "01a1aa9b-22ab-7160-b58c-f045c0324fa9",
           "turn_id": "01a1aa9b-94e1-7940-bb27-feec0ae9a3dd",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://docs.opencv.org/5.0/py_tutorials/py_calib3d/py_depthmap/py_depthmap.html",
+      "references": [
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
+          "turn_id": "01a23efa-0e9b-7071-a672-faff22399982",
           "role": "assistant"
         }
       ],
@@ -10860,6 +11390,30 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/ButterFuture/GoQuark",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23f54-ae91-7bb0-bb97-2f1a812da747",
+          "turn_id": "01a24900-edcb-7860-a748-a4d8c47b7b93",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23f54-ae91-7bb0-bb97-2f1a812da747",
+          "turn_id": "01a2490f-387b-7253-a476-d5f90300dd09",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/CMCC-TAO/open-rail",
       "references": [
         {
@@ -10991,6 +11545,11 @@
         },
         {
           "thread_id": "01a0667b-ce68-75f0-b8e7-bbfb74cfbf87",
+          "turn_id": "asset:8f7267aa4bcdb93e",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
           "turn_id": "asset:8f7267aa4bcdb93e",
           "role": "asset"
         }
@@ -11930,6 +12489,20 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/main/getting_started/real_world_deployment.md",
+      "references": [
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/NVIDIA/Isaac-GR00T/blob/main/gr00t/configs/model/gr00t_n1d7.py",
       "references": [
         {
@@ -12415,6 +12988,20 @@
         {
           "thread_id": "01a1d390-38c5-7020-8820-2fb2a2eb82ba",
           "turn_id": "01a1d3dd-dd5c-74d3-b46e-0c7bfa6aeac2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/QwenLM/Qwen3.8-Flash-Next",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f0c-a8ba-7703-b826-2bd79a3cd3d2",
           "role": "assistant"
         }
       ],
@@ -14537,6 +15124,48 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/Roboparty/RoboHome",
+      "references": [
+        {
+          "thread_id": "01a24012-aba9-7861-af5a-3d1331a045fd",
+          "turn_id": "01a24012-aef7-70d2-95b9-ea6fadd410a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Roboparty/Scene2Sim",
+      "references": [
+        {
+          "thread_id": "01a24012-aba9-7861-af5a-3d1331a045fd",
+          "turn_id": "01a24012-aef7-70d2-95b9-ea6fadd410a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/Roboparty/Scene2Sim/tree/main/examples/piper_clickbell_workcell_20261025",
+      "references": [
+        {
+          "thread_id": "01a24012-aba9-7861-af5a-3d1331a045fd",
+          "turn_id": "01a24012-aef7-70d2-95b9-ea6fadd410a2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/THUSI-Lab/PrismWAM",
       "references": [
         {
@@ -15202,11 +15831,39 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/i-sync/quark-cli",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/ilysenko/codex-desktop-linux/blob/main/linux-features/read-aloud/README.md",
       "references": [
         {
           "thread_id": "01a210a8-b4ac-7521-8769-ba6b40cb6b84",
           "turn_id": "01a210a8-b908-76c2-8ae3-1aba98e3f073",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/isaac-sim/IsaacGymEnvs/blob/main/docs/factory.md",
+      "references": [
+        {
+          "thread_id": "01a236b3-78bf-77a3-b461-b93cb7407283",
+          "turn_id": "01a239de-261b-7873-a81f-a87f9762bb5a",
           "role": "assistant"
         }
       ],
@@ -16043,11 +16700,87 @@
       "detail": ""
     },
     {
+      "url": "https://github.com/quark-clouddrive/quarkclouddrive_offical",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23efe-6c31-7b82-9da1-5d167a5725a3",
+          "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/quark-clouddrive/quarkclouddrive_offical/blob/main/skills/quarkclouddrive/SKILL.md",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23efe-6c31-7b82-9da1-5d167a5725a3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/quark-clouddrive/quarkclouddrive_offical/issues/15",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23efe-6c31-7b82-9da1-5d167a5725a3",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23f54-ae91-7bb0-bb97-2f1a812da747",
+          "turn_id": "01a24900-edcb-7860-a748-a4d8c47b7b93",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://github.com/rail-berkeley/hil-serl",
       "references": [
         {
           "thread_id": "01a152ec-63ec-7670-a74f-c90c0f62ebcc",
           "turn_id": "01a152ec-a1a0-7641-9f16-30e21faa7f35",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/rclone/rclone/pull/9662",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
           "role": "assistant"
         }
       ],
@@ -16287,6 +17020,11 @@
           "role": "assistant"
         },
         {
+          "thread_id": "01a09332-12d3-7b91-970d-c2e04a7232fc",
+          "turn_id": "01a25037-0e5a-7823-b4b1-f46b5a406898",
+          "role": "assistant"
+        },
+        {
           "thread_id": "01a1e7a8-1370-7163-9cdc-02507a364146",
           "turn_id": "01a1e81f-df5b-7792-bab9-8238db6223de",
           "role": "assistant"
@@ -16420,6 +17158,20 @@
         {
           "thread_id": "01a175cd-1395-7482-9f0d-a6eab9b751ae",
           "turn_id": "01a175ce-66f1-7023-9335-a81400d1e21a",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://github.com/xingzhe11011/quark-drive",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
           "role": "assistant"
         }
       ],
@@ -17134,6 +17886,76 @@
         {
           "thread_id": "01a1f36a-77cd-7892-b218-e0381db8380d",
           "turn_id": "01a1f3ba-96d7-74a2-9ca7-cf937a62a322",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f0c-a8ba-7703-b826-2bd79a3cd3d2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f0c-a8ba-7703-b826-2bd79a3cd3d2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B/tree/main",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f18-fddb-7bb3-a748-69d25d0375ea",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f0c-a8ba-7703-b826-2bd79a3cd3d2",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B/tree/main",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f18-fddb-7bb3-a748-69d25d0375ea",
           "role": "assistant"
         }
       ],
@@ -17860,6 +18682,48 @@
       "detail": ""
     },
     {
+      "url": "https://huggingface.co/docs/hub/models-gated",
+      "references": [
+        {
+          "thread_id": "01a24aa8-2a04-7fb2-8f8f-f8e4b14315be",
+          "turn_id": "01a24aa8-2d83-7391-b2ff-99fd98b50d92",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/docs/hub/security-tokens",
+      "references": [
+        {
+          "thread_id": "01a24aa8-2a04-7fb2-8f8f-f8e4b14315be",
+          "turn_id": "01a24aa8-2d83-7391-b2ff-99fd98b50d92",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://huggingface.co/docs/huggingface_hub/en/quick-start",
+      "references": [
+        {
+          "thread_id": "01a24947-e740-7b12-b1ea-88e9daa5d92e",
+          "turn_id": "01a24947-ea4c-73a3-aa62-eb378533e99f",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://huggingface.co/docs/huggingface_hub/guides/cli",
       "references": [
         {
@@ -18103,6 +18967,11 @@
           "thread_id": "01a07fda-7a6a-7003-b064-cb96bfef874a",
           "turn_id": "01a07fda-7ccd-77b3-a426-7fe22d692a8a",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a23bfb-dff9-78d2-9d56-bf715d462e27",
+          "turn_id": "01a23bfc-0f06-7283-a569-1b7cdbbaa07f",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -18137,6 +19006,26 @@
           "thread_id": "01a1c328-c58d-70d1-9b08-20baef44d09e",
           "turn_id": "01a1c328-c888-70d1-8bf8-59bc0efbd9a2",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a2495c-8b8e-7323-92b6-bc3ad2675725",
+          "turn_id": "01a2495c-96a8-7fd1-bc22-eb19063f0d4f",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a2495c-8b8e-7323-92b6-bc3ad2675725",
+          "turn_id": "01a2496d-d11a-7ef2-9aac-0287e4ffba55",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a24986-56d6-73a2-b2cb-25525c843d69",
+          "turn_id": "01a24986-5a23-7162-99c7-e4a5eb00df33",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a249f5-dfdf-7be0-9acc-3f2291fe45ae",
+          "turn_id": "01a249fc-2b30-71c0-93c5-78afecd8fa19",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -18150,6 +19039,11 @@
         {
           "thread_id": "01a08a39-0e0e-72a2-8c11-0f26ea893183",
           "turn_id": "01a08a3b-9e98-78a0-b9c1-044e65acf820",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23bfb-dff9-78d2-9d56-bf715d462e27",
+          "turn_id": "01a23bfc-0f06-7283-a569-1b7cdbbaa07f",
           "role": "assistant"
         }
       ],
@@ -19269,6 +20163,20 @@
       "detail": ""
     },
     {
+      "url": "https://huggingface.co/settings/tokens",
+      "references": [
+        {
+          "thread_id": "01a24947-e740-7b12-b1ea-88e9daa5d92e",
+          "turn_id": "01a24947-ea4c-73a3-aa62-eb378533e99f",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://huggingface.co/spaces/lerobot/visualize_dataset?path=%2FDreamMachines%2Factuator_unboxing_20h_345_v2%2Fepisode_0",
       "references": [
         {
@@ -19317,6 +20225,20 @@
           "thread_id": "01a20659-d587-7d53-a703-3645bef0403a",
           "turn_id": "01a20690-bd49-78f2-aa51-32e01811f5d8",
           "role": "user"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://images.nvidia.com/aem-dam/Solutions/geforce/ada/nvidia-ada-gpu-architecture.pdf#page=30",
+      "references": [
+        {
+          "thread_id": "01a239b4-8d4a-7820-ac44-83c825a8fc32",
+          "turn_id": "01a23bac-a253-73e0-8b59-a91d6e34fad9",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -20235,6 +21157,20 @@
       "detail": ""
     },
     {
+      "url": "https://man7.org/linux/man-pages/man2/unlink.2.html",
+      "references": [
+        {
+          "thread_id": "01a23fc4-8e0b-7aa2-abb3-aa6e4503878f",
+          "turn_id": "01a23fcf-6e49-77a2-9b06-cad8be600217",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://man7.org/linux/man-pages/man3/clock_gettime.3.html",
       "references": [
         {
@@ -20261,6 +21197,25 @@
           "thread_id": "01a1e920-f072-70b3-b529-aacc573366c1",
           "turn_id": "asset:82fa4ff9065b52bc",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a236c8-c56e-79d0-b3b3-aee15c0bd21a",
+          "turn_id": "asset:82fa4ff9065b52bc",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://man7.org/linux/man-pages/man8/fstrim.8.html",
+      "references": [
+        {
+          "thread_id": "01a23fc4-8e0b-7aa2-abb3-aa6e4503878f",
+          "turn_id": "01a23fcf-6e49-77a2-9b06-cad8be600217",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -20386,6 +21341,20 @@
         {
           "thread_id": "01a041e0-a6bc-7fc3-9f55-075e9a1ad893",
           "turn_id": "01a04216-41a5-7ae1-825e-b5a2ab508ef9",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://mobile-industrial-robots.com/it/prodotti/robot/mir250/specifiche",
+      "references": [
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
           "role": "assistant"
         }
       ],
@@ -21254,6 +22223,44 @@
         {
           "thread_id": "01a1afb5-8744-7723-a115-121eed7e3935",
           "turn_id": "01a1afb5-bb8b-7281-9d10-3f271e361802",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23ef6-fadc-72c0-abcd-7a336624cc58",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23f54-ae91-7bb0-bb97-2f1a812da747",
+          "turn_id": "01a24900-edcb-7860-a748-a4d8c47b7b93",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://pan.quark.cn/open/v1/oauth/agent?device_id=bc28565275ec37d28289a78485ca4967&device_name=System+Product+Name&agent_id=codex&page_code=48744af6-7e95-42a5-9df4-000e6c975924&client_id=third_party_agent&scope=clouddrive.base+clouddrive.netdisk&redirect_uri=&client_device_id=facf5a55700befb7130134413ffc2c660df26266151a86c0da6d3bc8c10947b1#/agent-oauth",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23efe-6c31-7b82-9da1-5d167a5725a3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://pan.quark.cn/open/v1/oauth/agent?uptoken=%5BREDACTED%5D#/vip-benefit",
+      "references": [
+        {
+          "thread_id": "01a23ef6-f7e5-7380-a776-26a3e9a437e2",
+          "turn_id": "01a23efe-6c31-7b82-9da1-5d167a5725a3",
           "role": "assistant"
         }
       ],
@@ -22354,6 +23361,11 @@
           "thread_id": "01a236bc-a4e6-7963-b85b-b3625dce2079",
           "turn_id": "01a236bc-a81d-7cd1-922d-996abaf9bc98",
           "role": "user"
+        },
+        {
+          "thread_id": "01a23baf-5447-7a83-ada5-7655f94a0d98",
+          "turn_id": "01a23baf-5730-7661-b2cf-c2ff79dda368",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -22381,6 +23393,20 @@
         {
           "thread_id": "01a1fbeb-b749-7e02-9efa-b8daecfe4627",
           "turn_id": "01a1fbeb-ba1b-78d1-b2b7-ae4522d401d3",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://sites.google.com/stanford.edu/iwr",
+      "references": [
+        {
+          "thread_id": "01a24ac6-1fae-7411-a933-1e471b1315ad",
+          "turn_id": "01a24ac8-3c79-79c1-a2b4-b450f369f6b2",
           "role": "assistant"
         }
       ],
@@ -23350,6 +24376,20 @@
       "detail": ""
     },
     {
+      "url": "https://umi-gripper.github.io/",
+      "references": [
+        {
+          "thread_id": "01a249f5-dfdf-7be0-9acc-3f2291fe45ae",
+          "turn_id": "01a249fc-2b30-71c0-93c5-78afecd8fa19",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://unpkg.com",
       "references": [
         {
@@ -23484,6 +24524,34 @@
       "detail": ""
     },
     {
+      "url": "https://unsloth.ai/docs/models/qwen4",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f18-fddb-7bb3-a748-69d25d0375ea",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://unsloth.ai/models/qwen3.8-27b",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f18-fddb-7bb3-a748-69d25d0375ea",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://update.todesk.com/windows/uplog.html",
       "references": [
         {
@@ -23517,6 +24585,25 @@
         {
           "thread_id": "01a211b9-22bf-7e62-bab7-d0c311f3ff74",
           "turn_id": "01a211e6-df42-7a33-be72-4001b39ba549",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://wiki.sensing-world.com/docs/6_1_Camera/Binocular_Camera/S56",
+      "references": [
+        {
+          "thread_id": "01a23efe-f64b-7082-a6e7-669a85bc9326",
+          "turn_id": "01a23efe-f951-76e2-9dec-3be28c133e7c",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23efe-f64b-7082-a6e7-669a85bc9326",
+          "turn_id": "01a23f0a-5506-7083-8c08-3fc9c951acef",
           "role": "assistant"
         }
       ],
@@ -23569,6 +24656,20 @@
         {
           "thread_id": "01a09f25-95ac-74a2-b818-3ae774c667d5",
           "turn_id": "01a09f31-08a6-7542-bfec-69bbb5da406b",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.alg-tech.com.cn/robotics-industrial-automation/363.html",
+      "references": [
+        {
+          "thread_id": "01a23ba7-eadd-7e40-afcb-bdb9482149f4",
+          "turn_id": "01a23ba7-ed02-7eb0-b8ec-0f013d746bf9",
           "role": "assistant"
         }
       ],
@@ -23723,6 +24824,20 @@
       "detail": ""
     },
     {
+      "url": "https://www.chinaconveyor.com/product2.html",
+      "references": [
+        {
+          "thread_id": "01a2495c-8b8e-7323-92b6-bc3ad2675725",
+          "turn_id": "01a2495c-96a8-7fd1-bc22-eb19063f0d4f",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.cognex.com/en-au/programs/build-your-vision",
       "references": [
         {
@@ -23761,6 +24876,20 @@
         {
           "thread_id": "01a11aa7-cfb3-77c0-bcb4-92f9a3dfd026",
           "turn_id": "01a11ab1-689d-7bb2-9ff0-28b699d35b39",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.ebkernel.com/index.html",
+      "references": [
+        {
+          "thread_id": "01a2495c-8b8e-7323-92b6-bc3ad2675725",
+          "turn_id": "01a2495c-96a8-7fd1-bc22-eb19063f0d4f",
           "role": "assistant"
         }
       ],
@@ -23860,6 +24989,11 @@
           "thread_id": "01a09fc1-2e1f-7e92-983c-76b3729e977d",
           "turn_id": "01a09ff6-affb-7090-9392-359e3d56d341",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -23889,6 +25023,16 @@
           "thread_id": "01a1d3d1-5482-7012-8ee2-acd39d450a68",
           "turn_id": "01a1d8c5-3970-76b3-8454-76cd3384e9ea",
           "role": "assistant"
+        },
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
+          "turn_id": "asset:8f7267aa4bcdb93e",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -24153,6 +25297,11 @@
           "thread_id": "01a0c707-561b-7b60-8c9d-05b84e02d86c",
           "turn_id": "asset:4050a0e81c511d18",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a236c8-c56e-79d0-b3b3-aee15c0bd21a",
+          "turn_id": "asset:4050a0e81c511d18",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -24165,6 +25314,11 @@
       "references": [
         {
           "thread_id": "01a0c707-561b-7b60-8c9d-05b84e02d86c",
+          "turn_id": "asset:4050a0e81c511d18",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a236c8-c56e-79d0-b3b3-aee15c0bd21a",
           "turn_id": "asset:4050a0e81c511d18",
           "role": "asset"
         }
@@ -24297,6 +25451,11 @@
           "thread_id": "01a1e920-f072-70b3-b529-aacc573366c1",
           "turn_id": "asset:82fa4ff9065b52bc",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a236c8-c56e-79d0-b3b3-aee15c0bd21a",
+          "turn_id": "asset:82fa4ff9065b52bc",
+          "role": "asset"
         }
       ],
       "status": "not_checked",
@@ -24309,6 +25468,11 @@
       "references": [
         {
           "thread_id": "01a0667b-ce68-75f0-b8e7-bbfb74cfbf87",
+          "turn_id": "asset:8f7267aa4bcdb93e",
+          "role": "asset"
+        },
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
           "turn_id": "asset:8f7267aa4bcdb93e",
           "role": "asset"
         }
@@ -24531,6 +25695,20 @@
       "detail": ""
     },
     {
+      "url": "https://www.nvidia.com/en-gb/autonomous-machines/embedded-systems/jetson-thor/",
+      "references": [
+        {
+          "thread_id": "01a23f0c-a5de-75e2-92c7-3a2135615bce",
+          "turn_id": "01a23f18-fddb-7bb3-a748-69d25d0375ea",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.nvidia.com/en-us/data-center/h100/",
       "references": [
         {
@@ -24630,6 +25808,20 @@
       "detail": ""
     },
     {
+      "url": "https://www.orbbec.com/gemini-305g/",
+      "references": [
+        {
+          "thread_id": "01a23ba7-eadd-7e40-afcb-bdb9482149f4",
+          "turn_id": "01a23ba7-ed02-7eb0-b8ec-0f013d746bf9",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.orbbec.com/products/stereo-vision-camera/gemini-335/",
       "references": [
         {
@@ -24655,6 +25847,25 @@
           "thread_id": "01a0667b-ce68-75f0-b8e7-bbfb74cfbf87",
           "turn_id": "asset:8f7267aa4bcdb93e",
           "role": "asset"
+        },
+        {
+          "thread_id": "01a23efa-0ba2-7453-b4bc-788c778025f5",
+          "turn_id": "asset:8f7267aa4bcdb93e",
+          "role": "asset"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.orbbec.com/wp-content/uploads/2024/04/Gemini-330-series-Datasheet-V1.4_20250124.pdf#page=10",
+      "references": [
+        {
+          "thread_id": "01a23ba7-eadd-7e40-afcb-bdb9482149f4",
+          "turn_id": "01a23ba7-ed02-7eb0-b8ec-0f013d746bf9",
+          "role": "assistant"
         }
       ],
       "status": "not_checked",
@@ -24950,6 +26161,20 @@
       "detail": ""
     },
     {
+      "url": "https://www.realsenseai.com/products/depth-camera-d435i/?query-1b67a595-page=3",
+      "references": [
+        {
+          "thread_id": "01a23efe-f64b-7082-a6e7-669a85bc9326",
+          "turn_id": "01a23f0a-5506-7083-8c08-3fc9c951acef",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.realsenseai.com/products/real-sense-depth-camera-d455f/",
       "references": [
         {
@@ -25124,6 +26349,20 @@
       "detail": ""
     },
     {
+      "url": "https://www.rokae.com/en/product/show/595/Humanoid-Force-Controlled-Arm-AR.html",
+      "references": [
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://www.ros.org/blog/noetic-eol/",
       "references": [
         {
@@ -25176,6 +26415,25 @@
         {
           "thread_id": "01a1a94b-cca5-7a63-ab4c-e89d43c3eb92",
           "turn_id": "01a1a957-e5d5-7a12-93b5-a7c97a248994",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
+      "url": "https://www.standard-robots.com/blog-detail/id-40.html",
+      "references": [
+        {
+          "thread_id": "01a23ba7-eadd-7e40-afcb-bdb9482149f4",
+          "turn_id": "01a23ba7-ed02-7eb0-b8ec-0f013d746bf9",
+          "role": "assistant"
+        },
+        {
+          "thread_id": "01a249f5-dfdf-7be0-9acc-3f2291fe45ae",
+          "turn_id": "01a249fc-2b30-71c0-93c5-78afecd8fa19",
           "role": "assistant"
         }
       ],
@@ -25377,6 +26635,20 @@
       "detail": ""
     },
     {
+      "url": "https://www.wooshrobot.com/en/products/osh100rm",
+      "references": [
+        {
+          "thread_id": "01a23bf9-a74d-7122-9165-fb3d4afd14ee",
+          "turn_id": "01a23bf9-aa41-74b2-a40c-bbacda98e87d",
+          "role": "assistant"
+        }
+      ],
+      "status": "not_checked",
+      "http_status": null,
+      "final_url": null,
+      "detail": ""
+    },
+    {
       "url": "https://x265.readthedocs.io/en/2.7/introduction.html",
       "references": [
         {
@@ -25498,10 +26770,10 @@
     }
   ],
   "summary": {
-    "total": 1231,
+    "total": 1304,
     "checked": 0,
     "status_counts": {
-      "not_checked": 1231
+      "not_checked": 1304
     }
   }
 }

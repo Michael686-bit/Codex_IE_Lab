@@ -106,7 +106,7 @@ Use this reference with read_thread, send_message_to_thread, or wait_threads whe
 | G1，11 月 25 日快速版 | 跟随试操 992 对指令 | **52.27 ms** | **53.24 ms** |
 | S1 C，11 月 26 日 | 正常跟随 1,091 对指令 | **56.93 ms** | **59.01 ms** |
 
-G1 快速版这次记录没有开启 episode。三组数字都是各自程序记录的**相邻 WBC 调用开始时刻**之差。G1 也存在约 2 ms 的额外间隔，S1 的中位间隔比 G1 面包采集多约 **4.81 ms**。[G1 面包采集配置](<../../assets/4bea171e7e901e08--control.metadata.json>) · [G1 快速版配置](<../../assets/d1235157afdedcf8--control.metadata.json>) · [S1 本次结果](../../assets/45d6042dd9880e3a--result.json)
+G1 快速版这次记录没有开启 episode。三组数字都是各自程序记录的**相邻 WBC 调用开始时刻**之差。G1 也存在约 2 ms 的额外间隔，S1 的中位间隔比 G1 面包采集多约 **4.81 ms**。[G1 面包采集配置](<../../assets/4bea171e7e901e08--control.metadata.json>) · [G1 快速版配置](<../../assets/d1235157afdedcf8--control.metadata.json>) · [S1 本次结果](/tmp/s1-diag-095426-5e7dj6x9/result.json)
 
 具体顺序是这样的。
 
@@ -123,7 +123,7 @@ G1 快速版这次记录没有开启 episode。三组数字都是各自程序记
 
 [附件：d1235157afdedcf8--control.metadata.json](../../assets/d1235157afdedcf8--control.metadata.json)
 
-[附件：45d6042dd9880e3a--result.json](../../assets/45d6042dd9880e3a--result.json)
+> 资源未归档：`/tmp/s1-diag-095426-5e7dj6x9/result.json`（missing）
 
 ## 12. 用户
 
@@ -144,7 +144,7 @@ G1 快速版这次记录没有开启 episode。三组数字都是各自程序记
 | G1，11 月 25 日快速版试操 | 50 ms | **52.27 ms** | 53.26 ms |
 | S1，11 月 26 日 09:54 C 版 | 50 ms | **56.93 ms** | 59.01 ms |
 
-这三行都按相邻两次调用全身控制器（WBC）的**开始时刻**计算。此前 S1 夹爪保护造成的 **1.708 秒长停顿**是单独的一次事件，上表统计的是连续正常跟随。[G1 面包采集日志](</home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261117_191327_1540547/control.samples.jsonl>) · [G1 快速版日志](</home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261125_145758_2892185/control.samples.jsonl>) · [S1 节拍实测图](../../assets/7a56e78da7a6b5e6--image-7a56e78da7a6.png)
+这三行都按相邻两次调用全身控制器（WBC）的**开始时刻**计算。此前 S1 夹爪保护造成的 **1.708 秒长停顿**是单独的一次事件，上表统计的是连续正常跟随。[G1 面包采集日志](</home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261117_191327_1540547/control.samples.jsonl>) · [G1 快速版日志](</home/lsy03/文档/ChatGPT/VLA G1 项目/lerobot_runs/dual_arm_capture_20261125_145758_2892185/control.samples.jsonl>) · [S1 节拍实测图](/tmp/s1-diag-095426-5e7dj6x9/gripper-and-wbc-timing.png)
 
 **两边的闭环原理相同，流程顺序不同。** 两边都用 GP001 提供主臂目标，用从臂实测位置和速度修正跟随，再沿上一段终点生成下一段平滑轨迹。看图时，留意 **“读从臂反馈”在“满 50 ms”之前还是之后**。
 
@@ -180,5 +180,13 @@ flowchart LR
 **S1 为什么接近 57 ms？** C 版已经把第一份反馈和 PC 交换提前了，但代码明确要求**等满 50 ms，再读用于规划的第二份反馈**。在这次记录里，从第 50 ms 到读完反馈，中位耗时 **3.72 ms**；从读完到检查、规划并调用 `request_target()`，中位耗时又有 **3.20 ms**。所以典型一轮约为 **50 + 3.7 + 3.2 ≈ 57 ms**。到这个时刻请求才刚发出，这几毫秒已经花在了发送前。[S1 等待位置](</home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/robot.py:1105>) · [S1 最终反馈读取](</home/lsy03/文档/ChatGPT/读取额外的硬盘/s1_live_teleop/robot.py:870>) · [S1 请求接口](https://developer.galbot.com/docs/SDK/1.10.0/s1/en/api_python_reference/#request_target)
 
 如果要让 S1 的节拍更接近 G1，最直接可借鉴的是**先准备，到点发**：把最终反馈读取和轨迹计算提前几毫秒，在真正发出前复核反馈有效期、停止信号和 50 ms 最短间隔。现有日志已经定位了**指令侧**多出的时间；这约 7 ms 对应多少肉眼可见的顿挫，还需要能覆盖每段末尾的关节速度反馈来确认。
+
+> 资源未归档：`/tmp/s1-diag-095426-5e7dj6x9/gripper-and-wbc-timing.png`（missing）
+
+## 此前归档的附件补充
+
+以下资源在此前归档中与此对话关联，原始引用现已不可读取：
+
+[45d6042dd9880e3a--result.json](../../assets/45d6042dd9880e3a--result.json)
 
 ![7a56e78da7a6b5e6--image-7a56e78da7a6.png](../../assets/7a56e78da7a6b5e6--image-7a56e78da7a6.png)

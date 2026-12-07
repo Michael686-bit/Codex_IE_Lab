@@ -1,0 +1,13 @@
+{
+  "reference": "https://arxiv.org/html/2610.12465v1#S3.SS2",
+  "formula": "softmax(log(max((p+eps)^(kappa*t)*(1-p+eps)^(kappa*(1-t)),eps)+eps)/T)",
+  "history": 100,
+  "epsilon": 0.0001,
+  "target_success": 0.5,
+  "concentration": 1.0,
+  "temperature": 2.0,
+  "unvisited_success_estimate": 0.0,
+  "unvisited_note": "The paper does not specify initialization; match the baseline implementation.",
+  "training_bank": "/experiment/m16_1000_gpu1_20261202/banks",
+  "training_seed": 0
+}

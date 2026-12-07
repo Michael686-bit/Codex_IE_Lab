@@ -1,26 +1,28 @@
 {
   "export_version": 2,
-  "generated_at": "2026-12-02T20:40:32.685183+08:00",
-  "snapshot_cutoff": "2026-12-02T20:39:07.950254+08:00",
-  "rollout_segment_count": 795,
+  "generated_at": "2026-12-07T19:22:55.417596+08:00",
+  "snapshot_cutoff": "2026-12-07T19:21:15.021864+08:00",
+  "rollout_segment_count": 849,
   "thread_scope": "user",
-  "thread_count": 715,
+  "thread_count": 768,
   "archived_count": 11,
-  "message_count": 19420,
+  "message_count": 20849,
   "redaction_count": 111,
   "missing_rollout_count": 0,
   "parse_error_count": 0,
   "attachments_exported": true,
-  "asset_count": 2878,
-  "asset_bytes": 827487156,
-  "asset_reference_count": 13402,
-  "unresolved_reference_count": 9063,
+  "asset_count": 2992,
+  "asset_bytes": 845841714,
+  "asset_reference_count": 14250,
+  "preserved_link_thread_count": 98,
+  "preserved_link_count": 289,
+  "unresolved_reference_count": 9817,
   "visualization_count": 27,
   "orphan_attachment_count": 23,
-  "link_count": 1231,
+  "link_count": 1304,
   "link_checked_count": 0,
   "link_status_counts": {
-    "not_checked": 1231
+    "not_checked": 1304
   },
   "excluded_record_types": [
     "session_meta",
@@ -36,14 +38,12 @@
     "S1 VLA 数据整理 训练": 8,
     "VLA G1 项目": 279,
     "VLA 项目": 4,
-    "无项目对话": 152,
+    "无项目对话": 205,
     "本地对话云端接口": 3,
     "机器人 Agent 架构整理": 2,
     "知识地图整理": 22,
     "蚂蚁灵波具身大模型挑战赛": 58,
     "遥操主臂 和 synthnova": 39,
     "银河通用s1 项目 代码": 2
-  },
-  "preserved_link_thread_count": 87,
-  "preserved_link_count": 267
+  }
 }

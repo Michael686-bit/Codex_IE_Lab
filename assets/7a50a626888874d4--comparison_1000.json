@@ -1,0 +1,39 @@
+{
+  "baseline": "runs/isaac_baseline_1000/evaluation_1000.json",
+  "paper": "runs/isaac_paper_1000/evaluation_1000.json",
+  "groups": {
+    "loose": {
+      "trials": 128,
+      "baseline_success": 0,
+      "paper_success": 0,
+      "delta_percentage_points": 0.0,
+      "paper_only": 0,
+      "baseline_only": 0,
+      "both": 0,
+      "neither": 128,
+      "mcnemar_exact_p": 1.0
+    },
+    "aligned": {
+      "trials": 128,
+      "baseline_success": 6,
+      "paper_success": 0,
+      "delta_percentage_points": -4.6875,
+      "paper_only": 0,
+      "baseline_only": 6,
+      "both": 0,
+      "neither": 122,
+      "mcnemar_exact_p": 0.03125
+    },
+    "partial": {
+      "trials": 128,
+      "baseline_success": 108,
+      "paper_success": 8,
+      "delta_percentage_points": -78.125,
+      "paper_only": 0,
+      "baseline_only": 100,
+      "both": 8,
+      "neither": 20,
+      "mcnemar_exact_p": 1.5777218104420236e-30
+    }
+  }
+}

@@ -1,0 +1,189 @@
+{
+  "checkpoint_iteration": 625,
+  "initial_transitions": 10240000,
+  "total_envs": 512,
+  "steps": 32,
+  "epochs": 5,
+  "minibatches": 4,
+  "seed": 0,
+  "torch": "2.8.0+cu128",
+  "mujoco": "4.1.0",
+  "warp": "1.20.0",
+  "device": "NVIDIA GeForce RTX 4090",
+  "line_search_iterations": 60,
+  "control_dt": 0.04,
+  "velocity_cap_rad_s": [
+    2.175,
+    2.175,
+    2.175,
+    2.175,
+    2.61,
+    2.61,
+    2.61
+  ],
+  "torque_cap_Nm": [
+    87.0,
+    87.0,
+    87.0,
+    87.0,
+    12.0,
+    12.0,
+    12.0
+  ],
+  "rollouts": [
+    {
+      "iteration": 626,
+      "warmup": true,
+      "transitions": 16384,
+      "physics_substeps_checked": 1310720,
+      "seconds": 10.609530431218445,
+      "collect_seconds": 10.099318944383413,
+      "env_step_seconds": 9.191415650304407,
+      "ppo_update_seconds": 0.5102114868350327,
+      "transitions_per_second": 1544.271926662299,
+      "reward_mean": 0.004298631101846695,
+      "reward_std": 0.06960676610469818,
+      "action_std": 1.9016129970550537,
+      "episodes": 3463,
+      "successes": 75,
+      "safety_stops": 3380,
+      "timeouts": 8,
+      "reset_entries_sampled_after_terminals": 3463,
+      "sampler_outcomes_updated": 3463,
+      "velocity_violations": 3380,
+      "transient_only_velocity_violations": 341,
+      "max_fp32_elapsed_difference_s": 8.344650269387355e-09,
+      "substep_trace_qa": {
+        "trace_world": 0,
+        "substeps": 80,
+        "torque_max_abs_error_Nm": 8.454967304061256e-06,
+        "reference_speed_violation": false,
+        "gpu_speed_violation": false
+      },
+      "cumulative_solver_warnings": {},
+      "finite_losses": {
+        "pi": -0.004650176013819873,
+        "vf": 0.003597542783245444,
+        "ent": 10.190521717071533,
+        "kl": 0.011574623130582041
+      },
+      "per_family_terminations": [
+        658.0,
+        708.0,
+        739.0,
+        637.0,
+        721.0
+      ],
+      "per_family_successes": [
+        0.0,
+        0.0,
+        0.0,
+        75.0,
+        0.0
+      ]
+    },
+    {
+      "iteration": 627,
+      "warmup": false,
+      "transitions": 16384,
+      "physics_substeps_checked": 1310720,
+      "seconds": 9.682134296745062,
+      "collect_seconds": 9.305696523748338,
+      "env_step_seconds": 8.530834183096886,
+      "ppo_update_seconds": 0.37643777299672365,
+      "transitions_per_second": 1692.1888808656547,
+      "reward_mean": 0.011799672618508339,
+      "reward_std": 0.11075587570667267,
+      "action_std": 1.9170093536376953,
+      "episodes": 2653,
+      "successes": 202,
+      "safety_stops": 2448,
+      "timeouts": 3,
+      "reset_entries_sampled_after_terminals": 2653,
+      "sampler_outcomes_updated": 2653,
+      "velocity_violations": 2448,
+      "transient_only_velocity_violations": 269,
+      "max_fp32_elapsed_difference_s": 8.344650269387355e-09,
+      "substep_trace_qa": {
+        "trace_world": 0,
+        "substeps": 80,
+        "torque_max_abs_error_Nm": 8.454967304061256e-06,
+        "reference_speed_violation": false,
+        "gpu_speed_violation": false
+      },
+      "cumulative_solver_warnings": {},
+      "finite_losses": {
+        "pi": -0.005148982990067452,
+        "vf": 0.007503692503087222,
+        "ent": 10.188676738739014,
+        "kl": 0.016439474213984794
+      },
+      "per_family_terminations": [
+        523.0,
+        483.0,
+        486.0,
+        701.0,
+        460.0
+      ],
+      "per_family_successes": [
+        0.0,
+        0.0,
+        0.0,
+        202.0,
+        0.0
+      ]
+    },
+    {
+      "iteration": 628,
+      "warmup": false,
+      "transitions": 16384,
+      "physics_substeps_checked": 1310720,
+      "seconds": 9.57313645677641,
+      "collect_seconds": 9.172846376895905,
+      "env_step_seconds": 8.475147677585483,
+      "ppo_update_seconds": 0.4002900798805058,
+      "transitions_per_second": 1711.4558090731564,
+      "reward_mean": 0.011516857892274857,
+      "reward_std": 0.1095348447561264,
+      "action_std": 1.9075835943222046,
+      "episodes": 2680,
+      "successes": 199,
+      "safety_stops": 2481,
+      "timeouts": 0,
+      "reset_entries_sampled_after_terminals": 2680,
+      "sampler_outcomes_updated": 2680,
+      "velocity_violations": 2481,
+      "transient_only_velocity_violations": 255,
+      "max_fp32_elapsed_difference_s": 8.344650269387355e-09,
+      "substep_trace_qa": {
+        "trace_world": 0,
+        "substeps": 80,
+        "torque_max_abs_error_Nm": 8.454967304061256e-06,
+        "reference_speed_violation": false,
+        "gpu_speed_violation": false
+      },
+      "cumulative_solver_warnings": {},
+      "finite_losses": {
+        "pi": -0.005533811787609011,
+        "vf": 0.005956778861582279,
+        "ent": 10.18765869140625,
+        "kl": 0.011211354832266807
+      },
+      "per_family_terminations": [
+        484.0,
+        510.0,
+        485.0,
+        711.0,
+        490.0
+      ],
+      "per_family_successes": [
+        0.0,
+        0.0,
+        0.0,
+        199.0,
+        0.0
+      ]
+    }
+  ],
+  "measured_transitions_per_second": 1701.767813054889
+}

@@ -1,0 +1,44 @@
+{
+  "engine": "NVIDIA Isaac Gym Preview 4, GPU PhysX TGS",
+  "task": "Franka M16 loose nut on fixed 2mm-pitch bolt",
+  "seed_families": [
+    "loose",
+    "aligned",
+    "partial",
+    "pickup",
+    "inhand"
+  ],
+  "fixture": {
+    "spacer_height_mm": 12,
+    "clear_bore_side_mm": 18,
+    "nut_actor_seat_z_above_table_mm": 12,
+    "nut_actor_thread_entry_z_above_table_mm": 25,
+    "effective_travel_mm": 13,
+    "nominal_full_revolutions": 6.5
+  },
+  "dynamics": {
+    "control_rate_hz": 25,
+    "physics_substeps": 8,
+    "physics_dt_s": 0.005,
+    "time_limit_s": 15,
+    "action": "7 bounded joint target offsets + full absolute finger aperture",
+    "gravity": "nut and bolt interact physically; arm links use Factory gravity compensation"
+  },
+  "score": {
+    "position": "two axial keypoints within 1 mm of seated pose",
+    "twist": "signed net turns and pitch-consistent travel checked while near the bolt",
+    "early_stop": "arm speed, workspace escape, or numerical error at control boundaries; internal substep speeds are not separately exposed",
+    "reward": "binary assembly success, minus per-step action, normalized speed, and PD torque estimate (coefficient 2e-5); no additional termination fine"
+  },
+  "comparisons": "Controlled Isaac-to-Isaac comparison. MuJoCo used different contact solver, mesh, control temporal discretization, and observations.",
+  "files_sha256": {
+    "m16_sgs/m16_env.py": "b1c235ce0913fd39e587f6d71c06d6d074493995c9d0f7a0ed4297b850bb5a35",
+    "m16_sgs/m16_resets.py": "9e04057bbc14fbf3b74d6c0ea044325666df189ba92b180dce620f094f43077a",
+    "m16_sgs/m16_spacer.urdf": "717a878851c18713f8ded25248ef8d05a48ae60e97211cba5f9df84fb46a2ef0",
+    "m16_sgs/franka_limited.urdf": "a4eed8297a1dc43d26551b5bfff6a36f7e28f0bde4b7294fd5d8123352c8fc94",
+    "IsaacGymEnvs/assets/factory/urdf/factory_nut_m16_loose.urdf": "50582be62e5a2ad324c2817edb56df980381fc889b90c03603f0b222768bd93b",
+    "IsaacGymEnvs/assets/factory/urdf/factory_bolt_m16_loose.urdf": "f1d7d854a1f3bae23ebfe047c75a5ceb8ec734dc3dd869bc708a481b079b7a9b",
+    "IsaacGymEnvs/assets/factory/mesh/factory_nut_bolt/factory_nut_m16_loose_subdiv_3x.obj": "a56bcc41ed27a35fc2060747f864fd870c2df6c934dbc1e201a2f836275ddae0",
+    "IsaacGymEnvs/assets/factory/mesh/factory_nut_bolt/factory_bolt_m16_loose.obj": "830aae3b545f3a718a8742662fc79cf2cee9da3b60921928c54fd8cc2ef1140e"
+  }
+}

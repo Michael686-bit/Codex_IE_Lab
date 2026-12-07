@@ -62,3 +62,11 @@
 | **Lock Screen on Suspend** | **关闭**，灰色 | 电脑挂起时不锁屏。 |
 
 接下来再去 **Settings → Power → Automatic Suspend**，确认接通电源和使用电池时的自动挂起都已关闭。这样可以避免电脑因为长时间闲置而挂起，影响远程连接。
+
+## 7. 助手
+
+_历史投影中的图片引用（用于补全本地对话资源）。_
+
+> 资源未归档：`/tmp/codex-clipboard-194a0fae-350f-49ad-9039-ed81699cd8dc.png`（missing）
+
+> 资源未归档：`/tmp/codex-clipboard-90de230a-5094-469b-872a-2e7824a3ed08.png`（missing）

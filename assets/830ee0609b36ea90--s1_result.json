@@ -1,0 +1,157 @@
+{
+  "audio_events": [
+    [
+      1,
+      "record_start"
+    ],
+    [
+      2,
+      "silence"
+    ]
+  ],
+  "schema": "s1.dagger/1",
+  "session_id": "6ea1d7766a554f14b249ba54d779447f",
+  "model_id": "s1-bread-dualteacher-20000-30hz",
+  "clock": "S1 monotonic nanoseconds",
+  "control_hz": 30,
+  "last_input_backlog": null,
+  "mode": "preview",
+  "reason": "operator_exit",
+  "error": null,
+  "ended": 0,
+  "settings": {
+    "seconds": 120,
+    "target_episodes": 1,
+    "table_height_m": null
+  },
+  "status": "complete",
+  "stationary_verified": true,
+  "stop_ack": false,
+  "no_target_submitted": true,
+  "capture": {
+    "schema": "s1.live.capture/1",
+    "mode": "capture",
+    "accepted_actions": 0,
+    "status": "complete",
+    "error": null,
+    "telemetry": {
+      "schema": "s1.raw.journal/1",
+      "counts": {
+        "feedback": 601,
+        "master": 2661,
+        "buttons": 1,
+        "episodes": 2,
+        "observations": 1,
+        "stops": 1
+      },
+      "written": 3267,
+      "dropped": 0,
+      "pending": 0,
+      "error": null,
+      "queue_high_water_bytes": 381374,
+      "status": "complete"
+    },
+    "sensors": {
+      "counts": {
+        "head_left_rgb": 740,
+        "left_wrist_rgb": 740,
+        "left_wrist_depth": 740,
+        "head_left_info": 740,
+        "left_wrist_info": 740,
+        "left_depth_info": 740
+      },
+      "duplicate_source_timestamps": {
+        "head_left_rgb": 0,
+        "left_wrist_rgb": 0,
+        "left_wrist_depth": 0,
+        "head_left_info": 0,
+        "left_wrist_info": 0,
+        "left_depth_info": 0
+      },
+      "camera_info_available": {
+        "head_left_info": true,
+        "left_wrist_info": true,
+        "left_depth_info": true
+      },
+      "missing_required": [],
+      "error": null,
+      "journal": {
+        "schema": "s1.raw.journal/1",
+        "counts": {
+          "head_left_info": 740,
+          "head_left_rgb": 740,
+          "left_wrist_info": 740,
+          "left_depth_info": 740,
+          "left_wrist_depth": 740,
+          "left_wrist_rgb": 740
+        },
+        "written": 4440,
+        "dropped": 0,
+        "pending": 0,
+        "error": null,
+        "queue_high_water_bytes": 3713360,
+        "status": "complete"
+      },
+      "sensor_sync_verified": false,
+      "training_ready": false,
+      "status": "complete",
+      "hardware_commands": 0
+    },
+    "episodes": [
+      {
+        "episode_id": 1,
+        "begin_monotonic_ns": 492445547493,
+        "source": "button",
+        "mode": "dagger_preview",
+        "training_ready": false,
+        "event": "end",
+        "status": "interrupted",
+        "reason": "operator_exit",
+        "received_monotonic_ns": 493071343436,
+        "end_monotonic_ns": 493071343436,
+        "task_result": "unlabeled",
+        "accepted_action_count": 0,
+        "accepted_left_gripper_commands": 0,
+        "counts_toward_target": false
+      }
+    ],
+    "episode_progress": {
+      "ended": 0,
+      "cancelled": 0,
+      "interrupted": 1,
+      "target": 1,
+      "target_basis": "operator_ended",
+      "target_reached": false
+    },
+    "sensor_sync_verified": false,
+    "training_ready": false,
+    "joint_feedback": {
+      "schema": "s1.native.left_arm/1",
+      "status": "complete",
+      "topic": "singorix/wbcs/sensor",
+      "stream": "joint_feedback",
+      "error": null,
+      "journal": {
+        "schema": "s1.raw.journal/1",
+        "counts": {
+          "joint_feedback": 3086
+        },
+        "written": 3086,
+        "dropped": 0,
+        "pending": 0,
+        "error": null,
+        "queue_high_water_bytes": 27463,
+        "status": "complete"
+      },
+      "samples": 3086,
+      "unique_samples": 3086,
+      "source_hz": 125.00033595106498,
+      "first_source_ns": 1796627574760863384,
+      "last_source_ns": 1796627599440797054,
+      "max_source_gap_ns": 8088667,
+      "hardware_commands": 0
+    },
+    "accepted_left_gripper_commands": 0,
+    "g1_gripper_120mm": true
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "session_id": "b41a98ef3ce946aea12549b40457a267",
+  "control_epoch": 6,
+  "records": 217,
+  "width_range_m": [
+    0.12,
+    0.12
+  ],
+  "max_base_velocity": 0.0,
+  "moving_flag_samples": 12,
+  "first_true_to_next_false_ms": 592.568211,
+  "samples": [
+    {
+      "s1_ns": 1484368845492,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589249212928,
+        "is_moving": false
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484398009312,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589281229056,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484401200210,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589281229056,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484454574458,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589337239552,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484509428394,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589385275136,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484562348756,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589441224960,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484615906762,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589497220864,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484669705668,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589553239552,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484723131334,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589601214720,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484777280387,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589657223168,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484830776469,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589713223168,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484884069235,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589761236480,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484937661658,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589817232384,
+        "is_moving": true
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "s1_ns": 1484990577523,
+      "left": {
+        "width": 0.12,
+        "velocity": -5.247462540864944e-05,
+        "effort": 0.0,
+        "timestamp_ns": 1796628589873234944,
+        "is_moving": false
+      },
+      "base_linear": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "base_angular": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "session_id": "b41a98ef3ce946aea12549b40457a267",
+  "field": "left_gripper_joint1 position (mm), original wbcs stream",
+  "sdk_left_width_range_mm": [
+    120,
+    120
+  ],
+  "human2_source_packets": 534,
+  "source_seq_range": [
+    176486,
+    177019
+  ],
+  "near_zero_events": [
+    {
+      "first_vs_first_sdk_moving_ms": -16.435217,
+      "first_to_recovery_ms": 16.005,
+      "packets": [
+        {
+          "seq": 176895,
+          "left_mm": 120,
+          "right_mm": 49.5,
+          "human2": true
+        },
+        {
+          "seq": 176896,
+          "left_mm": 0,
+          "right_mm": 49.5,
+          "human2": true
+        },
+        {
+          "seq": 176897,
+          "left_mm": 0,
+          "right_mm": 49.5,
+          "human2": true
+        },
+        {
+          "seq": 176898,
+          "left_mm": 120,
+          "right_mm": 49.5,
+          "human2": true
+        }
+      ]
+    },
+    {
+      "first_vs_first_sdk_moving_ms": 167.571783,
+      "first_to_recovery_ms": 16.000333,
+      "packets": [
+        {
+          "seq": 176918,
+          "left_mm": 120,
+          "right_mm": 49.5,
+          "human2": true
+        },
+        {
+          "seq": 176919,
+          "left_mm": 2.204051907791789e-38,
+          "right_mm": 49.5,
+          "human2": true
+        },
+        {
+          "seq": 176920,
+          "left_mm": 2.204051907791789e-38,
+          "right_mm": 49.5,
+          "human2": true
+        },
+        {
+          "seq": 176921,
+          "left_mm": 120,
+          "right_mm": 49.5,
+          "human2": true
+        }
+      ]
+    }
+  ],
+  "sdk_feedback_excerpt": "left_feedback_excerpt.json",
+  "source_topic": "singorix/wbcs/sensor",
+  "source_stream": "feedback/joint_feedback.bin",
+  "source_index": "feedback/joint_feedback.jsonl",
+  "digest_checked_against_index": true,
+  "first_recovery_to_first_sdk_moving_ms": 0.430217
+}

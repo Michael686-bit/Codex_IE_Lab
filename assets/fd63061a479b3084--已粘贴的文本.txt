@@ -1,0 +1,859 @@
+"""Local GP001, S1 collision checks and wired session launcher."""
+import argparse
+from collections import deque
+from contextlib import ExitStack
+from dataclasses import replace
+import hashlib
+import io
+import json
+import math
+from pathlib import Path
+from queue import Empty
+import shlex
+import signal
+import subprocess
+import sys
+import tarfile
+import tempfile
+import time
+import uuid
+
+ROOT = Path(__file__).resolve().parent
+PREVIEW = ROOT.parent / "gp001_dual_rviz"
+VLA = ROOT.parents[1] / "S1  VLA 控制"
+CAPTURE = VLA / "wired_capture_20261118"
+TRIAL = VLA / "single_joint_trial_20261118"
+sys.path[:0] = [str(PREVIEW), str(CAPTURE), str(TRIAL)]
+
+import numpy as np
+
+from capture_audio import CaptureAudio, check_assets
+from capture_keys import CaptureKeySender, VERSION as CAPTURE_KEY_VERSION
+from adaptive import (ABSOLUTE_C, ABSOLUTE_30HZ_C, C_PROFILES, control_period, ABSOLUTE_PROFILES, ACCELERATION, ADAPTIVE, G1_PROFILES,
+                      PROFILES, REFERENCE_SPEED, SETTLED, SUSTAINED_SPEED_NS,
+                      c_limits, checked_interval, propose)
+from control import (FIXTURE_ANGLE_RAD, GRIPPER_HOLD, GRIPPER_TOL_M, JOINT_CLAMP_POLICY, LEFT, MAX_SESSION_SECONDS,
+                     J6_INDEX, J6_START_LIMIT, J6_TARGET_PROFILE, J6_TARGET_RAD, RIGHT_GRIPPER_OBSERVE_ONLY,
+                     PEAK_SPEED, SAMPLE_PERIOD_S, TORSO_TOL_M, Follower, GP001Jump, Wire, check_master_step, measured, next_step,
+                     travel_range, clamp_agreement)
+from joint_display import JointDisplay, format_recording_status
+import left_gripper
+from models import S1_GRIPPER, S1_VENDOR, S_MODEL, build_models
+from s1_collision import S1Collision, TABLE_HEIGHT_M
+from s1_teleop.connection import ssh_command
+from s1_teleop.input import GP001Decoder
+from s1_teleop.transport import Challenge, LEASE_NS, SOURCE_AGE_NS, frame_for_sample
+from s1_trial.model import load_model
+from sources import LiveInput, find_device
+
+STARTUP_TIMEOUT_S = 35
+FINAL_RESULT_GRACE_S = 55
+
+REMOTE_STAGE = """
+set -euo pipefail
+umask 077
+size="$1"
+shift
+stage="$(mktemp -d /tmp/s1-live-XXXXXXXX)"
+trap 'rm -rf -- "$stage"' EXIT
+head -c "$size" | tar --no-same-owner --no-same-permissions -xzf - -C "$stage"
+bash "$stage/on_s1.sh" "$@"
+"""
+
+
+class TimedCollision(S1Collision):
+    deadline = None
+
+    def check(self, *args, **kwargs):
+        if self.deadline is not None and time.monotonic() >= self.deadline:
+            raise TimeoutError("collision check exceeded the input time budget")
+        return super().check(*args, **kwargs)
+
+
+def joint_check(feedback, request, bounds=None):
+    if request.joint is None:
+        return request.state, None
+    i = LEFT.index(request.joint)
+    actual = measured(feedback)
+    detail = {"joint": request.joint, "target_deg": math.degrees(request.target[i]),
+              "measured_deg": math.degrees(actual[i])}
+    if bounds is not None:
+        issues = dict(request.violations)
+        detail["violations"] = [
+            {"joint": name, "target_deg": math.degrees(request.target[j]), "measured_deg": math.degrees(actual[j]),
+             "allowed_deg": [math.degrees(q) for q in bounds[j]]}
+            for j, name in enumerate(LEFT) if name in issues]
+    return request.state, detail
+
+
+class Guard:
+    def __init__(self, model, collision):
+        self.model = model
+        self.collision = collision
+        from g1_rviz_sim.grippers import width_to_angle
+        self.width_to_angle = width_to_angle
+
+    def pose(self, feedback):
+        pose = dict(self.model.neutral)
+        for name, joint in feedback["joints"].items():
+            pose[name] = float(joint["position"])
+        for side, tool in feedback["grippers"].items():
+            pose[S1_GRIPPER[side]] = self.width_to_angle(tool["width"])
+        for name, q in pose.items():
+            lo, hi = self.model.bounds[name]
+            if not math.isfinite(q) or not lo <= q <= hi:
+                raise ValueError("实测位置超出模型范围 " + name)
+        return pose
+
+    def adaptive_box(self, feedback, start, segment):
+        low, high = start.copy(), start.copy()
+        # Include the measured-pose recheck tolerances used immediately before
+        # submission. Gripper widths are converted to model joint angles.
+        for name in feedback["joints"]:
+            if name in LEFT:
+                continue
+            tolerance = TORSO_TOL_M if name == "torso_lift_joint1" else FIXTURE_ANGLE_RAD
+            low[name], high[name] = start[name] - tolerance, start[name] + tolerance
+        for name, (lower, upper) in zip(LEFT, checked_interval(measured(feedback), segment)):
+            low[name], high[name] = lower, upper
+        for side, tool in feedback["grippers"].items():
+            width = tool["width"]
+            name = S1_GRIPPER[side]
+            low[name] = self.width_to_angle(min(0.125, width + GRIPPER_TOL_M))
+            high[name] = self.width_to_angle(max(0.0, width - GRIPPER_TOL_M))
+        lo = np.array([low[name] for name in self.collision.names])
+        hi = np.array([high[name] for name in self.collision.names])
+        allowance = np.einsum("ij,j->i", self.collision.weights, (hi - lo) / 2)
+        return self.collision.check((hi + lo) / 2, allowance)
+
+    def assess(self, feedback, request, deadline=None, segment=None):
+        if request.joint is not None:
+            return joint_check(feedback, request)
+        start = self.pose(feedback)
+        self.collision.deadline = deadline
+        try:
+            contact = self.collision.check_pose(start)
+            if contact is None and request.target is not None:
+                target = dict(start, **dict(zip(LEFT, request.target)))
+                contact = self.collision.check_path(start, target)
+            if contact is None and segment is not None:
+                # Adaptive interpolation may start at a previous reference that
+                # differs from actual feedback. Bound the entire joint box of
+                # the actual, start, and end poses, including all interpolants.
+                contact = self.adaptive_box(feedback, start, segment)
+        except TimeoutError:
+            return "PATH-CLEARANCE-UNCONFIRMED", {"reason": "geometry time budget"}
+        finally:
+            self.collision.deadline = None
+        if contact is None:
+            return request.state, None
+        if contact.distance > contact.clearance:
+            state = "PATH-CLEARANCE-UNCONFIRMED"
+        elif "table_plane" in contact.links:
+            state = "TABLE-COLLISION-RISK"
+        else:
+            state = "SELF-COLLISION-RISK"
+        return state, {"links": contact.links, "clearance_mm": round(contact.distance * 1000, 2),
+                       "required_mm": round(contact.required * 1000, 2)}
+
+
+class MasterStale(TimeoutError):
+    pass
+
+
+def has_stop(frame):
+    actions = frame.get("action_list") if isinstance(frame, dict) else None
+    buttons = actions.get("buttons") if isinstance(actions, dict) else None
+    return isinstance(buttons, (list, tuple)) and -1 in buttons
+
+
+class Master:
+    def __init__(self, source):
+        self.source = source
+        self.decoder = GP001Decoder()
+        self.latest = None
+        self.sent_stamp = None
+        self.clicked = self.record = self.cancel = False
+        self.stopped = False
+        self.watch_raw = False
+        self.raw_window = deque()
+        self.capture_keys = None
+
+    def begin_capture_keys(self):
+        self.capture_keys = CaptureKeySender()
+        return self.capture_keys
+
+    def check_raw_age(self, now):
+        if self.raw_window:
+            gap = now - self.raw_window[-1].received_at
+            if gap > LEASE_NS / 1e9:
+                raise MasterStale(f"GP001 有效 USB 采样中断 {gap * 1000:.1f} ms")
+
+    def observe_raw(self, sample):
+        at = sample.received_at
+        self.check_raw_age(at)
+        if sample.clicked:
+            if self.raw_window:
+                self.raw_window.clear()
+            else:
+                self.raw_window.append(sample)
+        elif self.raw_window:
+            # Preserve the original per-50-ms bound while the S1 control clock
+            # is waiting for CLEAR. Always include the preceding USB sample.
+            while len(self.raw_window) > 1 and at - self.raw_window[0].received_at > SAMPLE_PERIOD_S:
+                self.raw_window.popleft()
+            for previous in self.raw_window:
+                check_master_step(previous.positions, sample.positions, at - previous.received_at)
+            self.raw_window.append(sample)
+
+    def poll(self):
+        if self.stopped:
+            return
+        batch = self.source.poll(time.monotonic())
+        # Decode STOP before malformed or obsolete position messages in this batch.
+        stop_at = next((i for i, (frame, _) in enumerate(batch) if has_stop(frame)), None)
+        if stop_at is not None:
+            self.stopped = True
+            # Preserve earlier capture edges in the same read without authorizing motion.
+            if self.capture_keys is None:
+                return
+            batch = batch[:stop_at]
+        for frame, at in batch:
+            sample = self.decoder.decode(frame, at)
+            if sample is None:
+                continue
+            if self.capture_keys is not None:
+                self.capture_keys.observe(sample)
+            if self.watch_raw and not self.stopped:
+                self.observe_raw(sample)
+            self.latest = sample
+            self.clicked ^= sample.clicked
+            self.record |= sample.record  # Summary for legacy telemetry readers.
+            self.cancel |= sample.cancel
+        if self.watch_raw and not self.stopped:
+            self.check_raw_age(time.monotonic())
+
+    def fresh(self):
+        latest = self.latest
+        if self.stopped or latest is None or latest.source_stamp == self.sent_stamp:
+            return None
+        if time.monotonic_ns() - round(latest.received_at * 1e9) > SOURCE_AGE_NS:
+            return None
+        return replace(latest, clicked=self.clicked, record=self.record, cancel=self.cancel)
+
+    def sent(self, sample):
+        if sample is not None:
+            self.sent_stamp = sample.source_stamp
+        self.clicked = self.record = self.cancel = False
+
+
+def check_buttons(master, seconds):
+    first_frame_by = time.monotonic() + 12
+    deadline = None
+    clicks = 0
+    while time.monotonic() < (deadline if deadline is not None else first_frame_by):
+        master.poll()
+        if master.stopped:
+            print("GP001_STOP  收到实体 STOP=-1，已锁停。"
+                  f" 本轮固定键触发 {clicks} 次。", flush=True)
+            return 0 if clicks else 2
+        sample = master.fresh()
+        if sample is not None:
+            if deadline is None:
+                deadline = time.monotonic() + seconds
+                print("BUTTONS_READY  请短按左固定键并松开，再按 GP001 急停键。", flush=True)
+            elif sample.clicked:
+                clicks += 1
+                state = "FOLLOWING" if clicks % 2 else "PAUSED"
+                print(f"FIXED_KEY  {state}（本机按键验证）  第 {clicks} 次", flush=True)
+            master.sent(sample)
+        time.sleep(0.005)
+    if deadline is None:
+        raise TimeoutError("GP001 没有收到有效输入帧")
+    print(f"BUTTONS_TIMEOUT  本轮固定键触发 {clicks} 次，等待 STOP 超时。", flush=True)
+    return 2
+
+
+def describe_c_profile(wrist_j1_1p5=False, bounds=None, tracking=ABSOLUTE_C):
+    limits = c_limits(wrist_j1_1p5)
+    status = (f"C 版 {control_period(tracking) * 1000:.4g} ms 左臂绝对角跟随。按 J1 至 J7 排列，速度上限 {list(limits.speeds)} rad/s，"
+              f"接合与恢复时的参考加减速度 {list(limits.alignment_accels)} rad/s²，"
+              f"正常跟随时 {list(limits.follow_accels)} rad/s²。")
+    if wrist_j1_1p5:
+        if bounds is None:
+            bounds = load_model(S_MODEL)
+        instant, sustained = limits.measured_limits(tuple(bounds[name][2] for name in LEFT))
+        status += (f"腕部采用 J1 的 1.5 倍限值。各轴实测瞬时阈值 {[round(v, 3) for v in instant]} rad/s，"
+                   f"持续阈值 {[round(v, 3) for v in sustained]} rad/s，持续时间 {SUSTAINED_SPEED_NS // 1_000_000} ms。")
+    return status
+
+
+def describe_j6_limits(follower):
+    lo, hi = (math.degrees(v) for v in follower.absolute_bounds[J6_INDEX])
+    return (f"J6 目标和短段起终点 ±{math.degrees(J6_TARGET_RAD):.3f}°，"
+            f"从臂实测报警边界 {lo:+.4f}° 至 {hi:+.4f}°。")
+
+
+def package(*, left_wrist_force_guard=False):
+    verified = json.loads((TRIAL / "DEPLOYED.json").read_text())["files"]
+    buffer = io.BytesIO()
+    with tarfile.open(fileobj=buffer, mode="w:gz") as archive:
+        for name in ("on_s1.sh", "control.py", "capture_keys.py", "robot.py", "recording.py", "adaptive.py",
+                     "left_gripper.py", "joint_feedback.py", "mapping.json"):
+            archive.add(ROOT / name, arcname=name)
+        if left_wrist_force_guard:
+            from wrist_force import WristForce, bundle_sources
+            WristForce(model_path=S_MODEL)
+            for name in ("wrist_force.py", "force_guard.py"):
+                archive.add(ROOT / name, arcname=name)
+            for source, name in bundle_sources():
+                archive.add(source, arcname=name)
+        for module in ("__init__", "model", "sdk", "worker"):
+            name = "s1_trial/" + module + ".py"
+            source = TRIAL / name
+            if hashlib.sha256(source.read_bytes()).hexdigest() != verified[name]:
+                raise ValueError("S1 试验运行依赖与已核对版本不符 " + name)
+            archive.add(source, arcname=name)
+    return buffer.getvalue()
+
+
+def startup(args, session, run_id):
+    image = json.loads((CAPTURE / "DEPLOYED.json").read_text())["image_id"]
+    bundle = package(left_wrist_force_guard=getattr(args, "left_wrist_force_guard", False))
+    native = ["bash", "-c", REMOTE_STAGE, "s1-live", str(len(bundle)), image, args.mode, run_id,
+              "--session", session, "--seconds", str(args.seconds), "--tracking", args.tracking]
+    if args.range_deg is not None:
+        native.extend(("--range-deg", str(args.range_deg)))
+    if args.with_capture:
+        native.append("--with-capture")
+    if getattr(args, "left_trigger_gripper", False):
+        native.append("--left-trigger-gripper")
+    if getattr(args, "preview_gripper_120mm", False):
+        native.append("--preview-gripper-120mm")
+    if getattr(args, "g1_gripper_120mm", False):
+        native.append("--g1-gripper-120mm")
+    if getattr(args, "recheck_open_zero", False):
+        native.append("--recheck-open-zero")
+    if getattr(args, "wrist_j1_1p5", False):
+        native.append("--wrist-j1-1p5")
+    if getattr(args, "joint_target_clamp", False):
+        native.append("--joint-target-clamp")
+    if getattr(args, "right_gripper_observe_only", False):
+        native.append("--right-gripper-observe-only")
+    if getattr(args, "j6_target_39", False):
+        native.append("--j6-target-39")
+    if getattr(args, "left_wrist_force_guard", False):
+        native.append("--left-wrist-force-guard")
+    if getattr(args, "audio_prompts", False):
+        native.append("--audio-prompts")
+    if args.target_episodes is not None:
+        native.extend(("--target-episodes", str(args.target_episodes)))
+    proc = subprocess.Popen(ssh_command() + [shlex.join(native)], start_new_session=True,
+                            stdin=subprocess.PIPE, stdout=subprocess.PIPE, bufsize=0)
+    try:
+        # The next bytes in this same stream are JSONL, supplied only after ready.
+        pending = memoryview(bundle)
+        while pending:
+            wrote = proc.stdin.write(pending)
+            if not wrote:
+                raise RuntimeError("上传 S1 脚本失败")
+            pending = pending[wrote:]
+        return proc, Wire(proc.stdout, proc.stdin)
+    except BaseException:
+        retire(proc)
+        raise
+
+
+def retire(proc):
+    if proc.stdin:
+        proc.stdin.close()
+    try:
+        proc.wait(timeout=3)
+    except subprocess.TimeoutExpired:
+        proc.terminate()
+        try:
+            proc.wait(timeout=3)
+        except subprocess.TimeoutExpired:
+            proc.kill()
+            proc.wait(timeout=3)
+    if proc.stdout:
+        proc.stdout.close()
+
+
+def run(args, bounds, guard, directory):
+    device = find_device(args.device)
+    master = Master(LiveInput(device, directory))
+    requested_halt = False
+
+    def interrupt(*_):
+        nonlocal requested_halt
+        requested_halt = True
+
+    previous_handlers = {sig: signal.signal(sig, interrupt) for sig in (signal.SIGINT, signal.SIGTERM)}
+    try:
+        deadline = time.monotonic() + 12
+        while master.fresh() is None:
+            master.poll()
+            if master.stopped or requested_halt:
+                return 0
+            if time.monotonic() > deadline:
+                raise TimeoutError("GP001 未收到持续的新数据")
+            time.sleep(0.005)
+        # Discard startup button edges; engagement must happen after S1 is ready.
+        master.sent(master.latest)
+        session = str(uuid.uuid4())
+        run_id = time.strftime("s1_%Y%m%d_%H%M%S_") + session[:8]
+        print(f"RUN_ID={run_id}  模式={args.mode}", flush=True)
+        proc, wire = startup(args, session, run_id)
+        display = audio = None
+        drain_audio = False
+        try:
+            follower = Follower(bounds, travel_range(args.range_deg), absolute=args.tracking in ABSOLUTE_PROFILES,
+                                clamp_targets=getattr(args, "joint_target_clamp", False),
+                                j6_target_39=getattr(args, "j6_target_39", False))
+            if args.show_joints:
+                display = JointDisplay()
+            if getattr(args, "audio_prompts", False):
+                try:
+                    audio = CaptureAudio()
+                except (RuntimeError, OSError) as exc:
+                    print(f"S1 采集语音启动失败，继续采集。{exc}", file=sys.stderr, flush=True)
+            code = drive(args, wire, master, follower, guard, session, lambda: requested_halt, display, audio)
+            drain_audio = code == 0
+            return code
+        finally:
+            try:
+                if audio and not drain_audio:
+                    audio.silence()
+                if display:
+                    display.close()
+                wire.close()
+            finally:
+                try:
+                    retire(proc)
+                finally:
+                    if audio:
+                        audio.close(drain=drain_audio)
+    finally:
+        for sig, handler in previous_handlers.items():
+            signal.signal(sig, handler)
+        master.source.close()
+
+
+def drive(args, wire, master, follower, guard, session, interrupted, display=None, audio=None):
+    deadline = time.monotonic() + STARTUP_TIMEOUT_S
+    sequence = 0
+    pending = None
+    shutting_down = False
+    ready = False
+    tracking = getattr(args, "tracking", SETTLED)
+    absolute = tracking in ABSOLUTE_PROFILES
+    use_grip = getattr(args, "left_trigger_gripper", False)
+    preview_grip = getattr(args, "preview_gripper_120mm", False)
+    g1_grip = getattr(args, "g1_gripper_120mm", False)
+    recheck_open_zero = getattr(args, "recheck_open_zero", False)
+    wrist_j1_1p5 = getattr(args, "wrist_j1_1p5", False)
+    wrist_guard = getattr(args, "left_wrist_force_guard", False)
+    joint_target_clamp = getattr(args, "joint_target_clamp", False)
+    right_observe_only = getattr(args, "right_gripper_observe_only", False)
+    j6_target_39 = getattr(args, "j6_target_39", False)
+    next_wrist_display = 0.0
+    last_wrist_state = None
+    key_sender = None
+    last_phase = None
+
+    def halt(reason, detail=None):
+        nonlocal shutting_down, deadline
+        if not shutting_down:
+            try:
+                message = {"kind": "halt", "reason": reason}
+                if detail is not None:
+                    message["detail"] = detail
+                if key_sender is None:
+                    wire.send(message)
+                else:
+                    key_sender.flush(wire, session, halt=message)
+                if reason == "gp001_stop":
+                    print("GP001_STOP  已锁停本轮跟随，等待 S1 停止结果。", flush=True)
+            finally:
+                shutting_down = True
+                if audio:
+                    audio.silence()
+                deadline = time.monotonic() + FINAL_RESULT_GRACE_S
+
+    def poll_master():
+        try:
+            master.poll()
+        except GP001Jump as exc:
+            halt("gp001_joint_jump", exc.detail)
+            print(str(exc), file=sys.stderr, flush=True)
+        except MasterStale as exc:
+            halt("gp001_input_stale", {"message": str(exc)})
+        except Exception as exc:
+            print(f"GP001 输入中断 {exc}", file=sys.stderr, flush=True)
+            halt("gp001_stop" if master.stopped else "gp001_input_error")
+        else:
+            if master.stopped:
+                halt("gp001_stop")
+            elif key_sender is not None:
+                key_sender.flush(wire, session)
+
+    while time.monotonic() < deadline:
+        if interrupted():
+            halt("operator_exit")
+        if not shutting_down:
+            poll_master()
+        try:
+            received, message = wire.inbox.get(timeout=0.005)
+        except Empty:
+            if wire.error or wire.writer.error:
+                raise RuntimeError(wire.error or wire.writer.error)
+        else:
+            kind = message["kind"]
+            normal_finish = kind == "result" and message.get("status") == "complete" and message.get("reason") in ("target_episodes", "duration")
+            if audio and ready and not shutting_down and (kind in ("feedback", "recording_status") or normal_finish):
+                for cue in message.get("audio_cues", ()):
+                    audio.play(cue)
+            if kind == "result":
+                if audio and not normal_finish:
+                    audio.silence()
+                print(json.dumps(message, ensure_ascii=False), flush=True)
+                return 0 if message["status"] == "complete" else 2
+            if kind == "ready":
+                if ready:
+                    raise RuntimeError("S1 重复发送就绪消息")
+                if message.get("tracking", SETTLED) != tracking:
+                    raise RuntimeError("S1 跟随模式与本机设置不一致")
+                if message.get("left_trigger_gripper", False) != use_grip:
+                    raise RuntimeError("S1 左扳机控制模式与本机设置不一致")
+                if message.get("preview_gripper_120mm", False) is not preview_grip:
+                    raise RuntimeError("S1 夹爪行程预演模式与本机设置不一致")
+                if message.get("g1_gripper_120mm", False) is not g1_grip:
+                    raise RuntimeError("S1 夹爪执行行程与本机设置不一致")
+                if message.get("recheck_open_zero", False) is not recheck_open_zero:
+                    raise RuntimeError("S1 夹爪满开报零复读设置与本机不一致")
+                if message.get("wrist_j1_1p5", False) is not wrist_j1_1p5:
+                    raise RuntimeError("S1 腕部关节限值与本机设置不一致")
+                if message.get("left_wrist_force_guard", False) is not wrist_guard:
+                    raise RuntimeError("S1 左腕力保护开关与本机设置不一致")
+                if message.get("joint_target_policy") != (JOINT_CLAMP_POLICY if joint_target_clamp else None):
+                    raise RuntimeError("S1 逐关节目标限幅策略与本机设置不一致")
+                if message.get("joint_target_profile") != (J6_TARGET_PROFILE if j6_target_39 else None):
+                    raise RuntimeError("S1 J6 目标限幅版本与本机设置不一致")
+                if j6_target_39 and (
+                        message.get("joint_clamp_bounds_rad") != [list(p) for p in follower.target_bounds]
+                        or message.get("joint_measured_bounds_rad") != [list(p) for p in follower.absolute_bounds]):
+                    raise RuntimeError("S1 目标限幅或实测报警边界与本机不一致")
+                if message.get("right_gripper_policy") != (RIGHT_GRIPPER_OBSERVE_ONLY if right_observe_only else None):
+                    raise RuntimeError("S1 右夹爪反馈策略与本机设置不一致")
+                if message.get("audio_prompts", False) != getattr(args, "audio_prompts", False):
+                    print("S1 采集语音配置未匹配，本次停用播报。", file=sys.stderr, flush=True)
+                    if audio:
+                        audio.silence()
+                    audio = None
+                ready = True
+                if not shutting_down:
+                    deadline = time.monotonic() + args.seconds + FINAL_RESULT_GRACE_S
+                master.sent(master.latest)
+                if message.get("recording") and hasattr(master, "begin_capture_keys"):
+                    if message.get("capture_key_version") != CAPTURE_KEY_VERSION:
+                        raise RuntimeError("S1 未协商有序录制按键协议")
+                    key_sender = master.begin_capture_keys()
+                if display is not None and message.get("episode_status") is not None:
+                    display.set_recording_status(message["episode_status"])
+                if absolute:
+                    master.watch_raw = True
+                initial = message["initial"]
+                range_status = ("目标范围按 S1 关节绝对限位" if args.range_deg is None
+                                else f"起点范围 ±{args.range_deg:g}°")
+                reference_speed = PEAK_SPEED if tracking == SETTLED else REFERENCE_SPEED
+                speed_status = "" if tracking in C_PROFILES else f"  参考峰值 {reference_speed:g} rad/s"
+                print(f"PAUSED  腰部 {initial['joints']['torso_lift_joint1']['position']:.3f} m"
+                      f"  左臂实测 {[round(math.degrees(v), 2) for v in measured(initial)]}"
+                      f"  {range_status}{speed_status}", flush=True)
+                if preview_grip:
+                    print("C 版只读预演。全扣、半扣、松开对应 0、60、120 mm。手臂和夹爪保持只读。", flush=True)
+                elif tracking == ADAPTIVE:
+                    print(f"50 ms 自适应覆盖跟随，参考加减速 {ACCELERATION:g} rad/s²。", flush=True)
+                elif tracking in G1_PROFILES:
+                    if absolute:
+                        print("绝对角接合：主臂保持不动时，S1 也会从当前位置平滑对齐。J6 反向，固定零偏置为 0。", flush=True)
+                    profile_status = (describe_c_profile(wrist_j1_1p5, tracking=tracking) if tracking in C_PROFILES else
+                                      f"G1 50 ms 左臂跟随，参考加减速 {ACCELERATION:g} rad/s²。")
+                    print(profile_status + "本版接合、跟随均无桌面及自碰撞检测。", flush=True)
+                if wrist_guard:
+                    print("左腕保护已启用。基座向下合力 = −总力 Fz，含工具重力，小于 2 N 触发。", flush=True)
+                if joint_target_clamp:
+                    print("逐关节目标限幅已启用：接合检查通过后，主臂目标越限只限制相应轴。", flush=True)
+                if j6_target_39:
+                    print(describe_j6_limits(follower), flush=True)
+                if right_observe_only:
+                    print("右夹爪反馈仅用于显示和记录，不参与暂停、反馈时效或停稳判定。", flush=True)
+                print("短按左固定键接合或暂停。STOP 或 Ctrl+C 结束。", flush=True)
+                if g1_grip:
+                    print("移装 G1 左夹爪实机控制。全扣 0 mm，半扣 60 mm，松开 120 mm。"
+                          "左臂接合后松开扳机启用夹爪，持续松开会请求全张。", flush=True)
+                elif use_grip and not preview_grip:
+                    print("左夹爪随左扳机连续开合。接合后先松开扳机，扣下闭合、松开张开，范围 7–76 mm。", flush=True)
+                if message.get("recording"):
+                    if recheck_open_zero:
+                        print("左夹爪满开报零复读已启用。复读仍异常时进入停稳保护。", flush=True)
+                    print("左记录键开始或结束一条，左取消键取消当前条。", flush=True)
+                if message.get("target_episodes") is not None:
+                    on_target = "达标后自动停机收尾。" if tracking in G1_PROFILES else "达标后可继续遥操和录制。"
+                    print(f"本次目标 {message['target_episodes']} 条有效样本，会话时长 {args.seconds} 秒。 {on_target}", flush=True)
+            elif kind == "audio_clear":
+                if audio:
+                    audio.silence()
+            elif kind == "recording_status":
+                print(format_recording_status(message["status"]), flush=True)
+                if display is not None:
+                    display.set_recording_status(message["status"])
+            elif kind == "state":
+                if audio and ready and message["state"] != "FOLLOWING":
+                    audio.cancel_arm()
+                print(message["state"], json.dumps(message["detail"], ensure_ascii=False)
+                      if message.get("detail") else "", flush=True)
+            elif kind == "feedback" and not shutting_down:
+                if not ready or pending is not None:
+                    raise RuntimeError("S1 feedback received out of order")
+                challenge = Challenge.decode(json.dumps(message["challenge"]).encode())
+                if challenge.session != session:
+                    raise RuntimeError("unexpected S1 session")
+                if wrist_guard:
+                    row = message["feedback"]
+                    down_n = row["left_wrist_force"]["down_n"]
+                    wrist_state = row["left_wrist_guard_state"]
+                    now = time.monotonic()
+                    if now >= next_wrist_display or wrist_state != last_wrist_state:
+                        print(f"左腕基座向下合力 {down_n:.2f} N  保护状态 {wrist_state}", flush=True)
+                        next_wrist_display = now + 1.0
+                        last_wrist_state = wrist_state
+                phase = message.get("tracking_phase")
+                if tracking in C_PROFILES and phase in ("aligning", "following") and phase != last_phase:
+                    print("C 版参考加减速档位  " + ("平滑对齐" if phase == "aligning" else "正常跟随"), flush=True)
+                    last_phase = phase
+                adaptive_state = message.get("adaptive")
+                if (tracking == ADAPTIVE) != (adaptive_state is not None):
+                    raise RuntimeError("S1 自适应参考状态缺失或模式不一致")
+                grip_status = message.get("left_trigger_status")
+                if (grip_status or {}).get("preview_gripper_120mm", False) is not preview_grip:
+                    raise RuntimeError("S1 夹爪反馈中的行程预演标志与本机设置不一致")
+                if (grip_status or {}).get("g1_gripper_120mm", False) is not g1_grip:
+                    raise RuntimeError("S1 夹爪反馈中的执行行程与本机设置不一致")
+                pending = (received / 1e9, challenge, message["feedback"], adaptive_state,
+                           message.get("gripper_hold"), message.get("last_accepted_target"),
+                           message.get("after_settle", False), grip_status)
+        if pending is None or shutting_down:
+            continue
+        received, challenge, feedback, adaptive_state, gripper_hold, last_accepted, after_settle, grip_status = pending
+        if absolute:
+            # Sample again after receiving the challenge, including after a blocking clear.
+            poll_master()
+            if shutting_down:
+                continue
+        sample = master.fresh()
+        if sample is None:
+            if time.monotonic() - received > 0.06:
+                halt("gp001_input_stale")
+            continue
+        master.sent(sample)
+        try:
+            request = follower.update(sample, feedback, after_settle=after_settle,
+                                      starting_reference=j6_target_39 and last_accepted is None)
+        except GP001Jump as exc:
+            halt("gp001_joint_jump", exc.detail)
+            print(str(exc), file=sys.stderr, flush=True)
+            continue
+        budget = min(sample.received_at + 0.042, received + 0.075)
+        segment = None
+        bounds = None
+        if request.violations:
+            bounds = follower.target_bounds if request.state == J6_START_LIMIT else follower.active_bounds()
+        if gripper_hold is not None and request.state == "FOLLOWING":
+            state, detail = GRIPPER_HOLD, gripper_hold
+        elif tracking in G1_PROFILES:
+            state, detail = joint_check(feedback, request, bounds if absolute else None)
+        else:
+            if tracking == ADAPTIVE and request.state == "FOLLOWING":
+                try:
+                    segment = propose(request.target, measured(feedback), follower.active_bounds(),
+                                      feedback, adaptive_state).segment()
+                except RuntimeError as exc:
+                    print(f"S1 自适应保护  {exc}", file=sys.stderr, flush=True)
+                    halt("adaptive_tracking_error")
+                    continue
+            if segment is None:
+                state, detail = guard.assess(feedback, request, budget)
+            else:
+                state, detail = guard.assess(feedback, request, budget, segment)
+        if interrupted():
+            halt("operator_exit")
+            continue
+        if not absolute:
+            # Re-read before replying so a STOP that arrived during geometry wins.
+            poll_master()
+            if shutting_down:
+                continue
+        frame = frame_for_sample(sample, challenge, sequence, time.monotonic_ns())
+        reply = dict(kind="input", frame=json.loads(frame.encode()), check=state, detail=detail,
+                     segment=segment if state == "FOLLOWING" else None)
+        if joint_target_clamp:
+            reply["joint_target_clamp"] = clamp_agreement(request, follower.wire_policy)
+        if key_sender is not None:
+            reply["capture_key_seq"] = key_sender.sent_count
+        wire.send(reply)
+        if display is not None:
+            effective = None
+            if state == "FOLLOWING":
+                effective = segment[-1] if segment is not None else (
+                    next_step(measured(feedback), request.target) if tracking == SETTLED else None)
+            if tracking in G1_PROFILES:
+                display.submit(sample, request, feedback, state, gripper_hold, last_accepted, bounds, True, grip_status)
+            else:
+                display.submit(sample, request, feedback, state, gripper_hold, effective, bounds)
+        pending = None
+        sequence += 1
+    raise TimeoutError("S1 会话结束回执超时，请以现场与 result.json 为准")
+
+
+def parse_args(argv=None):
+    parser = argparse.ArgumentParser(description="GP001 → S1 左臂有线遥操与数采")
+    parser.add_argument("mode", choices=("check", "buttons", "preflight", "run", "capture", "audit"))
+    parser.add_argument("path", nargs="?", help="只用于 audit，已关闭的本地采集目录")
+    parser.add_argument("--execute", action="store_true", help="明确允许 run 或 capture 下发左臂轨迹")
+    parser.add_argument("--with-capture", action="store_true", help="preflight 同时验证图像及深度写盘")
+    parser.add_argument("--left-trigger-gripper", action="store_true", help="显式启用绝对角模式左扳机比例控制左夹爪")
+    parser.add_argument("--preview-gripper-120mm", action="store_true", help="C 版左扳机 0～120 mm 只读预演")
+    parser.add_argument("--g1-gripper-120mm", action="store_true", help="C 版移装 G1 二指夹爪的实际 0～120 mm 行程")
+    parser.add_argument("--recheck-open-zero", action="store_true", help="复读移装 G1 左夹爪在稳定满开时的全零反馈")
+    parser.add_argument("--audio-prompts", action="store_true", help="使用 S1 扬声器播报数采按键确认")
+    parser.add_argument("--wrist-j1-1p5", action="store_true", help="满开复读版 J5～J7 使用 J1 的 1.5 倍运动限值")
+    parser.add_argument("--joint-target-clamp", action="store_true", help="已接合后逐关节限制主臂绝对目标")
+    parser.add_argument("--j6-target-39", action="store_true", help="J6 目标与每个下发短段限在 ±39°，实测沿用校准工作范围")
+    parser.add_argument("--right-gripper-observe-only", action="store_true", help="右夹爪反馈仅作观察，不阻断数采")
+    parser.add_argument("--left-wrist-force-guard", action="store_true",
+                        help="C 版腕部 1.5 倍入口按基座向下总力小于 2 N 限动")
+    parser.add_argument("--tracking", choices=PROFILES, default=SETTLED,
+                        help="settled-300ms 到位跟随，adaptive-50ms 几何检查，g1-50ms 相对角，"
+                             "absolute-50ms 绝对角，absolute-50ms-c 分阶段绝对角，absolute-30hz-c 实验 30 Hz 采集模式")
+    parser.add_argument("--range-deg", type=float, help="显式限制接合起点每轴范围，0.5..10°")
+    parser.add_argument("--seconds", type=int, default=60, metavar=f"1..{MAX_SESSION_SECONDS}")
+    parser.add_argument("--target-episodes", type=int,
+                        help="正常结束且有已受理动作的目标条数。g1-50ms 和两种绝对角模式达标后结束会话")
+    parser.add_argument("--device", help="本机 GP001 串口设备")
+    parser.add_argument("--show-joints", action="store_true", help="每秒显示左侧主从关节角和目标差")
+    args = parser.parse_args(argv)
+    if args.audio_prompts and args.mode not in ("capture", "check"):
+        parser.error("--audio-prompts 仅用于 capture 或 check")
+    force_preview = args.mode == "preflight" and args.left_wrist_force_guard and args.preview_gripper_120mm
+    if args.tracking == ABSOLUTE_30HZ_C and not args.j6_target_39:
+        parser.error("30 Hz 模式需要 J6 ±39° 数采配置")
+    if args.j6_target_39 and not (args.right_gripper_observe_only and args.joint_target_clamp):
+        parser.error("--j6-target-39 需要逐关节限幅和右夹爪仅观察配置")
+    if args.right_gripper_observe_only and not args.joint_target_clamp:
+        parser.error("右夹爪观察模式仅用于逐关节限幅数采入口")
+    if args.joint_target_clamp and (args.tracking not in C_PROFILES or args.mode not in ("check", "capture")
+                                    or not (args.left_trigger_gripper and args.g1_gripper_120mm
+                                            and args.recheck_open_zero and args.wrist_j1_1p5)
+                                    or args.left_wrist_force_guard):
+        parser.error("逐关节限幅仅用于腕部 1.5 倍、满开复读的 C 版数采；暂不支持腕力保护组合")
+    if args.left_wrist_force_guard and (not args.wrist_j1_1p5 or args.mode not in ("capture", "preflight", "check")):
+        parser.error("--left-wrist-force-guard 用于腕部 1.5 倍入口的 capture、preflight 或 check")
+    if args.wrist_j1_1p5 and not (args.recheck_open_zero or force_preview):
+        parser.error("--wrist-j1-1p5 需要启用 --recheck-open-zero")
+    if args.recheck_open_zero and not args.g1_gripper_120mm:
+        parser.error("--recheck-open-zero 需要启用 --g1-gripper-120mm")
+    if args.g1_gripper_120mm and (args.tracking not in C_PROFILES or not args.left_trigger_gripper
+                                  or args.mode not in ("check", "capture") or args.preview_gripper_120mm):
+        parser.error("G1 夹爪执行行程只用于 C 版左扳机 check 或 capture")
+    if args.preview_gripper_120mm and (args.tracking not in C_PROFILES or not args.left_trigger_gripper
+                                      or args.mode not in ("check", "preflight") or args.execute):
+        parser.error("0～120 mm 预演仅用于 C 版 check 或 preflight，需启用 --left-trigger-gripper")
+    if args.left_trigger_gripper and (args.tracking not in ABSOLUTE_PROFILES
+                                     or args.mode not in ("check", "preflight", "run", "capture")):
+        parser.error("--left-trigger-gripper 仅用于绝对角模式的 check、preflight、run 或 capture")
+    if args.execute != (args.mode in ("run", "capture")):
+        parser.error("run 和 capture 需要显式 --execute")
+    if args.with_capture and args.mode != "preflight":
+        parser.error("--with-capture 只用于 preflight")
+    if (args.mode == "audit") != (args.path is not None):
+        parser.error("audit 需要一个已关闭的本地采集目录")
+    if not 1 <= args.seconds <= MAX_SESSION_SECONDS:
+        parser.error(f"--seconds 需要在 1..{MAX_SESSION_SECONDS} 之间")
+    if args.target_episodes is not None and (args.mode != "capture" or args.target_episodes < 1):
+        parser.error("--target-episodes 只用于 capture，且需为正整数")
+    if args.tracking in G1_PROFILES and args.range_deg is not None:
+        parser.error(f"{args.tracking} 使用 S1 校准关节限位，无需 --range-deg")
+    travel_range(args.range_deg)
+    return args
+
+
+def main():
+    args = parse_args()
+    if args.mode == "check" and args.audio_prompts:
+        check_assets()
+        print("已校验 S1 播放程序及四段 G1 原版语音。", flush=True)
+    if args.mode == "audit":
+        from recording import audit
+        print(json.dumps(audit(Path(args.path)), ensure_ascii=False, indent=2))
+        return 0
+    if args.mode != "check":
+        args.device = find_device(args.device)
+    with ExitStack() as stack:
+        path = Path(stack.enter_context(tempfile.TemporaryDirectory(prefix="s1-live-")))
+        if args.mode == "buttons":
+            source = LiveInput(args.device, path)
+            stack.callback(source.close)
+            return check_buttons(Master(source), args.seconds)
+        if args.tracking in G1_PROFILES:
+            bounds = load_model(S_MODEL)
+            if args.mode == "check":
+                follower = Follower(bounds, None, absolute=args.tracking in ABSOLUTE_PROFILES,
+                                    clamp_targets=args.joint_target_clamp, j6_target_39=args.j6_target_39)
+                if args.j6_target_39:
+                    print(describe_j6_limits(follower), flush=True)
+                if args.tracking in C_PROFILES:
+                    for name, speed in zip(LEFT, c_limits(args.wrist_j1_1p5).speeds, strict=True):
+                        if not 0.0 < speed <= bounds[name][2]:
+                            raise ValueError(f"{name} 参考速度 {speed} 超出 S1 校准速度范围")
+                    print(describe_c_profile(args.wrist_j1_1p5, bounds, args.tracking), flush=True)
+                package(left_wrist_force_guard=args.left_wrist_force_guard)
+                if args.left_wrist_force_guard:
+                    print("已校验左腕力模块、校准 URDF 及腕力标定。使用 RViz 总力的基座轴分量："
+                          "向下合力 = −Fz，小于 2 N 触发。", flush=True)
+                if args.left_trigger_gripper:
+                    stroke = (left_gripper.G1_STROKE if args.g1_gripper_120mm or args.preview_gripper_120mm
+                              else left_gripper.S1_STROKE)
+                    widths = [round(stroke.target_width(v) * 1000, 1) for v in (.0, .35, .7)]
+                    label = "只读预演" if args.preview_gripper_120mm else "左扳机"
+                    if args.g1_gripper_120mm:
+                        label = "移装 G1 左夹爪实机配置的左扳机"
+                    print(f"{label}全扣、半扣和松开对应 {widths} mm。", flush=True)
+                    if args.recheck_open_zero:
+                        print("左夹爪满开报零复读已启用。", flush=True)
+                if args.joint_target_clamp:
+                    print("逐关节目标限幅已启用；接合时仍需主从目标在允许范围内。", flush=True)
+                if args.right_gripper_observe_only:
+                    print("右夹爪反馈仅观察，不参与控制或停稳判定。", flush=True)
+                print(f"{args.tracking} 校准关节、映射和 S1 启动包检查通过。", flush=True)
+                return 0
+            return run(args, bounds, None, path)
+        model = build_models()["s1"]
+        collision = TimedCollision(model, S1_VENDOR, path, table_height=TABLE_HEIGHT_M)
+        stack.callback(collision.close)
+        if args.mode == "check":
+            from test_live import local_check
+            local_check(model, collision)
+            package()
+            print("离线模型、碰撞和启动包检查通过。", flush=True)
+            return 0
+        return run(args, model.bounds, Guard(model, collision), path)
+
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except (RuntimeError, ValueError, OSError) as exc:
+        print(f"S1 遥操退出  {exc}", file=sys.stderr)
+        raise SystemExit(2)

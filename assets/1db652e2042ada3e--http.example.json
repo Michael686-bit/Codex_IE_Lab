@@ -1,0 +1,10 @@
+{
+  "api_version": 1,
+  "role": "model",
+  "factory": "s1_model_control.models:HTTPPolicy",
+  "options": {
+    "url": "http://127.0.0.1:8200/predict",
+    "model_id": "your-commissioned-s1-model-id",
+    "timeout_s": 3
+  }
+}

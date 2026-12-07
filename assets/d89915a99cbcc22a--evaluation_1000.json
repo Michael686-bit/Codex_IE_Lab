@@ -1,0 +1,5185 @@
+{
+  "task": "N16",
+  "checkpoint": "/runout/train/model_001000.pt",
+  "checkpoint_iteration": 1000,
+  "checkpoint_transitions": 16384000,
+  "evaluation_bank": "/runout/banks/N16_eval.npz",
+  "aligned_evaluation_bank": "/runout/banks/N16_aligned_eval.npz",
+  "seed": 20261202,
+  "policy_actions": "stochastic",
+  "success_condition": "maximum of two assembly-keypoint distances below 1 mm and no safety stop",
+  "maximum_simulation_seconds": 15.0,
+  "elapsed_seconds": 89.77,
+  "summary": {
+    "loose": {
+      "successes": 0,
+      "trials": 128,
+      "success_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.02913799589810803
+      ],
+      "timeouts": 123,
+      "safety_stops": 5,
+      "physics_instability": 0
+    },
+    "near": {
+      "successes": 0,
+      "trials": 128,
+      "success_rate": 0.0,
+      "wilson_95": [
+        0.0,
+        0.02913799589810803
+      ],
+      "timeouts": 116,
+      "safety_stops": 12,
+      "physics_instability": 0
+    },
+    "partial": {
+      "successes": 109,
+      "trials": 128,
+      "success_rate": 0.8515625,
+      "wilson_95": [
+        0.7797712148689779,
+        0.902866131765165
+      ],
+      "timeouts": 14,
+      "safety_stops": 5,
+      "physics_instability": 0
+    },
+    "aligned": {
+      "successes": 1,
+      "trials": 128,
+      "success_rate": 0.0078125,
+      "wilson_95": [
+        0.0013803963628788857,
+        0.04292731834932121
+      ],
+      "timeouts": 106,
+      "safety_stops": 21,
+      "physics_instability": 0
+    }
+  },
+  "episodes": [
+    {
+      "family": "loose",
+      "level": 0.061581297018775905,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 9.72,
+      "assembly_error_mm": 326.3045
+    },
+    {
+      "family": "loose",
+      "level": 0.6129063721549484,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 94.6158
+    },
+    {
+      "family": "loose",
+      "level": 0.5956885855012964,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 255.6751
+    },
+    {
+      "family": "loose",
+      "level": 0.04698561289397629,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 380.9744
+    },
+    {
+      "family": "loose",
+      "level": 0.7578101338834204,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 337.9821
+    },
+    {
+      "family": "loose",
+      "level": 0.17676324639698893,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 447.9498
+    },
+    {
+      "family": "loose",
+      "level": 0.4023547438378261,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 417.2058
+    },
+    {
+      "family": "loose",
+      "level": 0.7657585213762309,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 434.401
+    },
+    {
+      "family": "loose",
+      "level": 0.24798536827950513,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 154.5526
+    },
+    {
+      "family": "loose",
+      "level": 6.576705943284189e-05,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 286.8164
+    },
+    {
+      "family": "loose",
+      "level": 0.5290922914876265,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 66.0658
+    },
+    {
+      "family": "loose",
+      "level": 0.8967071685020042,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 386.7334
+    },
+    {
+      "family": "loose",
+      "level": 0.9512343951413378,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 135.1931
+    },
+    {
+      "family": "loose",
+      "level": 0.8904608207578167,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 192.1678
+    },
+    {
+      "family": "loose",
+      "level": 0.9371066087069752,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 247.6541
+    },
+    {
+      "family": "loose",
+      "level": 0.006362568202766927,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 146.0781
+    },
+    {
+      "family": "loose",
+      "level": 0.35203554256998504,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 201.0841
+    },
+    {
+      "family": "loose",
+      "level": 0.32192919793160824,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 146.9292
+    },
+    {
+      "family": "loose",
+      "level": 0.056485619412190546,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 289.6997
+    },
+    {
+      "family": "loose",
+      "level": 0.03292518957142998,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 276.1081
+    },
+    {
+      "family": "loose",
+      "level": 0.12556525498264282,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 339.845
+    },
+    {
+      "family": "loose",
+      "level": 0.07495202815246571,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 277.2559
+    },
+    {
+      "family": "loose",
+      "level": 0.3391281934227841,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 4.44,
+      "assembly_error_mm": 213.742
+    },
+    {
+      "family": "loose",
+      "level": 0.3610774501541637,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 380.9553
+    },
+    {
+      "family": "loose",
+      "level": 0.8724259605324572,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 136.5093
+    },
+    {
+      "family": "loose",
+      "level": 0.5069673859180491,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 292.5171
+    },
+    {
+      "family": "loose",
+      "level": 0.8780517802289384,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 363.7797
+    },
+    {
+      "family": "loose",
+      "level": 0.34416581021079784,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 254.4526
+    },
+    {
+      "family": "loose",
+      "level": 0.30807600438982097,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 138.7802
+    },
+    {
+      "family": "loose",
+      "level": 0.8492476984658426,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 190.5196
+    },
+    {
+      "family": "loose",
+      "level": 0.8976216931008222,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 332.3311
+    },
+    {
+      "family": "loose",
+      "level": 0.40302647624830745,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 80.0167
+    },
+    {
+      "family": "loose",
+      "level": 0.8576111357458874,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 40.748
+    },
+    {
+      "family": "loose",
+      "level": 0.8005010073683023,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 186.2837
+    },
+    {
+      "family": "loose",
+      "level": 0.25626445155308053,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 137.3825
+    },
+    {
+      "family": "loose",
+      "level": 0.16933821916763603,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 141.1839
+    },
+    {
+      "family": "loose",
+      "level": 0.22944911599092888,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 116.2558
+    },
+    {
+      "family": "loose",
+      "level": 0.8853137135638643,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 351.6428
+    },
+    {
+      "family": "loose",
+      "level": 0.4645762457527006,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 31.8728
+    },
+    {
+      "family": "loose",
+      "level": 0.4964605025957537,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 263.6623
+    },
+    {
+      "family": "loose",
+      "level": 0.14839633168335098,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 394.8852
+    },
+    {
+      "family": "loose",
+      "level": 0.17325572990861549,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 263.6978
+    },
+    {
+      "family": "loose",
+      "level": 0.15513365754068442,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 308.4261
+    },
+    {
+      "family": "loose",
+      "level": 0.778613202853864,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 114.0651
+    },
+    {
+      "family": "loose",
+      "level": 0.1787222317305086,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 162.9328
+    },
+    {
+      "family": "loose",
+      "level": 0.11184294009905327,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 75.2035
+    },
+    {
+      "family": "loose",
+      "level": 0.16983129604012137,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 345.9876
+    },
+    {
+      "family": "loose",
+      "level": 0.29160056330780526,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 13.24,
+      "assembly_error_mm": 146.1796
+    },
+    {
+      "family": "loose",
+      "level": 0.7972465387145844,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 290.2855
+    },
+    {
+      "family": "loose",
+      "level": 0.3522412859535069,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 261.4657
+    },
+    {
+      "family": "loose",
+      "level": 0.39405947829981613,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 12.64,
+      "assembly_error_mm": 114.7956
+    },
+    {
+      "family": "loose",
+      "level": 0.4906402171772437,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 168.9543
+    },
+    {
+      "family": "loose",
+      "level": 0.8808277744378262,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 154.1775
+    },
+    {
+      "family": "loose",
+      "level": 0.7691409598632563,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 197.1918
+    },
+    {
+      "family": "loose",
+      "level": 0.8562785450022764,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 213.1829
+    },
+    {
+      "family": "loose",
+      "level": 0.29697636686537443,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 283.4561
+    },
+    {
+      "family": "loose",
+      "level": 0.40046895239883373,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 172.4346
+    },
+    {
+      "family": "loose",
+      "level": 0.37799835717988295,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 107.5239
+    },
+    {
+      "family": "loose",
+      "level": 0.3930986501647644,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 398.7061
+    },
+    {
+      "family": "loose",
+      "level": 0.2889715730012655,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 209.2656
+    },
+    {
+      "family": "loose",
+      "level": 0.48611305786363235,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 326.0084
+    },
+    {
+      "family": "loose",
+      "level": 0.1598248800325528,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 139.2187
+    },
+    {
+      "family": "loose",
+      "level": 0.779538001048452,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 477.5561
+    },
+    {
+      "family": "loose",
+      "level": 0.5444306183970344,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 343.7805
+    },
+    {
+      "family": "loose",
+      "level": 0.1524253942753646,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 204.0547
+    },
+    {
+      "family": "loose",
+      "level": 0.6346790893245295,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 258.2307
+    },
+    {
+      "family": "loose",
+      "level": 0.621864855151034,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 250.5962
+    },
+    {
+      "family": "loose",
+      "level": 0.1626915776482919,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 198.4367
+    },
+    {
+      "family": "loose",
+      "level": 0.4674924055860251,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 168.3672
+    },
+    {
+      "family": "loose",
+      "level": 0.293100505077757,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 195.0476
+    },
+    {
+      "family": "loose",
+      "level": 0.41335855884503836,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 289.3935
+    },
+    {
+      "family": "loose",
+      "level": 0.9660226453945127,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 237.1007
+    },
+    {
+      "family": "loose",
+      "level": 0.4944384880643323,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 80.4795
+    },
+    {
+      "family": "loose",
+      "level": 0.5054102513666138,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 275.118
+    },
+    {
+      "family": "loose",
+      "level": 0.6974399101690408,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 91.2839
+    },
+    {
+      "family": "loose",
+      "level": 0.5549033772504811,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 140.7855
+    },
+    {
+      "family": "loose",
+      "level": 0.7266386798688922,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 157.9689
+    },
+    {
+      "family": "loose",
+      "level": 0.0157186082639188,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 270.1225
+    },
+    {
+      "family": "loose",
+      "level": 0.2282237283300239,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 347.022
+    },
+    {
+      "family": "loose",
+      "level": 0.9697068824560595,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 75.4847
+    },
+    {
+      "family": "loose",
+      "level": 0.6137549453873513,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 264.4417
+    },
+    {
+      "family": "loose",
+      "level": 0.5780210377774473,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 312.6156
+    },
+    {
+      "family": "loose",
+      "level": 0.08111996366540253,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 245.0244
+    },
+    {
+      "family": "loose",
+      "level": 0.5105129421233724,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 321.9815
+    },
+    {
+      "family": "loose",
+      "level": 0.9643658798871777,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 390.6699
+    },
+    {
+      "family": "loose",
+      "level": 0.44360183310550216,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 227.3078
+    },
+    {
+      "family": "loose",
+      "level": 0.7337158715127852,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 265.2384
+    },
+    {
+      "family": "loose",
+      "level": 0.6796352145338524,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 34.7989
+    },
+    {
+      "family": "loose",
+      "level": 0.2729721874951503,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 14.48,
+      "assembly_error_mm": 182.4267
+    },
+    {
+      "family": "loose",
+      "level": 0.7400212356124488,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 424.957
+    },
+    {
+      "family": "loose",
+      "level": 0.075006545371893,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 101.8122
+    },
+    {
+      "family": "loose",
+      "level": 0.4998995429300913,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 366.3436
+    },
+    {
+      "family": "loose",
+      "level": 0.8884658773631421,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 257.1938
+    },
+    {
+      "family": "loose",
+      "level": 0.8074989724511068,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 120.8817
+    },
+    {
+      "family": "loose",
+      "level": 0.038672047317798386,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 451.9603
+    },
+    {
+      "family": "loose",
+      "level": 0.6722188101954659,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 274.0501
+    },
+    {
+      "family": "loose",
+      "level": 0.29398447413504025,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 335.0156
+    },
+    {
+      "family": "loose",
+      "level": 0.1817513199778822,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 61.9405
+    },
+    {
+      "family": "loose",
+      "level": 0.9642931029193923,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 211.2427
+    },
+    {
+      "family": "loose",
+      "level": 0.0903100474118409,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 418.1933
+    },
+    {
+      "family": "loose",
+      "level": 0.2129412663693846,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 105.1114
+    },
+    {
+      "family": "loose",
+      "level": 0.5805455810849767,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 94.9511
+    },
+    {
+      "family": "loose",
+      "level": 0.5939207147276315,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 274.8601
+    },
+    {
+      "family": "loose",
+      "level": 0.792435906070688,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 126.0401
+    },
+    {
+      "family": "loose",
+      "level": 0.6172860278219255,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 262.7834
+    },
+    {
+      "family": "loose",
+      "level": 0.8137171371063878,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 268.1225
+    },
+    {
+      "family": "loose",
+      "level": 0.862942835778558,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 303.9691
+    },
+    {
+      "family": "loose",
+      "level": 0.18467779735344525,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 157.3592
+    },
+    {
+      "family": "loose",
+      "level": 0.6620881081815536,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 313.0826
+    },
+    {
+      "family": "loose",
+      "level": 0.18851257527210608,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 485.3271
+    },
+    {
+      "family": "loose",
+      "level": 0.7062685697589379,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 139.4632
+    },
+    {
+      "family": "loose",
+      "level": 0.08411616525591936,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 159.9838
+    },
+    {
+      "family": "loose",
+      "level": 0.6838178506463038,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 328.9271
+    },
+    {
+      "family": "loose",
+      "level": 0.3104789536756255,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 55.0672
+    },
+    {
+      "family": "loose",
+      "level": 0.892612304100857,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 274.2811
+    },
+    {
+      "family": "loose",
+      "level": 0.09473937946926247,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 351.0793
+    },
+    {
+      "family": "loose",
+      "level": 0.877805085328082,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 133.5957
+    },
+    {
+      "family": "loose",
+      "level": 0.17652018655895052,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 88.9247
+    },
+    {
+      "family": "loose",
+      "level": 0.5683809815958479,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 178.6505
+    },
+    {
+      "family": "loose",
+      "level": 0.49926985611983765,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 279.1837
+    },
+    {
+      "family": "loose",
+      "level": 0.670636995307959,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 294.2277
+    },
+    {
+      "family": "loose",
+      "level": 0.7731596272378555,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 281.2676
+    },
+    {
+      "family": "loose",
+      "level": 0.3969882580058648,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 340.2474
+    },
+    {
+      "family": "loose",
+      "level": 0.8561099819860728,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 41.9726
+    },
+    {
+      "family": "loose",
+      "level": 0.40682372445393633,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 295.6246
+    },
+    {
+      "family": "loose",
+      "level": 0.6748645480265879,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 345.0489
+    },
+    {
+      "family": "loose",
+      "level": 0.34141634850173475,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 263.7635
+    },
+    {
+      "family": "loose",
+      "level": 0.3605489511224348,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 199.8497
+    },
+    {
+      "family": "near",
+      "level": 0.3714379146752722,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 101.2596
+    },
+    {
+      "family": "near",
+      "level": 0.869440640027665,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 116.2378
+    },
+    {
+      "family": "near",
+      "level": 0.913550637302292,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 48.9789
+    },
+    {
+      "family": "near",
+      "level": 0.9803005957336033,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 37.738
+    },
+    {
+      "family": "near",
+      "level": 0.9998576003724908,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 99.0581
+    },
+    {
+      "family": "near",
+      "level": 0.6236514485531249,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 143.3963
+    },
+    {
+      "family": "near",
+      "level": 0.1479611597170991,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 187.2269
+    },
+    {
+      "family": "near",
+      "level": 0.3992180197467209,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 137.0052
+    },
+    {
+      "family": "near",
+      "level": 0.2682368460722827,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 145.8333
+    },
+    {
+      "family": "near",
+      "level": 0.23077262326445758,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 201.5597
+    },
+    {
+      "family": "near",
+      "level": 0.9692980927836478,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 105.1876
+    },
+    {
+      "family": "near",
+      "level": 0.5109420971950057,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 29.6299
+    },
+    {
+      "family": "near",
+      "level": 0.8851842010626996,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 100.3941
+    },
+    {
+      "family": "near",
+      "level": 0.6351372157730627,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 99.8845
+    },
+    {
+      "family": "near",
+      "level": 0.14267977376837226,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 102.8514
+    },
+    {
+      "family": "near",
+      "level": 0.6344486480973864,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.16,
+      "assembly_error_mm": 67.7083
+    },
+    {
+      "family": "near",
+      "level": 0.3983785107514187,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 128.0064
+    },
+    {
+      "family": "near",
+      "level": 0.12958609867101034,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 210.8049
+    },
+    {
+      "family": "near",
+      "level": 0.9989717558017752,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 93.2581
+    },
+    {
+      "family": "near",
+      "level": 0.6173185110316899,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 156.5553
+    },
+    {
+      "family": "near",
+      "level": 0.27323511829993796,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 113.6729
+    },
+    {
+      "family": "near",
+      "level": 0.44435562124891104,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 34.7862
+    },
+    {
+      "family": "near",
+      "level": 0.24930591927139845,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 129.023
+    },
+    {
+      "family": "near",
+      "level": 0.635610951235522,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 180.2226
+    },
+    {
+      "family": "near",
+      "level": 0.8884312251409829,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 87.0825
+    },
+    {
+      "family": "near",
+      "level": 0.2241776948817148,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 43.7992
+    },
+    {
+      "family": "near",
+      "level": 0.40532877352440755,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 93.3476
+    },
+    {
+      "family": "near",
+      "level": 0.17835305593424366,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 69.4119
+    },
+    {
+      "family": "near",
+      "level": 0.40934940627805305,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 147.9426
+    },
+    {
+      "family": "near",
+      "level": 0.7584686049811036,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 119.9852
+    },
+    {
+      "family": "near",
+      "level": 0.5718529598948955,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 98.2271
+    },
+    {
+      "family": "near",
+      "level": 0.5314906833423049,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 131.3361
+    },
+    {
+      "family": "near",
+      "level": 0.5876919689745216,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.12,
+      "assembly_error_mm": 18.0918
+    },
+    {
+      "family": "near",
+      "level": 0.9274065775603927,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 127.6228
+    },
+    {
+      "family": "near",
+      "level": 0.7604122171660279,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 63.6672
+    },
+    {
+      "family": "near",
+      "level": 0.4920415714407447,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.08,
+      "assembly_error_mm": 15.8263
+    },
+    {
+      "family": "near",
+      "level": 0.9046827764846286,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 134.2672
+    },
+    {
+      "family": "near",
+      "level": 0.6288844496690841,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 83.2454
+    },
+    {
+      "family": "near",
+      "level": 0.3554671137320886,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 145.5967
+    },
+    {
+      "family": "near",
+      "level": 0.5803141821616744,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 123.4914
+    },
+    {
+      "family": "near",
+      "level": 0.9384233799693146,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 91.9615
+    },
+    {
+      "family": "near",
+      "level": 0.3290417107626221,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.04,
+      "assembly_error_mm": 20.1903
+    },
+    {
+      "family": "near",
+      "level": 0.24887899541874348,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 132.4592
+    },
+    {
+      "family": "near",
+      "level": 0.7631666144983651,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 79.9447
+    },
+    {
+      "family": "near",
+      "level": 0.304746556848015,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 164.9968
+    },
+    {
+      "family": "near",
+      "level": 0.9002477028470599,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 140.0201
+    },
+    {
+      "family": "near",
+      "level": 0.4569871713654311,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 85.2813
+    },
+    {
+      "family": "near",
+      "level": 0.7031965066827821,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 83.9985
+    },
+    {
+      "family": "near",
+      "level": 0.27029385447016874,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 76.2365
+    },
+    {
+      "family": "near",
+      "level": 0.07603254424028583,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 231.8775
+    },
+    {
+      "family": "near",
+      "level": 0.025297740559209858,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 224.1103
+    },
+    {
+      "family": "near",
+      "level": 0.2907795734364216,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 126.0202
+    },
+    {
+      "family": "near",
+      "level": 0.9799673393460346,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 129.3931
+    },
+    {
+      "family": "near",
+      "level": 0.4443010018646154,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 119.0468
+    },
+    {
+      "family": "near",
+      "level": 0.19304984134596148,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 85.188
+    },
+    {
+      "family": "near",
+      "level": 0.9604447097382147,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 40.0204
+    },
+    {
+      "family": "near",
+      "level": 0.8939805451315666,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 326.0976
+    },
+    {
+      "family": "near",
+      "level": 0.1376674834433449,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 101.9334
+    },
+    {
+      "family": "near",
+      "level": 0.11801130629421486,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 179.728
+    },
+    {
+      "family": "near",
+      "level": 0.6653226133779356,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 237.2965
+    },
+    {
+      "family": "near",
+      "level": 0.7698070976754453,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.04,
+      "assembly_error_mm": 39.5264
+    },
+    {
+      "family": "near",
+      "level": 0.9096229117873574,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 334.9618
+    },
+    {
+      "family": "near",
+      "level": 0.01851637157974062,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.12,
+      "assembly_error_mm": 21.3568
+    },
+    {
+      "family": "near",
+      "level": 0.682339345781062,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 183.1969
+    },
+    {
+      "family": "near",
+      "level": 0.6797912084220632,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.28,
+      "assembly_error_mm": 27.1945
+    },
+    {
+      "family": "near",
+      "level": 0.2775243797059227,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 152.9975
+    },
+    {
+      "family": "near",
+      "level": 0.3188748674480738,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 250.3702
+    },
+    {
+      "family": "near",
+      "level": 0.4125528362895011,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 55.0643
+    },
+    {
+      "family": "near",
+      "level": 0.7640587718238303,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 139.09
+    },
+    {
+      "family": "near",
+      "level": 0.4979392582627217,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 262.5577
+    },
+    {
+      "family": "near",
+      "level": 0.7180244752177404,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 29.4027
+    },
+    {
+      "family": "near",
+      "level": 0.9935432155006518,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 69.988
+    },
+    {
+      "family": "near",
+      "level": 0.8705856909186848,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 81.9677
+    },
+    {
+      "family": "near",
+      "level": 0.9473828374565061,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 193.3157
+    },
+    {
+      "family": "near",
+      "level": 0.6294902929063729,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 9.24,
+      "assembly_error_mm": 110.8511
+    },
+    {
+      "family": "near",
+      "level": 0.6729060620711544,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 107.9339
+    },
+    {
+      "family": "near",
+      "level": 0.7996959502237498,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 1.64,
+      "assembly_error_mm": 285.3786
+    },
+    {
+      "family": "near",
+      "level": 0.6437619854554896,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 112.2139
+    },
+    {
+      "family": "near",
+      "level": 0.518521763296223,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 257.2464
+    },
+    {
+      "family": "near",
+      "level": 0.08094867922925963,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 297.003
+    },
+    {
+      "family": "near",
+      "level": 0.1488701752588525,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 98.9991
+    },
+    {
+      "family": "near",
+      "level": 0.7499356649916681,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 68.5711
+    },
+    {
+      "family": "near",
+      "level": 0.7666744002198534,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 79.648
+    },
+    {
+      "family": "near",
+      "level": 0.9759218939545088,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 212.0354
+    },
+    {
+      "family": "near",
+      "level": 0.9689303566262899,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 182.4832
+    },
+    {
+      "family": "near",
+      "level": 0.32743382841279345,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 159.0563
+    },
+    {
+      "family": "near",
+      "level": 0.6561801287610526,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 90.5809
+    },
+    {
+      "family": "near",
+      "level": 0.8108407966243726,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 89.8976
+    },
+    {
+      "family": "near",
+      "level": 0.5829385962676801,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 65.9409
+    },
+    {
+      "family": "near",
+      "level": 0.5269183458393953,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 191.4878
+    },
+    {
+      "family": "near",
+      "level": 0.17561982939510068,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 101.5535
+    },
+    {
+      "family": "near",
+      "level": 0.46478108995400413,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 83.5704
+    },
+    {
+      "family": "near",
+      "level": 0.7796532345678621,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 119.2977
+    },
+    {
+      "family": "near",
+      "level": 0.8962387329164563,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 86.8898
+    },
+    {
+      "family": "near",
+      "level": 0.6625366069611104,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 101.8037
+    },
+    {
+      "family": "near",
+      "level": 0.4293639227035192,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 95.4446
+    },
+    {
+      "family": "near",
+      "level": 0.43624752119658416,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 121.5835
+    },
+    {
+      "family": "near",
+      "level": 0.538924406919066,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.16,
+      "assembly_error_mm": 90.8148
+    },
+    {
+      "family": "near",
+      "level": 0.7113133817106408,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 174.0905
+    },
+    {
+      "family": "near",
+      "level": 0.13809165797271217,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 82.9615
+    },
+    {
+      "family": "near",
+      "level": 0.47802885693139885,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 74.6418
+    },
+    {
+      "family": "near",
+      "level": 0.5477143762445541,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 55.7081
+    },
+    {
+      "family": "near",
+      "level": 0.2005679447194071,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 143.5909
+    },
+    {
+      "family": "near",
+      "level": 0.988371360494531,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 161.3291
+    },
+    {
+      "family": "near",
+      "level": 0.09204680411930621,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 65.0057
+    },
+    {
+      "family": "near",
+      "level": 0.7107513851237922,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 130.1274
+    },
+    {
+      "family": "near",
+      "level": 0.5356169609691009,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 146.67
+    },
+    {
+      "family": "near",
+      "level": 0.9564530410877509,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 109.2248
+    },
+    {
+      "family": "near",
+      "level": 0.7698279737074409,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 117.3523
+    },
+    {
+      "family": "near",
+      "level": 0.20962269499042885,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.4,
+      "assembly_error_mm": 22.4657
+    },
+    {
+      "family": "near",
+      "level": 0.6012353991300199,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 70.2171
+    },
+    {
+      "family": "near",
+      "level": 0.8350368188525252,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 89.0273
+    },
+    {
+      "family": "near",
+      "level": 0.2855265716140176,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 49.0977
+    },
+    {
+      "family": "near",
+      "level": 0.929553131917368,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 161.9486
+    },
+    {
+      "family": "near",
+      "level": 0.949749114684773,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 22.5443
+    },
+    {
+      "family": "near",
+      "level": 0.3518745524559921,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 98.0783
+    },
+    {
+      "family": "near",
+      "level": 0.3411896007160735,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 64.9101
+    },
+    {
+      "family": "near",
+      "level": 0.7713172562192749,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 76.6434
+    },
+    {
+      "family": "near",
+      "level": 0.7205943755979516,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 52.7993
+    },
+    {
+      "family": "near",
+      "level": 0.7301690273510907,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 137.8237
+    },
+    {
+      "family": "near",
+      "level": 0.32999939646301346,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.64,
+      "assembly_error_mm": 36.4054
+    },
+    {
+      "family": "near",
+      "level": 0.6212055797029111,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 110.7566
+    },
+    {
+      "family": "near",
+      "level": 0.5847068222406429,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 98.7039
+    },
+    {
+      "family": "near",
+      "level": 0.4090168233631317,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 234.803
+    },
+    {
+      "family": "near",
+      "level": 0.03770442696174625,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 115.6195
+    },
+    {
+      "family": "near",
+      "level": 0.42184580078160383,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 335.8296
+    },
+    {
+      "family": "near",
+      "level": 0.08312453002055964,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 93.6997
+    },
+    {
+      "family": "near",
+      "level": 0.45896813590286023,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 29.0672
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 46.2576
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.72,
+      "assembly_error_mm": 0.8337
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.16,
+      "assembly_error_mm": 0.8601
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.76,
+      "assembly_error_mm": 0.836
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.4,
+      "assembly_error_mm": 0.8476
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 180.1317
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.8,
+      "assembly_error_mm": 0.8325
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.08,
+      "assembly_error_mm": 0.9482
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.72,
+      "assembly_error_mm": 0.9312
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.48,
+      "assembly_error_mm": 0.7578
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.8,
+      "assembly_error_mm": 0.8314
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.64,
+      "assembly_error_mm": 0.9926
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.44,
+      "assembly_error_mm": 0.8714
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.24,
+      "assembly_error_mm": 0.7775
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.92,
+      "assembly_error_mm": 0.9813
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.48,
+      "assembly_error_mm": 0.9264
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.92,
+      "assembly_error_mm": 0.9151
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.4,
+      "assembly_error_mm": 0.9383
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.24,
+      "assembly_error_mm": 0.9799
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.96,
+      "assembly_error_mm": 0.9501
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 3.233
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.24,
+      "assembly_error_mm": 0.9811
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 145.5563
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.12,
+      "assembly_error_mm": 0.6728
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.92,
+      "assembly_error_mm": 0.9748
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.24,
+      "assembly_error_mm": 0.978
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 100.129
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 135.1046
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.04,
+      "assembly_error_mm": 0.9924
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.2,
+      "assembly_error_mm": 0.9163
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.56,
+      "assembly_error_mm": 0.9287
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.08,
+      "assembly_error_mm": 0.968
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.52,
+      "assembly_error_mm": 0.9527
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.12,
+      "assembly_error_mm": 0.8602
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.4,
+      "assembly_error_mm": 0.8226
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.2,
+      "assembly_error_mm": 0.8496
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.04,
+      "assembly_error_mm": 0.7928
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.84,
+      "assembly_error_mm": 0.9788
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.72,
+      "assembly_error_mm": 0.721
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.28,
+      "assembly_error_mm": 0.934
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.48,
+      "assembly_error_mm": 0.9949
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 63.0085
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.32,
+      "assembly_error_mm": 0.9417
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.56,
+      "assembly_error_mm": 6.1871
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.56,
+      "assembly_error_mm": 0.8036
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 89.0657
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.52,
+      "assembly_error_mm": 0.9275
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.56,
+      "assembly_error_mm": 0.8551
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.48,
+      "assembly_error_mm": 0.9795
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.64,
+      "assembly_error_mm": 0.9651
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.2,
+      "assembly_error_mm": 0.9709
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.48,
+      "assembly_error_mm": 0.957
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.88,
+      "assembly_error_mm": 0.7923
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.64,
+      "assembly_error_mm": 0.9078
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 103.1179
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.12,
+      "assembly_error_mm": 0.9902
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.04,
+      "assembly_error_mm": 0.9726
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.56,
+      "assembly_error_mm": 0.7658
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.36,
+      "assembly_error_mm": 0.9132
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.96,
+      "assembly_error_mm": 0.8935
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.04,
+      "assembly_error_mm": 0.8473
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.72,
+      "assembly_error_mm": 0.8877
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 3.52,
+      "assembly_error_mm": 8.8659
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.4,
+      "assembly_error_mm": 0.8518
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.96,
+      "assembly_error_mm": 0.9563
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 1.48,
+      "assembly_error_mm": 4.8643
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.24,
+      "assembly_error_mm": 0.9837
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.64,
+      "assembly_error_mm": 0.9301
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.48,
+      "assembly_error_mm": 0.7721
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.12,
+      "assembly_error_mm": 0.7283
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.64,
+      "assembly_error_mm": 0.8939
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.28,
+      "assembly_error_mm": 0.9649
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.76,
+      "assembly_error_mm": 0.9832
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.72,
+      "assembly_error_mm": 0.9787
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.4,
+      "assembly_error_mm": 0.8413
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.88,
+      "assembly_error_mm": 0.8548
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.68,
+      "assembly_error_mm": 0.8779
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 356.6506
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 94.1365
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.4,
+      "assembly_error_mm": 0.8439
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.48,
+      "assembly_error_mm": 0.8324
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.0,
+      "assembly_error_mm": 0.7776
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.24,
+      "assembly_error_mm": 0.9921
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.48,
+      "assembly_error_mm": 0.8728
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.48,
+      "assembly_error_mm": 0.8678
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.36,
+      "assembly_error_mm": 0.7183
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.4,
+      "assembly_error_mm": 0.8682
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.88,
+      "assembly_error_mm": 0.782
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.8,
+      "assembly_error_mm": 0.8454
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.12,
+      "assembly_error_mm": 0.9028
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.84,
+      "assembly_error_mm": 0.7402
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.8,
+      "assembly_error_mm": 11.9188
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.84,
+      "assembly_error_mm": 0.8831
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 93.036
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.12,
+      "assembly_error_mm": 0.9989
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.12,
+      "assembly_error_mm": 0.8896
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.56,
+      "assembly_error_mm": 0.7482
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.8,
+      "assembly_error_mm": 0.9053
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.44,
+      "assembly_error_mm": 0.8002
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.72,
+      "assembly_error_mm": 0.8223
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.04,
+      "assembly_error_mm": 0.7891
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.28,
+      "assembly_error_mm": 0.8831
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 84.5127
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.76,
+      "assembly_error_mm": 0.7343
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 2.56,
+      "assembly_error_mm": 0.9988
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.84,
+      "assembly_error_mm": 0.8658
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.2,
+      "assembly_error_mm": 0.8083
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.24,
+      "assembly_error_mm": 0.9178
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.68,
+      "assembly_error_mm": 0.9253
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 4.92,
+      "assembly_error_mm": 0.8402
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 1.6354
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.68,
+      "assembly_error_mm": 0.8333
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.28,
+      "assembly_error_mm": 0.9938
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.72,
+      "assembly_error_mm": 0.9712
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.52,
+      "assembly_error_mm": 0.8348
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 7.52,
+      "assembly_error_mm": 0.783
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.44,
+      "assembly_error_mm": 0.9821
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.04,
+      "assembly_error_mm": 0.5865
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 1.4,
+      "assembly_error_mm": 0.8172
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 0.48,
+      "assembly_error_mm": 0.8082
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 1.2,
+      "assembly_error_mm": 12.592
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.72,
+      "assembly_error_mm": 0.9663
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 6.44,
+      "assembly_error_mm": 0.9888
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.8,
+      "assembly_error_mm": 0.9682
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.4,
+      "assembly_error_mm": 0.9988
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.12,
+      "assembly_error_mm": 0.8516
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 5.56,
+      "assembly_error_mm": 0.897
+    },
+    {
+      "family": "partial",
+      "level": -1.0,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 3.2,
+      "assembly_error_mm": 0.9906
+    },
+    {
+      "family": "aligned",
+      "level": 0.06831555127864475,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.24,
+      "assembly_error_mm": 97.9841
+    },
+    {
+      "family": "aligned",
+      "level": 0.02353090639926525,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 88.1047
+    },
+    {
+      "family": "aligned",
+      "level": 0.05988459672071411,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 119.0377
+    },
+    {
+      "family": "aligned",
+      "level": 0.02683741728626765,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 80.8142
+    },
+    {
+      "family": "aligned",
+      "level": 0.023651132117232354,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 134.2406
+    },
+    {
+      "family": "aligned",
+      "level": 0.01746060940478522,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 53.5289
+    },
+    {
+      "family": "aligned",
+      "level": 0.05712653599501283,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 163.3369
+    },
+    {
+      "family": "aligned",
+      "level": 0.054614541233542924,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 133.188
+    },
+    {
+      "family": "aligned",
+      "level": 0.024234569129611527,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 64.9184
+    },
+    {
+      "family": "aligned",
+      "level": 0.011588995243297928,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 1.8,
+      "assembly_error_mm": 97.1974
+    },
+    {
+      "family": "aligned",
+      "level": 0.055775130439803755,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 137.373
+    },
+    {
+      "family": "aligned",
+      "level": 0.09781179126404449,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 150.9386
+    },
+    {
+      "family": "aligned",
+      "level": 0.0446504442415977,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 108.4182
+    },
+    {
+      "family": "aligned",
+      "level": 0.04271627115689125,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 106.5233
+    },
+    {
+      "family": "aligned",
+      "level": 0.016920545075237325,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 155.7726
+    },
+    {
+      "family": "aligned",
+      "level": 0.08233371417160285,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 128.1067
+    },
+    {
+      "family": "aligned",
+      "level": 0.015216009065009195,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 25.976
+    },
+    {
+      "family": "aligned",
+      "level": 0.09014981363382069,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 90.2271
+    },
+    {
+      "family": "aligned",
+      "level": 0.038883615742235866,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 83.3183
+    },
+    {
+      "family": "aligned",
+      "level": 0.03384827806077806,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 89.3889
+    },
+    {
+      "family": "aligned",
+      "level": 0.003837288101270153,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 56.3465
+    },
+    {
+      "family": "aligned",
+      "level": 0.01563202486429327,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 75.5583
+    },
+    {
+      "family": "aligned",
+      "level": 0.03048401268081158,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 218.1185
+    },
+    {
+      "family": "aligned",
+      "level": 0.04573689300723993,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.8,
+      "assembly_error_mm": 74.6132
+    },
+    {
+      "family": "aligned",
+      "level": 0.06750641929575874,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 54.5015
+    },
+    {
+      "family": "aligned",
+      "level": 0.01738424900215163,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 170.5283
+    },
+    {
+      "family": "aligned",
+      "level": 0.02593108216849427,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 204.2994
+    },
+    {
+      "family": "aligned",
+      "level": 0.024288150138109588,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 64.3287
+    },
+    {
+      "family": "aligned",
+      "level": 0.015759082329998897,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.32,
+      "assembly_error_mm": 22.9549
+    },
+    {
+      "family": "aligned",
+      "level": 0.060001782470543,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 104.1733
+    },
+    {
+      "family": "aligned",
+      "level": 0.009969323085560089,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 251.3111
+    },
+    {
+      "family": "aligned",
+      "level": 0.05713979165725913,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 123.0723
+    },
+    {
+      "family": "aligned",
+      "level": 0.07660863025948161,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 69.067
+    },
+    {
+      "family": "aligned",
+      "level": 0.009972528203424869,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 102.9827
+    },
+    {
+      "family": "aligned",
+      "level": 0.08935476777065599,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 189.3303
+    },
+    {
+      "family": "aligned",
+      "level": 0.008490310450315453,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 268.2518
+    },
+    {
+      "family": "aligned",
+      "level": 0.08211098983409248,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 56.1838
+    },
+    {
+      "family": "aligned",
+      "level": 0.009879306889838846,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 83.5196
+    },
+    {
+      "family": "aligned",
+      "level": 0.026911122653074604,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 184.9419
+    },
+    {
+      "family": "aligned",
+      "level": 0.04653309417815443,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 110.4259
+    },
+    {
+      "family": "aligned",
+      "level": 0.094019727049091,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 98.8474
+    },
+    {
+      "family": "aligned",
+      "level": 0.02403408573562793,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 20.3475
+    },
+    {
+      "family": "aligned",
+      "level": 0.0679147819934871,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 81.6094
+    },
+    {
+      "family": "aligned",
+      "level": 0.011277836794991503,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 91.593
+    },
+    {
+      "family": "aligned",
+      "level": 0.043032790746564076,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 125.9712
+    },
+    {
+      "family": "aligned",
+      "level": 0.08483300457088894,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 79.6801
+    },
+    {
+      "family": "aligned",
+      "level": 0.09421016815926941,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.08,
+      "assembly_error_mm": 25.1843
+    },
+    {
+      "family": "aligned",
+      "level": 0.06104931990911866,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 115.6368
+    },
+    {
+      "family": "aligned",
+      "level": 0.052138768754366294,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 78.4692
+    },
+    {
+      "family": "aligned",
+      "level": 0.023964596733037413,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 1.24,
+      "assembly_error_mm": 73.1845
+    },
+    {
+      "family": "aligned",
+      "level": 0.09015157464673429,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 128.9115
+    },
+    {
+      "family": "aligned",
+      "level": 0.044078155493968874,
+      "success": true,
+      "timeout": false,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 7.4,
+      "assembly_error_mm": 0.8133
+    },
+    {
+      "family": "aligned",
+      "level": 0.07867180917359495,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 137.6859
+    },
+    {
+      "family": "aligned",
+      "level": 0.003495913244308202,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 141.6126
+    },
+    {
+      "family": "aligned",
+      "level": 0.012969032403197023,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 175.8228
+    },
+    {
+      "family": "aligned",
+      "level": 0.022825284211398067,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 66.8122
+    },
+    {
+      "family": "aligned",
+      "level": 0.005881202960695275,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 85.59
+    },
+    {
+      "family": "aligned",
+      "level": 0.05211261004877166,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 199.416
+    },
+    {
+      "family": "aligned",
+      "level": 0.013830376873565142,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 87.3373
+    },
+    {
+      "family": "aligned",
+      "level": 0.008133663199072827,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 88.8911
+    },
+    {
+      "family": "aligned",
+      "level": 0.0782387966199275,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 96.8247
+    },
+    {
+      "family": "aligned",
+      "level": 0.01496522205213191,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 98.295
+    },
+    {
+      "family": "aligned",
+      "level": 0.040676395023176326,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 5.6,
+      "assembly_error_mm": 70.6266
+    },
+    {
+      "family": "aligned",
+      "level": 0.08872384864232086,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 53.4873
+    },
+    {
+      "family": "aligned",
+      "level": 0.06602307720283751,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 87.9149
+    },
+    {
+      "family": "aligned",
+      "level": 0.03388002855971717,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.12,
+      "assembly_error_mm": 55.0838
+    },
+    {
+      "family": "aligned",
+      "level": 0.04932290412364093,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 206.7687
+    },
+    {
+      "family": "aligned",
+      "level": 0.0002613792601650067,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 143.6389
+    },
+    {
+      "family": "aligned",
+      "level": 0.04646390543880907,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 206.9852
+    },
+    {
+      "family": "aligned",
+      "level": 0.007838427766821865,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 202.1132
+    },
+    {
+      "family": "aligned",
+      "level": 0.03192356515622341,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.6,
+      "assembly_error_mm": 52.0043
+    },
+    {
+      "family": "aligned",
+      "level": 0.04698202445296029,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 121.3263
+    },
+    {
+      "family": "aligned",
+      "level": 0.06180393109672866,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 101.4331
+    },
+    {
+      "family": "aligned",
+      "level": 0.09582913116080738,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 62.3258
+    },
+    {
+      "family": "aligned",
+      "level": 0.08429384082176672,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 200.226
+    },
+    {
+      "family": "aligned",
+      "level": 0.07945985307818304,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 107.5714
+    },
+    {
+      "family": "aligned",
+      "level": 0.07000421536671886,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 104.045
+    },
+    {
+      "family": "aligned",
+      "level": 0.05981554409785539,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 213.2541
+    },
+    {
+      "family": "aligned",
+      "level": 0.010288407794127652,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 74.448
+    },
+    {
+      "family": "aligned",
+      "level": 0.05675705919595431,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 95.1283
+    },
+    {
+      "family": "aligned",
+      "level": 0.01198875653144682,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 267.0521
+    },
+    {
+      "family": "aligned",
+      "level": 0.058457257875562996,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 174.4054
+    },
+    {
+      "family": "aligned",
+      "level": 0.09486045974832047,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 184.2224
+    },
+    {
+      "family": "aligned",
+      "level": 0.0094813166506591,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 97.1334
+    },
+    {
+      "family": "aligned",
+      "level": 0.05534788514978395,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 98.5566
+    },
+    {
+      "family": "aligned",
+      "level": 0.01567989690030258,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.64,
+      "assembly_error_mm": 104.2767
+    },
+    {
+      "family": "aligned",
+      "level": 0.08255072210647474,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 119.926
+    },
+    {
+      "family": "aligned",
+      "level": 0.057366207756961884,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 109.127
+    },
+    {
+      "family": "aligned",
+      "level": 0.051626740344271504,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 135.134
+    },
+    {
+      "family": "aligned",
+      "level": 0.06896137869632957,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 115.9875
+    },
+    {
+      "family": "aligned",
+      "level": 0.022762730332486325,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 88.4082
+    },
+    {
+      "family": "aligned",
+      "level": 0.06741918088752741,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 73.1392
+    },
+    {
+      "family": "aligned",
+      "level": 0.017856779302129477,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 99.3
+    },
+    {
+      "family": "aligned",
+      "level": 0.08112180160066251,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 99.7564
+    },
+    {
+      "family": "aligned",
+      "level": 0.07016545118500517,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 153.368
+    },
+    {
+      "family": "aligned",
+      "level": 0.07309464605034721,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 103.1167
+    },
+    {
+      "family": "aligned",
+      "level": 0.019783297715185277,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 75.2339
+    },
+    {
+      "family": "aligned",
+      "level": 0.09730945778608358,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 99.2624
+    },
+    {
+      "family": "aligned",
+      "level": 0.07129143601692078,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 1.36,
+      "assembly_error_mm": 82.0823
+    },
+    {
+      "family": "aligned",
+      "level": 0.007654934620795362,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 70.9192
+    },
+    {
+      "family": "aligned",
+      "level": 0.09031124117614486,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.12,
+      "assembly_error_mm": 59.6477
+    },
+    {
+      "family": "aligned",
+      "level": 0.03243552705819075,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.16,
+      "assembly_error_mm": 63.344
+    },
+    {
+      "family": "aligned",
+      "level": 0.08600095497019122,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 70.6819
+    },
+    {
+      "family": "aligned",
+      "level": 0.031481321493872505,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 158.6709
+    },
+    {
+      "family": "aligned",
+      "level": 0.07018255160633369,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 46.4918
+    },
+    {
+      "family": "aligned",
+      "level": 0.04633426297448884,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 163.7634
+    },
+    {
+      "family": "aligned",
+      "level": 0.02081315973729314,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.28,
+      "assembly_error_mm": 26.177
+    },
+    {
+      "family": "aligned",
+      "level": 0.04316043975809902,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 89.8491
+    },
+    {
+      "family": "aligned",
+      "level": 0.04945111449180539,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 10.92,
+      "assembly_error_mm": 23.9006
+    },
+    {
+      "family": "aligned",
+      "level": 0.027603752540199533,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 64.8465
+    },
+    {
+      "family": "aligned",
+      "level": 0.06945152221652928,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 256.9426
+    },
+    {
+      "family": "aligned",
+      "level": 0.07057458249172177,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.44,
+      "assembly_error_mm": 23.543
+    },
+    {
+      "family": "aligned",
+      "level": 0.0031296549377413108,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 218.1035
+    },
+    {
+      "family": "aligned",
+      "level": 0.007181248210287872,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.16,
+      "assembly_error_mm": 16.5612
+    },
+    {
+      "family": "aligned",
+      "level": 0.03405612620567833,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 128.9301
+    },
+    {
+      "family": "aligned",
+      "level": 0.06928663128044199,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.96,
+      "assembly_error_mm": 89.9068
+    },
+    {
+      "family": "aligned",
+      "level": 0.09679021710570512,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.4,
+      "assembly_error_mm": 96.8745
+    },
+    {
+      "family": "aligned",
+      "level": 0.06104783640283651,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 188.4267
+    },
+    {
+      "family": "aligned",
+      "level": 0.09695761978405437,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 110.2966
+    },
+    {
+      "family": "aligned",
+      "level": 0.0908415143539606,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 96.2958
+    },
+    {
+      "family": "aligned",
+      "level": 0.007115986720886092,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 66.4982
+    },
+    {
+      "family": "aligned",
+      "level": 0.09128809259882154,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 84.3802
+    },
+    {
+      "family": "aligned",
+      "level": 0.05260781340681764,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.2,
+      "assembly_error_mm": 62.7069
+    },
+    {
+      "family": "aligned",
+      "level": 0.020371900619032823,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 140.7946
+    },
+    {
+      "family": "aligned",
+      "level": 0.028886637190582265,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 52.4553
+    },
+    {
+      "family": "aligned",
+      "level": 0.06238008973410092,
+      "success": false,
+      "timeout": false,
+      "safety_stop": true,
+      "physics_instability": false,
+      "simulation_seconds": 0.08,
+      "assembly_error_mm": 52.6062
+    },
+    {
+      "family": "aligned",
+      "level": 0.04604034317529526,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 103.4754
+    },
+    {
+      "family": "aligned",
+      "level": 0.06803228903881009,
+      "success": false,
+      "timeout": true,
+      "safety_stop": false,
+      "physics_instability": false,
+      "simulation_seconds": 15.0,
+      "assembly_error_mm": 150.6245
+    }
+  ]
+}
